@@ -657,3 +657,9 @@ html[data-rs-theme=light]{--teal:#076670}
 html[data-rs-focus=on] .prose.has-focus .screen>.admonition:not(.is-focus),
 html[data-rs-focus=on] .reading .prose.has-focus>.admonition:not(.is-focus){opacity:1;filter:saturate(.35)}
 .admonition-title{background:#2FD0E0}
+
+/* Link back to the practice site */
+.homebar{background:#FFD83B;border-bottom:3px solid #141414}
+.homebar a{display:flex;align-items:center;gap:.4em;max-width:1320px;margin:0 auto;padding:0 max(3vw,16px);min-height:34px;color:#141414;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.05em;text-decoration:none}
+.homebar a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em}
+.homebar a:focus-visible{outline:3px solid #141414;outline-offset:-3px}

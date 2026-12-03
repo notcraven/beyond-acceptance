@@ -12,7 +12,7 @@ A free, self-paced web course for therapists on affirming care for transgender a
 
 | What | Where |
 | --- | --- |
-| Live site (what the tester uses) | https://notcraven.github.io/beyond-acceptance/ |
+| Live site (what the tester uses) | https://learn.creativemodecounseling.com/ (the old notcraven.github.io/beyond-acceptance/ address redirects here) |
 | GitHub repo (source of truth for the site) | https://github.com/notcraven/beyond-acceptance, branch `main` |
 | Manuscript (source of the text) | Google Doc "Beyond Acceptance", ID `1C9Ht0VYtvg7eba_qr0H1DyeLCIJV0VmFgErt8GYk57w` |
 | Claude preview of the site | https://claude.ai/artifact/BvEUKLGMU68PsuHpdZsGNx (artifact slug `586a1bb2-374b-4dc1-8220-0df196d1e825`) |
@@ -21,7 +21,9 @@ A free, self-paced web course for therapists on affirming care for transgender a
 | Edit log and open flags | `tools/EDITORIAL-NOTES.md` in the repo |
 | Cuts to Before We Begin | `tools/cuts-before-we-begin.md` in the repo |
 
-Every push to `main` deploys to the live site in about a minute through `.github/workflows/pages.yml`. GitHub Pages is set to deploy from GitHub Actions.
+Every push to `main` deploys to the live site in about a minute through `.github/workflows/pages.yml`. GitHub Pages is set to deploy from GitHub Actions, with the custom domain `learn.creativemodecounseling.com` set in repo Settings → Pages. DNS is a CNAME record at Porkbun (host `learn`, answer `notcraven.github.io`).
+
+The course links back to the practice site from a yellow strip at the top of the header and from the footer. The practice site (repo `notcraven/cort-site`) links to the course from its footer on every page and from a “My course” card in Books & Tools on resources.html.
 
 ## Status
 
@@ -154,4 +156,4 @@ Watch for: the doc uses straight apostrophes in new edits (the tool curls them);
 - The section splitter ignores `!!! keypoints` blocks when counting words; anything that changes that will shift screen breaks.
 - Focus mode originally dimmed text below WCAG contrast; it now dims paragraphs to 0.8 opacity, desaturates callouts without fading them (their sticker labels would fail contrast), and highlights the active paragraph. Keep it that way.
 - `tools/checks/accessibility.py` audits dark, light, and focus modes; run all four combinations after any style change.
-- GitHub user pages share localStorage across all `notcraven.github.io` sites; this site's keys all start with `ba-` to avoid collisions.
+- Progress lives in localStorage, which is tied to the site address. Moving from the github.io address to learn.creativemodecounseling.com started everyone fresh; Save progress / Restore progress carries it over. All keys start with `ba-`.
