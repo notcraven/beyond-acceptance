@@ -323,9 +323,11 @@
     rateSel.value = String(store.get("ba-listen-rate", "1"));
     rateSel.addEventListener("change", () => { store.set("ba-listen-rate", rateSel.value); });
     let state = "idle", queue = [], qi = 0, current = null;
-    const BLOCKS = "h2, h3, h4, p, li, th, td, .admonition-title";
+    const BLOCKS = "h1, h2, h3, h4, p, li:not(.lesson-cards > li), th, td, .admonition-title, .lc-t, .lc-s";
     const sentences = (t) => (t.match(/[^.!?…]+[.!?…]+[”"’)]*\s*|[^.!?…]+$/g) || [t]).map((x) => x.trim()).filter(Boolean);
     function visibleScreens() {
+      const regions = $$("[data-listen-read]");
+      if (regions.length) return regions;
       return $$("[data-screen]").filter((sc) => !sc.hidden && sc.offsetParent !== null);
     }
     function build() {
@@ -333,9 +335,9 @@
       visibleScreens().forEach((sc) => {
         $$(BLOCKS, sc).forEach((el) => {
           if (el.parentElement.closest(BLOCKS)) return;       // read the outer block once
-          if (el.closest(".lesson-end, nav, [hidden]")) return;
-          const raw = el.matches(".admonition-title") ? el.textContent : el.innerText;
-          const text = (raw || "").replace(/\s+/g, " ").trim();
+          if (el.closest(".lesson-end, nav, [hidden], .meta, .lc-min")) return;
+          const raw = getComputedStyle(el).textTransform === "uppercase" || el.matches(".admonition-title") ? el.textContent : el.innerText;
+          const text = (raw || "").replace(/\s*·\s*/g, ", ").replace(/\s+/g, " ").trim();
           if (!text) return;
           sentences(text).forEach((t) => queue.push({ el, t }));
         });

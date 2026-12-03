@@ -748,3 +748,6 @@ html[data-rs-focus=on] .reading .prose.has-focus>.admonition:not(.is-focus){opac
 .listen-status{flex-basis:100%;margin:0;font-size:15px;color:var(--ink)}
 .listen-status:empty{display:none}
 .listen-note{flex-basis:100%;margin:0;font-size:15px;color:var(--muted)}
+.listen-row{margin:0 0 22px}
+[data-listen-read] .is-reading{background:var(--pw);box-shadow:-10px 0 0 var(--pw),10px 0 0 var(--pw);border-radius:2px}
+.vignette .is-reading{background:none;box-shadow:none;outline:3px solid #FFD83B;outline-offset:6px}

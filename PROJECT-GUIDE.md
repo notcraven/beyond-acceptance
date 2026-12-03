@@ -47,7 +47,7 @@ The course links back to the practice site from a yellow strip at the top of the
   - Zero axe violations in light and dark mode is the bar for every change.
 - **Tester feedback, December 3, 2026** led to four features:
   - **Quick exit:** a button at the top right of every page (pinned to the top corner on phones), plus Esc pressed twice. It replaces the current page with weather.com so Back doesn't return to the course. The footer explains that it doesn't clear history or saved progress.
-  - **Listen:** a control on every lesson that reads the visible section aloud with the device's built-in voice (Web Speech API), sentence by sentence, highlighting the paragraph being read. Speed is saved as `ba-listen-rate`. Moving to another section stops it. Recorded narration was discussed and not chosen.
+  - **Listen:** a control on every lesson and module overview (`templates/_listen.html`; overviews read the regions marked `data-listen-read`) that reads the visible section aloud with the device's built-in voice (Web Speech API), sentence by sentence, highlighting the paragraph being read. Speed is saved as `ba-listen-rate`. Moving to another section stops it. Recorded narration was discussed and not chosen.
   - **Time ranges:** lesson times are a range from 220 to 130 words a minute (`reading_range` in build.py); module times in module.yml are ranges, and the overview says times are estimates.
   - **Back to the opening case:** each wrap-up revisits the module's opening case (`case_return:` in module.yml, with an intro and three questions). Answers save with the reflection notes.
 - **On phones the header scrolls away** instead of staying pinned; only Quick exit stays fixed.

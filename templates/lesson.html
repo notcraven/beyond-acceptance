@@ -12,20 +12,7 @@
       <button type="button" class="vs-btn" data-view="step" aria-pressed="true">One section at a time</button>
       <button type="button" class="vs-btn" data-view="all" aria-pressed="false">Whole lesson</button>
     </div>
-    <div class="listen" data-listen hidden>
-      <button type="button" class="btn btn-small" data-listen-play>Listen</button>
-      <button type="button" class="btn btn-small btn-ghost" data-listen-stop disabled>Stop</button>
-      <label class="listen-rate">Speed
-        <select data-listen-rate>
-          <option value="0.8">Slower</option>
-          <option value="1" selected>Normal</option>
-          <option value="1.2">Faster</option>
-          <option value="1.4">Fastest</option>
-        </select>
-      </label>
-      <p class="listen-note" data-listen-ios hidden>On iPhone or iPad, turn off silent mode to hear it.</p>
-      <p class="listen-status" aria-live="polite" data-listen-status></p>
-    </div>
+    {% include "_listen.html" %}
     <div class="step-meter" data-step-meter>
       <p class="step-label" aria-live="polite" data-step-label>Section 1 of {{ total }}</p>
       <div class="step-track" aria-hidden="true"><span data-step-fill></span></div>
