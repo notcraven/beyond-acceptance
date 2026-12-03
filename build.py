@@ -75,30 +75,9 @@ def link_chapters(html, current=None, root=""):
     return "".join(parts)
 
 
-def paths_svg(seed=7):
-    """Hero picture: many routes, different starts and lengths. No single narrative."""
-    rnd = random.Random(seed)
-    W, H = 640, 420
-    cols = ["var(--teal)", "var(--purple)", "var(--fuchsia)"]
-    out = []
-    for i in range(17):
-        y0 = 30 + i * 22 + rnd.uniform(-6, 6)
-        x0 = rnd.uniform(0, 210)
-        x1 = rnd.uniform(380, W)
-        y1 = rnd.uniform(40, H - 40)
-        c1 = (x0 + rnd.uniform(90, 200), y0 + rnd.uniform(-80, 80))
-        c2 = (x1 - rnd.uniform(90, 200), y1 + rnd.uniform(-80, 80))
-        col = cols[i % 3]
-        w = rnd.choice([2, 3, 3, 4, 6])
-        op = rnd.choice([0.55, 0.7, 0.85, 1])
-        d = f"M{x0:.0f} {y0:.0f} C{c1[0]:.0f} {c1[1]:.0f} {c2[0]:.0f} {c2[1]:.0f} {x1:.0f} {y1:.0f}"
-        out.append(f'<path d="{d}" stroke="{col}" stroke-width="{w}" stroke-linecap="round" fill="none" opacity="{op}"/>')
-        out.append(f'<circle cx="{x0:.0f}" cy="{y0:.0f}" r="{w + 2}" fill="{col}" opacity="{op}"/>')
-        if i % 4 != 1:
-            out.append(f'<circle cx="{x1:.0f}" cy="{y1:.0f}" r="{w + 4}" fill="var(--hero)" stroke="{col}" stroke-width="{w}"/>')
-    return (f'<svg viewBox="0 0 {W} {H}" role="img" aria-labelledby="hero-svg-t" preserveAspectRatio="xMidYMid meet">'
-            f'<title id="hero-svg-t">Many paths of different lengths, starting and ending in different places</title>'
-            + "".join(out) + "</svg>")
+def hero_svg():
+    """Hero picture: four comic panels (talk, care, an open door, a star). Pop art style to match creativemodecounseling.com."""
+    return '<svg viewBox="0 0 600 480" role="img" aria-labelledby="hero-svg-t" preserveAspectRatio="xMidYMid meet"><title id="hero-svg-t">Four comic panels: a speech bubble, a heart, an open door, and a star</title><defs><pattern id="hero-dots" width="12" height="12" patternUnits="userSpaceOnUse"><circle cx="6.0" cy="6.0" r="2.4" fill="#141414" opacity="0.22"/></pattern></defs><g transform="rotate(-2 155.0 125.0)"><rect x="28" y="28" width="270" height="210" fill="#141414"/><rect x="20" y="20" width="270" height="210" fill="#19B8C9" stroke="#141414" stroke-width="5"/><rect x="20" y="20" width="270" height="210" fill="url(#hero-dots)"/><path d="M103.0,65.0 H207.0 Q235.0,65.0 235.0,93.0 V132.0 Q235.0,160.0 207.0,160.0 H155.0 L107.0,195.0 L123.0,160.0 H103.0 Q75.0,160.0 75.0,132.0 V93.0 Q75.0,65.0 103.0,65.0 Z" transform="translate(6 6)" fill="#141414" stroke="#141414" stroke-width="5" stroke-linejoin="round"/><path d="M103.0,65.0 H207.0 Q235.0,65.0 235.0,93.0 V132.0 Q235.0,160.0 207.0,160.0 H155.0 L107.0,195.0 L123.0,160.0 H103.0 Q75.0,160.0 75.0,132.0 V93.0 Q75.0,65.0 103.0,65.0 Z" fill="#FFF8E7" stroke="#141414" stroke-width="5" stroke-linejoin="round"/><g fill="#141414"><circle cx="120.0" cy="113.0" r="9"/><circle cx="155.0" cy="113.0" r="9"/><circle cx="190.0" cy="113.0" r="9"/></g></g><g transform="rotate(1.5 445.0 125.0)"><rect x="318" y="28" width="270" height="210" fill="#141414"/><rect x="310" y="20" width="270" height="210" fill="#FF4FA3" stroke="#141414" stroke-width="5"/><rect x="310" y="20" width="270" height="210" fill="url(#hero-dots)"/><path d="M385.0 120.0 c0-52 60-66 60-16 c0-50 60-36 60 16 c0 52-60 82-60 94 c0-12-60-42-60-94z" fill="#FFF8E7" stroke="#141414" stroke-width="6" stroke-linejoin="round"/></g><g transform="rotate(1 155.0 355.0)"><rect x="28" y="258" width="270" height="210" fill="#141414"/><rect x="20" y="250" width="270" height="210" fill="#FFD83B" stroke="#141414" stroke-width="5"/><rect x="20" y="250" width="270" height="210" fill="url(#hero-dots)"/><rect x="105.0" y="280.0" width="100" height="150" fill="#FFF8E7" stroke="#141414" stroke-width="6"/><path d="M105.0 280.0 L175.0 295.0 V445.0 L105.0 430.0Z" fill="#19B8C9" stroke="#141414" stroke-width="6" stroke-linejoin="round"/><circle cx="160.0" cy="363.0" r="7" fill="#141414"/></g><g transform="rotate(-1.5 445.0 355.0)"><rect x="318" y="258" width="270" height="210" fill="#141414"/><rect x="310" y="250" width="270" height="210" fill="#7B4AE2" stroke="#141414" stroke-width="5"/><rect x="310" y="250" width="270" height="210" fill="url(#hero-dots)"/><polygon points="529.0,367.7 485.2,375.1 505.5,414.7 465.7,394.9 458.9,438.9 438.3,399.5 406.9,431.0 413.4,387.0 369.5,394.1 400.6,362.4 361.0,342.3 404.8,334.9 384.5,295.3 424.3,315.1 431.1,271.1 451.7,310.5 483.1,279.0 476.6,323.0 520.5,315.9 489.4,347.6" fill="#FFD83B" stroke="#141414" stroke-width="6" stroke-linejoin="round"/><polygon points="445.0,313.0 457.9,337.2 485.0,342.1 465.9,361.8 469.7,389.0 445.0,377.0 420.3,389.0 424.1,361.8 405.1,342.0 432.1,337.2" fill="#FFF8E7" stroke="#141414" stroke-width="5" stroke-linejoin="round"/></g></svg>'
 
 
 def smart(s):
@@ -157,7 +136,7 @@ def build():
     env.globals["parts"] = cur["parts"]
 
     # Home, author's note, part intros, glossary
-    render("home.html", "index.html", hero=paths_svg(), page_id="home")
+    render("home.html", "index.html", hero=hero_svg(), page_id="home")
     note = (CONTENT / "pages/before-you-begin.md").read_text(encoding="utf-8")
     render("page.html", "before-you-begin.html", title="Before We Begin", kicker="From Cort Craven",
            body=md(note, root=""), page_id="about")
