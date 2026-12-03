@@ -86,3 +86,7 @@ Edits to the Author's Note, Part One introduction, Chapter 1, and Chapter 2 were
 - In Lesson 2.2, the codes' four shared points stay a numbered list without "First," "Second," "Third," or "And," matching your removal of those words.
 - Still differing from the doc on purpose: course framing ("this course," "Module"), corrected module numbers (the doc still uses the older chapter numbers in several cross-references), the ACA A.11 citation, subheads, key points, and bold sentences.
 - The nonbinary pull quote still appears twice in the doc (end of the spectrum section and end of the nonbinary section). The site shows it once, at the end of Lesson 1.4.
+
+## Saved for a future module
+
+The headshot story (cut from Before We Begin) is kept for reuse in a module. Strongest fit: Module 22 (character creation screen); other options: Module 19, Module 14, or Lesson 1.6. Full text in `tools/cuts-before-we-begin.md` and in the claude.ai project doc "saved-material-for-modules."
