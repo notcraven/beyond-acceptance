@@ -313,6 +313,9 @@
   const listen = $("[data-listen]");
   if (listen && "speechSynthesis" in window && "SpeechSynthesisUtterance" in window) {
     listen.hidden = false;
+    const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const iosNote = $("[data-listen-ios]", listen);
+    if (iosNote && isIOS) iosNote.hidden = false;
     const synth = window.speechSynthesis;
     const play = $("[data-listen-play]", listen);
     const stopBtn = $("[data-listen-stop]", listen);
@@ -347,30 +350,57 @@
         if (r.top < 90 || r.bottom > window.innerHeight - 40) el.scrollIntoView({ block: "center", behavior: "smooth" });
       }
     }
+    // iPhone Safari quirks handled here:
+    //  - speak() straight after cancel() is silently dropped, so cancel only when something is queued
+    //  - an utterance can be garbage-collected mid-speech, which stops onend firing, so keep a reference
+    //  - cancel() fires onend on the old utterance, so events from a stopped run are ignored
+    //  - the ringer switch on silent mutes speech; if nothing starts, say so
+    const status = $("[data-listen-status]", listen);
+    let gen = 0, alive = null, watchdog = null;
+    const quiet = () => { if (synth.speaking || synth.pending) synth.cancel(); };
     function speakNext() {
       if (state !== "playing") return;
       if (qi >= queue.length) { stop(); return; }
-      const item = queue[qi];
+      const item = queue[qi], my = gen;
       const u = new SpeechSynthesisUtterance(item.t);
       u.lang = "en-US";
       u.rate = parseFloat(rateSel.value) || 1;
-      u.onstart = () => mark(item.el);
-      u.onend = () => { qi++; speakNext(); };
-      u.onerror = (e) => { if (e.error !== "interrupted" && e.error !== "canceled") { qi++; speakNext(); } };
+      u.onstart = () => {
+        if (my !== gen) return;
+        clearTimeout(watchdog); if (status) status.textContent = "";
+        mark(item.el);
+      };
+      u.onend = () => { if (my !== gen) return; qi++; speakNext(); };
+      u.onerror = (e) => {
+        if (my !== gen || e.error === "interrupted" || e.error === "canceled") return;
+        qi++; speakNext();
+      };
+      alive = u;
       synth.speak(u);
+      if (synth.paused) synth.resume();
     }
     function setUI() {
       play.textContent = state === "playing" ? "Pause" : state === "paused" ? "Resume" : "Listen";
       stopBtn.disabled = state === "idle";
       listen.classList.toggle("is-on", state !== "idle");
     }
+    function start() {
+      gen++; state = "playing"; speakNext();
+      clearTimeout(watchdog);
+      watchdog = setTimeout(() => {
+        if (state === "playing" && !current && status) {
+          status.textContent = "Nothing is playing yet. Check that your volume is up (and on iPhone or iPad, that silent mode is off), then press Listen again.";
+          gen++; state = "idle"; quiet(); setUI();
+        }
+      }, 3000);
+    }
     function stop() {
-      state = "idle"; synth.cancel(); mark(null); qi = 0; setUI();
+      gen++; state = "idle"; quiet(); mark(null); qi = 0; alive = null; clearTimeout(watchdog); setUI();
     }
     play.addEventListener("click", () => {
-      if (state === "idle") { synth.cancel(); build(); qi = 0; state = "playing"; speakNext(); }
-      else if (state === "playing") { synth.cancel(); state = "paused"; }       // cancel+restart is more reliable than pause()
-      else { state = "playing"; speakNext(); }
+      if (state === "idle") { quiet(); build(); qi = 0; start(); }
+      else if (state === "playing") { gen++; state = "paused"; quiet(); }   // restart the sentence on resume
+      else { start(); }
       setUI();
     });
     stopBtn.addEventListener("click", stop);
