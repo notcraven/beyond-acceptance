@@ -30,3 +30,47 @@ Other fixes on this page: restored italics on *that*, *where should we eat*, and
 - **The Contract Between Us:** You don’t have to agree with every sentence I write. But I’m asking you to stay curious longer than you may be comfortable.
 - **The Contract Between Us:** The impulse to turn to the nearest trans person and ask them to explain something is understandable. It’s also a form of labor extraction that this course was specifically designed to replace. When you have a question, look it up. Read. Consult with a supervisor.
 - **The Contract Between Us:** The language will evolve. The research will advance. The political landscape will shift.
+
+## Second round (December 3, 2026)
+
+- Removed the entire **Who Is Talking to You** section (817 words, including the earlier trims): the accessibility background, the headshot story, the note on being autistic, the hormone therapy and lived-experience paragraphs, and "This is why transgender therapists matter." The full text as it stood on the site is below so it can be restored.
+- Renamed **The Contract Between Us** to **What I’m Asking of You**, taken from the line under the heading.
+
+<details>
+<summary>Removed section, as it appeared on the site</summary>
+
+## Who Is Talking to You
+
+I’m a counselor with a background that doesn’t look like most people’s in this field. Before I started grad school, I spent fifteen years in accessibility and inclusion training and education, working with tech companies, universities, and organizations on making their workplaces, systems, and products usable for the people those systems were not originally designed to serve.
+
+I bring that lens to this course. The clinical knowledge here is grounded in the literature, and the ethical analysis in your professional codes. But the way it is all organized (the directness, the practical specificity, the refusal to let good intentions substitute for actual preparation) comes from fifteen years of watching organizations confuse awareness with competence.
+
+I know the difference an affirming therapist can make because I have been on the receiving end of it.
+
+In the summer of 2023, I was experimenting with one of those AI professional headshot generators. When it asked for my gender, I chose the third option (neither) because I didn’t want feminine photos but I didn’t feel like a man. I expected something androgynous.
+
+What I got was a collection: me as a woman, me androgynous, and me as a man. Two of the male photos stopped me. It felt like the first time I was seeing myself, but I didn’t have language for what that meant. Up until that moment, I had identified as a butch lesbian and then an androgynous nonbinary person. I had said, clearly and often, that I didn’t want to be a man.
+
+I brought the photos to my therapist. She is a cisgender woman. But she is an affirming clinician, and what she said next mattered more than she probably knew. She looked at the photos and said, "I notice those photos have a little bit of stubble on their faces. How do you feel about that?"
+
+That question opened a door I hadn’t known was closed. My male role models growing up were, by most accounts, prime examples of toxic masculinity, and I knew with certainty that I didn’t want to be *that*.
+
+But it had never once occurred to me to separate the question of *looking* like a man from the question of *behaving* like the men I had grown up with. Nobody had ever made that distinction available to me. My therapist did. She asked one precise, curious, affirming question and let me find my own answer, without telling me who I was or interpreting my experience.
+
+This is what competent affirming care looks like. Nothing grand or heroic. A clinician who has done enough preparation to ask the right question at the right moment, and then to sit quietly while the client discovers what they already knew.
+
+That kind of precision matters to me, in therapy, and in how I communicate. I’m autistic, which I mention because it’s relevant to how I think and write. My brain doesn’t soften edges for social comfort. When a clinical practice is causing harm, I will name it plainly.
+
+I began gender affirming hormone therapy in 2023, which means I have recent, lived experience of the process this course describes in clinical detail. I know what the second puberty feels like. I know the joy of watching my muscles change shape, of hearing my voice drop another register and finally feeling *right* when I never knew that I felt wrong.
+
+There’s the calculation that happens before every outing–not *where should we eat*, but *does this place have non-gendered restrooms, and if it doesn’t, can I make it home in time*.
+
+This is why transgender therapists matter. Cisgender clinicians can do this work; this course is built on that belief. But there’s a difference between a clinician who has learned what the bathroom calculation is and a clinician who made that calculation over the weekend. Both can provide competent care. But for a client who is exhausted from translating their life for every provider, every employer, every family dinner, the ability to sit across from someone who already speaks the language is not a preference. It’s relief.
+
+That experience doesn’t replace the research. It does inform the urgency.
+
+This course is my attempt to pass along some of that knowledge. No course can hand over the lived experience itself, but it can carry the clinical awareness that comes from it: the things transgender clinicians just *know*, like which questions land wrong, which intake forms signal danger before a word is spoken, which well-meaning interventions backfire because they were built on assumptions about bodies and lives that don’t apply here.
+
+If this course does what I intend, the result is more cisgender therapists who have done enough work that a transgender client can walk into their office and not have to start from scratch. Our community deserves more than a handful of clinicians who get it. This course exists to widen that number.
+
+</details>
