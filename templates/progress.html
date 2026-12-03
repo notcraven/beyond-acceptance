@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}My progress · {{ site.title }}{% endblock %}
+{% block body %}
+<main id="main" class="reading" data-progress-page>
+  <header class="page-head">
+    <p class="kicker">Saved in this browser</p>
+    <h1>My progress</h1>
+    <p class="lede">Your progress lives in this browser on this device. Save it to a file to move it to another device or browser, or to keep a backup.</p>
+  </header>
+
+  <section class="card pp-summary" aria-labelledby="pp-sum-h">
+    <h2 id="pp-sum-h">Where you are</h2>
+    <ul class="pp-mods">
+      {% for m in live_modules %}
+      <li class="part-{{ m.part.number }}">
+        <a href="modules/{{ m.slug }}/index.html"><span class="pp-n">{{ m.number }}</span><span class="pp-t">{{ m.title }}</span></a>
+        <div class="mod-prog" data-progress="{{ m.slug }}" aria-hidden="true"><span></span></div>
+        <p class="pp-meta"><span data-progress-text="{{ m.slug }}">0 of 0</span> steps complete<span data-best="{{ m.slug }}/check"></span></p>
+      </li>
+      {% endfor %}
+    </ul>
+  </section>
+
+  <section class="pp-block" aria-labelledby="pp-save-h">
+    <h2 id="pp-save-h">Save your progress</h2>
+    <p>Downloads a small file with your completed steps, quiz scores, reflection notes, reading settings, and your place in each lesson.</p>
+    <p class="pp-warn"><strong>The file includes your reflection notes.</strong> Keep it somewhere private, like you would any personal notes.</p>
+    <button type="button" class="btn btn-primary" data-pp-save>Save progress to a file</button>
+    <p class="pp-status" aria-live="polite" data-pp-save-status></p>
+  </section>
+
+  <section class="pp-block" aria-labelledby="pp-restore-h">
+    <h2 id="pp-restore-h">Restore your progress</h2>
+    <p>Choose a progress file you saved earlier. Restoring replaces the progress in this browser with what's in the file.</p>
+    <label class="btn btn-ghost pp-file">
+      <input type="file" accept=".json,application/json" data-pp-file>
+      Choose a progress file
+    </label>
+    <div class="pp-preview" data-pp-preview hidden>
+      <p data-pp-preview-text></p>
+      <div class="pp-actions">
+        <button type="button" class="btn btn-primary" data-pp-restore>Replace my progress with this file</button>
+        <button type="button" class="btn btn-ghost" data-pp-cancel>Cancel</button>
+      </div>
+    </div>
+    <p class="pp-status" aria-live="polite" data-pp-restore-status></p>
+  </section>
+
+  <section class="pp-block pp-danger" aria-labelledby="pp-clear-h">
+    <h2 id="pp-clear-h">Start over</h2>
+    <p>Erases all progress, quiz scores, notes, and settings from this browser. Save a file first if you might want them back.</p>
+    <button type="button" class="btn btn-ghost" data-pp-clear>Clear all progress</button>
+    <p class="pp-status" aria-live="polite" data-pp-clear-status></p>
+  </section>
+</main>
+{% endblock %}

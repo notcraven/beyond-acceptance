@@ -53,6 +53,7 @@ Lessons are built for readers with ADHD and other disabilities that make long te
 - **One section at a time.** Each lesson steps through screen-sized sections with Back/Next, a progress bar, and the next section's title on the Next button. Readers can switch to the whole lesson, and the site remembers their choice and position.
 - **Key points.** Every section opens with two to four bullet points.
 - **Bolded key sentences** and short paragraphs (about 60–90 words).
+- **My progress** page: save progress (completed steps, quiz scores, notes, settings) to a file and restore it on another device or browser.
 - **Reading settings** in the header: text size, line spacing, line width, and focus mode, which highlights the paragraph at the reading line.
 
 ### How sections are made

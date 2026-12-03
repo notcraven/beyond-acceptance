@@ -411,3 +411,22 @@ html[data-rs-focus=on] .reading .prose.has-focus>:not(.is-focus):not(h2):not(h3)
 html[data-rs-focus=on] .prose .is-focus:not(.admonition):not(table):not(ul):not(ol){background:var(--pw,var(--purple-wash));box-shadow:-14px 0 0 var(--pw,var(--purple-wash)),14px 0 0 var(--pw,var(--purple-wash)),-18px 0 0 var(--pc,var(--purple));border-radius:2px}
 html[data-rs-focus=on] .prose .is-focus:is(.admonition,table,ul,ol){outline:3px solid var(--pc,var(--purple));outline-offset:6px;border-radius:6px}
 @media (max-width:600px){.brand{order:1}.rs{order:2;margin-left:auto}.topbar nav{order:3;width:100%}}
+
+/* My progress */
+.pp-summary h2{margin-top:0}
+.pp-mods{list-style:none;margin:0;padding:0;display:grid;gap:18px}
+.pp-mods a{display:flex;gap:12px;align-items:baseline;text-decoration:none;color:var(--ink);font-weight:700}
+.pp-n{font:600 22px/1 var(--serif);color:var(--pc)}
+.pp-mods .mod-prog{width:100%;height:10px;margin:8px 0 6px}
+.pp-meta{margin:0;font-size:15px;color:var(--muted)}
+.pp-block{margin-top:36px;padding-top:4px;border-top:1px solid var(--line)}
+.pp-warn{font-size:15px;padding:10px 14px;border-radius:8px;background:var(--fuchsia-wash)}
+.pp-file{position:relative;cursor:pointer}
+.pp-file input{position:absolute;inset:0;opacity:0;cursor:pointer;width:100%}
+.pp-file:has(input:focus-visible){outline:3px solid var(--focus);outline-offset:3px}
+.pp-preview{margin-top:16px;padding:16px 18px;border-radius:var(--r);background:var(--purple-wash)}
+.pp-preview p{margin:0 0 12px}
+.pp-actions{display:flex;flex-wrap:wrap;gap:10px}
+.pp-status{margin:12px 0 0;font-weight:700;color:var(--teal)}
+.pp-status.is-error{color:var(--fuchsia)}
+.pp-link{margin:0;font-size:15px}

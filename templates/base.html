@@ -18,6 +18,7 @@
       <ul>
         <li><a href="{{ root }}index.html#curriculum" {% if page_id == 'modules' %}aria-current="page"{% endif %}>Modules</a></li>
         <li><a href="{{ root }}glossary.html" {% if page_id == 'glossary' %}aria-current="page"{% endif %}>Glossary</a></li>
+        <li><a href="{{ root }}progress.html" {% if page_id == 'progress' %}aria-current="page"{% endif %}>My progress</a></li>
         <li><a href="{{ root }}before-you-begin.html" {% if page_id == 'about' %}aria-current="page"{% endif %}>Before you begin</a></li>
       </ul>
     </nav>
@@ -65,7 +66,7 @@
   <div class="foot-in">
     <p><strong>{{ site.title }}</strong>: {{ site.subtitle }}. Created by {{ site.author }}, {{ site.year }}.</p>
     <p>An educational resource for mental health professionals. It does not replace clinical supervision or consultation, and completing modules does not award continuing education credit.</p>
-    <p>Your progress and notes are saved only in this browser. Nothing is collected or sent anywhere.</p>
+    <p>Your progress and notes are saved only in this browser. Nothing is collected or sent anywhere. To move them to another device, <a href="{{ root }}progress.html">save your progress to a file</a>.</p>
   </div>
 </footer>
 <script src="{{ root }}assets/js/curriculum.js"></script>

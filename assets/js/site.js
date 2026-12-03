@@ -384,6 +384,126 @@
     }
   }
 
+
+  /* ---------- My progress: save, restore, clear ---------- */
+  const ppPage = $("[data-progress-page]");
+  if (ppPage) {
+    const APP = "beyond-acceptance";
+    const ours = () => {
+      const out = {};
+      try {
+        for (let i = 0; i < localStorage.length; i++) {
+          const k = localStorage.key(i);
+          if (k && k.startsWith("ba-")) out[k] = localStorage.getItem(k);
+        }
+      } catch (e) { /* storage unavailable */ }
+      return out;
+    };
+    const today = () => {
+      const d = new Date();
+      return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, "0")}-${String(d.getDate()).padStart(2, "0")}`;
+    };
+    const summarize = (data) => {
+      let prog = {};
+      try { prog = JSON.parse(data["ba-progress-v1"] || "{}"); } catch (e) { prog = {}; }
+      const parts = Object.keys(STEPS).sort().map((slug) => {
+        const steps = STEPS[slug];
+        const n = steps.filter((k) => prog[k]).length;
+        return `Module ${Number(slug)}: ${n} of ${steps.length} steps`;
+      });
+      const notes = Object.keys(data).filter((k) => k.startsWith("ba-notes-")).length;
+      return parts.join("; ") + (notes ? `; reflection notes for ${notes} module${notes > 1 ? "s" : ""}` : "");
+    };
+
+    // best quiz scores in the summary
+    $$("[data-best]", ppPage).forEach((el) => {
+      const best = store.get("ba-quiz-" + el.dataset.best, null);
+      if (best !== null) el.textContent = ` · best knowledge check score ${Number(best)}%`;
+    });
+
+    // flash message after a restore (the page reloads to apply everything)
+    try {
+      const flash = JSON.parse(sessionStorage.getItem("ba-flash") || "null");
+      if (flash) { const el = $(`[data-pp-${flash.where}-status]`); if (el) el.textContent = flash.text; sessionStorage.removeItem("ba-flash"); }
+    } catch (e) { /* ignore */ }
+
+    const saveStatus = $("[data-pp-save-status]");
+    $("[data-pp-save]").addEventListener("click", () => {
+      const data = ours();
+      if (!Object.keys(data).length) { saveStatus.classList.add("is-error"); saveStatus.textContent = "There's no progress in this browser to save yet."; return; }
+      saveStatus.classList.remove("is-error");
+      const file = { app: APP, version: 1, saved: new Date().toString(), data };
+      try {
+        const blob = new Blob([JSON.stringify(file, null, 1)], { type: "application/json" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `beyond-acceptance-progress-${today()}.json`;
+        document.body.append(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 2000);
+        saveStatus.textContent = `Saved: ${summarize(data)}.`;
+      } catch (e) {
+        saveStatus.classList.add("is-error");
+        saveStatus.textContent = "This browser blocked the download. Try another browser, or check its download settings.";
+      }
+    });
+
+    const fileInput = $("[data-pp-file]");
+    const preview = $("[data-pp-preview]");
+    const previewText = $("[data-pp-preview-text]");
+    const restoreStatus = $("[data-pp-restore-status]");
+    let pending = null;
+    const fail = (msg) => { pending = null; preview.hidden = true; restoreStatus.classList.add("is-error"); restoreStatus.textContent = msg; fileInput.value = ""; };
+    fileInput.addEventListener("change", () => {
+      restoreStatus.textContent = ""; restoreStatus.classList.remove("is-error");
+      const f = fileInput.files && fileInput.files[0];
+      if (!f) return;
+      if (f.size > 5 * 1024 * 1024) return fail("That file is too large to be a progress file.");
+      const reader = new FileReader();
+      reader.onload = () => {
+        let parsed;
+        try { parsed = JSON.parse(reader.result); } catch (e) { return fail("That file isn't a Beyond Acceptance progress file."); }
+        if (!parsed || parsed.app !== APP || typeof parsed.data !== "object" || parsed.data === null)
+          return fail("That file isn't a Beyond Acceptance progress file.");
+        const data = {};
+        for (const [k, v] of Object.entries(parsed.data)) {
+          if (typeof k === "string" && k.startsWith("ba-") && typeof v === "string") data[k] = v;
+        }
+        if (!Object.keys(data).length) return fail("That progress file is empty.");
+        pending = data;
+        const when = parsed.saved ? new Date(parsed.saved) : null;
+        const whenText = when && !isNaN(when) ? ` It was saved ${when.toLocaleString([], { dateStyle: "long", timeStyle: "short" })}.` : "";
+        previewText.textContent = `This file has: ${summarize(data)}.${whenText}`;
+        preview.hidden = false;
+        $("[data-pp-restore]").focus();
+      };
+      reader.onerror = () => fail("That file couldn't be read.");
+      reader.readAsText(f);
+    });
+    $("[data-pp-cancel]").addEventListener("click", () => { pending = null; preview.hidden = true; fileInput.value = ""; restoreStatus.textContent = "Nothing was changed."; });
+    $("[data-pp-restore]").addEventListener("click", () => {
+      if (!pending) return;
+      try {
+        Object.keys(ours()).forEach((k) => localStorage.removeItem(k));
+        for (const [k, v] of Object.entries(pending)) localStorage.setItem(k, v);
+        sessionStorage.setItem("ba-flash", JSON.stringify({ where: "restore", text: "Progress restored. Everything from the file is back in place." }));
+      } catch (e) {
+        return fail("This browser isn't allowing saved progress, so the file couldn't be restored here. Private windows often block it.");
+      }
+      location.reload();
+    });
+
+    const clearBtn = $("[data-pp-clear]");
+    const clearStatus = $("[data-pp-clear-status]");
+    let armed = false;
+    clearBtn.addEventListener("click", () => {
+      if (!armed) { armed = true; clearBtn.textContent = "Click again to erase everything"; clearStatus.textContent = ""; return; }
+      try { Object.keys(ours()).forEach((k) => localStorage.removeItem(k)); } catch (e) { /* ignore */ }
+      try { sessionStorage.setItem("ba-flash", JSON.stringify({ where: "clear", text: "All progress was cleared from this browser." })); } catch (e) { /* ignore */ }
+      location.reload();
+    });
+    clearBtn.addEventListener("blur", () => { armed = false; clearBtn.textContent = "Clear all progress"; });
+  }
+
   /* collapse module contents on narrow screens */
   const nav = $(".mod-nav-d");
   if (nav && window.matchMedia("(max-width: 1000px)").matches) nav.open = false;
