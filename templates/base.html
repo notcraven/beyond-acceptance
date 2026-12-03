@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#131117">
 <title>{% block title %}{{ site.title }}{% endblock %}</title>
 <meta name="description" content="{{ site.subtitle }}. A free, self-paced course for therapists created by {{ site.author }}.">
 <link rel="preload" href="{{ root }}assets/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
@@ -28,6 +29,13 @@
         Reading settings
       </button>
       <div class="rs-panel" id="rs-panel" role="region" aria-label="Reading settings" hidden>
+        <fieldset>
+          <legend>Theme</legend>
+          <div class="rs-opts rs-two">
+            <label><input type="radio" name="rs-theme" value="dark" checked> Dark</label>
+            <label><input type="radio" name="rs-theme" value="light"> Light</label>
+          </div>
+        </fieldset>
         <fieldset>
           <legend>Text size</legend>
           <div class="rs-opts">

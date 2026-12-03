@@ -235,7 +235,7 @@
 
   /* ---------- reading settings ---------- */
   const RS_KEY = "ba-reading";
-  const rsDefaults = { size: "md", spacing: "md", width: "md", focus: "off" };
+  const rsDefaults = { theme: "dark", size: "md", spacing: "md", width: "md", focus: "off" };
   let rs = Object.assign({}, rsDefaults, store.get(RS_KEY, {}));
   const html = document.documentElement;
   const applyRS = () => {
@@ -253,7 +253,7 @@
   if (rsBtn && rsPanel) {
     rsBtn.hidden = false;
     const syncInputs = () => {
-      ["size", "spacing", "width"].forEach((k) => {
+      ["theme", "size", "spacing", "width"].forEach((k) => {
         const inp = $(`input[name="rs-${k}"][value="${rs[k]}"]`, rsPanel);
         if (inp) inp.checked = true;
       });

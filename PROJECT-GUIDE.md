@@ -40,11 +40,11 @@ Every push to `main` deploys to the live site in about a minute through `.github
   - Every section opens with a `!!! keypoints` block of two to four bullets, and has one bolded key sentence.
   - Paragraphs over about 90 words are split at sentence boundaries; wording never changes.
   - Reading settings: text size, line spacing, line width, and focus mode.
-  - Self-hosted fonts (Atkinson Hyperlegible Next for body, Newsreader for headings); no third-party requests.
+  - Self-hosted fonts (Atkinson Hyperlegible Next for body and UI, Bangers for display headings); no third-party requests. Bangers stays out of long reading text.
   - Zero axe violations in light and dark mode is the bar for every change.
 - **No accounts yet.** Progress lives in each browser's localStorage (keys start with `ba-`). The My progress page saves everything to a JSON file and restores it on another device. Optional Google sign-in (likely Firebase) is deferred until the modules are done; it matters most if CE credit is pursued.
 - **CE credit: maybe later.** Modules are built CE-ready (measurable objectives, time estimates, 80% post-test), and the footer says the site does not award CE.
-- **Visual style:** deep aubergine hero, teal, violet, and fuchsia accents (Cort likes bright teals, purples, fuchsia; earthy palettes are "not me"). Each Part has a color "binder tab."
+- **Visual style: Creative Mode pop art, dark by default.** Matches Cort's therapy site (creativemodecounseling.com, repo `notcraven/cort-site`): Bangers headlines (italic h2s, the hero title tilted), thick comic outlines, hard offset shadows, halftone dot fills, sticker-style labels on key points and callouts. Brand colors: ink #141414, cream #FFF8E7, teal #19B8C9, purple #7B4AE2, yellow #FFD83B, pink #FF4FA3. On the dark ground, outlines are cream and offset shadows are colored. Reading settings include **Theme: Dark / Light**; Light is the cream therapy-site look. Parts are color-coded teal, purple, pink, yellow, teal. Rule that keeps contrast passing: colored *fills* always use the bright brand colors with #141414 text; colored *text* uses the theme's text-safe tones (`--teal`, `--purple`, `--fuchsia`, `--pct`).
 
 ## Repo layout
 
@@ -152,5 +152,6 @@ Watch for: the doc uses straight apostrophes in new edits (the tool curls them);
 - Changing GitHub repository settings (like enabling Pages) is not something Claude can do; Cort does that in Settings.
 - `tools/split_paragraphs.py` was renamed from `chunk.py` because Python ships a standard-library module called `chunk`.
 - The section splitter ignores `!!! keypoints` blocks when counting words; anything that changes that will shift screen breaks.
-- Focus mode originally dimmed text below WCAG contrast; it now dims to 0.8 opacity and highlights the active paragraph. Keep it that way.
+- Focus mode originally dimmed text below WCAG contrast; it now dims paragraphs to 0.8 opacity, desaturates callouts without fading them (their sticker labels would fail contrast), and highlights the active paragraph. Keep it that way.
+- `tools/checks/accessibility.py` audits dark, light, and focus modes; run all four combinations after any style change.
 - GitHub user pages share localStorage across all `notcraven.github.io` sites; this site's keys all start with `ba-` to avoid collisions.

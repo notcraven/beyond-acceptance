@@ -14,9 +14,11 @@ async def run(b,scheme,setup):
 async def main():
     async with async_playwright() as p:
         b=await p.chromium.launch(); total=0
-        for scheme in ('light','dark'):
+        for scheme in ('dark',):
             total+=await run(b,scheme,"localStorage.clear()")
+            total+=await run(b,scheme,"localStorage.setItem('ba-reading',JSON.stringify({theme:'light'}))")
             total+=await run(b,scheme,"localStorage.setItem('ba-view',JSON.stringify('all'));localStorage.setItem('ba-reading',JSON.stringify({size:'xl',spacing:'xl',width:'sm',focus:'on'}))")
+            total+=await run(b,scheme,"localStorage.setItem('ba-view',JSON.stringify('all'));localStorage.setItem('ba-reading',JSON.stringify({theme:'light',focus:'on'}))")
         print('violations:',total)
         # keyboard-only: tab to Next, press Enter, check focus lands on section
         pg=await b.new_page(); await pg.goto('http://localhost:8765/modules/02/lesson-4.html')
