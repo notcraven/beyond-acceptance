@@ -663,3 +663,49 @@ html[data-rs-focus=on] .reading .prose.has-focus>.admonition:not(.is-focus){opac
 .homebar a{display:flex;align-items:center;gap:.4em;max-width:1320px;margin:0 auto;padding:0 max(3vw,16px);min-height:34px;color:#141414;font-weight:700;font-size:14px;text-transform:uppercase;letter-spacing:.05em;text-decoration:none}
 .homebar a:hover{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:.25em}
 .homebar a:focus-visible{outline:3px solid #141414;outline-offset:-3px}
+
+/* Practice audit (Module 3 step and Appendix C page) */
+.audit{display:grid;gap:22px;margin-top:8px}
+.audit .prose{max-width:none}
+.audit-domain h2,.audit-how h2,.audit-summary h2,.audit-interpret h2,.audit-plan h2,.audit-priorities h2,.audit-next h2{margin-top:0}
+.audit-dn{display:block;font-family:inherit;font-size:14px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);transform:none}
+.audit-intro{color:var(--muted)}
+.audit-item{border:0;border-top:1px solid var(--line);margin:0;padding:16px 0 14px;min-width:0}
+.audit-item legend{float:left;width:100%;padding:0;margin:0 0 10px;font-weight:700;line-height:1.45}
+.audit-opts{clear:both;display:flex;flex-wrap:wrap;gap:8px}
+.audit-opt{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:6px 14px 6px 10px;border:2px solid var(--line);border-radius:var(--r);background:var(--bg);cursor:pointer;font-size:16px;font-weight:700}
+.audit-opt input{width:20px;height:20px;margin:0;accent-color:#141414}
+.audit-opt:hover{border-color:var(--ink)}
+.audit-opt:has(input:checked){background:#FFD83B;color:#141414;border-color:#141414}
+.audit-opt:has(input:focus-visible){outline:3px solid var(--ink);outline-offset:2px}
+.audit-tally{margin:14px 0 0;padding-top:14px;border-top:1px solid var(--line);font-size:16px}
+.audit-key,.audit-table{width:100%;border-collapse:collapse;margin:1em 0 1.2em;font-size:16px;line-height:1.5}
+.audit-key th,.audit-key td,.audit-table th,.audit-table td{text-align:left;vertical-align:top;padding:10px 12px;border:2px solid var(--line)}
+.audit-key thead th,.audit-table thead th{background:var(--purple-wash)}
+.audit-table td{text-align:center;font-variant-numeric:tabular-nums}
+.audit-table tfoot th,.audit-table tfoot td{font-weight:700}
+.table-wrap{overflow-x:auto}
+.audit-band{border:2px solid var(--line);border-radius:var(--r);padding:14px 18px;margin:14px 0}
+.audit-band h3{margin:0 0 6px;font-size:20px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.audit-band p{margin:0}
+.audit-band.is-yours{border:3px solid var(--ink);box-shadow:6px 6px 0 #FF4FA3}
+.audit-priority{border:2px solid var(--line);border-radius:var(--r);padding:14px 18px 6px;margin:0 0 16px;min-width:0}
+.audit-priority legend{font-weight:700;padding:0 6px}
+.audit-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:0 18px}
+.audit-wide{grid-column:1/-1}
+.audit-field{margin-bottom:14px}
+.audit-field label{display:block;font-weight:700;margin-bottom:6px}
+.audit-field input,.audit-field select{width:100%;min-height:44px;box-sizing:border-box;padding:8px 12px;font:inherit;font-size:17px;color:var(--ink);background:var(--bg);border:2px solid var(--line);border-radius:var(--r)}
+.audit-field input:focus-visible,.audit-field select:focus-visible{outline:3px solid var(--ink);outline-offset:2px;border-color:var(--ink)}
+.audit-field .hint{margin:6px 0 0;font-size:15px;color:var(--muted)}
+.audit-tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.audit-status{margin:0;color:var(--muted)}
+@media print{
+  .topbar,.homebar,.foot,.rs-panel,.mod-nav,.mod-side,.crumbs,.pager,.complete-row,.audit-tools,.skip{display:none!important}
+  body,html{background:#fff!important;color:#000!important}
+  .audit-domain,.audit-band,.audit-priority{break-inside:avoid}
+  .audit-opt{border:1px solid #000;background:#fff;color:#000}
+  .audit-opt:has(input:checked){background:#ddd}
+  .card{box-shadow:none!important;border:1px solid #000!important}
+}
+.band-h2-next{margin-top:1.4em}

@@ -1,0 +1,143 @@
+title: Practice Audit Checklist
+subtitle: A Comprehensive Assessment of Affirming Practice Readiness
+intro:
+- This checklist is designed to be used as a structured self-assessment for individual clinicians and as a practice-wide audit for group practices, agencies, and training sites. It is not a pass/fail instrument. It is a map of where you are and where you need to go.
+- The checklist is organized into nine domains, each addressing a different dimension of affirming practice. Within each domain, items represent concrete, observable indicators—not abstract values or intentions. A practice that scores well on this audit is one that has translated its commitment to affirming care into tangible policies, environments, and clinical behaviors.
+clinical_note: This audit is most useful when completed honestly, revisited regularly, and used as a conversation starter—not a report card. Consider completing it individually first, then comparing responses across your practice team. The discrepancies between clinicians’ scores are often the most informative data.
+how_heading: How to Use This Checklist
+how: 'For each item, mark whether the practice currently meets the standard described. Use the following key:'
+statuses:
+- label: In Place
+  meaning: This is currently, consistently happening in your practice.
+- label: In Progress
+  meaning: You have identified this as a need and taken concrete steps toward implementation, but it is not yet consistent or complete.
+- label: Not Yet
+  meaning: This is not currently happening and no steps have been taken.
+- label: Not Applicable
+  meaning: This item does not apply to your practice setting (use sparingly and honestly).
+how_after: The scoring rubric provides guidance on interpreting your results—not as a grade, but as a framework for prioritizing next steps.
+caution: It is tempting to mark items as “In Place” based on intention rather than practice. The question is not whether you *would* do this if the situation arose. The question is whether you *are* doing it, consistently, right now. If you are unsure, the honest answer is “In Progress” at best.
+domains:
+- title: Physical Environment and Waiting Area
+  intro: The physical space communicates before you say a word. Clients scan the environment for signals of safety from the moment they enter. These items assess whether your space sends an affirming message or an ambiguous one.
+  items:
+  - The waiting area includes visible indicators of LGBTQ+ inclusion (e.g., affirming signage, literature, or imagery) that go beyond a single rainbow sticker
+  - Reading materials in the waiting area include content that reflects diverse identities, including transgender and nonbinary experiences
+  - The physical space includes at least one restroom that is gender-neutral or single-occupancy, and its location is clearly communicated to clients
+  - Signage throughout the practice uses inclusive language (e.g., “All Genders Welcome” rather than gendered restroom signs without alternatives)
+  - The waiting area does not require clients to interact with gendered systems before reaching the clinician (e.g., gender-segregated seating, binary sign-in options)
+  - Artwork and décor reflect diversity without tokenism—inclusion is woven through the space, not confined to a single “diversity corner”
+  - The practice has reviewed its physical space from the perspective of a transgender client entering for the first time, ideally with input from transgender individuals
+  short: Physical Environment
+- title: Intake Forms, Paperwork, and Records
+  intro: 'Intake forms are often a client’s first interaction with your clinical systems. A form that forces a binary gender selection, omits space for chosen names, or uses outdated language tells a transgender client exactly how much thought you have given to their experience: none.'
+  items:
+  - Intake forms include a field for chosen or preferred name, separate from legal name
+  - Intake forms include a field for pronouns, with space for the client to write in their own rather than selecting from a limited list
+  - Gender identity options on intake forms go beyond male/female to include nonbinary, genderqueer, gender fluid, agender, and a write-in option
+  - Forms include a field for sex assigned at birth, clearly separated from gender identity, and the clinical reason for asking is stated on the form
+  - Intake forms ask about sexual orientation separately from gender identity, with inclusive options
+  - The practice’s electronic health record (EHR) system supports chosen name, pronouns, and gender identity fields—and clinicians have been trained to use them
+  - Client-facing documents (consent forms, policies, welcome letters) use gender-neutral language or have been reviewed for unnecessarily gendered language
+  - The practice has a protocol for updating client records when a client changes their name, pronouns, or gender marker—including a process that does not require the client to repeatedly explain or justify the change
+  - Billing and insurance documentation processes account for discrepancies between a client’s legal name and chosen name without inadvertently outing the client
+  - Appointment reminders, portal communications, and automated messages use the client’s chosen name and correct pronouns
+  short: Intake and Paperwork
+- title: Online Presence and Public-Facing Materials
+  intro: For many clients, your website or directory profile is the first point of contact—and the first filter. Transgender clients searching for care are assessing safety before they ever make a phone call. Your online presence either invites them in or sends them elsewhere.
+  items:
+  - The practice website or directory listing explicitly mentions transgender and nonbinary clients as a population you serve, rather than relying on general language about “diversity” or “LGBTQ+ issues”
+  - Clinician bios that list gender identity, gender-affirming care, or transgender experience as areas of focus accurately reflect the clinician’s training and competency—not simply their willingness
+  - The website uses inclusive language throughout, avoiding unnecessarily gendered terms (e.g., “individuals” or “people” rather than defaulting to “men and women”)
+  - If the practice lists specialties or areas of focus, gender-affirming care is described with enough specificity that a prospective client can tell what it actually means (e.g., “support through social and medical transition” rather than only “gender identity”)
+  - Online scheduling or inquiry forms use inclusive language and do not require the client to select a binary gender to proceed
+  - The practice’s social media presence, if applicable, includes or amplifies affirming content without treating LGBTQ+ inclusion as a marketing strategy confined to Pride Month
+  - The practice has Googled itself from a prospective transgender client’s perspective to assess what a client would find, encounter, and infer
+  short: Online Presence
+- title: Front Desk and Administrative Staff
+  intro: The clinician is not the first person a client encounters. Receptionists, intake coordinators, billing staff, and office managers interact with clients at points where the client may be most visible and most vulnerable. A practice is only as affirming as every person in it.
+  items:
+  - Front desk and administrative staff have received training on using correct names and pronouns, including how to recover from mistakes
+  - Staff understand the difference between a client’s legal name (which may appear in billing or insurance systems) and their chosen name (which should be used in all direct interactions)
+  - There is a clear, documented protocol for how staff should handle phone calls, messages, and scheduling for clients whose chosen name differs from their legal name—including what name to use when calling the client in a shared waiting room
+  - 'Administrative staff understand basic confidentiality principles related to gender identity: a client’s transgender status is protected health information, not casual conversation'
+  - Staff who manage insurance billing are prepared for the specific complications that arise when a client’s gender marker, legal name, or insurance records do not align with their identity
+  - The practice has a process for addressing mistakes by administrative staff (e.g., using the wrong name or pronoun) that includes accountability and learning, not just an apology to the clinician
+  short: Administrative Staff
+- title: Clinical Practice and Session Conduct
+  intro: This domain addresses what happens in the room. An affirming physical environment and inclusive paperwork matter, but the clinical encounter is where trust is built or broken. These items assess whether clinical practice reflects genuine competence, not just good intentions.
+  items:
+  - Clinicians consistently use the client’s correct name and pronouns throughout every session, including in notes, case consultations, and communications with other providers
+  - Clinicians have a practiced, automatic response for self-correcting when they misgender a client—brief, genuine, without excessive apology that centers the clinician’s discomfort
+  - Clinicians do not assume that a transgender client’s gender identity is the presenting concern. Gender identity is one dimension of the client’s experience, not the default therapeutic focus unless the client identifies it as such
+  - Clinicians are able to discuss gender-affirming hormone therapy, surgical options, and other aspects of medical transition with enough literacy to support the client’s process—without acting as medical advisors
+  - Clinicians understand the difference between curiosity that serves the client and curiosity that serves the clinician, and they consistently ask themselves which is operating before pursuing a line of inquiry
+  - Clinicians recognize gender euphoria and joy as clinically significant, not only gender dysphoria and distress
+  - Clinicians are prepared to write letters of support for gender-affirming medical care using current best practices and the informed consent model, without imposing unnecessary requirements or gatekeeping
+  - Treatment plans reflect the client’s actual goals rather than the clinician’s assumptions about what a transgender client should be working on
+  - Clinicians adapt their existing therapeutic modalities for work with transgender clients rather than applying standard protocols without modification (see Module 14)
+  - Clinicians are able to hold space for the coexistence of grief and joy, loss and liberation, dysphoria and euphoria—without rushing to resolve the tension
+  short: Clinical Practice
+- title: Referral Network and Care Coordination
+  intro: Affirming care does not exist in isolation. Clinicians routinely refer clients to physicians, psychiatrists, group therapy, support organizations, and other professionals. Every referral is an implicit endorsement—and a transgender client sent to a provider who is not affirming has been harmed by the referral, not helped by it.
+  items:
+  - The practice maintains a vetted referral list of affirming medical providers, including hormone prescribers, surgeons, primary care physicians, and psychiatrists
+  - 'Referral sources have been assessed for actual affirming competence, not just willingness. The standard is: would you send a transgender client to this provider with confidence that they will be treated with competence and respect?'
+  - 'The practice has identified affirming specialists in adjacent areas: couples therapists, family therapists, substance use counselors, eating disorder specialists, and trauma-focused clinicians who can work competently with transgender clients'
+  - Clinicians know how to coordinate care with gender-affirming medical providers, including understanding the basics of what information is helpful to share (with client consent) and what is outside their scope
+  - 'The practice maintains connections to community resources: support groups, peer organizations, legal aid, housing assistance, and crisis services that are affirming of transgender individuals'
+  - When a referral is necessary because a transgender client’s needs exceed the clinician’s competence, the clinician manages the transition of care rather than simply providing a name and number
+  - Clinicians are honest with clients when they do not have the competence to address a specific concern, and they frame referral as an act of care rather than abandonment
+  short: Referral Network
+- title: Training, Continuing Education, and Consultation
+  intro: Competence is not a destination. The field evolves, the political landscape shifts, best practices are updated, and your own understanding deepens with experience. This domain assesses whether learning is an ongoing commitment or something that happened once during graduate school.
+  items:
+  - Clinicians in the practice have completed at least one substantive continuing education training on gender-affirming care within the past two years (not a single webinar or lunch-and-learn, but training with clinical depth)
+  - The practice has a plan for ongoing education—not just individual clinicians pursuing their own interests, but a coordinated commitment to building competence across the team
+  - Clinicians have access to consultation with a colleague or consultant who has specific expertise in working with transgender and nonbinary clients
+  - Consultation is used for clinical guidance, case conceptualization, and professional development—not as a substitute for the clinician’s own education (bringing questions to consultation, not to a colleague’s personal experience)
+  - The practice stays current on relevant policy changes, legislation, and professional guidelines (WPATH Standards of Care, APA guidelines, state-level legal developments) that affect clinical practice with transgender clients
+  - Clinicians read or engage with literature, research, and community voices outside of formal CE—including work by transgender authors, researchers, and clinicians
+  - Supervision or peer consultation includes regular discussion of cases involving transgender clients, not only when a crisis or question arises
+  - The practice recognizes that having one clinician who specializes in gender-affirming care does not exempt other clinicians from developing foundational competence
+  short: Training and Education
+- title: Organizational Policies and Practice Structure
+  intro: Individual competence matters, but it exists within organizational structures that either support or undermine it. A clinician who is personally affirming but works within systems that are not will eventually be limited by those systems—or burned out by working around them.
+  items:
+  - The practice has a written nondiscrimination policy that explicitly includes gender identity and gender expression, and this policy is visible to clients (posted in the office, on the website, or included in intake materials)
+  - 'Employment and contracting practices reflect the stated values: transgender clinicians, staff, and interns are welcome, supported, and not treated as the practice’s de facto diversity resource'
+  - The practice has policies for handling situations in which a client, family member, or other provider expresses hostility toward a client’s gender identity—and these policies prioritize the client’s safety and dignity
+  - There is a protocol for handling requests to change therapists when the reason is discomfort with a clinician’s gender identity or expression—one that protects the clinician without penalizing them
+  - 'The practice has considered how its structure distributes the labor of affirming care: is one clinician carrying the weight of the entire practice’s LGBTQ+ competence, and if so, what is the plan for changing that?'
+  - If the practice serves minors, there are clear policies on working with transgender youth that reflect current clinical guidelines and the legal landscape of the jurisdiction, including informed consent processes for parents and guardians
+  - The practice’s financial structures (sliding scale, pro bono slots, insurance acceptance) account for the disproportionate financial barriers transgender clients face in accessing care
+  short: Organizational Policies
+- title: Advocacy and Community Engagement
+  intro: Affirming practice does not stop at the office door. Clinicians have ethical obligations to advocate for the populations they serve—and in the current political landscape, advocacy is not optional (see Module 17). This domain assesses whether the practice engages with the broader context that shapes clients’ lives.
+  items:
+  - Clinicians in the practice are aware of current state and federal legislation that affects transgender clients’ access to healthcare, legal protections, and daily safety
+  - 'The practice or its clinicians have taken at least one concrete advocacy action in the past year: contacting a legislator, signing a professional letter, providing testimony, participating in a coalition, or supporting a community organization'
+  - Clinicians understand the distinction between professional advocacy (an ethical obligation grounded in licensure codes) and personal activism (a choice), and they engage in the former even if they choose not to engage in the latter
+  - The practice contributes to the broader affirming care ecosystem by training interns, supervising new clinicians, sharing resources, or mentoring colleagues who are building competence
+  - Clinicians engage with the transgender community beyond the clinical context—attending events, supporting organizations, amplifying community voices—without treating these interactions as opportunities for professional development or self-promotion
+  - The practice has considered how to use its institutional voice (website, social media, professional affiliations) to signal support for transgender rights and well-being in ways that are genuine, sustained, and not confined to designated awareness months
+  short: Advocacy and Engagement
+summary_heading: Scoring Summary
+summary_intro: The total number of items per domain is provided for reference.
+interpret_heading: Interpreting Your Results
+interpret_intro: This rubric is not a grading scale. It is a framework for understanding where your practice currently sits and what to prioritize next. A practice that scores “poorly” is not a bad practice—it is a practice that has not yet done this specific work. The fact that you are completing this audit at all places you ahead of most.
+bands:
+- title: Mostly “In Place” (50+ items)
+  min: 50
+  text: Your practice has made a substantial, demonstrable commitment to affirming care. The infrastructure is in place. Your focus now is maintenance, refinement, and continued learning. Watch for complacency—the landscape changes, and what was sufficient last year may not be sufficient next year. Use the items marked “In Progress” as your roadmap for the next six months.
+- title: Mixed Results (25–49 items “In Place”)
+  min: 25
+  text: Your practice has made meaningful progress in some domains and has significant room to grow in others. This is where most practices land on their first audit—and it is a reasonable place to be, provided that the items marked “Not Yet” are treated as action items rather than accepted as the status quo. Prioritize the domains with the lowest scores, and within those domains, start with the items that affect clients most directly. Physical environment and intake forms are often the fastest wins. Clinical practice and training take longer but matter more.
+- title: Mostly “In Progress” or “Not Yet” (fewer than 25 items “In Place”)
+  min: 0
+  text: Your practice is early in the process. This is not a judgment. Many practices have never been asked to examine their affirming readiness in this level of detail. The audit has given you a clear picture of the gap between where you are and where competent affirming care requires you to be. Start with three to five high-impact items—intake forms, clinician pronoun practices, and one substantive training—and build from there. Do not try to address everything at once. Sustained, incremental change is more durable than an overwhelming overhaul that stalls after a month.
+interpret_caution: If your practice is advertising gender-affirming care as a specialty or area of competence, and your audit reveals substantial gaps, the most ethical immediate action is to adjust your marketing to reflect your actual current capacity while you build it. Advertising expertise you do not yet have causes direct harm to clients who trust that advertising when choosing a provider.
+action_heading: Action Planning
+action_intro: Use the space below to identify your three highest-priority items from the audit and assign concrete next steps. Effective action items have a specific owner, a specific action, and a specific timeline.
+next_note: 'recommended: every 6–12 months'
+progress_note: Completing this audit takes courage. Most practices never examine their affirming readiness in this level of detail—and most clinicians have never been asked to. Whatever your scores, the fact that you are working through this audit means you are doing the work. The goal is not perfection. The goal is sustained, honest movement toward a practice that serves every client with competence, dignity, and care. Come back to this audit in six months. The changes will be visible.

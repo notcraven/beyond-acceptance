@@ -1,0 +1,42 @@
+{% extends "module_base.html" %}
+{% import "_audit.html" as audit %}
+{% block main %}
+<header class="page-head">
+  <p class="kicker">Module {{ m.number }} · Practice audit</p>
+  <h1>{{ data.audit.title }}</h1>
+  <p class="lede">{{ data.audit.intro | mdi | safe }}</p>
+</header>
+
+<div class="audit" data-audit="m{{ m.number }}" data-audit-mode="condensed">
+  <section class="card audit-how" aria-labelledby="key-h">
+    <h2 id="key-h">How to mark each item</h2>
+    {{ audit.status_key(full.statuses) }}
+    <p class="muted">Your answers save in this browser as you go, and each section keeps a running tally. Nothing is sent anywhere.</p>
+  </section>
+
+  {{ audit.domains("m" ~ m.number, data.audit.domains, heading="h2", show_intro=false, numbered=false) }}
+
+  <section class="card audit-priorities" aria-labelledby="pri-h">
+    <h2 id="pri-h">Your top three priorities</h2>
+    <p>Pick the three changes that would matter most to your clients and that you can start soon.</p>
+    {% for i in range(1, 4) %}
+    <div class="audit-field">
+      <label for="pri{{ i }}">Priority {{ i }}</label>
+      <input type="text" id="pri{{ i }}" data-audit-field="priority{{ i }}" autocomplete="off">
+    </div>
+    {% endfor %}
+  </section>
+
+  <section class="card audit-next" aria-labelledby="full-h">
+    <h2 id="full-h">The full practice audit</h2>
+    <p>The <a href="../../practice-audit.html">complete practice audit (Appendix C)</a> covers 68 items across nine domains, including clinical practice, referrals, training, policies, and advocacy. It scores your results and builds an action plan you can print and share with your team.</p>
+  </section>
+
+  {{ audit.tools("answers") }}
+</div>
+
+<div class="complete-row">
+  <button class="btn btn-primary" type="button" data-complete="{{ mkey }}/audit">Mark audit complete</button>
+  <p class="complete-msg" aria-live="polite"></p>
+</div>
+{% endblock %}

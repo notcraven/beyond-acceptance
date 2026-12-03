@@ -27,9 +27,10 @@ The course links back to the practice site from a yellow strip at the top of the
 
 ## Status
 
-- **Live:** Before We Begin, Part One introduction, Module 1 (What You Need to Understand First), Module 2 (Your Ethical Obligations), Glossary (60 terms from Appendix A), My progress page.
-- **In development:** Modules 3 to 22 show placeholder pages.
-- **Next up:** Module 3, Making Your Practice Affirming. Appendix C (the practice audit checklist) is a natural interactive tool to build alongside it. That was offered and not yet decided.
+- **Live:** Before We Begin, Part One introduction, Module 1 (What You Need to Understand First), Module 2 (Your Ethical Obligations), Module 3 (Making Your Practice Affirming), Glossary (60 terms from Appendix A), Practice audit (Appendix C, `practice-audit.html`), My progress page.
+- **In development:** Modules 4 to 22 show placeholder pages.
+- **Next up:** Module 4 (Medical Transition), the first module of Part Two. Part Two needs its own introduction page (`content/pages/part-2.md`) from the doc's PART TWO section.
+- **Practice audit:** Module 3 has an extra step, “Your practice audit” (the chapter's 27-item checklist, from `audit:` in its module.yml), and links to the full 68-item Appendix C tool. Both use `templates/_audit.html` and the audit code in `site.js`, and save to `ba-audit-m3` and `ba-audit-full` in localStorage, which Save progress already covers. Any module can add an `audit:` block the same way.
 
 ## Decisions already made
 
@@ -56,6 +57,7 @@ content/curriculum.yml      parts, module titles, which modules are live
 content/pages/              before-you-begin.md, part-1.md
 content/modules/NN/         lesson-1.md ... lesson-7.md, module.yml, references.md
 content/glossary.json       glossary entries
+content/practice-audit.yml  Appendix C, the full practice audit (Cort's wording)
 templates/                  Jinja templates
 assets/css/site.css         all styles
 assets/js/site.js           progress, quizzes, stepper, reading settings, save/restore, glossary search

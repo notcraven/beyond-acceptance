@@ -33,6 +33,9 @@ SECTIONS = {
     "Chapter 2": (r"^# CHAPTER 2$", r"^# CHAPTER 3$",
                   ["modules/02/module.yml"] + [f"modules/02/lesson-{i}.md" for i in range(1, 8)]
                   + ["modules/02/references.md"]),
+    "Chapter 3": (r"^# CHAPTER 3$", r"^# PART TWO",
+                  ["modules/03/module.yml"] + [f"modules/03/lesson-{i}.md" for i in range(1, 8)]),
+    "Appendix C": (r"^# Appendix C$", r"^# Appendix D$", ["practice-audit.yml"]),
 }
 MIN_BLOCK = {"module.yml": 6}
 STRIP = "*_#|>\\"

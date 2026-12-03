@@ -42,7 +42,7 @@ Affirming care requires the recognition that your clinical expertise and the cli
 
 This may be the most common and most well-intentioned mistake clinicians make when discussing their approach to diverse populations. It sounds like equality. It feels like fairness. And it misses the point entirely.
 
-Treating everyone “the same” typically means treating everyone as though they are cisgender, heterosexual, white, able-bodied, and neurotypical—because those are the defaults most clinical training is built around. When you treat a transgender client “the same” as a cisgender client, you are not being neutral. You are ignoring the specific context that shapes their experience and your clinical responsibility.
+Treating everyone “the same” typically means treating everyone as though they are cisgender, heterosexual, white, able-bodied, and neurotypical, because those are the defaults most clinical training is built around. When you treat a transgender client “the same” as a cisgender client, you aren’t being neutral. You are ignoring the specific context that shapes their experience and your clinical responsibility.
 
 Consider the difference in clinical picture when context is accounted for:
 

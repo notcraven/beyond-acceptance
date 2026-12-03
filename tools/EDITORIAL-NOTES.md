@@ -45,6 +45,12 @@ Not every chapter uses the old numbers (the Chapter 1 nonbinary table already us
 - Lesson 7: advocacy "Chapter 15" → Module 17 (two places); "the ethics chapter" → "the ethics module"
 - Lesson 1: ACA citation updated from the 2005 numbering ("A.11.b: Inability to Assist Clients") to the 2014 code: A.11.a, Competence Within Termination and Referral, and A.11.b, Values Within Termination and Referral
 
+### Fixed in Module 3
+
+- Lesson 3.6: “Chapter 13 explores this distinction in greater depth” → Module 12 (Sexuality, Intimacy, and the Body), which holds the curiosity-versus-voyeurism discussion. **Please confirm.** Module 7 also covers “treating the client as an educator,” and Module 15 touches on questions that cross into voyeurism.
+- Appendix C, Domain 5 item: “(see Chapter 12)” for adapting modalities → Module 14.
+- Appendix C, Domain 9 intro: “(see Chapter 15)” for advocacy → Module 17.
+
 ### Fixed in the glossary
 
 All chapter references remapped with the table above.
@@ -90,3 +96,18 @@ Edits to the Author's Note, Part One introduction, Chapter 1, and Chapter 2 were
 ## Saved for a future module
 
 The headshot story (cut from Before We Begin) now appears in Lesson 1.6 as its own section, “What affirming care looks like,” between “Acceptance is not a qualification” and “Moving along the continuum.” It uses the full Google Doc wording, a subhead and key points were added, and the sentence “She asked one precise, curious, affirming question…” is bolded. The sync tool now looks for Author's Note edits in Lesson 1.6 too.
+
+## Module 3 and the practice audit, December 3, 2026
+
+Built from Chapter 3 and Appendix C. Choices made along the way:
+
+- **Opening case:** the italic first-person vignette became the module's opening case, split into five paragraphs at the doc's breaks. Your inverse italics on “something” and “not” are kept as emphasis.
+- **Lessons:** seven, one per audit domain plus the first session and “I treat everyone the same.” Lesson 3.1 opens with a new subhead, “Before the first session,” over the chapter's introduction. Lesson 3.3 has a new subhead, “When the concern is turning clients away,” above that callout; Restrooms sits under it as a smaller heading.
+- **Formatting only:** the four front desk training topics have bold lead-ins; the three “A cisgender client’s…” comparisons in Lesson 3.7 are bullets; the trainer script is a numbered list. The callout titles stuck to the first word of their text in the export (“DesignIf,” “LanguageYou”) were separated.
+- **Typo fixed:** “The’are grieving a parent” → “They’re grieving a parent” in Lesson 3.6. The doc still has the typo.
+- **Straight apostrophes:** 30 in the chapter text were curled to match Modules 1 and 2.
+- **Links:** “Appendix C” in Lesson 3.1 and on the audit step links to the new practice audit page.
+- **Checklist:** the chapter's condensed checklist (27 items, six areas) is an interactive step, “Your practice audit,” between Lesson 3.7 and the practice scenarios. It uses the four statuses from Appendix C, keeps a tally per area, and adds three priority fields.
+- **Appendix C** is a standalone page, practice-audit.html, linked from Module 3 and the home page. Every item, intro, and band uses your wording. Cuts for the interactive version: “At the end of each domain, tally your results and transfer them to the summary scoring table at the end of the checklist.” and “Transfer your domain tallies to the table below.” (the page tallies automatically). Changed: “the fact that you are holding this document” → “the fact that you are working through this audit.” The page highlights the interpretation band that matches the In Place count once any item is answered.
+- **No references file:** Chapter 3 has no in-text citations.
+- **Doc sync:** two Module 2 edits from the doc were applied (“neurotypical, because” and “aren’t” in Lesson 2.5). The sync tool now covers Chapter 3 and Appendix C.

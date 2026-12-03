@@ -12,7 +12,7 @@ parts:
     modules:
       - {number: 1, title: What You Need to Understand First, subtitle: "History, gender concepts, the accepting-to-affirming gap, and language as a clinical tool", live: true}
       - {number: 2, title: Your Ethical Obligations, subtitle: "What the codes require, what the history demands, and where competence begins", live: true}
-      - {number: 3, title: Making Your Practice Affirming, subtitle: "Infrastructure, not intention"}
+      - {number: 3, title: Making Your Practice Affirming, subtitle: "Infrastructure, not intention", live: true}
   - number: 2
     title: Clinical Knowledge
     blurb: Medical literacy, the emotional experience of hormones, minority stress, and clients whose presenting concern is something else.

@@ -1,0 +1,96 @@
+{% extends "base.html" %}
+{% import "_audit.html" as audit %}
+{% block title %}{{ a.title }} · {{ site.title }}{% endblock %}
+{% block body %}
+<main id="main" class="reading audit-page">
+  <header class="page-head">
+    <p class="kicker">Appendix C · Practice tool</p>
+    <h1>{{ a.title }}</h1>
+    <p class="lede">{{ a.subtitle }}</p>
+  </header>
+
+  <div class="audit" data-audit="full" data-audit-mode="full">
+    <div class="prose">
+      {% for p in a.intro %}<p>{{ p | mdi | safe }}</p>{% endfor %}
+      <div class="admonition note"><p class="admonition-title">Clinical Note</p><p>{{ a.clinical_note | mdi | safe }}</p></div>
+    </div>
+
+    <section class="card audit-how" aria-labelledby="how-h">
+      <h2 id="how-h">{{ a.how_heading }}</h2>
+      <p>{{ a.how | mdi | safe }}</p>
+      {{ audit.status_key(a.statuses) }}
+      <p>{{ a.how_after | mdi | safe }}</p>
+      <p class="muted">This page tallies each domain and fills in the scoring summary as you go. Your answers save in this browser, and nothing is sent anywhere. To move them to another device, use Save progress on the My progress page.</p>
+      <div class="admonition caution"><p class="admonition-title">Caution</p><p>{{ a.caution | mdi | safe }}</p></div>
+    </section>
+
+    {{ audit.domains("full", a.domains, heading="h2", show_intro=true, numbered=true) }}
+
+    <section class="card audit-summary" aria-labelledby="sum-h">
+      <h2 id="sum-h">{{ a.summary_heading }}</h2>
+      <p>{{ a.summary_intro }}</p>
+      <div class="table-wrap">
+      <table class="audit-table">
+        <thead><tr><th scope="col">Domain</th><th scope="col">Items</th><th scope="col">In Place</th><th scope="col">In Progress</th><th scope="col">Not Yet</th><th scope="col">N/A</th></tr></thead>
+        <tbody>
+        {% for d in a.domains %}
+        <tr data-sum-row="{{ loop.index }}"><th scope="row">Domain {{ loop.index }}: {{ d.short }}</th><td>{{ d['items']|length }}</td><td data-t="ip">0</td><td data-t="prog">0</td><td data-t="not">0</td><td data-t="na">0</td></tr>
+        {% endfor %}
+        </tbody>
+        <tfoot><tr data-sum-row="total"><th scope="row">Totals ({{ total }} items)</th><td>{{ total }}</td><td data-t="ip">0</td><td data-t="prog">0</td><td data-t="not">0</td><td data-t="na">0</td></tr></tfoot>
+      </table>
+      </div>
+      <p class="muted" data-audit-answered>0 of {{ total }} items answered.</p>
+    </section>
+
+    <section class="card audit-interpret" aria-labelledby="int-h">
+      <h2 id="int-h">{{ a.interpret_heading }}</h2>
+      <p>{{ a.interpret_intro }}</p>
+      {% for b in a.bands %}
+      <div class="audit-band" data-band-min="{{ b.min }}">
+        <h3>{{ b.title }} <span class="tag audit-yours" hidden>Your result</span></h3>
+        <p>{{ b.text | mdi | safe }}</p>
+      </div>
+      {% endfor %}
+      <div class="admonition caution"><p class="admonition-title">Caution</p><p>{{ a.interpret_caution | mdi | safe }}</p></div>
+    </section>
+
+    <section class="card audit-plan" aria-labelledby="act-h">
+      <h2 id="act-h">{{ a.action_heading }}</h2>
+      <p>{{ a.action_intro }}</p>
+      {% for i in range(1, 4) %}
+      <fieldset class="audit-priority">
+        <legend>Priority {{ i }}</legend>
+        <div class="audit-grid">
+          <div class="audit-field">
+            <label for="p{{ i }}-domain">Domain</label>
+            <select id="p{{ i }}-domain" data-audit-field="p{{ i }}-domain">
+              <option value="">Choose a domain</option>
+              {% for d in a.domains %}<option value="{{ loop.index }}">Domain {{ loop.index }}: {{ d.short }}</option>{% endfor %}
+            </select>
+          </div>
+          <div class="audit-field"><label for="p{{ i }}-item">Item</label><input type="text" id="p{{ i }}-item" data-audit-field="p{{ i }}-item" autocomplete="off"></div>
+          <div class="audit-field audit-wide"><label for="p{{ i }}-action">Action</label><input type="text" id="p{{ i }}-action" data-audit-field="p{{ i }}-action" autocomplete="off"></div>
+          <div class="audit-field"><label for="p{{ i }}-owner">Owner</label><input type="text" id="p{{ i }}-owner" data-audit-field="p{{ i }}-owner" autocomplete="off"></div>
+          <div class="audit-field"><label for="p{{ i }}-date">Target Date</label><input type="date" id="p{{ i }}-date" data-audit-field="p{{ i }}-date"></div>
+        </div>
+      </fieldset>
+      {% endfor %}
+      <fieldset class="audit-priority">
+        <legend>Audit record</legend>
+        <div class="audit-grid">
+          <div class="audit-field"><label for="audit-date">Audit Date</label><input type="date" id="audit-date" data-audit-field="audit-date"></div>
+          <div class="audit-field"><label for="audit-by">Completed By</label><input type="text" id="audit-by" data-audit-field="audit-by" autocomplete="off"></div>
+          <div class="audit-field"><label for="audit-next">Next Audit Date</label><input type="date" id="audit-next" data-audit-field="audit-next" aria-describedby="audit-next-hint"><p class="hint" id="audit-next-hint">{{ a.next_note | capitalize }}.</p></div>
+        </div>
+      </fieldset>
+    </section>
+
+    <div class="prose">
+      <div class="admonition takeaway"><p class="admonition-title">A Note on Progress</p><p>{{ a.progress_note | mdi | safe }}</p></div>
+    </div>
+
+    {{ audit.tools("all answers") }}
+  </div>
+</main>
+{% endblock %}

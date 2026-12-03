@@ -162,6 +162,11 @@ def build():
     render("glossary.html", "glossary.html", gl=gl, letters=letters, page_id="glossary",
            intro_html=[md_inline(x) for x in gl["intro"]], note_html=md_inline(gl["note"]))
 
+    # Practice audit (Appendix C), an interactive tool page
+    audit_full = smarten(yaml.safe_load((CONTENT / "practice-audit.yml").read_text(encoding="utf-8")))
+    render("practice_audit.html", "practice-audit.html", a=audit_full, page_id="audit",
+           total=sum(len(d["items"]) for d in audit_full["domains"]))
+
     # Modules
     for n, m in modules.items():
         mdir = CONTENT / "modules" / m["slug"]
@@ -197,6 +202,8 @@ def build():
                 })
             les["n"] = i
             steps.append({"slug": les["slug"], "title": les["title"], "kind": "lesson", "n": i})
+        if data.get("audit"):
+            steps.append({"slug": "audit", "title": "Practice audit", "kind": "audit"})
         steps += [{"slug": "practice", "title": "Practice scenarios", "kind": "practice"},
                   {"slug": "check", "title": "Knowledge check", "kind": "check"},
                   {"slug": "wrap-up", "title": "Reflect and wrap up", "kind": "wrap"}]
@@ -209,6 +216,8 @@ def build():
         for les, s in zip(data["lessons"], steps[1:]):
             render("lesson.html", base + f"{les['slug']}.html", step=s, les=les, **ctx)
         sp = {s["slug"]: s for s in steps}
+        if "audit" in sp:
+            render("audit_step.html", base + "audit.html", step=sp["audit"], full=audit_full, **ctx)
         render("practice.html", base + "practice.html", step=sp["practice"], **ctx)
         render("check.html", base + "check.html", step=sp["check"], **ctx)
         render("wrapup.html", base + "wrap-up.html", step=sp["wrap-up"],

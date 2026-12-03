@@ -504,6 +504,75 @@
     clearBtn.addEventListener("blur", () => { armed = false; clearBtn.textContent = "Clear all progress"; });
   }
 
+  /* ---------- practice audit (Module 3 step and Appendix C page) ---------- */
+  $$("[data-audit]").forEach((root) => {
+    const key = "ba-audit-" + root.dataset.audit;
+    const status = $("[data-audit-status]", root);
+    const inputs = $$("[data-audit-input]", root);
+    const fields = $$("[data-audit-field]", root);
+    let saved = store.get(key, { answers: {}, fields: {} });
+    saved.answers = saved.answers || {}; saved.fields = saved.fields || {};
+    inputs.forEach((r) => { r.checked = saved.answers[r.name] === r.value; });
+    fields.forEach((f) => { f.value = saved.fields[f.dataset.auditField] || ""; });
+    const save = () => {
+      if (!store.set(key, saved)) status.textContent = "This browser isn't allowing saved answers. Print or save as PDF before you leave.";
+    };
+    const KEYS = ["ip", "prog", "not", "na"];
+    function tally() {
+      const totals = { ip: 0, prog: 0, not: 0, na: 0, answered: 0 };
+      $$("[data-audit-domain]", root).forEach((dom) => {
+        const di = dom.dataset.auditDomain;
+        const c = { ip: 0, prog: 0, not: 0, na: 0, answered: 0 };
+        $$("[data-audit-input]:checked", dom).forEach((r) => { c[r.value]++; c.answered++; });
+        const line = $(`[data-audit-tally="${di}"]`, root);
+        Object.keys(c).forEach((k) => { const el = $(`[data-t="${k}"]`, line); if (el) el.textContent = c[k]; totals[k] += c[k]; });
+        const row = $(`[data-sum-row="${di}"]`, root);
+        if (row) KEYS.forEach((k) => { $(`[data-t="${k}"]`, row).textContent = c[k]; });
+      });
+      const tot = $('[data-sum-row="total"]', root);
+      if (tot) KEYS.forEach((k) => { $(`[data-t="${k}"]`, tot).textContent = totals[k]; });
+      const ans = $("[data-audit-answered]", root);
+      if (ans) ans.textContent = `${totals.answered} of ${inputs.length / 4} items answered.`;
+      const bands = $$("[data-band-min]", root);
+      let hit = null;
+      if (totals.answered) hit = bands.find((b) => totals.ip >= Number(b.dataset.bandMin));
+      bands.forEach((b) => {
+        b.classList.toggle("is-yours", b === hit);
+        $(".audit-yours", b).hidden = b !== hit;
+      });
+    }
+    inputs.forEach((r) => r.addEventListener("change", () => {
+      saved.answers[r.name] = r.value; save(); tally();
+    }));
+    let timer;
+    fields.forEach((f) => {
+      const ev = f.tagName === "SELECT" || f.type === "date" ? "change" : "input";
+      f.addEventListener(ev, () => {
+        saved.fields[f.dataset.auditField] = f.value;
+        clearTimeout(timer); timer = setTimeout(save, 400);
+      });
+    });
+    const pr = $("[data-audit-print]", root);
+    if (pr) pr.addEventListener("click", () => window.print());
+    const clr = $("[data-audit-clear]", root);
+    if (clr) {
+      const label = clr.textContent;
+      let armed = false;
+      clr.addEventListener("click", () => {
+        if (!armed) { armed = true; clr.textContent = "Click again to clear"; status.textContent = ""; return; }
+        armed = false; clr.textContent = label;
+        saved = { answers: {}, fields: {} };
+        try { localStorage.removeItem(key); } catch (e) { /* ignore */ }
+        inputs.forEach((r) => { r.checked = false; });
+        fields.forEach((f) => { f.value = ""; });
+        tally();
+        status.textContent = "Answers cleared.";
+      });
+      clr.addEventListener("blur", () => { armed = false; clr.textContent = label; });
+    }
+    tally();
+  });
+
   /* collapse module contents on narrow screens */
   const nav = $(".mod-nav-d");
   if (nav && window.matchMedia("(max-width: 1000px)").matches) nav.open = false;

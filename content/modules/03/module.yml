@@ -1,0 +1,313 @@
+number: 3
+part: 1
+title: Making Your Practice Affirming
+subtitle: Infrastructure, not intention
+time: About 90 minutes (30 reading, 30 for the practice audit, 30 practice and reflection)
+objectives:
+- Audit how your practice’s forms, records, space, staff, and online presence communicate with transgender and nonbinary clients, and set three priorities for change.
+- Revise intake fields for name, pronouns, gender identity, sex assigned at birth, and relationships so they serve every client.
+- Identify common EHR limitations and apply workarounds that protect a client’s chosen name and pronouns.
+- Design front desk protocols for names, name discrepancies, assumptions about gender, and corrections.
+- Evaluate whether your website and directory listings represent your competence accurately.
+- Conduct a first session that shares pronouns, uses the client’s name, follows the client’s lead on gender, and keeps questions in service of the client’s goals.
+opening: 'The first thing I notice is the intake form. Two boxes: Male. Female. I check Female because that is what my insurance says, and because there is no other option. In the “Name” field, I’m not sure if it should be my legal name or the name I go by, so I make my own “Preferred Name” field. There is no field for my pronouns.
+
+
+  The waiting room has neutral art; landscapes, a fern. Nothing that tells me anything about who works here. I look for a rainbow flag, a Safe Zone sticker, *something* that tells me I’m safe here. I don’t find anything. That doesn’t necessarily mean anything. It also doesn’t *not* mean anything.
+
+
+  The receptionist calls me by my legal name from across the room. Two other people in the waiting room look up. I feel my chest tighten. I correct her quietly, and she says, “Oh, I’m sorry, I just go by what’s in the system.” She’s polite. She doesn’t understand what just happened.
+
+
+  By the time I sit down in the therapist’s office, I’ve already made three decisions: I won’t bring up anything about my gender identity today. I’ll evaluate whether this person is safe before I give them anything real. And I probably won’t come back.
+
+
+  The therapist never knows any of this. They think the first session went well.
+
+  '
+lessons:
+- slug: lesson-1
+  title: 'Before the first session: your intake forms'
+  summary: Why your practice speaks first, the five-domain audit, and intake fields for name, pronouns, gender identity, sex assigned at birth, and relationships.
+  check:
+    prompt: A client’s insurance lists a legal name that differs from the name they use. How should your intake form handle names?
+    options:
+    - text: One “Name” field, matched to the insurance card
+      feedback: This captures only the legal name and forces the client to choose between correcting your form and leaving it wrong.
+    - text: “Name you go by” first, then “Legal name, if different,” marked for insurance and billing only
+      feedback: This order tells the client that the name they give you is their real name and that the legal name is an administrative detail.
+      correct: true
+    - text: An optional “Preferred name” field after the legal name
+      feedback: Placing it second and calling it “preferred” suggests the legal name holds the stronger claim. Lesson 2 returns to the “preferred” label.
+- slug: lesson-2
+  title: Electronic health records
+  summary: Where an EHR undermines a good intake form, workarounds that protect the client’s name and pronouns, and how to ask your vendor for better fields.
+  check:
+    prompt: Your EHR sends appointment reminders using the legal name from insurance, and the template can’t pull from another field. What’s the recommended step?
+    options:
+    - text: Keep the reminders, since clients understand insurance requirements
+      feedback: Each reminder that uses a deadname is a potential source of harm, whatever the reason behind it.
+    - text: Turn off the automated name-based messages and use manual alternatives
+      feedback: When templates can’t use the chosen name, turning off name-based automation prevents repeated harm while you push for a fix.
+      correct: true
+    - text: Ask clients to update their legal name with their insurer
+      feedback: This shifts the burden of your system’s limits onto the client. Legal name changes are costly and not always possible.
+- slug: lesson-3
+  title: Your physical space
+  summary: Walking your space as a new client, visible indicators backed by competence, the concern about turning clients away, and restrooms.
+  check:
+    prompt: When does a rainbow flag or Safe Zone sticker become performative?
+    options:
+    - text: When it’s displayed anywhere other than the front door
+      feedback: 'Location matters less than follow-through: can the practice deliver what the symbol promises?'
+    - text: When it’s the only thing the practice has done
+      feedback: Backed by training, infrastructure, and follow-through, a symbol is a meaningful signal. Alone, it’s a promise the practice can’t keep.
+      correct: true
+    - text: Whenever some clients might disagree with it
+      feedback: Lesson 3 addresses this concern directly. The stakes for the two clients are unequal, and no practice is a neutral space.
+- slug: lesson-4
+  title: Your front desk
+  summary: Core staff training on names, name discrepancies, assumptions, and mistakes, with a sample training script.
+  check:
+    prompt: A receptionist uses the wrong pronoun for a client at check-in. What’s the protocol?
+    options:
+    - text: Apologize at length so the client knows it wasn’t intentional
+      feedback: Over-apologizing makes the client manage the staff member’s discomfort.
+    - text: Correct briefly (“Sorry, [correct pronoun]”) and move on
+      feedback: A brief, immediate correction repairs the moment without making it the client’s job.
+      correct: true
+    - text: Say nothing, to avoid drawing more attention to it
+      feedback: An uncorrected error tells the client it doesn’t matter.
+- slug: lesson-5
+  title: Your online presence
+  summary: Auditing your website and directory listings, and listing gender identity honestly for the competence you have.
+  check:
+    prompt: You’re partway through this course and want transgender clients to know you’re open to working with them. Where does gender identity belong on your directory profile?
+    options:
+    - text: Under Specialties, so clients can find you
+      feedback: A specialty is a professional claim of competence. Clients will arrive expecting expertise you haven’t built yet.
+    - text: Under Populations or Client Focus, until your competence supports a specialty claim
+      feedback: This signals openness honestly while you build the competence a specialty listing promises.
+      correct: true
+    - text: Nowhere, since a general “I work with everyone” profile is more inclusive
+      feedback: Generic profiles don’t appear in searches and show clients nothing about your familiarity with their experience.
+- slug: lesson-6
+  title: The first session
+  summary: Sharing pronouns, using the client’s name, following the client’s lead on gender, and keeping your questions in service of the client.
+  check:
+    prompt: A client who started hormones three months ago mentions it while talking about work stress. Which question serves the client?
+    options:
+    - text: “What did you look like before?”
+      feedback: This satisfies your curiosity and does nothing for the client’s goals.
+    - text: “You mentioned starting hormones recently. How has that been for you emotionally?”
+      feedback: This follows what the client raised and invites them to say how it connects to their concerns.
+      correct: true
+    - text: “When did you first know?”
+      feedback: This asks the client to narrate their history for your interest. If it matters to their goals, they will bring it.
+- slug: lesson-7
+  title: Treating everyone the same, and the client journey
+  summary: Why context is part of clinical rigor, and two versions of the same client’s path through a practice.
+  check:
+    prompt: Why does “I treat everyone the same” fall short of affirming care?
+    options:
+    - text: It sounds too informal for a clinical setting
+      feedback: The phrase describes ignoring a client’s context, and no change in tone fixes that.
+    - text: In practice it usually means treating everyone as cisgender and ignoring the client’s context
+      feedback: Affirming care adapts to context with the same rigor you apply to any client whose life differs from the default.
+      correct: true
+    - text: It implies transgender clients need lower clinical standards
+      feedback: Affirming care keeps the same rigor and expectations, and adds attention to the client’s context.
+audit:
+  title: Your practice audit
+  intro: The following checklist is a condensed version of the practice audit in [Appendix C](../../practice-audit.html). You don't need to complete every item today. But knowing where your practice currently stands is the first step toward making it better. Set aside thirty minutes, walk through each item honestly, and identify your top three priorities for change.
+  domains:
+  - title: Intake Paperwork
+    items:
+    - Your intake form includes a “Name you go by” field listed before the legal name field.
+    - Your intake form includes a dedicated pronoun field (open text, not dropdown).
+    - Your intake form offers gender identity options beyond Male/Female.
+    - Relationship and emergency contact fields use gender-neutral language.
+    - Sex assigned at birth is a separate field from gender identity, clearly labeled, and included only if clinically necessary.
+  - title: Electronic Health Records
+    items:
+    - Your EHR displays the client’s chosen name as the primary identifier.
+    - Your EHR has a pronoun field visible in the chart header.
+    - Automated communications use the client’s chosen name, not insurance/legal name.
+    - Staff know which field to reference for the client’s name and pronouns.
+  - title: Physical Space
+    items:
+    - Your waiting room includes at least one visible indicator of LGBTQ+ inclusion.
+    - Reading materials and wall art reflect diverse identities, families, and bodies.
+    - Single-occupancy restrooms are labeled gender-neutral.
+    - The overall environment does not default to a narrow demographic in its visual presentation.
+  - title: Front Desk and Staff
+    items:
+    - Front desk staff have been trained on using correct names and pronouns.
+    - Front desk staff have a script for handling name discrepancies between insurance and chart.
+    - Staff know not to call legal names across the waiting room.
+    - Staff know the brief correction protocol for pronoun/name mistakes.
+  - title: Online Presence
+    items:
+    - Your website or directory profile explicitly mentions gender identity or LGBTQ+ clients.
+    - Your bio includes your pronouns.
+    - Your services descriptions use inclusive language.
+    - Your online imagery reflects diverse populations.
+    - Your specialties listing honestly reflects your current level of competence.
+  - title: First Session
+    items:
+    - You share your pronouns at the start of each new client relationship.
+    - You use the name on the intake form without asking “Is that your real name?”
+    - You follow the client’s lead on whether gender is part of the conversation.
+    - You can distinguish between questions that serve the client and questions that satisfy your curiosity.
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+  - title: The insurance name
+    setup: A client checks in. Their chart says Alex, and their insurance card says Alexandra. The waiting room is full, and you’re covering the front desk.
+    options:
+    - text: Ask, loud enough to be heard, “Alexandra? I just need to confirm the name on your insurance.”
+      feedback: Saying the legal name in a full waiting room discloses it to everyone present. The front desk script exists to prevent exactly this.
+    - text: 'Quietly at the desk: “I see the name on your insurance is different. We have Alex as the name you go by. Is that still correct? We’ll use Alex for everything except the insurance paperwork.”'
+      feedback: You handle it privately and matter-of-factly, confirm the chart name, and keep the legal name to paperwork.
+      best: true
+    - text: Ask, “Which one is your real name?”
+      feedback: This tells the client their name is in question. The name they gave you is their real name.
+  - title: The new intake form
+    setup: Your group practice is updating its intake form. A colleague proposes a pronoun dropdown (he/him, she/her, they/them) that appears only when a client selects something other than Male or Female.
+    options:
+    - text: Agree, since it keeps the form simple for most clients
+      feedback: Showing the question to some clients singles them out, and a dropdown leaves out pronouns you didn’t anticipate.
+    - text: Propose an open-text pronoun field on every client’s form
+      feedback: Asking everyone normalizes the question, and open text lets clients write in neopronouns or ask to be called by name only.
+      best: true
+    - text: Leave pronouns off the form and ask in session instead
+      feedback: Asking in session is good practice as well. Leaving the field off still tells clients on day one that the form wasn’t built with them in mind.
+  - title: The sticker conversation
+    setup: 'Your practice owner hesitates to add a Safe Zone sticker to the waiting room: “We see a lot of conservative families. I don’t want to turn anyone away.” This year the practice updated its forms and trained its staff.'
+    options:
+    - text: Agree to keep the waiting room neutral so everyone stays comfortable
+      feedback: No clinical environment is neutral. An absence of inclusion tells LGBTQ+ clients they weren’t considered and tells clients with biases that those biases won’t be challenged.
+    - text: 'Support adding the sticker, and name the unequal stakes: one client is inconvenienced by a sticker, and another is assessing whether they are safe'
+      feedback: With forms and training in place, the symbol is backed by real competence, and your reasoning answers the owner’s concern directly.
+      best: true
+    - text: Suggest putting the sticker on your own office door only
+      feedback: Clients scan the waiting room for safety before they meet anyone. A signal behind your door arrives after that assessment is made.
+  - title: Not why he came in
+    setup: A transgender man comes to therapy for grief after his father’s death. He mentions in passing that his father started using his name only in the last year. You find yourself curious about his transition.
+    options:
+    - text: Ask about his transition and how he came out to his father
+      feedback: This follows your curiosity. His transition may matter to the grief, and he gets to decide when and how.
+    - text: Stay with the grief, reflect what that change meant to him, and ask what he would like you to understand about his context
+      feedback: You follow his lead, take in what he offered, and leave room for more without centering gender.
+      best: true
+    - text: Steer away from the name change to keep the focus on grief
+      feedback: He raised it, and it is part of his loss. Steering away leaves that part of his grief unheard.
+  - title: The directory profile
+    setup: You’re halfway through this course. A colleague suggests listing “Transgender” under Specialties on your directory profile, since you’re “basically there.”
+    options:
+    - text: List it as a specialty now so clients can find you
+      feedback: A specialty listing tells clients to expect expertise. Clients who choose you on that basis bear the cost of any gap.
+    - text: List gender identity under Populations or Client Focus, and move it to Specialties once your training and consultation support the claim
+      feedback: You signal openness honestly and keep your self-presentation accurate, which is an ethical obligation.
+      best: true
+    - text: Leave it off entirely until you’re an expert
+      feedback: Leaving it off keeps you invisible to clients searching for an open provider, and expertise takes years. You can list openness honestly now.
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+  - prompt: Which five domains does the practice environment audit in this module cover?
+    options:
+    - text: Intake paperwork, electronic health records, physical space, front desk interactions, and online presence
+      correct: true
+    - text: Intake, diagnosis, treatment planning, documentation, and termination
+    - text: Forms, fees, insurance, scheduling, and supervision
+    explanation: 'The audit covers everything that communicates with a client before and around the session: paperwork, records, space, staff, and online presence.'
+  - prompt: Why does the recommended intake form list “Name you go by” before “Legal name, if different”?
+    options:
+    - text: Insurers require the fields in that order
+    - text: It tells the client their name is their real name and the legal name is an administrative detail
+      correct: true
+    - text: It keeps the form alphabetical
+    explanation: The order and the label on the legal name field (insurance and billing only) carry the message.
+  - prompt: Which pronoun field does the module recommend?
+    options:
+    - text: A dropdown with he/him, she/her, and they/them
+    - text: A field shown only to clients who select a gender other than Male or Female
+    - text: An open text field on every client’s form
+      correct: true
+    explanation: Open text allows pronouns you didn’t anticipate, and asking every client keeps anyone from being singled out.
+  - prompt: When should an intake form ask for sex assigned at birth?
+    options:
+    - text: Only when it is clinically relevant, as a field separate from gender identity, with a clear label
+      correct: true
+    - text: Always, in the same field as gender identity
+    - text: Never, under any circumstances
+    explanation: Every question on an intake form should serve a purpose. When this one does, keep it separate and say why you are asking.
+  - prompt: What is the problem with the label “preferred name”?
+    options:
+    - text: It is too long for most EHR screens
+    - text: It implies the legal name, often a deadname, holds a prior or superior claim
+      correct: true
+    - text: Insurers don’t accept it
+    explanation: A transgender client’s name is their name. Use “chosen name” or “name” when you can, and explain the framing to your team when the EHR forces the label.
+  - prompt: A staff member isn’t sure what pronouns a client uses. What should they do?
+    options:
+    - text: Use the client’s name instead of guessing
+      correct: true
+    - text: Choose pronouns based on the client’s appearance and voice
+    - text: Ask the client about their pronouns across the waiting room
+    explanation: Using the name avoids gendered language altogether and keeps assumptions out of the interaction.
+  - prompt: 'A practice displays a rainbow sticker but misgenders clients in the waiting room and uses binary-only forms. According to the module, the sticker is:'
+    options:
+    - text: Better than nothing
+    - text: Neutral
+    - text: Worse than no sticker at all
+      correct: true
+    explanation: A symbol the practice can’t back up is a broken promise, and clients learn that quickly.
+  - prompt: A colleague in your group practice misgenders your client in the hallway. Whose training gap is this?
+    options:
+    - text: Only the front desk’s
+    - text: 'The practice’s: affirming care training applies to everyone who has contact with clients'
+      correct: true
+    - text: Only the treating clinician’s
+    explanation: Affirming care is a practice-wide commitment, so the training covers every person who meets clients, clinicians included.
+  - prompt: You are still building competence with transgender clients. How should your directory profile reflect that?
+    options:
+    - text: List gender identity under Specialties
+    - text: List gender identity under Populations or Client Focus until your competence supports a specialty claim
+      correct: true
+    - text: Use only general “I work with everyone” language
+    explanation: A specialty listing is a professional claim. Listing openness honestly keeps you findable without overstating your competence.
+  - prompt: A transgender client comes in for anxiety about work and hasn’t mentioned gender. What does the module recommend?
+    options:
+    - text: Ask about their transition early to build rapport
+    - text: Avoid any topic related to identity
+    - text: Follow their lead, and offer an open question about anything in their identity or context that matters for the work
+      correct: true
+    explanation: If the client brings up gender, follow their lead. If they don’t, don’t assume it is relevant. An open question invites without presuming.
+takeaways:
+- Your practice communicates before you do. Forms, records, space, staff, and online presence all send signals a client reads for safety.
+- Ask every client for the name they go by and their pronouns, list the chosen name first, and keep the legal name for insurance and billing.
+- Where your EHR falls short, work around it, train staff on the workaround, and ask your vendor for better fields.
+- Train everyone who meets clients to use the chart name, handle discrepancies privately, avoid assumptions, and correct mistakes briefly.
+- Represent your competence honestly online. A specialty listing is a professional claim.
+- In session, share your pronouns, use the client’s name, follow their lead on gender, and ask only questions that serve their goals.
+closing: 'None of what this module recommends requires perfection. It requires attention. A practice that has done every item on this checklist but treats it as a completed task has missed the point; a practice that has done three items but is actively working on the rest is moving in the right direction.
+
+
+  Your practice is a living system, and the clients who walk through your door will continue to teach you what it needs. The infrastructure you build now–the forms, the training, the environmental signals–creates the conditions for that learning to happen. Not because a guide told you to. Because your clients deserve a space that was built with them in mind.
+
+
+  Module 4 turns to the clinical knowledge you need: what medical transition involves, what your role is in that process, and what your clients need you to understand about the care they are seeking and the systems they are navigating to get it.
+
+  '
+reflection:
+  intro: These questions are designed for individual reflection or group discussion. Your notes stay in this browser on this device; nothing is sent anywhere.
+  questions:
+  - Walk through your current intake process from the client’s perspective. Where would a transgender client first encounter a barrier, an assumption, or a signal that they hadn't been considered? What is the simplest change you could make this week?
+  - Think about your waiting room, office, and online presence. If a transgender client were assessing your practice for safety based solely on the environment–without speaking to you–what conclusion would they reach? What is informing that conclusion?
+  - Consider the last time you introduced yourself to a new client. Did you share your pronouns? If not, what prevented you? If the barrier was discomfort, sit with what that discomfort tells you.
+  - Reflect on the “I treat everyone the same” philosophy. Where in your clinical training were you taught to treat context as irrelevant? Where have you already learned to treat it as essential? What would change in your work with transgender clients if you applied the same contextual awareness you bring to other populations?
+  - Review the visible inclusion discussion in this module. Where do you fall on the spectrum between “I haven't thought about this” and “I've thought about it and made a deliberate choice”? If you have been avoiding visible inclusion out of concern about other clients’ reactions, what does that avoidance communicate?
+  - If your practice has front desk staff, when were they last trained on inclusive practices? If the answer is “never” or “I assumed they knew,” what is your plan for addressing that gap?
