@@ -47,6 +47,27 @@ The analogy that clarifies this distinction: you would not list eating disorders
 !!! caution "Why This Distinction Causes Harm When It Goes Unnamed"
     When a clinician advertises comfort or competence with transgender clients without having done the foundational work, two things happen. Clients arrive expecting a clinician who is prepared, and they discover in real time that the clinician isn’t. This experience isn’t merely disappointing: for a population with a well-documented history of being failed by mental health professionals, it confirms the fear that drove their hesitation to seek therapy in the first place (James et al., 2016). And the clinician may not know what they’re missing. Alex, in the opening vignette, did not know she was unprepared. She thought she was doing fine. The gap between intention and impact is invisible to the person on the wrong side of it.
 
+### What affirming care looks like
+
+!!! keypoints "Key points"
+    - A cisgender clinician with no personal frame of reference can still be affirming.
+    - One precise, curious question can open something the client couldn’t see yet.
+    - Affirming care lets the client find their own answer.
+
+I know the difference an affirming therapist can make because I have been on the receiving end of it.
+
+In the summer of 2023, I was experimenting with one of those AI professional headshot generators. When it asked for my gender, I chose the third option (neither) because I didn’t want feminine photos but I didn’t feel like a man. I expected something androgynous.
+
+What I got was a collection: me as a woman, me androgynous, and me as a man. Two of the male photos stopped me. I sat with them longer than I could explain and came back to them again and again, just to look for a little bit longer. It felt like the first time I was seeing myself, but I didn’t have language for what that meant. I’d been presented with possibility. Up until that moment, I had identified as a butch lesbian and then an androgynous nonbinary person. I had said, clearly and often, that I didn’t want to be a man.
+
+I brought the photos to my therapist. She is a cisgender woman. She had no personal frame of reference for what I was showing her. But she is an affirming clinician, and what she said next mattered more than she probably knew. She looked at the photos and said, “I notice those photos have a little bit of stubble on their faces. How do you feel about that?”
+
+That question opened a door I hadn’t known was closed. My male role models growing up were, by most accounts, prime examples of toxic masculinity, and I knew with certainty that I didn’t want to be that.
+
+But it had never once occurred to me to separate the question of *looking* like a man from the question of *behaving* like the men I had grown up with. Nobody had ever made that distinction available to me. My therapist did. **She asked one precise, curious, affirming question and let me find my own answer, without telling me who I was or interpreting my experience.**
+
+This is what competent affirming care looks like. Nothing grand or heroic. A clinician who has done enough preparation to ask the right question at the right moment, and then to sit quietly while the client discovers what they already knew.
+
 ### Moving along the continuum
 
 !!! keypoints "Key points"

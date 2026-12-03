@@ -24,7 +24,8 @@ ROOT = HERE.parent / "content"
 
 # name: (start pattern, end pattern, files in reading order)
 SECTIONS = {
-    "Author's Note": (r"^#+ ?Author’s Note", r"^# PART ONE", ["pages/before-you-begin.md"]),
+    # The headshot story moved from the Author's Note to Lesson 1.6.
+    "Author's Note": (r"^#+ ?Author’s Note", r"^# PART ONE", ["pages/before-you-begin.md", "modules/01/lesson-6.md"]),
     "Part One introduction": (r"^# PART ONE", r"^# CHAPTER 1$", ["pages/part-1.md"]),
     "Chapter 1": (r"^# CHAPTER 1$", r"^# CHAPTER 2$",
                   ["modules/01/module.yml"] + [f"modules/01/lesson-{i}.md" for i in range(1, 8)]

@@ -74,3 +74,5 @@ This course is my attempt to pass along some of that knowledge. No course can ha
 If this course does what I intend, the result is more cisgender therapists who have done enough work that a transgender client can walk into their office and not have to start from scratch. Our community deserves more than a handful of clinicians who get it. This course exists to widen that number.
 
 </details>
+
+**Update:** the headshot story now lives in Lesson 1.6 under “What affirming care looks like,” using the full wording from the Google Doc.

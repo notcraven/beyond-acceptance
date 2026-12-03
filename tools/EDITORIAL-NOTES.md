@@ -89,4 +89,4 @@ Edits to the Author's Note, Part One introduction, Chapter 1, and Chapter 2 were
 
 ## Saved for a future module
 
-The headshot story (cut from Before We Begin) is kept for reuse in a module. Strongest fit: Module 22 (character creation screen); other options: Module 19, Module 14, or Lesson 1.6. Full text in `tools/cuts-before-we-begin.md` and in the claude.ai project doc "saved-material-for-modules."
+The headshot story (cut from Before We Begin) now appears in Lesson 1.6 as its own section, “What affirming care looks like,” between “Acceptance is not a qualification” and “Moving along the continuum.” It uses the full Google Doc wording, a subhead and key points were added, and the sentence “She asked one precise, curious, affirming question…” is bolded. The sync tool now looks for Author's Note edits in Lesson 1.6 too.
