@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% block title %}{{ site.title }}{% endblock %}</title>
+<meta name="description" content="{{ site.subtitle }}. A free, self-paced course for therapists created by {{ site.author }}.">
+<link rel="preload" href="{{ root }}assets/fonts/atkinson-hyperlegible-next-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ root }}assets/css/site.css">
+<script>try{var r=JSON.parse(localStorage.getItem("ba-reading")||"{}"),h=document.documentElement;for(var k in r)h.setAttribute("data-rs-"+k,r[k]);}catch(e){}</script>
+</head>
+<body class="page-{{ page_id }}">
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <div class="topbar-in">
+    <a class="brand" href="{{ root }}index.html"><span class="brand-mark" aria-hidden="true"></span>{{ site.title }}</a>
+    <nav aria-label="Site">
+      <ul>
+        <li><a href="{{ root }}index.html#curriculum" {% if page_id == 'modules' %}aria-current="page"{% endif %}>Modules</a></li>
+        <li><a href="{{ root }}glossary.html" {% if page_id == 'glossary' %}aria-current="page"{% endif %}>Glossary</a></li>
+        <li><a href="{{ root }}before-you-begin.html" {% if page_id == 'about' %}aria-current="page"{% endif %}>Before you begin</a></li>
+      </ul>
+    </nav>
+    <div class="rs">
+      <button type="button" class="rs-btn" aria-expanded="false" aria-controls="rs-panel" data-rs-toggle hidden>
+        <svg aria-hidden="true" viewBox="0 0 24 24" width="20" height="20"><path d="M4 7h10M18 7h2M4 17h4M12 17h8" stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"/><circle cx="16" cy="7" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="10" cy="17" r="2.2" fill="none" stroke="currentColor" stroke-width="2"/></svg>
+        Reading settings
+      </button>
+      <div class="rs-panel" id="rs-panel" role="region" aria-label="Reading settings" hidden>
+        <fieldset>
+          <legend>Text size</legend>
+          <div class="rs-opts">
+            <label><input type="radio" name="rs-size" value="md" checked> Default</label>
+            <label><input type="radio" name="rs-size" value="lg"> Large</label>
+            <label><input type="radio" name="rs-size" value="xl"> Larger</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Line spacing</legend>
+          <div class="rs-opts">
+            <label><input type="radio" name="rs-spacing" value="md" checked> Default</label>
+            <label><input type="radio" name="rs-spacing" value="lg"> Relaxed</label>
+            <label><input type="radio" name="rs-spacing" value="xl"> Loose</label>
+          </div>
+        </fieldset>
+        <fieldset>
+          <legend>Line width</legend>
+          <div class="rs-opts">
+            <label><input type="radio" name="rs-width" value="sm"> Narrow</label>
+            <label><input type="radio" name="rs-width" value="md" checked> Default</label>
+            <label><input type="radio" name="rs-width" value="lg"> Wide</label>
+          </div>
+        </fieldset>
+        <label class="rs-switch"><input type="checkbox" name="rs-focus"> <span><strong>Focus mode</strong><br>Dims everything except the paragraph you’re reading</span></label>
+        <div class="rs-foot">
+          <button type="button" class="linkish" data-rs-reset>Reset to defaults</button>
+          <button type="button" class="btn btn-small" data-rs-close>Done</button>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+{% block body %}{% endblock %}
+<footer class="foot">
+  <div class="foot-in">
+    <p><strong>{{ site.title }}</strong>: {{ site.subtitle }}. Created by {{ site.author }}, {{ site.year }}.</p>
+    <p>An educational resource for mental health professionals. It does not replace clinical supervision or consultation, and completing modules does not award continuing education credit.</p>
+    <p>Your progress and notes are saved only in this browser. Nothing is collected or sent anywhere.</p>
+  </div>
+</footer>
+<script src="{{ root }}assets/js/curriculum.js"></script>
+<script src="{{ root }}assets/js/site.js"></script>
+</body>
+</html>

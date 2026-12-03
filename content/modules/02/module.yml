@@ -1,0 +1,298 @@
+number: 2
+part: 1
+title: Your Ethical Obligations
+subtitle: What the codes require, what the history demands, and where competence begins
+time: About 80 minutes (40 reading, 40 practice and reflection)
+
+objectives:
+  - Identify the provisions of the ACA, NASW, AAMFT, and APA codes that address nondiscrimination, competence, and referral with gender-diverse clients.
+  - Explain how the gatekeeping era, diagnostic history, and conversion therapy shape the ethical obligations clinicians hold today.
+  - Differentiate the gatekeeping model from the informed consent model, and apply informed consent when capacity, urgency, or ambivalence complicates a request.
+  - Describe the four requirements of affirming care and explain why treating everyone the same falls short of them.
+  - Decide when to learn, consult, or refer, and carry out a referral that is warm and clinically grounded.
+  - Respond ethically when institutional expectations conflict with your code, and represent your competence accurately.
+
+opening: |
+  Priya updated her Psychology Today profile six months ago. Under “Issues,” she checked the box for “Gender Identity.” She meant it sincerely. She had several LGBTQ+ friends. She had attended a one-hour diversity webinar during her licensure year. She believed, completely and without reservation, that transgender people deserve respect and quality care.
+
+  When Jordan scheduled an intake and mentioned in the phone screening that they were nonbinary and wanted to work with someone who understood that, Priya felt ready. She had, after all, checked the box.
+
+  The first session went well enough on the surface. Priya introduced herself, asked about the presenting concern—anxiety, sleep disruption, difficulty concentrating at work—and began building rapport. But within twenty minutes, the gaps began to show. Jordan mentioned they had recently started a low dose of testosterone, and Priya’s face betrayed a flicker of confusion. Why would a nonbinary person take testosterone? Jordan referenced their “top surgery consultation next month,” and Priya asked, “Have you explored if perhaps you’re a transgender man?” Jordan described a conflict with their parents about “chosen name versus dead name,” and Priya paused too long before responding, unsure what “dead name” meant.
+
+  Jordan noticed all of it. They have been noticing these things their entire adult life—the slight hesitations, the veiled confusion, the questions that reveal a provider is learning on the job at the client’s expense. They finished the session politely. They didn’t schedule a second one.
+
+  Priya will never know exactly why Jordan didn’t come back. She may assume scheduling conflicts or a poor fit. She is unlikely to consider that the reason was competence. The warmth was there. The good intentions were there. What was missing was the specific clinical knowledge Jordan needed, the kind her profile had implicitly promised.
+
+lessons:
+  - slug: lesson-1
+    title: What the codes say, part 1 (ACA and NASW)
+    summary: Nondiscrimination, boundaries of competence, the basis for referral, and social work's mandate to advocate.
+    check:
+      prompt: Which NASW standard makes advocacy for policy change, beyond clinical competence, a professional obligation?
+      options:
+        - text: 1.05, Cultural Competence
+          feedback: 1.05 requires education about social diversity and oppression. It doesn't address policy advocacy.
+        - text: 4.02, Discrimination
+          feedback: 4.02 prohibits practicing, condoning, facilitating, or collaborating with discrimination. Advocacy comes from a different standard.
+        - text: 6.04, Social and Political Action
+          correct: true
+          feedback: Social workers are expected to advocate for changes in policy and legislation. Module 17 covers advocacy in depth.
+
+  - slug: lesson-2
+    title: What the codes say, part 2 (AAMFT, APA, and the common ground)
+    summary: Family systems, the APA Guidelines, and the four points every code shares.
+    check:
+      prompt: A clinician says their religious beliefs prevent them from providing affirming care. In the language of the ethics codes, what are they describing?
+      options:
+        - text: A principled exception the codes allow
+          feedback: None of the codes exempt clinicians from these obligations on religious or moral grounds.
+        - text: A limitation of their competence
+          correct: true
+          feedback: Personal values that prevent affirming care describe a competence limit. The codes do not treat them as an exception.
+        - text: A scope-of-practice decision that requires no further action
+          feedback: A competence limit still carries obligations, including referral that is warm and clinically grounded.
+
+  - slug: lesson-3
+    title: The history you need to understand
+    summary: The gatekeeping era, the diagnostic legacy, conversion therapy, and why your client's wariness is adaptive.
+    check:
+      prompt: A clinician repeatedly asks a client why they think they're transgender, looks for childhood trauma as a cause, and suggests they "sit with it longer" before taking any step. What does this most resemble?
+      options:
+        - text: Thorough assessment
+          feedback: Assessment explores the client's experience. This treats the identity itself as a hypothesis to be tested.
+        - text: A subtle form of conversion therapy
+          correct: true
+          feedback: These approaches share conversion therapy's core assumption that the identity is a problem to be interrogated.
+        - text: The informed consent model
+          feedback: Informed consent starts from the client's self-identification and focuses on understanding risks and benefits.
+
+  - slug: lesson-4
+    title: Informed consent vs. gatekeeping
+    summary: Two models of care, what a letter of support is, and three situations where informed consent gets complicated.
+    check:
+      prompt: A client in an active psychotic episode asks you for a letter of support for hormone therapy. What does the informed consent model call for?
+      options:
+        - text: Decline, since psychosis suggests the gender identity may be a symptom.
+          feedback: This dismisses the identity. The concern is capacity to consent, which applies to any major medical decision.
+        - text: Address the acute condition, stabilize, and return to the request when the client has capacity.
+          correct: true
+          feedback: You treat the psychosis without denying the identity. If the identity persists after stabilization, the client has been well served.
+        - text: Write the letter, since the client is the authority on their identity.
+          feedback: Identity authority and capacity to consent are separate questions. Informed consent requires capacity.
+
+  - slug: lesson-5
+    title: Affirming care and the "I treat everyone the same" problem
+    summary: Clinical knowledge, self-examination, environmental competence, structural humility, and why context is clinical rigor.
+    check:
+      prompt: Which of these is NOT one of the four requirements of affirming care?
+      options:
+        - text: Structural humility
+          feedback: This is one of the four. Your clinical expertise and the client's lived expertise are both necessary.
+        - text: Environmental competence
+          feedback: This is one of the four. Your forms, records, space, and staff communicate safety or risk.
+        - text: Agreeing with every request a client makes
+          correct: true
+          feedback: Affirming care keeps clinical judgment. It starts from the client's identity being valid and does the clinical work within that frame.
+
+  - slug: lesson-6
+    title: "Scope of competence: learn, consult, or refer"
+    summary: Three responses to the edge of your competence, how to refer ethically, and the referral trap.
+    check:
+      prompt: Every clinician in a group practice sends transgender clients to the one colleague with the most experience. What's the problem?
+      options:
+        - text: There isn't one. Referring to the most experienced clinician is best practice.
+          feedback: It looks responsible case by case. At the practice level, it creates two problems.
+        - text: That colleague's caseload becomes unsustainable, and no one else builds competence.
+          correct: true
+          feedback: This is the referral trap. The goal is baseline competence across the practice, with the work distributed equitably.
+        - text: Clients may not like being referred.
+          feedback: That can be true, and the larger issue is structural. The practice outsources learning to one person.
+
+  - slug: lesson-7
+    title: Institutions, neutrality, and honest competence
+    summary: When your workplace conflicts with your code, why neutrality isn't neutral, and the cost of advertising competence you don't have.
+    check:
+      prompt: A practice owner tells you to stop listing gender identity as a focus area because it might "narrow the client base." Which statement reflects the module?
+      options:
+        - text: Your employer's policy takes precedence in their practice.
+          feedback: Your license comes from a state board and your obligations from your professional code. Your employer grants neither.
+        - text: Your professional code supersedes your employer's preferences.
+          correct: true
+          feedback: The situation can still be hard. Practical steps include documenting concerns, consulting, and seeking guidance from your board or professional organization.
+        - text: Ethics codes don't address workplace policies.
+          feedback: NASW 4.02's "facilitate" language, for one, reaches the systems and environments you work within.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: The phone screening
+      setup: A prospective client asks on a consultation call, "Do you work with trans clients? I'm nonbinary and I'm tired of educating my therapists." You've done one webinar and are partway through this course.
+      options:
+        - text: "\"Yes, absolutely. You're in good hands.\""
+          feedback: This is Priya's checked box, said out loud. It promises a competence you haven't built yet, and the client pays for the gap.
+        - text: "\"I'm building specific training in gender-affirming care and I consult with a colleague who has more experience. I can tell you how I'd approach our work, and if you'd rather start with someone more experienced, I'll help you find them.\""
+          best: true
+          feedback: You represent yourself accurately, name your plan for closing the gap, and leave the choice with the client, with a warm path either way.
+        - text: "\"I treat everyone the same, so that won't be an issue.\""
+          feedback: For this client, "the same" usually means treated as if cisgender. It also signals you haven't heard what they told you.
+
+    - title: The Friday letter
+      setup: A client you met for the first time on Monday asks for a letter of support for hormone therapy by Friday. They say they've known for nine years and are done waiting.
+      options:
+        - text: Tell them that's too fast and they need to take more time to be sure.
+          feedback: This applies your timeline to a decision they may have been making for years. Urgency alone isn't a clinical finding.
+        - text: Write the letter by Friday as asked.
+          feedback: A letter is a clinical document. Writing it without assessing capacity and understanding is rubber-stamping, which isn't affirming care.
+        - text: Explain what your assessment involves, start it now, and explore the urgency with curiosity.
+          best: true
+          feedback: You examine the timeline honestly and keep the focus on capacity and informed understanding. The pace of the decision belongs to the client.
+
+    - title: '"Part of me is scared"'
+      setup: Two weeks before top surgery, Morgan says, "I want this. But part of me is scared I'll regret it."
+      options:
+        - text: "\"If you're not sure, maybe it's worth pausing to explore whether this is really right for you.\""
+          feedback: This treats ambivalence as disqualifying, which is the gatekeeping stance. It also implies doubt about the identity itself.
+        - text: "\"That makes sense with a decision this big. What does the scared part of you say?\""
+          best: true
+          feedback: You normalize ambivalence and support exploration without resolving it for Morgan or treating it as evidence about their identity.
+        - text: "\"Don't worry. Regret is really rare.\""
+          feedback: Reassurance closes the door on what Morgan just opened. They need room to explore, more than a statistic.
+
+    - title: The question at lunch
+      setup: You have a client who binds, and you're unsure what safe binding involves. Your colleague Sam, who is trans, is eating lunch in the break room.
+      options:
+        - text: Ask Sam over lunch. It's quicker than looking it up.
+          feedback: Sam is your coworker, not your curriculum. Asking on the basis of identity replicates what your clients face with their providers.
+        - text: Bring it to consultation or supervision, and look it up in current clinical resources.
+          best: true
+          feedback: Your question is valid. Where you take it matters. Consultation and research build your competence without extracting labor from a colleague.
+        - text: Refer the client to Sam, since Sam will understand.
+          feedback: This is the referral trap. One knowledge gap doesn't justify a referral, and it concentrates the work on Sam.
+
+    - title: The profile box
+      setup: Last year you checked "Gender Identity" on your directory profile. Partway through this module, you realize your training so far is one webinar.
+      options:
+        - text: Leave it. You'll learn as clients come in.
+          feedback: This makes clients the curriculum and transfers the cost of your education to the people paying you for care.
+        - text: Uncheck it for now, keep building competence, and add it back when your preparation matches the claim.
+          best: true
+          feedback: Accurate self-representation is the ethical response. There's no shame in being at the beginning. The harm is in advertising otherwise.
+        - text: Leave it and add a line saying you're "LGBTQ+ friendly."
+          feedback: Friendliness is acceptance. The box promises affirming competence, and adding warmth doesn't close that gap.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Under the ACA Code of Ethics, which referral rationale is ethical?
+      options:
+        - text: "\"I'm not comfortable with this.\""
+        - text: "\"I don't have sufficient training in gender identity work, and I want to connect you with someone who does.\""
+          correct: true
+        - text: "\"I'm not sure I'm the right fit,\" when the real reason is discomfort with transgender identity."
+        - text: "\"My values don't align with transition.\""
+      explanation: The basis for referral must be clinical. The 2014 ACA Code directs counselors to refrain from referring based solely on personally held values.
+
+    - prompt: NASW standard 4.02 prohibits social workers from practicing, condoning, facilitating, or collaborating with discrimination. What does the word "facilitate" add?
+      options:
+        - text: It applies only to supervisors.
+        - text: It extends responsibility to discriminatory systems, forms, or staff interactions you know about and don't address.
+          correct: true
+        - text: It limits the standard to intentional acts.
+        - text: It applies only outside clinical settings.
+      explanation: The obligation reaches beyond your own behavior to the practice environment you work within.
+
+    - prompt: How does the module characterize the APA Guidelines for Psychological Practice with Transgender and Gender Nonconforming People (2015)?
+      options:
+        - text: Enforceable rules that replace the APA Ethics Code
+        - text: Advisory guidance with sixteen recommendations that reflect the profession's consensus
+          correct: true
+        - text: Fringe positions not widely accepted
+        - text: Guidance that applies only to research psychologists
+      explanation: The Guidelines are advisory. They affirm that gender is nonbinary, that trans identities are not pathological, and that access to affirming care supports well-being.
+
+    - prompt: A family therapist works with a family that includes a transgender member. What does AAMFT Principle I require?
+      options:
+        - text: Neutrality about whether the member's identity is valid
+        - text: Supporting the well-being of all members, which includes affirming the transgender member's identity
+          correct: true
+        - text: Prioritizing the parents' concerns as the family's leaders
+        - text: Treating the identity as the family's presenting problem
+      explanation: Advancing the welfare of families and individuals means the identity is not the family's problem to solve.
+
+    - prompt: How does the informed consent model treat ambivalence about a medical intervention?
+      options:
+        - text: As disqualifying until resolved
+        - text: As evidence the client may not be transgender
+        - text: As a normal part of any major life decision
+          correct: true
+        - text: As irrelevant to the clinical work
+      explanation: The clinical question is whether the person understands the decision and has capacity to make it.
+
+    - prompt: Under the informed consent model, a letter of support is best described as
+      options:
+        - text: a reward for completing enough sessions.
+        - text: an endorsement of a particular identity.
+        - text: a clinical document communicating capacity for informed consent and well-documented gender incongruence.
+          correct: true
+        - text: a prescription for medical care.
+      explanation: The letter is a professional assessment that supports access to care. Module 4 covers letters in detail.
+
+    - prompt: Which describes the "space between" gatekeeping and informed consent?
+      options:
+        - text: A loophole that lets clinicians skip assessment
+        - text: Systemic requirements, such as insurer criteria or multiple surgical letters, that echo gatekeeping
+          correct: true
+        - text: A transitional model WPATH recommends for new clinicians
+        - text: The period between intake and diagnosis
+      explanation: The guiding principle is to fulfill systemic requirements without internalizing the gatekeeping stance.
+
+    - prompt: Why does the module treat competence with transgender clients as part of general practice?
+      options:
+        - text: Because most clients are transgender
+        - text: Because trans clients appear across every common presenting concern, and population estimates place transgender identification between about 0.5% and 1.6% of U.S. adults
+          correct: true
+        - text: Because specialty training is unavailable
+        - text: Because insurance requires it
+      explanation: A clinician who sees the general population will see transgender and nonbinary clients, whether or not they know it.
+
+    - prompt: Which statement best reflects the module's position on clinical neutrality?
+      options:
+        - text: Clinicians should avoid discussing political conditions with clients.
+        - text: The codes require clinicians to adopt partisan positions.
+        - text: The codes ask clinicians to recognize harm and advocate for client well-being without adopting a partisan position.
+          correct: true
+        - text: Neutrality protects the therapeutic relationship in every case.
+      explanation: Policies that target your client's healthcare and public life are distal stressors. Refusing to engage with them is not neutral.
+
+    - prompt: What separates ethical "learning on the job" from unethical learning on the job?
+      options:
+        - text: Whether the clinician is licensed
+        - text: Whether the clinician has built a foundation they are deepening, or expects the client to be the curriculum
+          correct: true
+        - text: Whether the client consents to it
+        - text: How many trans clients the clinician has seen
+      explanation: Every clinician learns from clients. The ethical problem is transferring the cost of your foundational education to the client.
+
+takeaways:
+  - Affirming care is an ethical obligation under every major code. Nondiscrimination on the basis of gender identity is mandatory.
+  - Competence is active and ongoing. The codes require you to pursue it, to avoid harm while learning, and to recognize when needs exceed your skill.
+  - The basis for referral must be clinical. A referral grounded in personal discomfort or values is not ethical, and a referral should always be warm.
+  - Informed consent replaces evaluation with collaboration. Assess capacity and understanding; ambivalence and urgency are not disqualifying.
+  - Treating everyone the same means treating everyone as cisgender. Context is clinical rigor.
+  - Represent your competence accurately. Your code outranks your employer's preferences, and silence about harmful policies is not neutrality.
+
+closing: |
+  The fact that you are taking this course is itself an act of professional development. It means you have recognized a gap and chosen to address it rather than hope it resolves on its own. That willingness is the starting point for everything the ethical codes ask of you. The codes set the floor. The work you do from here determines where you stand.
+
+  Now that you understand what the profession requires of you, Module 3 will address how to build that competence into the physical and digital infrastructure of your practice, so that affirming care begins before the client ever sits down.
+
+reflection:
+  intro: These questions are designed for individual reflection or group discussion. Your notes stay in this browser on this device; nothing is sent anywhere.
+  questions:
+    - Which of the four ethics codes governs your license? When was the last time you read the sections on competence, nondiscrimination, and cultural responsiveness? Consider reviewing them after finishing this module.
+    - Reflect on the distinction between a referral based on scope of competence and a referral based on personal discomfort. Have you ever made (or been tempted to make) a referral that fell closer to the latter? What would you do differently now?
+    - Consider the opening vignette. What specific knowledge would Priya have needed to provide Jordan with a competent first session? Where do those gaps exist in your own practice?
+    - The informed consent model requires that the clinician shift from evaluator to collaborator. Where in your current practice do you notice evaluative impulses—moments where you feel inclined to determine whether a client's experience is valid rather than support them in understanding it?
+    - Think about the institutional context in which you practice. Are there any policies, norms, or unspoken expectations that create tension with what the ethics codes require regarding gender-diverse clients? What would it look like to address those tensions?
+    - This module describes competence as a practice rather than a credential. What does your current practice of competence-building look like? What would a more intentional version of that practice include?

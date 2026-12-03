@@ -1,0 +1,393 @@
+/* Beyond Acceptance: progress, checks, practice, quiz, notes, glossary search.
+   Everything is stored in this browser only. */
+{
+  const STEPS = window.BA_STEPS || {};
+  const PKEY = "ba-progress-v1";
+
+  const store = {
+    get(k, fallback) {
+      try { const v = localStorage.getItem(k); return v ? JSON.parse(v) : fallback; }
+      catch (e) { return fallback; }
+    },
+    set(k, v) {
+      try { localStorage.setItem(k, JSON.stringify(v)); return true; }
+      catch (e) { return false; }
+    }
+  };
+  const $ = (s, el = document) => el.querySelector(s);
+  const $$ = (s, el = document) => Array.from(el.querySelectorAll(s));
+
+  /* ---------- progress ---------- */
+  let progress = store.get(PKEY, {});
+  const isDone = (k) => !!progress[k];
+  const setDone = (k, v) => { if (v) progress[k] = true; else delete progress[k]; store.set(PKEY, progress); paint(); };
+
+  function paint() {
+    $$("[data-step]").forEach((el) => el.classList.toggle("is-done", isDone(el.dataset.step)));
+    $$("[data-progress]").forEach((el) => {
+      const steps = STEPS[el.dataset.progress] || [];
+      const n = steps.filter(isDone).length;
+      const bar = el.firstElementChild;
+      if (bar) bar.style.width = steps.length ? (100 * n / steps.length) + "%" : "0";
+    });
+    $$("[data-progress-text]").forEach((el) => {
+      const steps = STEPS[el.dataset.progressText] || [];
+      el.textContent = steps.filter(isDone).length + " of " + steps.length;
+    });
+    $$("[data-complete]").forEach((b) => {
+      const done = isDone(b.dataset.complete);
+      b.setAttribute("aria-pressed", done ? "true" : "false");
+      b.textContent = done ? "Completed ✓ (undo)" : b.dataset.label;
+    });
+    $$("[data-resume-module]").forEach((a) => {
+      const steps = STEPS[a.dataset.resumeModule] || [];
+      const next = steps.find((k) => !isDone(k));
+      const started = steps.some(isDone);
+      if (!started) return;
+      if (next) {
+        const slug = next.split("/")[1];
+        a.href = slug + ".html";
+        const step = $(`.steps [data-step="${next}"] .step-t`);
+        a.textContent = "Continue: " + (step ? step.textContent.trim() : "next step");
+      } else {
+        a.href = "index.html";
+        a.textContent = "Module complete. Review anytime";
+      }
+    });
+    $$("[data-resume]").forEach((a) => {
+      const steps = STEPS["01"] || [];
+      if (steps.some(isDone)) a.textContent = steps.every(isDone) ? "Review Module 1" : "Continue Module 1";
+    });
+  }
+
+  $$("[data-complete]").forEach((b) => {
+    b.dataset.label = b.textContent;
+    b.addEventListener("click", () => {
+      const k = b.dataset.complete;
+      const now = !isDone(k);
+      setDone(k, now);
+      const msg = b.parentElement.querySelector(".complete-msg");
+      if (msg) msg.textContent = now ? "Saved. Use Next below to keep going." : "Marked as not complete.";
+    });
+  });
+
+  /* ---------- single questions and practice scenarios ---------- */
+  $$("[data-question]").forEach((form) => {
+    const showAll = $("[data-show-all]", form);
+    form.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      const picked = $("input:checked", form);
+      const fbs = $$("[data-fb]", form);
+      $$(".opt", form).forEach((o) => o.classList.remove("is-right", "is-wrong"));
+      fbs.forEach((f) => (f.hidden = true));
+      let hint = $(".fb-hint", form);
+      if (!picked) {
+        if (!hint) { hint = document.createElement("p"); hint.className = "fb fb-hint"; $(".fb-wrap", form).append(hint); }
+        hint.hidden = false; hint.textContent = "Choose an option first.";
+        return;
+      }
+      if (hint) hint.hidden = true;
+      const right = $("input[data-correct]", form);
+      right.closest(".opt").classList.add("is-right");
+      if (picked !== right) picked.closest(".opt").classList.add("is-wrong");
+      fbs.forEach((f) => (f.style.order = ""));
+      fbs[+picked.value].style.order = "-1";
+      fbs[+picked.value].hidden = false;
+      if (picked !== right) fbs[+right.value].hidden = false;
+      if (showAll) showAll.hidden = false;
+    });
+    if (showAll) showAll.addEventListener("click", () => {
+      $$("[data-fb]", form).forEach((f) => (f.hidden = false));
+      showAll.hidden = true;
+    });
+  });
+
+  /* ---------- knowledge check ---------- */
+  $$("[data-quiz]").forEach((form) => {
+    const result = $(".quiz-result", form);
+    const retake = $("[data-retake]", form);
+    const pass = +form.dataset.pass || 80;
+    const best = store.get("ba-quiz-" + form.dataset.key, null);
+    if (best !== null) result.innerHTML = `<p>Your best score so far: ${Number(best)}%.</p>`;
+
+    form.addEventListener("submit", (ev) => {
+      ev.preventDefault();
+      const qs = $$("[data-qz]", form);
+      const missing = qs.filter((q) => !$("input:checked", q));
+      if (missing.length) {
+        result.className = "quiz-result";
+        result.textContent = `${missing.length} question${missing.length > 1 ? "s" : ""} still unanswered. Answer every question, then submit.`;
+        const first = $("input", missing[0]);
+        if (first) first.focus();
+        return;
+      }
+      let right = 0;
+      qs.forEach((q) => {
+        const picked = $("input:checked", q);
+        const correct = $("input[data-correct]", q);
+        const ok = picked === correct;
+        if (ok) right++;
+        correct.closest(".opt").classList.add("is-right");
+        if (!ok) picked.closest(".opt").classList.add("is-wrong");
+        const ex = $(".qz-ex", q);
+        ex.hidden = false;
+        ex.classList.toggle("fb-wrong", !ok);
+        $("[data-verdict]", q).textContent = ok ? "Correct." : "Not quite.";
+        $$("input", q).forEach((i) => (i.disabled = true));
+      });
+      const pct = Math.round((100 * right) / qs.length);
+      const passed = pct >= pass;
+      const prevBest = store.get("ba-quiz-" + form.dataset.key, 0);
+      store.set("ba-quiz-" + form.dataset.key, Math.max(prevBest, pct));
+      if (passed) setDone(form.dataset.key, true);
+      result.className = "quiz-result" + (passed ? " pass" : "");
+      result.innerHTML = `<strong>${right} of ${qs.length} (${pct}%)</strong>` +
+        (passed ? "You passed. This module's knowledge check is marked complete."
+                : `You need ${pass}% to pass. Review the explanations below each question, then retake.`);
+      $("button[type=submit]", form).hidden = true;
+      retake.hidden = false;
+      result.focus();
+    });
+
+    form.addEventListener("reset", () => {
+      $$(".opt", form).forEach((o) => o.classList.remove("is-right", "is-wrong"));
+      $$(".qz-ex", form).forEach((e) => (e.hidden = true));
+      $$("input", form).forEach((i) => (i.disabled = false));
+      result.className = "quiz-result"; result.textContent = "";
+      $("button[type=submit]", form).hidden = false;
+      retake.hidden = true;
+      window.scrollTo({ top: form.offsetTop - 90 });
+    });
+  });
+
+  /* ---------- reflection notes ---------- */
+  $$("[data-reflect]").forEach((sec) => {
+    const key = "ba-notes-" + sec.dataset.reflect;
+    const status = $(".rq-status", sec);
+    const areas = $$("textarea[data-note]", sec);
+    let notes = store.get(key, {});
+    let timer;
+    areas.forEach((t) => {
+      t.value = notes[t.dataset.note] || "";
+      t.addEventListener("input", () => {
+        notes[t.dataset.note] = t.value;
+        clearTimeout(timer);
+        timer = setTimeout(() => {
+          status.textContent = store.set(key, notes) ? "Notes saved in this browser." : "This browser isn't allowing saved notes. Copy them before you leave.";
+        }, 500);
+      });
+    });
+    const asText = () => {
+      const title = $("h1").textContent.trim();
+      const mod = $(".mod-nav-t") ? $(".mod-nav-t").textContent.trim() : "";
+      return `Beyond Acceptance · ${mod}\nReflection notes\n\n` + areas.map((t, i) =>
+        `${i + 1}. ${t.dataset.q}\n\n${t.value.trim() || "(no notes)"}\n`).join("\n");
+    };
+    $("[data-notes-copy]", sec).addEventListener("click", async () => {
+      try { await navigator.clipboard.writeText(asText()); status.textContent = "Copied to your clipboard."; }
+      catch (e) { status.textContent = "Copy isn't available here. Select the text in each box to copy it."; }
+    });
+    $("[data-notes-download]", sec).addEventListener("click", () => {
+      try {
+        const blob = new Blob([asText()], { type: "text/plain" });
+        const a = document.createElement("a");
+        a.href = URL.createObjectURL(blob);
+        a.download = `beyond-acceptance-module-${sec.dataset.reflect}-notes.txt`;
+        document.body.append(a); a.click(); a.remove();
+        setTimeout(() => URL.revokeObjectURL(a.href), 1000);
+        status.textContent = "Download started.";
+      } catch (e) { status.textContent = "Download isn't available here. Use Copy instead."; }
+    });
+    const clr = $("[data-notes-clear]", sec);
+    let armed = false;
+    clr.addEventListener("click", () => {
+      if (!armed) { armed = true; clr.textContent = "Click again to clear all notes"; status.textContent = ""; return; }
+      armed = false; clr.textContent = "Clear notes";
+      notes = {}; store.set(key, notes); areas.forEach((t) => (t.value = ""));
+      status.textContent = "Notes cleared.";
+    });
+    clr.addEventListener("blur", () => { armed = false; clr.textContent = "Clear notes"; });
+  });
+
+  /* ---------- glossary search ---------- */
+  const q = $("#gl-q");
+  if (q) {
+    const entries = $$("[data-gl]");
+    const groups = $$(".gl-group");
+    const count = $("[data-gl-count]");
+    const none = $(".gl-none");
+    entries.forEach((e) => (e.dataset.text = e.textContent.toLowerCase()));
+    const run = () => {
+      const term = q.value.trim().toLowerCase();
+      let n = 0;
+      entries.forEach((e) => {
+        const hit = !term || e.dataset.text.includes(term);
+        e.hidden = !hit;
+        if (hit) n++;
+      });
+      groups.forEach((g) => (g.hidden = !$$("[data-gl]", g).some((e) => !e.hidden)));
+      count.textContent = n;
+      none.hidden = n > 0;
+    };
+    q.addEventListener("input", run);
+  }
+
+
+  /* ---------- reading settings ---------- */
+  const RS_KEY = "ba-reading";
+  const rsDefaults = { size: "md", spacing: "md", width: "md", focus: "off" };
+  let rs = Object.assign({}, rsDefaults, store.get(RS_KEY, {}));
+  const html = document.documentElement;
+  const applyRS = () => {
+    for (const k in rsDefaults) {
+      if (rs[k] === rsDefaults[k]) html.removeAttribute("data-rs-" + k);
+      else html.setAttribute("data-rs-" + k, rs[k]);
+    }
+    const saved = {};
+    for (const k in rs) if (rs[k] !== rsDefaults[k]) saved[k] = rs[k];
+    store.set(RS_KEY, saved);
+    updateFocus();
+  };
+  const rsBtn = $("[data-rs-toggle]");
+  const rsPanel = $("#rs-panel");
+  if (rsBtn && rsPanel) {
+    rsBtn.hidden = false;
+    const syncInputs = () => {
+      ["size", "spacing", "width"].forEach((k) => {
+        const inp = $(`input[name="rs-${k}"][value="${rs[k]}"]`, rsPanel);
+        if (inp) inp.checked = true;
+      });
+      $('input[name="rs-focus"]', rsPanel).checked = rs.focus === "on";
+    };
+    const open = (v) => {
+      rsPanel.hidden = !v;
+      rsBtn.setAttribute("aria-expanded", v ? "true" : "false");
+      if (v) { syncInputs(); const first = $("input:checked", rsPanel); if (first) first.focus(); }
+    };
+    rsBtn.addEventListener("click", () => open(rsPanel.hidden));
+    $("[data-rs-close]", rsPanel).addEventListener("click", () => { open(false); rsBtn.focus(); });
+    $("[data-rs-reset]", rsPanel).addEventListener("click", () => { rs = Object.assign({}, rsDefaults); syncInputs(); applyRS(); });
+    rsPanel.addEventListener("change", (e) => {
+      const n = e.target.name;
+      if (n === "rs-focus") rs.focus = e.target.checked ? "on" : "off";
+      else if (n && n.startsWith("rs-")) rs[n.slice(3)] = e.target.value;
+      applyRS();
+    });
+    document.addEventListener("keydown", (e) => {
+      if (e.key === "Escape" && !rsPanel.hidden) { open(false); rsBtn.focus(); }
+    });
+    document.addEventListener("click", (e) => {
+      if (!rsPanel.hidden && !rsPanel.contains(e.target) && !rsBtn.contains(e.target)) open(false);
+    });
+  }
+
+  /* ---------- focus mode: dim all but the block at the reading line ---------- */
+  let focusRaf = 0;
+  function updateFocus() {
+    const proses = $$(".prose");
+    proses.forEach((p) => { p.classList.remove("has-focus"); $$(".is-focus", p).forEach((e) => e.classList.remove("is-focus")); });
+    if (html.getAttribute("data-rs-focus") !== "on") return;
+    const line = window.innerHeight * 0.4;
+    let best = null, bestD = Infinity;
+    proses.forEach((p) => {
+      const blocks = $$(":scope > .screen:not([hidden]) > *, :scope > :not(.screen)", p)
+        .filter((b) => !/^H[23]$/.test(b.tagName) && b.offsetParent !== null);
+      blocks.forEach((b) => {
+        const r = b.getBoundingClientRect();
+        const d = r.top <= line && r.bottom >= line ? 0 : Math.min(Math.abs(r.top - line), Math.abs(r.bottom - line));
+        if (d < bestD) { bestD = d; best = b; }
+      });
+    });
+    if (best) { best.classList.add("is-focus"); best.closest(".prose").classList.add("has-focus"); }
+  }
+  const queueFocus = () => { cancelAnimationFrame(focusRaf); focusRaf = requestAnimationFrame(updateFocus); };
+  window.addEventListener("scroll", queueFocus, { passive: true });
+  window.addEventListener("resize", queueFocus);
+  document.addEventListener("focusin", (e) => {
+    if (html.getAttribute("data-rs-focus") !== "on") return;
+    const b = e.target.closest(".prose .screen > *, .reading .prose > *");
+    if (b) { $$(".is-focus").forEach((x) => x.classList.remove("is-focus")); b.classList.add("is-focus"); b.closest(".prose").classList.add("has-focus"); }
+  });
+
+  /* ---------- lesson stepper: one section at a time ---------- */
+  const lesson = $("[data-lesson]");
+  if (lesson) {
+    const total = +lesson.dataset.total;
+    const screens = $$("[data-screen]", lesson);
+    const bar = $("[data-lesson-bar]", lesson);
+    const nav = $("[data-step-nav]", lesson);
+    const prev = $("[data-step-prev]", lesson);
+    const next = $("[data-step-next]", lesson);
+    const label = $("[data-step-label]", lesson);
+    const fill = $("[data-step-fill]", lesson);
+    const end = $("[data-lesson-end]", lesson);
+    const tocLinks = $$("[data-goto]", lesson);
+    const toc = $("[data-toc]", lesson);
+    const posKey = "ba-pos-" + lesson.dataset.lesson;
+    let view = store.get("ba-view", "step");
+    let cur = 1;
+    const seen = new Set(store.get(posKey + "-seen", []));
+    const fromHash = () => { const m = location.hash.match(/^#s(\d+)$/); return m ? Math.min(Math.max(+m[1], 1), total) : null; };
+
+    function render(focus) {
+      const step = view === "step" && total > 1;
+      lesson.classList.toggle("is-step", step);
+      lesson.classList.toggle("is-all", !step);
+      $$(".vs-btn", lesson).forEach((b) => b.setAttribute("aria-pressed", b.dataset.view === (step ? "step" : "all") ? "true" : "false"));
+      screens.forEach((s) => (s.hidden = step && +s.dataset.screen !== cur));
+      nav.hidden = !step;
+      end.hidden = step && cur !== total;
+      prev.disabled = cur === 1;
+      next.hidden = cur === total;
+      const nt = tocLinks[cur] ? tocLinks[cur].dataset.title : "";
+      next.innerHTML = "";
+      next.append(document.createTextNode(cur === total - 1 ? "Last section" : "Next section"));
+      if (nt) { const sm = document.createElement("small"); sm.textContent = nt; next.append(sm); }
+      label.textContent = `Section ${cur} of ${total}`;
+      fill.style.width = (100 * cur / total) + "%";
+      if (step) seen.add(cur);
+      store.set(posKey + "-seen", Array.from(seen));
+      tocLinks.forEach((a) => {
+        const n = +a.dataset.goto;
+        if (step && n === cur) a.setAttribute("aria-current", "step"); else a.removeAttribute("aria-current");
+        a.classList.toggle("is-seen", seen.has(n));
+      });
+      if (step) store.set(posKey, cur);
+      if (focus) {
+        const target = step ? screens[cur - 1] : screens[cur - 1];
+        const top = lesson.getBoundingClientRect().top + window.scrollY - 80;
+        if (step) window.scrollTo({ top: Math.max(top, 0) });
+        else target.scrollIntoView();
+        target.focus({ preventScroll: true });
+      }
+      queueFocus();
+    }
+    function go(n, focus = true) {
+      cur = Math.min(Math.max(n, 1), total);
+      try { history.replaceState(null, "", "#s" + cur); } catch (e) { location.hash = "s" + cur; }
+      render(focus);
+    }
+    if (total > 1) {
+      bar.hidden = false;
+      cur = fromHash() || store.get(posKey, 1);
+      if (cur > total) cur = 1;
+      prev.addEventListener("click", () => go(cur - 1));
+      next.addEventListener("click", () => go(cur + 1));
+      tocLinks.forEach((a) => a.addEventListener("click", (e) => { e.preventDefault(); go(+a.dataset.goto); }));
+      $$(".vs-btn", lesson).forEach((b) => b.addEventListener("click", () => {
+        view = b.dataset.view; store.set("ba-view", view); toc.open = view === "all"; render(false);
+        if (view === "all") screens[cur - 1].scrollIntoView();
+      }));
+      window.addEventListener("hashchange", () => { const h = fromHash(); if (h && h !== cur) go(h); });
+      toc.open = !(view === "step");
+      render(!!fromHash());
+    }
+  }
+
+  /* collapse module contents on narrow screens */
+  const nav = $(".mod-nav-d");
+  if (nav && window.matchMedia("(max-width: 1000px)").matches) nav.open = false;
+
+  paint();
+  queueFocus();
+}

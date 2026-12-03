@@ -1,0 +1,50 @@
+# Curriculum map. One entry per module; "live: true" once the module folder is built.
+site:
+  title: Beyond Acceptance
+  subtitle: A clinical guide to affirming care for transgender and nonbinary clients
+  author: Cort Craven
+  year: 2026
+
+parts:
+  - number: 1
+    title: Foundations
+    blurb: The ground you stand on. History, gender concepts, ethics, and an affirming practice environment.
+    modules:
+      - {number: 1, title: What You Need to Understand First, subtitle: "History, gender concepts, the accepting-to-affirming gap, and language as a clinical tool", live: true}
+      - {number: 2, title: Your Ethical Obligations, subtitle: "What the codes require, what the history demands, and where competence begins", live: true}
+      - {number: 3, title: Making Your Practice Affirming, subtitle: "Infrastructure, not intention"}
+  - number: 2
+    title: Clinical Knowledge
+    blurb: Medical literacy, the emotional experience of hormones, minority stress, and clients whose presenting concern is something else.
+    modules:
+      - {number: 4, title: Medical Literacy for Clinicians, subtitle: "What a therapist needs to know about hormones, surgery, letters, and access"}
+      - {number: 5, title: Hormones and the Shift in Emotions, subtitle: "The previous module gave you the map. This one puts you in the car."}
+      - {number: 6, title: The Minority Stress Framework, subtitle: "Understanding what your client is actually dealing with"}
+      - {number: 7, title: When Gender Isn't the Presenting Concern, subtitle: "Working with transgender clients who are in your office for everything else"}
+  - number: 3
+    title: The Deeper Work
+    blurb: Grief, intersectionality, families, the lifespan, sexuality, and trauma.
+    modules:
+      - {number: 8, title: "Grief, Loss, and the Meaning of Time", subtitle: "Disenfranchised grief and holding sorrow and joy together"}
+      - {number: 9, title: Intersectionality in Practice, subtitle: "When one identity is never the whole story"}
+      - {number: 10, title: Family Systems and Relationship Work, subtitle: "When one person transitions, every relationship responds"}
+      - {number: 11, title: Across the Lifespan, subtitle: "There is no age at which authenticity expires"}
+      - {number: 12, title: "Sexuality, Intimacy, and the Body", subtitle: "Affirming work with desire, intimacy, and embodiment"}
+      - {number: 13, title: Trauma-Informed Practice with Transgender Clients, subtitle: "Adapting trauma work for bodies, systems, and histories standard protocols were not built for"}
+  - number: 4
+    title: The Clinician's Work
+    blurb: Modalities, repair, the diagnostic and political landscape, advocacy, and sustaining yourself.
+    modules:
+      - {number: 14, title: Adapting What You Already Know, subtitle: "Therapeutic modalities and the transgender client"}
+      - {number: 15, title: When You Mess Up, subtitle: "(And you will)"}
+      - {number: 16, title: The Diagnostic and Political Landscape, subtitle: "When clinical decisions become political targets"}
+      - {number: 17, title: Advocacy as Professional Practice, subtitle: "Micro, meso, and macro advocacy for clinicians"}
+      - {number: 18, title: Taking Care of Yourself While Doing This Work, subtitle: "Sustainable practice for the long haul"}
+  - number: 5
+    title: Identity Beyond the Therapy Room
+    blurb: Embodiment, creative expression, digital life, and games as places where identity work happens.
+    modules:
+      - {number: 19, title: The Body as Canvas, subtitle: "Appearance, adornment, and embodiment beyond medical transition"}
+      - {number: 20, title: Creative Expression and Identity Work, subtitle: "Hearing art, drag, writing, and making as clinical material"}
+      - {number: 21, title: Digital Identity and Online Spaces, subtitle: "When the online self feels most real"}
+      - {number: 22, title: Gaming and Interactive Media as Therapeutic Tools, subtitle: "What happens in the character creation screen"}

@@ -1,0 +1,298 @@
+number: 1
+part: 1
+title: What You Need to Understand First
+subtitle: History, gender concepts, the accepting-to-affirming gap, and language as a clinical tool
+time: About 80 minutes (45 reading, 35 practice and reflection)
+
+objectives:
+  - Describe how diagnostic history and the gatekeeping model shape transgender clients' expectations of therapy.
+  - Distinguish gender identity, gender expression, sexual orientation, and sex assigned at birth, and name the clinical error each conflation produces.
+  - Identify clinical challenges specific to nonbinary clients, including social illegibility, the absence of a fixed destination, and invalidation within trans communities.
+  - Explain how the single trans narrative causes clinical harm, and differentiate social, medical, and internal transition.
+  - Differentiate gender-accepting from gender-affirming practice and locate your own practice on that continuum.
+  - Apply current terminology, pronoun practice, and euphoria-focused questions in session.
+
+opening: |
+  Alex is a licensed professional counselor with twelve years of experience, a full caseload, and a reputation in her group practice for being good with anxious clients. When the intake coordinator tells her a new client has requested a clinician who works with transgender people, Alex says yes without hesitation. She has no hostility toward trans people, she knows people who know trans people, and she tries to use the right pronouns. She considers herself an ally and figures that's enough.
+
+  In the first session, the client—a thirty-one-year-old transmasculine person named KT—mentions that he recently started testosterone. Alex nods. KT says his anxiety has been worse since starting T, and he's not sure if it's the hormones or the fact that he's "going through it" with his parents. Alex reaches for a standard anxiety protocol. She asks about sleep, caffeine, exercise. She suggests a thought record.
+
+  KT doesn’t schedule a second appointment.
+
+  Alex won’t know, unless someone tells her, that she missed almost everything. She didn't ask what KT meant by "worse" or explore how it felt worse. She didn't know that testosterone can shift emotional processing in ways that feel disorienting in the first months. She didn't recognize that KT's anxiety about his parents wasn’t generalized worry: it was grief, rejection, and the particular hypervigilance of a person whose family has communicated that his identity is unacceptable. She didn't cause harm through malice. She caused harm through the gap between her willingness and her preparation.
+
+  This module is about closing that gap.
+
+lessons:
+  - slug: lesson-1
+    title: Why history comes first
+    summary: Pathologization, gatekeeping, and why your client may arrive braced for you to fail them.
+    check:
+      prompt: A new transgender client gives polished, rehearsed answers and asks pointed questions about your training in the first session. What is the most useful way to understand this?
+      options:
+        - text: The client is probably defensive or resistant to treatment.
+          feedback: Reading this as resistance pathologizes a reasonable response. The behavior has a history behind it.
+        - text: The client may be protecting themselves in ways decades of gatekeeping taught them to.
+          correct: true
+          feedback: Under gatekeeping, trans people learned to perform the narrative clinicians expected and to test whether a provider was safe. Guardedness early on is often self-protection.
+        - text: The client is signaling they want a letter of support quickly.
+          feedback: Nothing here points to a letter. Assuming a medical agenda is one of the errors this module warns against.
+
+  - slug: lesson-2
+    title: "Gender identity: what it is and isn't"
+    summary: Identity, expression, orientation, and sex assigned at birth are four separate pieces of information.
+    check:
+      prompt: A client's presentation reads masculine one week and feminine the next. What can you conclude about their gender identity from this?
+      options:
+        - text: They are likely genderfluid.
+          feedback: Possibly, and possibly not. Expression is about aesthetics, comfort, and safety. Only the client can tell you their identity.
+        - text: They may be confused and could benefit from exploring it.
+          feedback: Shifting expression is not evidence of confusion. Treating it that way imposes a clinical concern the client didn't bring.
+        - text: Nothing. Expression does not reliably indicate identity.
+          correct: true
+          feedback: What you observe is the surface. Ask, and follow the client's language.
+
+  - slug: lesson-3
+    title: "The gender spectrum: beyond the binary"
+    summary: Nonbinary identities, culturally specific genders, and what nonbinary clients need from every later module.
+    check:
+      prompt: A client tells you they are Two-Spirit. What is the most appropriate clinical stance?
+      options:
+        - text: Treat it as equivalent to nonbinary, since the clinical considerations overlap.
+          feedback: Two-Spirit is culturally embedded. Mapping it onto Western categories is the "clinical colonialism" this module names.
+        - text: Learn about the identity within its own cultural framework, starting with what it means to the client.
+          correct: true
+          feedback: Curiosity over classification. Let the client and the culture define the term.
+        - text: Ask the client to choose the Western term that fits best for your records.
+          feedback: This asks the client to translate themselves for your convenience.
+
+  - slug: lesson-4
+    title: The clinical distinctiveness of nonbinary experience
+    summary: Social illegibility, no fixed destination, invalidation from multiple directions, pronouns, medical decisions, and fluidity.
+    check:
+      prompt: A nonbinary client says they stopped attending a trans support group because they felt like they didn't belong there. What framing best fits?
+      options:
+        - text: Reassure them that the trans community is supportive and encourage them to try again.
+          feedback: For nonbinary people, support within trans spaces is inconsistent. Reassurance here can feel like another invalidation.
+        - text: Explore it as a possible interpersonal conflict with group members.
+          feedback: It may be structural rather than personal. Starting with interpersonal conflict can miss the larger pattern.
+        - text: Consider minority-within-a-minority stress. The group may be organized around a binary that doesn't include them.
+          correct: true
+          feedback: Nonbinary clients often experience invalidation from inside trans communities as well as from cisgender society.
+
+  - slug: lesson-5
+    title: No single narrative, many transitions
+    summary: Why the "born in the wrong body" script harms clients, and the social, medical, and internal dimensions of transition.
+    check:
+      prompt: Which of these questions should you not ask a transgender client?
+      options:
+        - text: "\"What brings you to therapy right now?\""
+          feedback: This is the recommended opener. It lets the client set the agenda.
+        - text: "\"Is there anything about your medical care that feels relevant to what we're working on?\""
+          feedback: This invites relevant information without assuming a medical agenda.
+        - text: "\"Have you had the surgery?\""
+          correct: true
+          feedback: If surgery is clinically relevant, the client will tell you. If it isn't, you don't need to know.
+
+  - slug: lesson-6
+    title: Assumptions, acceptance, and affirmation
+    summary: The assumptions clinicians carry without noticing, and the difference between accepting and affirming practice.
+    check:
+      prompt: A colleague says, "I treat everyone the same, so I don't need specialized training." In practice, this usually means what?
+      options:
+        - text: The colleague is providing equitable care.
+          feedback: Equity and sameness are different things. Identical treatment ignores the stressors and contexts specific to trans clients.
+        - text: The colleague is treating every client as if they were cisgender.
+          correct: true
+          feedback: Without specific knowledge, the default model is a cisgender one.
+        - text: The colleague is gender-affirming by default.
+          feedback: 'Affirming practice requires preparation: knowledge, examined assumptions, and an environment built for safety.'
+
+  - slug: lesson-7
+    title: Language as a clinical tool, and a note on joy
+    summary: Pronouns, names, current terminology, and making room for gender euphoria.
+    check:
+      prompt: Mid-session, you use the wrong pronoun for your client. What's the best response?
+      options:
+        - text: Stop and apologize at length so the client knows you care.
+          feedback: An extended apology centers you and asks the client to take care of your discomfort.
+        - text: Correct yourself briefly and keep going.
+          correct: true
+          feedback: A brief correction respects the client. Module 15 covers repair in depth.
+        - text: Keep going without correcting, to avoid drawing attention to it.
+          feedback: An uncorrected misgendering signals the mistake didn't matter to you.
+
+practice:
+  intro: Each scenario gives you a moment from a session. Choose what you would say next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: The late realization
+      setup: Dana, 44, came out as a trans woman eight months ago. In your second session she says, "I didn't figure this out until last year. Sometimes I wonder if that means it isn't real."
+      options:
+        - text: "\"Many people know from childhood, so it might help to explore whether something else is going on first.\""
+          feedback: This applies the childhood-onset model as a test. Dana is already carrying grief about lost time; this adds your doubt to her load. It is gatekeeping, however gently phrased.
+        - text: "\"A lot of people come to understand their gender later in life. What helped it come into focus last year?\""
+          best: true
+          feedback: You normalize late realization without arguing with her, and you invite her own account. Her self-knowledge stays the authority.
+        - text: "\"Your age doesn't matter. You're definitely trans.\""
+          feedback: Warm, and still a misstep. You are assigning an identity instead of supporting her to articulate her own. Certainty from you can close down exploration she may need.
+
+    - title: '"I understand if that''s hard for you"'
+      setup: Sam is nonbinary. At intake they say, "My pronouns are they/them, but I understand if that's hard for you."
+      options:
+        - text: "\"Thanks for understanding. I'll do my best.\""
+          feedback: You've accepted the out Sam offered. The message received is that their pronouns are optional when they are inconvenient.
+        - text: "\"I'll use they/them. If I slip, I'll correct myself and keep going.\""
+          best: true
+          feedback: You decline the out, commit plainly, and set up a repair plan without making it about your effort.
+        - text: "\"Oh, it's no problem at all. I have lots of nonbinary friends.\""
+          feedback: This centers your social credentials. Friendships are not clinical preparation, and the reassurance is about you.
+
+    - title: The slip
+      setup: You are reflecting back what Marcus, a trans man, said about his week. You hear yourself say, "So she felt like..."
+      options:
+        - text: Stop, apologize sincerely for a minute or two, and explain that you have been working on this.
+          feedback: Marcus now has to manage your feelings and reassure you. The extended apology turns his session toward you.
+        - text: "\"So he felt like...\" and continue the reflection."
+          best: true
+          feedback: A brief correction in stride. The mistake is acknowledged, owned, and doesn't take over the session.
+        - text: Keep going and hope he didn't notice.
+          feedback: He almost certainly noticed. Leaving it uncorrected communicates that it didn't register as important to you.
+
+    - title: "\"Worse since starting T\""
+      setup: Riley, 29, is four months into testosterone. "My anxiety's been worse since I started T. Or maybe it's my parents. I'm kind of going through it with them."
+      options:
+        - text: Start with an anxiety protocol. Ask about sleep, caffeine, and exercise, and introduce a thought record.
+          feedback: This is Alex's mistake from the opening vignette. A standard protocol skips both threads Riley offered.
+        - text: "\"When you say worse, what does that feel like? And what's been happening with your parents?\""
+          best: true
+          feedback: You follow both threads. Hormonal shifts can feel disorienting in the first months, and family rejection can show up as grief and hypervigilance. You need Riley's account of each.
+        - text: "\"Have you talked to your prescriber about lowering your dose?\""
+          feedback: Dosing is outside your scope, and jumping to it treats the hormones as the presumed problem before you understand the experience.
+
+    - title: The coffee shop
+      setup: Jules mentions, almost in passing, "The barista used my new name this morning," then moves straight into a complaint about work.
+      options:
+        - text: Follow the work complaint. That's where Jules took the session.
+          feedback: Following the client's lead matters. So does noticing what they rushed past. Here the distress bias wins by default.
+        - text: "\"Before we go there, you mentioned the barista used your name. What was that like?\""
+          best: true
+          feedback: You make room for euphoria. Moments like this often confirm and sustain identity, and they are clinical material.
+        - text: "\"That's great! Okay, tell me about work.\""
+          feedback: Affirming in tone, and still a pass-through. Jules gets praise instead of space to feel it.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: How did the DSM-5 diagnosis of Gender Dysphoria change the framing used in the DSM-IV?
+      options:
+        - text: It removed all gender-related diagnoses from the manual.
+        - text: It shifted the focus from the identity itself to distress associated with incongruence.
+          correct: true
+        - text: It required a childhood onset for diagnosis.
+        - text: It reclassified gender identity as a sexual health condition.
+      explanation: DSM-IV's Gender Identity Disorder treated the identity as disordered regardless of distress. DSM-5 centers distress. The move to the sexual health chapter came with ICD-11.
+
+    - prompt: Where did ICD-11 place Gender Incongruence?
+      options:
+        - text: In the mental and behavioral disorders chapter
+        - text: Under conditions related to sexual health
+          correct: true
+        - text: Under developmental disorders
+        - text: It was removed from the ICD entirely
+      explanation: ICD-11 (WHO, 2019; effective 2022) moved gender-related diagnoses out of the mental disorders chapter.
+
+    - prompt: A transgender man who is attracted to men is
+      options:
+        - text: gay.
+          correct: true
+        - text: straight, based on his sex assigned at birth.
+        - text: probably unsure about his transition.
+        - text: bisexual.
+      explanation: Identity and orientation are independent. Questioning a transition because of attraction assumes they are linked.
+
+    - prompt: A nonbinary client is certain of their identity and unsure whether they want testosterone. The best interpretation is
+      options:
+        - text: their uncertainty about hormones suggests ambivalence about their identity.
+        - text: they should wait to explore identity further before any medical decision.
+        - text: identity clarity and medical decision-making are separate processes.
+          correct: true
+        - text: they are likely to choose a binary transition eventually.
+      explanation: Asking "Are you sure you're nonbinary?" in response to medical uncertainty is gatekeeping the client has almost certainly met before.
+
+    - prompt: Under the informed consent model, the clinician's role includes all of the following EXCEPT
+      options:
+        - text: providing information.
+        - text: supporting decision-making and assessing capacity.
+        - text: determining whether the client's identity is real.
+          correct: true
+        - text: offering therapeutic support.
+      explanation: Under informed consent, the client is the authority on their own gender.
+
+    - prompt: What most clearly separates a gender-affirming clinician from a gender-accepting one?
+      options:
+        - text: Having transgender friends or relatives
+        - text: Using correct pronouns when they remember
+        - text: Preparation, including knowledge, examined assumptions, and an affirming practice environment
+          correct: true
+        - text: Willingness to accept transgender clients
+      explanation: Acceptance is a starting point and not a qualification, in the same way that acceptance of people with eating disorders does not make someone an eating disorder specialist.
+
+    - prompt: Why does this module recommend "pronouns" instead of "preferred pronouns"?
+      options:
+        - text: "\"Preferred\" implies the pronouns are optional to honor."
+          correct: true
+        - text: "\"Preferred\" is too long for intake forms."
+        - text: "\"Preferred\" only applies to nonbinary clients."
+        - text: Professional codes prohibit the word.
+      explanation: You wouldn't call a cisgender client's pronouns "preferred." Pronouns are a factual part of how a person is addressed.
+
+    - prompt: Which term does this module recommend in place of "biological sex"?
+      options:
+        - text: Natal sex
+        - text: Sex assigned at birth
+          correct: true
+        - text: Birth gender
+        - text: Chromosomal sex
+      explanation: Sex assigned at birth (AMAB/AFAB) describes a medical classification without implying it defines identity.
+
+    - prompt: Internal transition refers to
+      options:
+        - text: the period before a client tells anyone they are transgender.
+        - text: self-understanding, self-acceptance, and identity consolidation that can precede, accompany, or follow other transition.
+          correct: true
+        - text: hormone therapy, since its effects are internal.
+        - text: the final stage of transition, after social and medical steps.
+      explanation: Internal transition follows its own timeline and is often where the therapeutic work lives.
+
+    - prompt: Which statement about gender euphoria is accurate?
+      options:
+        - text: It only appears after medical transition.
+        - text: It is a secondary finding compared with dysphoria.
+        - text: Some people experience it without significant dysphoria, and dysphoria is not a prerequisite for being transgender.
+          correct: true
+        - text: It indicates the client no longer needs therapy.
+      explanation: Euphoria is clinically significant and coexists with grief and stress. Ask about it.
+
+takeaways:
+  - Your client may arrive guarded because of what the profession did. That history is present in the room before you speak.
+  - Identity, expression, orientation, and sex assigned at birth are separate. Knowing one tells you nothing certain about the others.
+  - Nonbinary clients face erasure, no fixed destination, and invalidation from inside trans communities. Follow their language and don't measure progress against a binary.
+  - There is no single trans narrative. Late realization, partial medical transition, and the absence of dysphoria are all real.
+  - Acceptance is a starting point. Affirming practice takes preparation, and you need to be honest about where you are on that continuum.
+  - Language is a clinical tool. Use pronouns without "preferred," correct mistakes briefly, and ask about joy as well as distress.
+
+closing: |
+  This module has given you a foundation: the history that shapes your clients' expectations, the conceptual framework for understanding gender, the difference between accepting and affirming, and the language that communicates competence. It’s a starting place, not an ending one.
+
+  In Module 2, we turn to what the ethics codes require of you, not as an abstract obligation but as a practical framework for knowing when you’re ready to do this work, when you need to grow, and when you need to refer.
+
+reflection:
+  intro: These questions are designed for individual reflection or group discussion. There are no right answers—only honest ones. Your notes stay in this browser on this device; nothing is sent anywhere.
+  questions:
+    - 'Before starting this module, what model of transgender experience were you working from? Where did that model come from: training, media, personal experience, or absence of information?'
+    - Where do you fall on the accepting-to-affirming continuum right now? What specific knowledge or preparation would you need to move further toward affirming?
+    - Did you recognize yourself in any of the common assumptions in the table? If so, what would it look like to update that assumption in your clinical practice?
+    - How comfortable are you using they/them pronouns in fluid conversation? If you are not yet comfortable, what would a practice plan look like?
+    - When was the last time you made space for joy in a session? For a transgender client specifically, what would it look like to ask about gender euphoria alongside gender distress?
+    - Consider the opening vignette. If you were Alex, what would you want to have known before KT's first session? What specific gaps in your own preparation can you identify?
