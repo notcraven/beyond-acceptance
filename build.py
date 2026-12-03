@@ -16,6 +16,9 @@ from pathlib import Path
 
 import markdown
 import yaml
+import sys as _sys
+_sys.path.insert(0, str(Path(__file__).resolve().parent / "tools"))
+import narration  # noqa: E402
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 sys.path.insert(0, str(Path(__file__).parent / "tools"))
@@ -104,11 +107,19 @@ def write(rel, html):
     dest.write_text(html, encoding="utf-8")
 
 
+NARRATION = {}                     # audio id -> text to speak (see tools/narration.py)
+LISTEN_REGIONS = {"lesson.html": "[data-screen]", "module_index.html": "[data-listen-read]"}
+
+
 def render(template, rel, **ctx):
     depth = rel.count("/")
     root = "../" * depth
     ctx.setdefault("root", root)
-    write(rel, env.get_template(template).render(**ctx))
+    html = env.get_template(template).render(**ctx)
+    if template in LISTEN_REGIONS:
+        html, needed = narration.annotate(html, LISTEN_REGIONS[template])
+        NARRATION.update(needed)
+    write(rel, html)
 
 
 def reading_minutes(text):
@@ -237,6 +248,12 @@ def build():
     # step keys for home-page progress bars
     write("assets/js/curriculum.js", "window.BA_STEPS=" + json.dumps(
         {m["slug"]: m.get("steps", []) for m in modules.values() if m.get("steps")}) + ";")
+    # narration: what needs audio, and which audio exists
+    write("narration-needed.json", json.dumps(NARRATION, ensure_ascii=False, indent=0))
+    have = sorted(p.stem for p in (ROOT / "assets" / "audio").glob("*.mp3"))
+    write("assets/js/audio-index.js", "window.BA_AUDIO=" + json.dumps(have) + ";")
+    covered = sum(1 for k in NARRATION if k in set(have))
+    print(f"Narration: {covered} of {len(NARRATION)} blocks have audio")
     print(f"Built {sum(1 for _ in OUT.rglob('*.html'))} pages into {OUT}")
 
 

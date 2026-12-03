@@ -50,6 +50,8 @@ The course links back to the practice site from a yellow strip at the top of the
   - **Listen:** a control on every lesson and module overview (`templates/_listen.html`; overviews read the regions marked `data-listen-read`) that reads the visible section aloud with the device's built-in voice (Web Speech API), sentence by sentence, highlighting the paragraph being read. Speed is saved as `ba-listen-rate`. Moving to another section stops it. Recorded narration was discussed and not chosen.
   - **Time ranges:** lesson times are a range from 220 to 130 words a minute (`reading_range` in build.py); module times in module.yml are ranges, and the overview says times are estimates.
   - **Back to the opening case:** each wrap-up revisits the module's opening case (`case_return:` in module.yml, with an intro and three questions). Answers save with the reflection notes.
+- **Narration (December 3, 2026):** Listen plays recorded audio in Kokoro's “Heart” voice (open source, Apache-2.0, free). At build time `tools/narration.py` tags every readable block with `data-tts="<id>"` (a hash of the voice and text); the audio is `assets/audio/<id>.mp3`. The GitHub workflow **Generate narration** runs after any content change, creates audio for new or edited paragraphs (about real time on a runner), prunes audio no page uses, commits it as narration-bot, and triggers a redeploy. It restarts itself if there's more than five hours of work. Paragraphs without audio yet are read by the device voice. The iPhone silent-mode note only shows when a page still has unrecorded paragraphs. Pronunciation fixes go in `SAY` in tools/narration.py.
+- **Pull before you push.** narration-bot commits to `main`, so run `git pull --rebase` in the clone before pushing.
 - **On phones the header scrolls away** instead of staying pinned; only Quick exit stays fixed.
 - **No accounts yet.** Progress lives in each browser's localStorage (keys start with `ba-`). The My progress page saves everything to a JSON file and restores it on another device. Optional Google sign-in (likely Firebase) is deferred until the modules are done; it matters most if CE credit is pursued.
 - **CE credit: maybe later.** Modules are built CE-ready (measurable objectives, time estimates, 80% post-test), and the footer says the site does not award CE.
@@ -71,6 +73,9 @@ tools/import_chapter.py     doc export slice → lesson Markdown (converts callo
 tools/split_paragraphs.py   split long paragraphs without changing words
 tools/screens.py            how lessons are divided into screens
 tools/sync_from_doc.py      carry Google Doc edits into the reshaped content files
+tools/narration.py          tags readable blocks for audio; voice and pronunciation fixes
+tools/make_audio.py         generates missing narration with Kokoro (run by the Generate narration workflow)
+assets/audio/               narration mp3s, one per paragraph, named by content hash
 tools/add_keypoints.py      one-time script used for Modules 1 and 2 (example of the key point format)
 tools/checks/               Playwright and axe checks
 source/                     doc export baseline (gitignored; never pushed)

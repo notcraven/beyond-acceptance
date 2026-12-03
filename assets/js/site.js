@@ -309,40 +309,52 @@
     if (b) { $$(".is-focus").forEach((x) => x.classList.remove("is-focus")); b.classList.add("is-focus"); b.closest(".prose").classList.add("has-focus"); }
   });
 
-  /* ---------- listen: read the lesson aloud with the device's own voice ---------- */
+  /* ---------- listen: recorded narration (Kokoro "Heart"), with the device voice as backup ---------- */
+  // Each readable block carries data-tts="<id>" (added at build time, see tools/narration.py).
+  // If assets/audio/<id>.mp3 exists (listed in BA_AUDIO), it plays; otherwise the device voice reads it.
   const listen = $("[data-listen]");
-  if (listen && "speechSynthesis" in window && "SpeechSynthesisUtterance" in window) {
-    listen.hidden = false;
-    const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
-    const iosNote = $("[data-listen-ios]", listen);
-    if (iosNote && isIOS) iosNote.hidden = false;
-    const synth = window.speechSynthesis;
+  const hasSynth = "speechSynthesis" in window && "SpeechSynthesisUtterance" in window;
+  if (listen && ($$("[data-tts]").length)) {
+    const AUD = new Set(window.BA_AUDIO || []);
+    const idxScript = $('script[src*="audio-index.js"]');
+    const audioBase = idxScript ? new URL("../audio/", idxScript.src).href : "assets/audio/";
+    const synth = hasSynth ? window.speechSynthesis : null;
+    const player = new Audio(); player.preload = "auto";
+    const prefetch = new Audio(); prefetch.preload = "auto";
     const play = $("[data-listen-play]", listen);
     const stopBtn = $("[data-listen-stop]", listen);
     const rateSel = $("[data-listen-rate]", listen);
+    const status = $("[data-listen-status]", listen);
+    const isIOS = /iPad|iPhone|iPod/.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+    const iosNote = $("[data-listen-ios]", listen);
+    const allRecorded = $$("[data-tts]").every((el) => AUD.has(el.dataset.tts));
+    if (!allRecorded && !hasSynth) { /* nothing to fall back on */ }
+    listen.hidden = false;
+    if (iosNote && isIOS && !allRecorded) iosNote.hidden = false;   // silent mode only mutes the device voice
     rateSel.value = String(store.get("ba-listen-rate", "1"));
-    rateSel.addEventListener("change", () => { store.set("ba-listen-rate", rateSel.value); });
-    let state = "idle", queue = [], qi = 0, current = null;
-    const BLOCKS = "h1, h2, h3, h4, p, li:not(.lesson-cards > li), th, td, .admonition-title, .lc-t, .lc-s";
+    const rate = () => parseFloat(rateSel.value) || 1;
+    rateSel.addEventListener("change", () => { store.set("ba-listen-rate", rateSel.value); player.playbackRate = rate(); });
+
+    let state = "idle", queue = [], qi = 0, current = null, gen = 0, alive = null, watchdog = null;
     const sentences = (t) => (t.match(/[^.!?…]+[.!?…]+[”"’)]*\s*|[^.!?…]+$/g) || [t]).map((x) => x.trim()).filter(Boolean);
-    function visibleScreens() {
-      const regions = $$("[data-listen-read]");
-      if (regions.length) return regions;
+    function regions() {
+      const r = $$("[data-listen-read]");
+      if (r.length) return r;
       return $$("[data-screen]").filter((sc) => !sc.hidden && sc.offsetParent !== null);
+    }
+    function deviceItems(el) {
+      const raw = getComputedStyle(el).textTransform === "uppercase" || el.matches(".admonition-title") ? el.textContent : el.innerText;
+      const text = (raw || "").replace(/\s*·\s*/g, ", ").replace(/\s+/g, " ").trim();
+      return text ? sentences(text).map((t) => ({ el, t, kind: "voice" })) : [];
     }
     function build() {
       queue = [];
-      visibleScreens().forEach((sc) => {
-        $$(BLOCKS, sc).forEach((el) => {
-          if (el.parentElement.closest(BLOCKS)) return;       // read the outer block once
-          if (el.closest(".lesson-end, nav, [hidden], .meta, .lc-min")) return;
-          const raw = getComputedStyle(el).textTransform === "uppercase" || el.matches(".admonition-title") ? el.textContent : el.innerText;
-          const text = (raw || "").replace(/\s*·\s*/g, ", ").replace(/\s+/g, " ").trim();
-          if (!text) return;
-          sentences(text).forEach((t) => queue.push({ el, t }));
-        });
-      });
+      regions().forEach((reg) => $$("[data-tts]", reg).forEach((el) => {
+        if (AUD.has(el.dataset.tts)) queue.push({ el, id: el.dataset.tts, kind: "audio" });
+        else if (hasSynth) queue.push(...deviceItems(el));
+      }));
     }
+    const src = (id) => audioBase + id + ".mp3";
     function mark(el) {
       if (current && current !== el) current.classList.remove("is-reading");
       current = el;
@@ -352,57 +364,73 @@
         if (r.top < 90 || r.bottom > window.innerHeight - 40) el.scrollIntoView({ block: "center", behavior: "smooth" });
       }
     }
-    // iPhone Safari quirks handled here:
-    //  - speak() straight after cancel() is silently dropped, so cancel only when something is queued
-    //  - an utterance can be garbage-collected mid-speech, which stops onend firing, so keep a reference
-    //  - cancel() fires onend on the old utterance, so events from a stopped run are ignored
-    //  - the ringer switch on silent mutes speech; if nothing starts, say so
-    const status = $("[data-listen-status]", listen);
-    let gen = 0, alive = null, watchdog = null;
-    const quiet = () => { if (synth.speaking || synth.pending) synth.cancel(); };
+    // device-voice quirks (iPhone Safari): no speak() right after cancel(), keep the utterance referenced,
+    // ignore events from a stopped run
+    const quiet = () => { if (synth && (synth.speaking || synth.pending)) synth.cancel(); };
+    const halt = () => { quiet(); player.pause(); };
+    function next(my) { if (my !== gen) return; qi++; speakNext(); }
     function speakNext() {
       if (state !== "playing") return;
       if (qi >= queue.length) { stop(); return; }
       const item = queue[qi], my = gen;
-      const u = new SpeechSynthesisUtterance(item.t);
-      u.lang = "en-US";
-      u.rate = parseFloat(rateSel.value) || 1;
-      u.onstart = () => {
-        if (my !== gen) return;
-        clearTimeout(watchdog); if (status) status.textContent = "";
+      if (item.kind === "audio") {
+        const nextAudio = queue.slice(qi + 1).find((q) => q.kind === "audio");
+        if (player.dataset.id !== item.id) { player.src = src(item.id); player.dataset.id = item.id; }
+        player.playbackRate = rate();
+        player.onended = () => next(my);
+        player.onerror = () => {               // file missing or unreadable: read this block with the device voice
+          if (my !== gen) return;
+          queue.splice(qi, 1, ...(hasSynth ? deviceItems(item.el) : []));
+          speakNext();
+        };
         mark(item.el);
-      };
-      u.onend = () => { if (my !== gen) return; qi++; speakNext(); };
-      u.onerror = (e) => {
-        if (my !== gen || e.error === "interrupted" || e.error === "canceled") return;
-        qi++; speakNext();
-      };
+        const p = player.play();
+        if (p && p.catch) p.catch((err) => {
+          if (my !== gen) return;
+          if (err && err.name === "NotAllowedError") {
+            status.textContent = "Your browser blocked playback. Press Listen again to start.";
+            gen++; state = "idle"; mark(null); setUI();
+          }
+        });
+        clearTimeout(watchdog); status.textContent = "";
+        if (nextAudio && prefetch.dataset.id !== nextAudio.id) { prefetch.src = src(nextAudio.id); prefetch.dataset.id = nextAudio.id; }
+        return;
+      }
+      const u = new SpeechSynthesisUtterance(item.t);
+      u.lang = "en-US"; u.rate = rate();
+      u.onstart = () => { if (my !== gen) return; clearTimeout(watchdog); status.textContent = ""; mark(item.el); };
+      u.onend = () => next(my);
+      u.onerror = (e) => { if (my !== gen || e.error === "interrupted" || e.error === "canceled") return; next(my); };
       alive = u;
       synth.speak(u);
       if (synth.paused) synth.resume();
+      clearTimeout(watchdog);
+      watchdog = setTimeout(() => {
+        if (my === gen && state === "playing" && current !== item.el) {
+          status.textContent = "Nothing is playing yet. Check that your volume is up (and on iPhone or iPad, that silent mode is off), then press Listen again.";
+          gen++; state = "idle"; quiet(); setUI();
+        }
+      }, 3000);
     }
     function setUI() {
       play.textContent = state === "playing" ? "Pause" : state === "paused" ? "Resume" : "Listen";
       stopBtn.disabled = state === "idle";
       listen.classList.toggle("is-on", state !== "idle");
     }
-    function start() {
-      gen++; state = "playing"; speakNext();
-      clearTimeout(watchdog);
-      watchdog = setTimeout(() => {
-        if (state === "playing" && !current && status) {
-          status.textContent = "Nothing is playing yet. Check that your volume is up (and on iPhone or iPad, that silent mode is off), then press Listen again.";
-          gen++; state = "idle"; quiet(); setUI();
-        }
-      }, 3000);
-    }
     function stop() {
-      gen++; state = "idle"; quiet(); mark(null); qi = 0; alive = null; clearTimeout(watchdog); setUI();
+      gen++; state = "idle"; halt(); mark(null); qi = 0; alive = null; clearTimeout(watchdog); setUI();
     }
     play.addEventListener("click", () => {
-      if (state === "idle") { quiet(); build(); qi = 0; start(); }
-      else if (state === "playing") { gen++; state = "paused"; quiet(); }   // restart the sentence on resume
-      else { start(); }
+      if (state === "idle") { halt(); build(); qi = 0; gen++; state = "playing"; speakNext(); }
+      else if (state === "playing") {
+        gen++; state = "paused";
+        if (queue[qi] && queue[qi].kind === "audio") player.pause(); else quiet();   // the device voice restarts its sentence
+      } else {
+        gen++; state = "playing";
+        if (queue[qi] && queue[qi].kind === "audio" && player.dataset.id === queue[qi].id && player.currentTime > 0 && !player.ended) {
+          const my = gen; player.onended = () => next(my); player.playbackRate = rate(); player.play();
+        } else speakNext();
+      }
       setUI();
     });
     stopBtn.addEventListener("click", stop);
@@ -410,7 +438,7 @@
     document.addEventListener("click", (e) => {
       if (state !== "idle" && e.target.closest("[data-step-next], [data-step-prev], [data-goto], [data-view]")) stop();
     }, true);
-    window.addEventListener("pagehide", () => synth.cancel());
+    window.addEventListener("pagehide", halt);
   }
 
   /* ---------- measure the sticky header for the lesson toolbar ---------- */
