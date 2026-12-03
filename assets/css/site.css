@@ -50,7 +50,7 @@ html[data-rs-theme=light]{
   --line:#E2D9C4;
   --edge:#141414;
   --teal:#0B7F8A;
-  --purple:#6A3BD4;
+  --purple:#5329B8;
   --purple-fill:#7B4AE2;
   --fuchsia:#C41472;
   --yellow:#FFD83B;
@@ -577,7 +577,7 @@ html[data-rs-theme=light] a.xref{color:var(--purple)}
 .lesson-cards a:hover{transform:translate(-2px,-2px);box-shadow:6px 6px 0 var(--pc);background:var(--paper)}
 .progress-card{background:var(--pw);border-color:var(--edge)}
 .objectives{box-shadow:6px 6px 0 var(--purple-fill)}
-.vignette{background-color:#7B4AE2;background-image:radial-gradient(rgba(255,255,255,.14) 1.6px,transparent 2px);background-size:13px 13px;border:4px solid var(--black);box-shadow:8px 8px 0 var(--edge);color:#FFF8E7;border-radius:var(--r)}
+.vignette{background-color:#7B4AE2;background-image:radial-gradient(rgba(20,20,20,.18) 1.6px,transparent 2px);background-size:13px 13px;border:4px solid var(--black);box-shadow:8px 8px 0 var(--edge);color:#FFF8E7;border-radius:var(--r)}
 .vignette h2{display:inline-block;color:#141414;background:#FFD83B;border:2px solid #141414;padding:4px 10px;font:700 14px var(--sans);text-transform:uppercase;letter-spacing:.08em;font-style:normal;transform:rotate(-1.5deg)}
 .vignette-body p{font:400 19px/1.65 var(--sans)}
 .vignette-body p:last-child{color:#FFD83B;font-weight:700}
@@ -709,3 +709,13 @@ html[data-rs-focus=on] .reading .prose.has-focus>.admonition:not(.is-focus){opac
   .card{box-shadow:none!important;border:1px solid #000!important}
 }
 .band-h2-next{margin-top:1.4em}
+
+/* Contrast: labels in scripted examples carry no highlight band */
+.admonition.script p strong{background:none;padding:0}
+/* Contrast: form field edges at 3:1 or better (WCAG 1.4.11) */
+.audit-field input,.audit-field select{border-color:var(--muted)}
+/* Contrast: focus rings that stay visible on colored surfaces */
+.hero :focus-visible{outline-color:#FFF8E7}
+.glossary-band :focus-visible,.homebar :focus-visible{outline-color:#141414}
+.vs-btn:focus-visible{outline:3px solid currentColor;outline-offset:-7px}
+.steps a[aria-current]:focus-visible{outline:4px solid var(--focus);outline-offset:3px}

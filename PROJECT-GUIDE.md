@@ -156,6 +156,7 @@ Watch for: the doc uses straight apostrophes in new edits (the tool curls them);
 - Changing GitHub repository settings (like enabling Pages) is not something Claude can do; Cort does that in Settings.
 - `tools/split_paragraphs.py` was renamed from `chunk.py` because Python ships a standard-library module called `chunk`.
 - The section splitter ignores `!!! keypoints` blocks when counting words; anything that changes that will shift screen breaks.
+- Contrast is checked with `tools/checks/contrast.py`, `contrast_pixels.py`, and `contrast_states.py` (see the checks README). Plain axe skips text over the halftone dots and the bold highlight band, focus rings, and field borders.
 - Focus mode originally dimmed text below WCAG contrast; it now dims paragraphs to 0.8 opacity, desaturates callouts without fading them (their sticker labels would fail contrast), and highlights the active paragraph. Keep it that way.
 - `tools/checks/accessibility.py` audits dark, light, and focus modes; run all four combinations after any style change.
 - Progress lives in localStorage, which is tied to the site address. Moving from the github.io address to learn.creativemodecounseling.com started everyone fresh; Save progress / Restore progress carries it over. All keys start with `ba-`.
