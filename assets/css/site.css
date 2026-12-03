@@ -755,3 +755,5 @@ body{overflow-wrap:break-word}
 h1,h2,h3,.lc-t,.gl-term{hyphens:auto}
 .audit-key th,.audit-key td{overflow-wrap:anywhere}
 @media (max-width:420px){.audit-key th,.audit-key td{padding:8px}}
+/* Headings keep a fixed size; the text-size setting scales everything else */
+h1,h2,h3,h4,.mod-nav-t{--ts:1}
