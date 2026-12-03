@@ -69,11 +69,3 @@ Here is what I am asking of you as a learner:
 One more thing. Throughout this course, you will encounter moments of joy. Gender euphoria. The client who sees themselves clearly for the first time. The relief that comes with a name that fits. The quiet, enormous courage of living authentically in a world that makes it dangerous to do so. Our field has a bias toward distress; we are trained to look for what is wrong.
 
 This course will also ask you to look for what is right. Transition is a clinical event, and often the bravest thing your client has ever done. Make room for that.
-
-*Thank you for being here. Thank you for choosing to prepare rather than assuming good intentions would be enough. Your clients need you to be ready, and the fact that you are here means you have decided to be.*
-
-*Let’s begin. We’ve got work to do.*
-
-*Cort Craven*
-
-*2026*

@@ -76,3 +76,15 @@ If this course does what I intend, the result is more cisgender therapists who h
 </details>
 
 **Update:** the headshot story now lives in Lesson 1.6 under “What affirming care looks like,” using the full wording from the Google Doc.
+
+## Third round (December 3, 2026)
+
+Removed the closing note and signature:
+
+> *Thank you for being here. Thank you for choosing to prepare rather than assuming good intentions would be enough. Your clients need you to be ready, and the fact that you are here means you have decided to be.*
+
+> *Let’s begin. We’ve got work to do.*
+
+> *Cort Craven*
+
+> *2026*
