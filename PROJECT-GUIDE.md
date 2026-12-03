@@ -1,0 +1,156 @@
+# Beyond Acceptance: project guide
+
+Read this first in any new chat about the Beyond Acceptance course site. It covers where everything lives, the decisions already made, how a module gets built, and the traps that have already been hit once.
+
+Last updated: December 3, 2026.
+
+## What this is
+
+A free, self-paced web course for therapists on affirming care for transgender and nonbinary clients, created by Cort Craven. The content comes from Cort's manuscript in Google Docs (22 chapters in five parts, plus appendices). It is published as a course only and will never be a book.
+
+## Where everything lives
+
+| What | Where |
+| --- | --- |
+| Live site (what the tester uses) | https://notcraven.github.io/beyond-acceptance/ |
+| GitHub repo (source of truth for the site) | https://github.com/notcraven/beyond-acceptance, branch `main` |
+| Manuscript (source of the text) | Google Doc "Beyond Acceptance", ID `1C9Ht0VYtvg7eba_qr0H1DyeLCIJV0VmFgErt8GYk57w` |
+| Claude preview of the site | https://claude.ai/artifact/BvEUKLGMU68PsuHpdZsGNx (artifact slug `586a1bb2-374b-4dc1-8220-0df196d1e825`) |
+| Doc sync baseline | Project doc `claude/sync-baseline-doc-export.md` (the doc as of the last sync) |
+| Saved material for modules | Project doc `claude/saved-material-for-modules.md` |
+| Edit log and open flags | `tools/EDITORIAL-NOTES.md` in the repo |
+| Cuts to Before We Begin | `tools/cuts-before-we-begin.md` in the repo |
+
+Every push to `main` deploys to the live site in about a minute through `.github/workflows/pages.yml`. GitHub Pages is set to deploy from GitHub Actions.
+
+## Status
+
+- **Live:** Before We Begin, Part One introduction, Module 1 (What You Need to Understand First), Module 2 (Your Ethical Obligations), Glossary (60 terms from Appendix A), My progress page.
+- **In development:** Modules 3 to 22 show placeholder pages.
+- **Next up:** Module 3, Making Your Practice Affirming. Appendix C (the practice audit checklist) is a natural interactive tool to build alongside it. That was offered and not yet decided.
+
+## Decisions already made
+
+- **Full text, free.** The whole course goes online. No license file yet (see open decisions).
+- **Course framing everywhere.** No references to a book, author, chapter, reader, or "this page." Use "this course," "module," "learner." The Author's Note is now the page **Before We Begin**, kicker "From Cort Craven." The footer says "Created by Cort Craven."
+- **Before We Begin was cut to 1,233 words** (cuts only, no rewording): the "Who Is Talking to You" section, the closing thank-you and signature, and repeated passages are gone. "The Contract Between Us" became **"What I’m Asking of You."** Every cut is in `tools/cuts-before-we-begin.md`.
+- **The headshot story** now lives in Lesson 1.6 as its own section, "What affirming care looks like," using the full doc wording.
+- **Accessibility first** (Cort has 15+ years in accessibility, and asked specifically for ADHD-friendly design):
+  - Lessons step through one screen-sized section at a time (Back/Next, progress bar, next section's title on the button), with a "Whole lesson" option.
+  - Every section opens with a `!!! keypoints` block of two to four bullets, and has one bolded key sentence.
+  - Paragraphs over about 90 words are split at sentence boundaries; wording never changes.
+  - Reading settings: text size, line spacing, line width, and focus mode.
+  - Self-hosted fonts (Atkinson Hyperlegible Next for body, Newsreader for headings); no third-party requests.
+  - Zero axe violations in light and dark mode is the bar for every change.
+- **No accounts yet.** Progress lives in each browser's localStorage (keys start with `ba-`). The My progress page saves everything to a JSON file and restores it on another device. Optional Google sign-in (likely Firebase) is deferred until the modules are done; it matters most if CE credit is pursued.
+- **CE credit: maybe later.** Modules are built CE-ready (measurable objectives, time estimates, 80% post-test), and the footer says the site does not award CE.
+- **Visual style:** deep aubergine hero, teal, violet, and fuchsia accents (Cort likes bright teals, purples, fuchsia; earthy palettes are "not me"). Each Part has a color "binder tab."
+
+## Repo layout
+
+```
+build.py                    builds _site/ from content/ and templates/
+content/curriculum.yml      parts, module titles, which modules are live
+content/pages/              before-you-begin.md, part-1.md
+content/modules/NN/         lesson-1.md ... lesson-7.md, module.yml, references.md
+content/glossary.json       glossary entries
+templates/                  Jinja templates
+assets/css/site.css         all styles
+assets/js/site.js           progress, quizzes, stepper, reading settings, save/restore, glossary search
+tools/import_chapter.py     doc export slice → lesson Markdown (converts callouts, course framing, splits paragraphs)
+tools/split_paragraphs.py   split long paragraphs without changing words
+tools/screens.py            how lessons are divided into screens
+tools/sync_from_doc.py      carry Google Doc edits into the reshaped content files
+tools/add_keypoints.py      one-time script used for Modules 1 and 2 (example of the key point format)
+tools/checks/               Playwright and axe checks
+source/                     doc export baseline (gitignored; never pushed)
+```
+
+## Getting set up in a new chat
+
+1. Attach the repo `notcraven/beyond-acceptance` with push access and clone it.
+2. `pip install -r requirements.txt` (markdown, PyYAML, Jinja2), then `python build.py`.
+3. Restore the sync baseline: read the project doc `claude/sync-baseline-doc-export.md` and save it as `source/doc-export.md`.
+4. To get the current manuscript: the Google Docs `read_doc` tool fails (the doc is too large). Use the Drive `read_file_content` tool; its result is saved to a file as JSON with the text in `fileContent`. Extract it with Python.
+
+## Building a module (the recipe used for Modules 1 and 2)
+
+1. **Find the chapter** in the export. Chapter headings look like `# CHAPTER 3`, but Chapters 9, 10, and 16 are formatted differently, so search case-insensitively for "chapter N". Chapter 9 is marked DRAFT in the manuscript.
+2. **Plan about seven lessons** at natural section breaks. Keep the opening vignette, closing paragraph, reflection questions, and references out of the lessons; they go in `module.yml` and `references.md`.
+3. **Import each lesson:** `python tools/import_chapter.py source/doc-export.md START END content/modules/NN/lesson-K.md`. It converts callout tables to admonitions, swaps in course framing, splits paragraphs, and prints lines that still mention a book/chapter/reader/page plus the screen breakdown.
+4. **Hand pass on each lesson:**
+   - Fix the first heading levels (lessons use `##` and `###`; never start a lesson at `###`).
+   - Check callout labels (`important`, `takeaway`, `caution`, `note`, `script`, `quote`, `code` for ethics-code excerpts).
+   - Fix cross-references (see the map below).
+   - Turn lists written as sentences into bullets, add `###` subheads where a screen runs past about 450 words, and bold lead-ins where the text has parallel labeled items.
+   - Add a `!!! keypoints "Key points"` block under every screen's first heading and bold one key sentence per screen.
+   - Rejoin any paragraph split that breaks a deliberate pair ("The point is not X. The point is Y.").
+5. **Write `module.yml`** (copy Module 2's as a template): six measurable objectives, the opening case, each lesson's title, summary, and one quick check (three options, feedback on each), five practice scenarios (three options each, one `best`), a ten-question knowledge check with explanations (`pass: 80`), six takeaways, the closing, and the reflection questions. Answer order is shuffled at build time.
+6. **Quote any YAML value containing ": "** or it silently becomes a key/value pair. The build now stops with a clear error for objectives, takeaways, and reflection questions.
+7. Set `live: true` in `content/curriculum.yml`, add the module to `SECTIONS` in `tools/sync_from_doc.py`, and add its pages to the check scripts.
+8. **Build, check, publish:** `python build.py`, run `tools/checks/` (zero axe violations), commit, push to `main`, confirm the Actions run succeeds, then republish the Claude preview with `publish_files` (patch mode) on the artifact slug above.
+9. Log everything that differs from the doc in `tools/EDITORIAL-NOTES.md`.
+
+## Writing rules for anything Claude writes
+
+These apply to objectives, key points, quiz items, scenarios, feedback, UI text, and messages to Cort. Cort's own text is never reworded without asking.
+
+- Lean clinical prose; precise, concrete language.
+- No em dashes in Claude-written text. (Cort's manuscript has its own dashes; keep them.)
+- No "not X but Y" or "this isn't X, this is Y" constructions.
+- Curly quotes and apostrophes throughout.
+- Cort's preferred deliverable format for documents is docx, and deliverables should be paste-ready.
+- Challenge when appropriate; ask clarifying questions before expensive work.
+
+## Cross-reference map
+
+Many manuscript cross-references use an earlier chapter order. Check every "Chapter N" by hand; not all are wrong.
+
+| Old number | Correct module |
+| --- | --- |
+| 7 | 8 Grief, Loss, and the Meaning of Time |
+| 8 | 9 Intersectionality in Practice |
+| 9 | 10 Family Systems and Relationship Work |
+| 12 | 14 Adapting What You Already Know |
+| 13 | 15 When You Mess Up |
+| 14 | 16 The Diagnostic and Political Landscape |
+| 15 (advocacy) | 17 Advocacy as Professional Practice |
+| 16 (self-care) | 18 Taking Care of Yourself |
+| 17 | 19 The Body as Canvas |
+| 18 | 20 Creative Expression and Identity Work |
+| 19 | 21 Digital Identity and Online Spaces |
+| 20 | 22 Gaming and Interactive Media |
+
+Known unfixed ones in later chapters: Chapter 5 and Chapter 11 point to "Chapter 9" for family systems (should be 10); Chapters 16 and 17 point to "Chapter 16" for self-care (should be 18).
+
+## Syncing edits from the Google Doc
+
+Cort keeps editing the manuscript in Google Docs. Never re-import a live module; that would wipe the chunking, key points, and fixes.
+
+1. Export the current doc (Drive `read_file_content`) and save the text as `source/doc-export-new.md`.
+2. `python tools/sync_from_doc.py source/doc-export.md source/doc-export-new.md` previews; add `--apply` to write.
+3. Handle the "manual pass" list by hand. Expect items where an edit lands on a bolded sentence, a split paragraph, or text Claude changed on purpose (course framing, module numbers, the ACA citation).
+4. Verify by comparing the site text (minus key points and added subheads) against the new doc.
+5. Replace `source/doc-export.md` with the new export, and update the project doc `claude/sync-baseline-doc-export.md` the same way.
+
+Watch for: the doc uses straight apostrophes in new edits (the tool curls them); when Cort removes italics, the tool can leave a stray `*` behind; the doc still contains passages the site cut on purpose (they show as "not on the site").
+
+## Open flags and decisions
+
+- **License:** none yet, so legally the text can be read but not reused. CC BY-NC-SA 4.0 was suggested; Cort hasn't decided.
+- **Nonbinary pull quote** appears twice in the doc (end of the spectrum section and end of the nonbinary section); the site shows it once, at the end of Lesson 1.4.
+- **Intersex statistic** in Chapter 1 (about 1.7%, Blackless et al., 2000) is contested (Sax, 2002); a qualifying clause was suggested, not made.
+- **NASW 1.05:** the text credits the 2017 revision with naming gender identity and expression; worth confirming which revision added it.
+- **Early Standards of Care** are cited as Coleman et al. (2022), the SOC-8; an early edition would fit better.
+- **ACA citation** was corrected on the site from the 2005 numbering ("A.11.b: Inability to Assist Clients") to the 2014 code's A.11.a and A.11.b. The doc still has the old version.
+- **Saved material:** the rest of the cut "Who Is Talking to You" section (accessibility background, autism and directness, hormone therapy, "why transgender therapists matter") is available for reuse; see `claude/saved-material-for-modules.md`.
+
+## Gotchas already hit
+
+- The local test server (`python -m http.server -d _site`) dies on every build because the build deletes `_site`. Restart it after each build.
+- The Claude preview sandbox blocks downloads, so "Save progress" and "Download notes" only work on the GitHub Pages site.
+- Changing GitHub repository settings (like enabling Pages) is not something Claude can do; Cort does that in Settings.
+- `tools/split_paragraphs.py` was renamed from `chunk.py` because Python ships a standard-library module called `chunk`.
+- The section splitter ignores `!!! keypoints` blocks when counting words; anything that changes that will shift screen breaks.
+- Focus mode originally dimmed text below WCAG contrast; it now dims to 0.8 opacity and highlights the active paragraph. Keep it that way.
+- GitHub user pages share localStorage across all `notcraven.github.io` sites; this site's keys all start with `ba-` to avoid collisions.

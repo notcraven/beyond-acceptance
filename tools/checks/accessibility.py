@@ -1,0 +1,29 @@
+import asyncio
+from playwright.async_api import async_playwright
+src=open('/tmp/node_modules/axe-core/axe.min.js').read()
+pages=['progress.html','modules/01/index.html','index.html','before-you-begin.html','glossary.html']+[f'modules/0{m}/lesson-{i}.html' for m in (1,2) for i in range(1,8)]+['modules/01/practice.html','modules/02/check.html','modules/02/wrap-up.html']
+async def run(b,scheme,setup):
+    ctx=await b.new_context(color_scheme=scheme); pg=await ctx.new_page()
+    await pg.goto('http://localhost:8765/index.html'); await pg.evaluate(setup)
+    n=0
+    for path in pages:
+        await pg.goto('http://localhost:8765/'+path); await pg.add_script_tag(content=src)
+        r=await pg.evaluate("axe.run({runOnly:['wcag2a','wcag2aa','wcag21aa','wcag22aa','best-practice']}).then(r=>r.violations.map(v=>[v.id,v.impact,v.nodes.length,v.nodes[0].target.join(' ')]))")
+        for v in r: print(scheme,setup[:40],path,v); n+=1
+    await ctx.close(); return n
+async def main():
+    async with async_playwright() as p:
+        b=await p.chromium.launch(); total=0
+        for scheme in ('light','dark'):
+            total+=await run(b,scheme,"localStorage.clear()")
+            total+=await run(b,scheme,"localStorage.setItem('ba-view',JSON.stringify('all'));localStorage.setItem('ba-reading',JSON.stringify({size:'xl',spacing:'xl',width:'sm',focus:'on'}))")
+        print('violations:',total)
+        # keyboard-only: tab to Next, press Enter, check focus lands on section
+        pg=await b.new_page(); await pg.goto('http://localhost:8765/modules/02/lesson-4.html')
+        for _ in range(60):
+            await pg.keyboard.press('Tab')
+            if await pg.evaluate("document.activeElement.matches('[data-step-next]')"): break
+        await pg.keyboard.press('Enter'); await pg.wait_for_timeout(100)
+        print('keyboard next ->', await pg.evaluate("document.activeElement.id"), await pg.inner_text('[data-step-label]'))
+        await b.close()
+asyncio.run(main())
