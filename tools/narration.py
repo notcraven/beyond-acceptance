@@ -29,13 +29,60 @@ SAY = [
     (r"\bi\.e\.,?", "that is,"),
     (r"(?<=[A-Za-z])/(?=[A-Za-z])", ", "),
     (r"\s*·\s*", ", "),
+    (r"\bDSM-5-TR\b", "D S M 5 T R"),
+    (r"\bDSM-5\b", "D S M 5"),
+    (r"\bDSM-IV-TR\b", "D S M 4 T R"),
+    (r"\bDSM-IV\b", "D S M 4"),
+    (r"\bDSM-III-R\b", "D S M 3 revised"),
+    (r"\bDSM-III\b", "D S M 3"),
+    (r"\bDSM-II\b", "D S M 2"),
+    (r"\bICD-(\d+)\b", r"I C D \1"),
 ]
+
+
+ONES = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
+        "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"]
+TENS = ["", "", "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"]
+TENS_PLURAL = {"twenty": "twenties", "thirty": "thirties", "forty": "forties", "fifty": "fifties", "sixty": "sixties",
+               "seventy": "seventies", "eighty": "eighties", "ninety": "nineties"}
+
+
+def _two(n):
+    if n < 20:
+        return ONES[n]
+    return TENS[n // 10] + ("-" + ONES[n % 10] if n % 10 else "")
+
+
+def say_year(y, plural=False):
+    """1994 -> nineteen ninety-four; 1905 -> nineteen oh five; 1900 -> nineteen hundred;
+    2005 -> two thousand five; 2016 -> twenty sixteen; 1990s -> nineteen nineties."""
+    hi, lo = divmod(y, 100)
+    if 2000 <= y <= 2009:
+        words = "two thousand" + (" " + ONES[lo] if lo else "")
+        return words + ("s" if plural and not lo else "")
+    if lo == 0:
+        return _two(hi) + (" hundreds" if plural else " hundred")
+    if lo < 10:
+        return f"{_two(hi)} oh {ONES[lo]}" + ("s" if plural else "")
+    tail = _two(lo)
+    if plural:
+        tail = TENS_PLURAL.get(tail, tail + "s")
+    return f"{_two(hi)} {tail}"
+
+
+def _years(text):
+    # four-digit years 1100-2099, with an optional "s" (1990s); leaves 1,500 and 2.5 alone
+    def rep(m):
+        return say_year(int(m.group(1)), plural=bool(m.group(2)))
+    text = re.sub(r"\b(1[1-9]\d\d|20\d\d)\s*[–-]\s*(1[1-9]\d\d|20\d\d)\b", r"\1 to \2", text)
+    return re.sub(r"(?<![\d,.$])\b(1[1-9]\d\d|20\d\d)(s?)\b(?![,.]?\d)", rep, text)
 
 
 def speakable(text):
     text = re.sub(r"\s+", " ", text).strip()
     for pat, rep in SAY:
         text = re.sub(pat, rep, text)
+    text = _years(text)
     return re.sub(r"\s+", " ", text).strip()
 
 
