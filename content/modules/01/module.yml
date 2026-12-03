@@ -2,7 +2,7 @@ number: 1
 part: 1
 title: What You Need to Understand First
 subtitle: History, gender concepts, the accepting-to-affirming gap, and language as a clinical tool
-time: About 80 minutes (45 reading, 35 practice and reflection)
+time: About 75 to 120 minutes (45 to 75 reading, 30 to 45 practice and reflection)
 
 objectives:
   - Describe how diagnostic history and the gatekeeping model shape transgender clients' expectations of therapy.
@@ -274,6 +274,12 @@ quiz:
         - text: It indicates the client no longer needs therapy.
       explanation: Euphoria is clinically significant and coexists with grief and stress. Ask about it.
 
+case_return:
+  intro: Alex said yes to KT without hesitation. KT came in a few months into testosterone, with worsening anxiety and conflict with his parents, and he didn’t book a second session. With this module behind you, look at that first session again.
+  questions:
+  - KT said his anxiety had been worse since starting testosterone. What would you ask to understand what “worse” means for him?
+  - KT is “going through it” with his parents. How would you assess whether his anxiety includes grief, rejection, or hypervigilance?
+  - What could Alex have done before saying yes to the referral? If KT gave her a second session, what could she say at the start of it?
 takeaways:
   - Your client may arrive guarded because of what the profession did. That history is present in the room before you speak.
   - Identity, expression, orientation, and sex assigned at birth are separate. Knowing one tells you nothing certain about the others.

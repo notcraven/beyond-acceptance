@@ -12,7 +12,24 @@
   </ul>
 </section>
 
-<section class="reflect" aria-labelledby="rf-h" data-reflect="{{ mkey }}">
+<div class="reflect" data-reflect="{{ mkey }}">
+{% if data.case_return %}
+<section class="case-return" aria-labelledby="cr-h">
+  <h2 id="cr-h">Back to the opening case</h2>
+  <p>{{ data.case_return.intro }}</p>
+  <details class="case-reread">
+    <summary>Reread the opening case</summary>
+    <div class="vignette-body">{{ data.opening | md | safe }}</div>
+  </details>
+  {% for cq in data.case_return.questions %}
+  <div class="rq">
+    <label for="cq{{ loop.index }}"><span class="rq-n">{{ "ABC"[loop.index0] }}</span> {{ cq }}</label>
+    <textarea id="cq{{ loop.index }}" rows="4" data-note="case{{ loop.index }}" data-q="Opening case: {{ cq }}"></textarea>
+  </div>
+  {% endfor %}
+</section>
+{% endif %}
+<section aria-labelledby="rf-h">
   <h2 id="rf-h">Reflection questions</h2>
   <p class="muted">{{ data.reflection.intro }}</p>
   {% for rq in data.reflection.questions %}
@@ -28,6 +45,7 @@
     <p class="rq-status" aria-live="polite"></p>
   </div>
 </section>
+</div>
 
 <section class="closing prose" aria-label="Looking ahead">
   {{ closing_html | safe }}

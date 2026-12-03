@@ -2,7 +2,7 @@ number: 2
 part: 1
 title: Your Ethical Obligations
 subtitle: What the codes require, what the history demands, and where competence begins
-time: About 80 minutes (40 reading, 40 practice and reflection)
+time: About 65 to 100 minutes (35 to 55 reading, 30 to 45 practice and reflection)
 
 objectives:
   - Identify the provisions of the ACA, NASW, AAMFT, and APA codes that address nondiscrimination, competence, and referral with gender-diverse clients.
@@ -274,6 +274,12 @@ quiz:
         - text: How many trans clients the clinician has seen
       explanation: Every clinician learns from clients. The ethical problem is transferring the cost of your foundational education to the client.
 
+case_return:
+  intro: Priya checked “Gender Identity” on her profile, and Jordan paid for the gap. Lesson 2.7 returned to her briefly. Look at the case again with the ethics codes in mind.
+  questions:
+  - Which standards in the code that governs your license did Priya’s profile listing touch? Name the sections that apply.
+  - In the first twenty minutes, Jordan mentioned testosterone, a top surgery consultation, and the conflict over their name. For each moment, what knowledge would Priya have needed to respond competently?
+  - 'Suppose Priya realized after the session that she wasn’t prepared. What would an ethical next step look like: consultation, training, referral, a change to her profile, or some combination?'
 takeaways:
   - Affirming care is an ethical obligation under every major code. Nondiscrimination on the basis of gender identity is mandatory.
   - Competence is active and ongoing. The codes require you to pursue it, to avoid harm while learning, and to recognize when needs exceed your skill.

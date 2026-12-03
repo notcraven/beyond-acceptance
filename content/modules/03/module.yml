@@ -2,7 +2,7 @@ number: 3
 part: 1
 title: Making Your Practice Affirming
 subtitle: Infrastructure, not intention
-time: About 90 minutes (30 reading, 30 for the practice audit, 30 practice and reflection)
+time: About 75 to 130 minutes (30 to 50 reading, 20 to 40 for the practice audit, 25 to 40 practice and reflection)
 objectives:
 - Audit how your practice’s forms, records, space, staff, and online presence communicate with transgender and nonbinary clients, and set three priorities for change.
 - Revise intake fields for name, pronouns, gender identity, sex assigned at birth, and relationships so they serve every client.
@@ -286,6 +286,12 @@ quiz:
     - text: Follow their lead, and offer an open question about anything in their identity or context that matters for the work
       correct: true
     explanation: If the client brings up gender, follow their lead. If they don’t, don’t assume it is relevant. An open question invites without presuming.
+case_return:
+  intro: Before reaching the therapist’s office, the client in the opening case had already decided to say nothing about gender, to test the therapist’s safety first, and probably not to come back. The therapist never knew. Walk through that visit again.
+  questions:
+  - List each point in the client’s visit (the form, the waiting room, the receptionist) and the specific change from this module that would have altered it.
+  - Which of those changes could your practice make this month, and who would need to be involved?
+  - The therapist thought the first session went well. How could you learn what your own clients experience before they reach your office?
 takeaways:
 - Your practice communicates before you do. Forms, records, space, staff, and online presence all send signals a client reads for safety.
 - Ask every client for the name they go by and their pronouns, list the chosen name first, and keep the legal name for insurance and billing.

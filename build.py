@@ -112,7 +112,15 @@ def render(template, rel, **ctx):
 
 
 def reading_minutes(text):
-    return max(1, round(len(text.split()) / 220))
+    """Minutes for one screen, at an unhurried 150 words a minute."""
+    return max(1, round(len(text.split()) / 150))
+
+
+def reading_range(text):
+    """A lesson's reading time as a range: a quick reader (220 wpm) to a careful one or listening (130 wpm)."""
+    n = len(text.split())
+    lo, hi = max(1, round(n / 220)), max(2, round(n / 130))
+    return f"{lo} to {hi}" if hi > lo else str(lo)
 
 
 def build():
@@ -191,7 +199,7 @@ def build():
         steps = [{"slug": "index", "title": "Overview", "kind": "overview"}]
         for i, les in enumerate(data["lessons"], 1):
             text = (mdir / f"{les['slug']}.md").read_text(encoding="utf-8")
-            les["minutes"] = reading_minutes(text)
+            les["minutes"] = reading_range(text)
             les["screens"] = []
             for k, chunk in enumerate(split_screens(text), 1):
                 heads = re.findall(r"(?m)^#{2,3} (.+)$", chunk)

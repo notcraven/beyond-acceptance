@@ -309,6 +309,104 @@
     if (b) { $$(".is-focus").forEach((x) => x.classList.remove("is-focus")); b.classList.add("is-focus"); b.closest(".prose").classList.add("has-focus"); }
   });
 
+  /* ---------- listen: read the lesson aloud with the device's own voice ---------- */
+  const listen = $("[data-listen]");
+  if (listen && "speechSynthesis" in window && "SpeechSynthesisUtterance" in window) {
+    listen.hidden = false;
+    const synth = window.speechSynthesis;
+    const play = $("[data-listen-play]", listen);
+    const stopBtn = $("[data-listen-stop]", listen);
+    const rateSel = $("[data-listen-rate]", listen);
+    rateSel.value = String(store.get("ba-listen-rate", "1"));
+    rateSel.addEventListener("change", () => { store.set("ba-listen-rate", rateSel.value); });
+    let state = "idle", queue = [], qi = 0, current = null;
+    const BLOCKS = "h2, h3, h4, p, li, th, td, .admonition-title";
+    const sentences = (t) => (t.match(/[^.!?…]+[.!?…]+[”"’)]*\s*|[^.!?…]+$/g) || [t]).map((x) => x.trim()).filter(Boolean);
+    function visibleScreens() {
+      return $$("[data-screen]").filter((sc) => !sc.hidden && sc.offsetParent !== null);
+    }
+    function build() {
+      queue = [];
+      visibleScreens().forEach((sc) => {
+        $$(BLOCKS, sc).forEach((el) => {
+          if (el.parentElement.closest(BLOCKS)) return;       // read the outer block once
+          if (el.closest(".lesson-end, nav, [hidden]")) return;
+          const raw = el.matches(".admonition-title") ? el.textContent : el.innerText;
+          const text = (raw || "").replace(/\s+/g, " ").trim();
+          if (!text) return;
+          sentences(text).forEach((t) => queue.push({ el, t }));
+        });
+      });
+    }
+    function mark(el) {
+      if (current && current !== el) current.classList.remove("is-reading");
+      current = el;
+      if (el) {
+        el.classList.add("is-reading");
+        const r = el.getBoundingClientRect();
+        if (r.top < 90 || r.bottom > window.innerHeight - 40) el.scrollIntoView({ block: "center", behavior: "smooth" });
+      }
+    }
+    function speakNext() {
+      if (state !== "playing") return;
+      if (qi >= queue.length) { stop(); return; }
+      const item = queue[qi];
+      const u = new SpeechSynthesisUtterance(item.t);
+      u.lang = "en-US";
+      u.rate = parseFloat(rateSel.value) || 1;
+      u.onstart = () => mark(item.el);
+      u.onend = () => { qi++; speakNext(); };
+      u.onerror = (e) => { if (e.error !== "interrupted" && e.error !== "canceled") { qi++; speakNext(); } };
+      synth.speak(u);
+    }
+    function setUI() {
+      play.textContent = state === "playing" ? "Pause" : state === "paused" ? "Resume" : "Listen";
+      stopBtn.disabled = state === "idle";
+      listen.classList.toggle("is-on", state !== "idle");
+    }
+    function stop() {
+      state = "idle"; synth.cancel(); mark(null); qi = 0; setUI();
+    }
+    play.addEventListener("click", () => {
+      if (state === "idle") { synth.cancel(); build(); qi = 0; state = "playing"; speakNext(); }
+      else if (state === "playing") { synth.cancel(); state = "paused"; }       // cancel+restart is more reliable than pause()
+      else { state = "playing"; speakNext(); }
+      setUI();
+    });
+    stopBtn.addEventListener("click", stop);
+    // moving to another section or view stops reading
+    document.addEventListener("click", (e) => {
+      if (state !== "idle" && e.target.closest("[data-step-next], [data-step-prev], [data-goto], [data-view]")) stop();
+    }, true);
+    window.addEventListener("pagehide", () => synth.cancel());
+  }
+
+  /* ---------- measure the sticky header for the lesson toolbar ---------- */
+  const head = $(".topbar");
+  if (head && "ResizeObserver" in window) {
+    const setH = () => document.documentElement.style.setProperty("--head-h", head.offsetHeight + "px");
+    new ResizeObserver(setH).observe(head); setH();
+  }
+
+  /* ---------- quick exit: button, or Esc twice within a second ---------- */
+  const qe = $("[data-quick-exit]");
+  if (qe) {
+    const leave = (e) => {
+      if (e) e.preventDefault();
+      try { window.speechSynthesis && speechSynthesis.cancel(); } catch (err) { /* ignore */ }
+      document.body.style.visibility = "hidden";
+      window.location.replace(qe.href);
+    };
+    qe.addEventListener("click", leave);
+    let lastEsc = 0;
+    document.addEventListener("keydown", (e) => {
+      if (e.key !== "Escape") return;
+      const now = Date.now();
+      if (now - lastEsc < 1000) leave();
+      lastEsc = now;
+    });
+  }
+
   /* ---------- lesson stepper: one section at a time ---------- */
   const lesson = $("[data-lesson]");
   if (lesson) {
