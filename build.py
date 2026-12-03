@@ -120,6 +120,7 @@ def build():
         shutil.rmtree(OUT)
     OUT.mkdir()
     shutil.copytree(ROOT / "assets", OUT / "assets")
+    shutil.copy(ROOT / "assets/img/favicon.ico", OUT / "favicon.ico")
     (OUT / ".nojekyll").write_text("")
 
     cur = yaml.safe_load((CONTENT / "curriculum.yml").read_text(encoding="utf-8"))

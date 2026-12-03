@@ -111,7 +111,6 @@ a:hover{text-decoration-thickness:2px}
 .topbar{position:sticky;top:0;z-index:10;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
 .topbar-in{max-width:1320px;margin:0 auto;display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:4px 20px;padding:8px max(3vw,16px)}
 .brand{display:flex;align-items:center;gap:10px;font:600 21px/1 var(--serif);color:var(--ink);text-decoration:none;min-height:44px}
-.brand-mark{width:22px;height:22px;border-radius:50%;background:conic-gradient(var(--teal) 0 33%,var(--purple) 0 66%,var(--fuchsia) 0)}
 .topbar ul{display:flex;flex-wrap:wrap;gap:2px 6px;list-style:none;margin:0;padding:0}
 .topbar nav a{display:inline-flex;align-items:center;min-height:44px;padding:0 10px;color:var(--ink);text-decoration:none;font-weight:700;font-size:15px;border-radius:8px}
 .topbar nav a:hover,.topbar nav a[aria-current]{color:var(--link);text-decoration:underline;text-underline-offset:.3em}
@@ -497,7 +496,6 @@ h3{font-family:var(--sans);font-weight:700;font-size:21px}
 /* Top bar */
 .topbar{background:var(--bg);border-bottom:4px solid var(--edge);backdrop-filter:none}
 .brand{font-size:28px;color:var(--ink)}
-.brand-mark{width:30px;height:30px;border:3px solid var(--black);box-shadow:3px 3px 0 var(--edge);background:conic-gradient(#19B8C9 0 25%,#7B4AE2 0 50%,#FF4FA3 0 75%,#FFD83B 0)}
 .topbar nav a{text-transform:uppercase;letter-spacing:.05em;font-size:14px}
 .topbar nav a:hover,.topbar nav a[aria-current]{color:var(--yellow);text-decoration-thickness:3px}
 html[data-rs-theme=light] .topbar nav a:hover,html[data-rs-theme=light] .topbar nav a[aria-current]{color:var(--purple)}
@@ -719,3 +717,4 @@ html[data-rs-focus=on] .reading .prose.has-focus>.admonition:not(.is-focus){opac
 .glossary-band :focus-visible,.homebar :focus-visible{outline-color:#141414}
 .vs-btn:focus-visible{outline:3px solid currentColor;outline-offset:-7px}
 .steps a[aria-current]:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+.brand-logo{width:44px;height:44px;flex:none;display:block}
