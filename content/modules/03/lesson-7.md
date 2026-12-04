@@ -28,7 +28,7 @@ This isn’t about giving trans clients special treatment. It’s about recogniz
 
 ### The Unexamined Practice
 
-!!! quote ""
+!!! case ""
     A transgender woman searches for a therapist online. She finds a clinician whose Psychology Today profile says, “I work with adults on a variety of concerns.” No mention of gender identity. No mention of LGBTQ+ clients. She takes a chance and fills out the intake form. The only options are Male and Female. She selects Female and moves on. At her first appointment, the receptionist calls her legal name from across the waiting room. She corrects them quietly. The receptionist says, “Oh, that is what it says in the system.” In the session, the clinician asks her pronouns–a good sign–but then asks a series of questions about her surgical status and what she “used to look like.” The clinician means well. The client doesn’t return.
 
 ### The Affirming Practice
@@ -38,7 +38,7 @@ This isn’t about giving trans clients special treatment. It’s about recogniz
     - Her gender comes up on her terms, when she is ready.
     - Infrastructure and attention make the difference.
 
-!!! quote ""
+!!! case ""
     The same client finds a clinician whose website lists “gender identity” in their areas of practice, uses inclusive language, and includes pronouns in the clinician’s bio. The intake form asks for “Name you go by” and “Legal name, if different.” It has a pronoun field and inclusive gender options. At the first appointment, the receptionist greets her by the name on her chart. No discrepancy to manage. The waiting room has a small Safe Zone sticker and reading materials that reflect diverse lives. In the session, the clinician shares their own pronouns, confirms the client’s, and asks: “What brings you in today?” The client’s gender identity comes up naturally, on the client’s terms, when she is ready. The clinician knows enough to follow her lead. She comes back.
 
 The difference between these two experiences isn’t extraordinary competence. It is infrastructure and attention. **It’s the cumulative effect of a hundred small decisions, each of which communicates: we thought about you before you walked through the door.**
