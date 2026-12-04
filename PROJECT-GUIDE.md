@@ -153,7 +153,7 @@ Cort keeps editing the manuscript in Google Docs. Never re-import a live module;
 4. Verify by comparing the site text (minus key points and added subheads) against the new doc.
 5. Replace `source/doc-export.md` with the new export, and update the project doc `claude/sync-baseline-doc-export.md` the same way.
 
-Watch for: the doc uses straight apostrophes in new edits (the tool curls them); when Cort removes italics, the tool can leave a stray `*` behind; the doc still contains passages the site cut on purpose (they show as "not on the site").
+Watch for: the tool reports new reference entries as placed but doesn’t insert them, and it can strip the italic closer from an entry it edits, so check every `references.md` it touches by hand; the doc uses straight apostrophes in new edits (the tool curls them); when Cort removes italics, the tool can leave a stray `*` behind; the doc still contains passages the site cut on purpose (they show as "not on the site").
 
 ## Open flags and decisions
 
