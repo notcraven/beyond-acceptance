@@ -235,3 +235,16 @@ Several citations don’t appear to support the sentences they’re attached to.
 - **Singh (2018)** is quoted as saying “resilience is not the absence of adversity, and wellness is not the absence of identity.” Confirm the wording exists in the workbook or rephrase it as a paraphrase.
 - **Applegarth & Nuttall (2016):** confirm the “whole person, not a transition story” client statement.
 - **McLemore (2018)** is about misgendering. It supports pre-transition photos loosely at best.
+
+## Module 7, December 4, 2026
+
+Built from the accepted Chapter 7 text, seven lessons: 7.1 Introduction and The Overcorrection Problem; 7.2 Follow the Client; 7.3 Affirming Without Centering; 7.4 Common Traps; 7.5 The “Well” Trans Client and When Gender Emerges Unexpectedly; 7.6 Case Conceptualization and Treatment Planning; 7.7 Supervision.
+
+- Course framing: “You’re reading a 22-chapter book” → “You’re taking a 22-module course”; “has read this course” → “has worked through this course”; “other chapters of this course” → “other modules”; “this chapter” → “this module” throughout.
+- Cross-references: “the modality adaptations chapter” → Module 14; “the voyeurism problem” now says “(covered in Module 15)”; the closing’s “the first pages of this book” → “Module 1.”
+- Added subhead “Assumption or Attunement” (7.1) before the overcorrection table, which got a proper header row.
+- The check-in prompts (7.3) and supervision questions (7.7) use the script style (“Check-in prompts,” “Questions for supervision”), since the quote style sets them in Bangers. The composite scenario in 7.5 is a plain `case` vignette.
+- 7.5: the three clinician tasks have bold lead-ins, and “The clinician’s task is to:” became “The clinician’s task has three parts.” Rejoined the “Well is also not a permanent state” paragraph the importer split.
+- Opening holds the vignette. Closing holds “The Bigger Picture” with course framing, ending on the pull quote. The reflection intro keeps the doc’s wording.
+- Title uses a curly apostrophe (“Isn’t”) in curriculum.yml and module.yml.
+- References copied as they stand in the doc. The Chapter 7 citation problems logged above are still open.

@@ -1,0 +1,278 @@
+number: 7
+part: 2
+title: When Gender Isn’t the Presenting Concern
+subtitle: Working with transgender clients who are in your office for everything else
+time: About 50 to 80 minutes (20 to 35 reading, 30 to 45 practice and reflection)
+
+objectives:
+  - Recognize the overcorrection problem, and how centering gender the client hasn’t raised can reduce them to one characteristic.
+  - Apply the principle that the client decides what therapy is about, and distinguish identity-affirming practice from identity-focused intervention.
+  - Keep the basics of affirming care in the background, and use open-ended check-ins that leave room for gender without spotlighting it.
+  - Identify common traps for well-intentioned clinicians, including routine gender check-ins, defaulting to minority stress, and treating the client as an educator.
+  - Respond to an unexpected gender-related disclosure without making it the new center of treatment.
+  - Build assessments, case conceptualizations, and treatment plans that lead with the presenting concern.
+
+opening: |
+  A trans man in his forties has been in therapy for six weeks. He came in because his mother died, and he’s struggling with the grief. He is seven years into his transition and not in crisis about his identity. He has a supportive partner, a stable job, and a community. He is, by every clinical measure, doing well, except that his mother just died and he is gutted by it.
+
+  In the seventh session, he says, quietly: “You know, you’re the first therapist I’ve had who doesn’t try to connect everything to me being trans.”
+
+  The clinician who hears this as a compliment has gotten something right. This module explores what that is and why so many clinicians miss it.
+
+lessons:
+  - slug: lesson-1
+    title: Sometimes gender isn’t the point
+    summary: The paradox at the center of this module, and what overcorrection looks like in practice.
+    check:
+      prompt: A trans client reports insomnia after a car accident. What is the affirming response?
+      options:
+        - text: Explore whether hypervigilance related to being trans is behind the sleep problem
+          feedback: This reaches for gender before the client has indicated it matters.
+        - text: Assess the insomnia with standard protocols, noting the accident as the precipitating event
+          feedback: You apply clinical skill to the presenting concern and stay open to gender becoming relevant.
+          correct: true
+        - text: Ask how the client’s transition is affecting their sleep
+          feedback: The client came in about the accident. This makes their transition the frame.
+  - slug: lesson-2
+    title: Follow the client
+    summary: Why the client decides what therapy is about, and the difference between identity-affirming and identity-focused work.
+    check:
+      prompt: Which of these is always appropriate with a transgender client?
+      options:
+        - text: Identity-affirming practice, such as using the client’s correct name and pronouns
+          feedback: Identity-affirming practice is always appropriate. Identity-focused work depends on the client.
+          correct: true
+        - text: Identity-focused intervention that addresses gender identity directly
+          feedback: This is appropriate only when the client’s goals, the presentation, or an emerging intersection call for it.
+        - text: A gender identity goal in the treatment plan
+          feedback: The treatment plan needs a gender identity goal only if the client names one.
+  - slug: lesson-3
+    title: Affirming without centering
+    summary: Keeping the basics in the background, holding knowledge as a hypothesis, and checking in without spotlighting gender.
+    check:
+      prompt: At a first session, you want a new trans client to know you’re affirming. What does the module suggest?
+      options:
+        - text: Tell them you’ll use their correct pronouns
+          feedback: Announcing it turns a baseline expectation into a performance.
+        - text: Use their correct name and pronouns without comment
+          feedback: The absence of fanfare is the affirmation.
+          correct: true
+        - text: Mention your training in transgender-affirming care
+          feedback: This centers your learning and asks the client for credit.
+  - slug: lesson-4
+    title: Common traps
+    summary: Routine gender check-ins, defaulting to minority stress, announcing your training, asking the client to teach you, and surprise when gender isn’t central.
+    check:
+      prompt: A trans client says their low mood comes back every winter. What fits the module?
+      options:
+        - text: Explore how minority stress might be driving the low mood
+          feedback: Defaulting to minority stress can keep you from seeing the actual clinical picture.
+        - text: Assess and treat the seasonal pattern as you would for any client
+          feedback: A trans client with seasonal affective disorder has seasonal affective disorder.
+          correct: true
+        - text: Tell them you’re glad their transition isn’t the problem
+          feedback: Surprise that gender isn’t central reveals an assumption that trans clients are always in crisis.
+  - slug: lesson-5
+    title: Well clients and unexpected disclosures
+    summary: Working with thriving transgender clients, and what to do when gender surfaces months into unrelated work.
+    check:
+      prompt: Twelve weeks into social anxiety work, a client arrives shaken because a relative posted pre-transition photos with their deadname. What does the module recommend?
+      options:
+        - text: Acknowledge it briefly and return to the social anxiety plan
+          feedback: The moment deserves full attention. The plan can wait.
+        - text: Give the session to it, then follow the client’s lead about what comes next
+          feedback: You receive the disclosure with its weight and let the client decide whether it opens longer work.
+          correct: true
+        - text: Shift the treatment plan to focus on gender identity
+          feedback: This makes the disclosure the new center of treatment before the client has said it should be.
+  - slug: lesson-6
+    title: Conceptualization and treatment planning
+    summary: Assessment, case conceptualization, and treatment plans that lead with the presenting concern.
+    check:
+      prompt: A trans client’s goals are fewer panic attacks and better coping with work stress. What belongs in the treatment plan?
+      options:
+        - text: Those two goals, plus exploring their relationship to gender identity
+          feedback: Adding a gender goal the client didn’t name treats their identity as something to work on.
+        - text: Those two goals, with adaptations applied only if the clinical situation calls for them
+          feedback: The client’s goals are the client’s goals.
+          correct: true
+        - text: A panic protocol modified for transgender clients
+          feedback: Standard evidence-based treatment applies. Adaptations come in when the clinical situation calls for them.
+  - slug: lesson-7
+    title: Supervision and your own process
+    summary: Where the urge to apply your affirming knowledge comes from, and what to do with it.
+    check:
+      prompt: You keep wanting to bring gender into sessions with a client who hasn’t raised it. What does the module recommend?
+      options:
+        - text: Raise it once to clear the air
+          feedback: This acts on your anxiety in the client’s session.
+        - text: Bring the urge to supervision and explore what is driving it
+          feedback: The urge is the clinician’s material. Supervision is the place to work on it.
+          correct: true
+        - text: Read more about transgender experience until the worry settles
+          feedback: More knowledge doesn’t settle the urge to use it. Knowing when to use it is the skill.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: The coworker
+      setup: A trans client describes a conflict with a coworker over a shared project. Nothing in their account mentions gender.
+      options:
+        - text: Ask whether the coworker’s behavior might be related to their gender identity
+          feedback: This brings gender in before the client has, and it can feel like being reduced to one characteristic.
+        - text: Explore the conflict as presented, and stay alert in case the client brings identity in
+          feedback: You treat the presenting concern and keep the door open.
+          best: true
+        - text: Steer away from gender, even if the client mentions it
+          feedback: If the client raises it, it is relevant. Avoiding it fails the client too.
+    - title: The opening line
+      setup: A client seven years into transition comes weekly for panic attacks. You’ve been opening every session with “How are things going with your transition?”
+      options:
+        - text: Keep the check-in, since it shows you care
+          feedback: A routine gender check-in tells the client you see their gender as their most important characteristic.
+        - text: Open with the panic work, and use a broad check-in every few sessions
+          feedback: A broad prompt leaves room for gender without spotlighting it.
+          best: true
+        - text: Ask the client whether the check-in bothers them
+          feedback: Asking can help, and it also puts the work on the client. Start by changing the routine yourself.
+    - title: Doing well
+      setup: A trans client in couples work is settled in their identity and thriving. You notice you feel unsure of your role, since your affirming training isn’t coming into play.
+      options:
+        - text: Look for gender-related issues the client might be avoiding
+          feedback: This brings your discomfort into the client’s therapy.
+        - text: Do good couples work, and take your reaction to supervision
+          feedback: The reaction belongs to you. The client gets the therapy they came for.
+          best: true
+        - text: Refer the couple to a therapist without a gender specialty
+          feedback: Nothing about the case calls for a referral. You can be their therapist.
+    - title: Teach me
+      setup: You’re curious what dysphoria feels like for trans people in general, and you consider asking your client to explain it.
+      options:
+        - text: Ask, since the client is the expert on their experience
+          feedback: They are the expert on their own experience. Trans experience as a category is a different question, and the client isn’t your teacher.
+        - text: Ask about their own experience only when it’s relevant, and learn the rest through reading, training, and consultation
+          feedback: That investment belongs outside the session.
+          best: true
+        - text: Ask at the end of the session, once their agenda is covered
+          feedback: Their session time still goes to your learning, and it casts them as a representative of all trans people.
+    - title: The treatment plan
+      setup: A trans client is diagnosed with major depressive disorder, and nothing gender-related has come up. You’re writing the treatment plan.
+      options:
+        - text: Frame the plan around minority stress
+          feedback: Minority stress is background awareness here. Framing the plan around it makes their identity the problem.
+        - text: Write a standard plan for major depressive disorder, with your awareness of identity factors shaping how you carry it out
+          feedback: The plan centers the clinical need, and nothing about the client is hidden.
+          best: true
+        - text: Leave their gender identity out of the record
+          feedback: Their identity belongs in your understanding of them. The question is what organizes the plan.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What does the module call the tendency to see every presentation through a gender lens?
+      options:
+        - text: The overcorrection problem
+          correct: true
+        - text: Minority stress
+        - text: Cultural humility
+      explanation: Clinicians newly trained in affirming care can apply what they learned to every client, whether or not it fits.
+    - prompt: Who decides what therapy is about?
+      options:
+        - text: The clinician, based on the assessment
+        - text: The client
+          correct: true
+        - text: The clinician and supervisor together
+      explanation: The client gets to decide. The exploration of gender follows the client’s lead.
+    - prompt: Which is always appropriate with a transgender client?
+      options:
+        - text: Identity-focused interventions
+        - text: A gender identity treatment goal
+        - text: Identity-affirming practices
+          correct: true
+      explanation: Identity-affirming practice is always appropriate. Identity-focused work depends on the client’s goals and presentation.
+    - prompt: Why avoid telling a client, “I want you to know I’m going to use your correct pronouns”?
+      options:
+        - text: It turns a baseline expectation into a performance
+          correct: true
+        - text: It may not be true in every session
+        - text: It is too informal for a first session
+      explanation: Just use the correct pronouns. The absence of fanfare is the affirmation.
+    - prompt: How does the module suggest holding your knowledge about transgender experience?
+      options:
+        - text: As a conclusion to confirm
+        - text: As a hypothesis to listen for
+          correct: true
+        - text: As a treatment target
+      explanation: Your knowledge gives you possibilities to listen for. The client decides which ones matter.
+    - prompt: What do the module’s check-in prompts avoid?
+      options:
+        - text: Open-ended questions
+        - text: Any reference to the presenting concern
+        - text: Asking about gender, transition, or identity directly
+          correct: true
+      explanation: Each prompt opens a door the client can walk through or not.
+    - prompt: What is the risk of using minority stress as the default lens?
+      options:
+        - text: It can position the client’s identity as the problem
+          correct: true
+        - text: It underestimates discrimination
+        - text: It overlooks resilience factors
+      explanation: If every problem is attributed to being trans, the implicit message is that being trans is the problem.
+    - prompt: What does a clinician’s surprise that a trans client is settled in their identity reveal?
+      options:
+        - text: Appropriate positive regard
+        - text: An assumption that trans clients are always in crisis
+          correct: true
+        - text: Healthy clinical curiosity
+      explanation: Many transgender people are settled and living their lives. The surprise says more about the clinician’s expectations.
+    - prompt: How should the treatment plan for a trans client with major depressive disorder be framed?
+      options:
+        - text: Around gender dysphoria
+        - text: Around minority stress
+        - text: Around major depressive disorder, with identity factors shaping how it’s carried out
+          correct: true
+      explanation: The plan centers the clinical need. Awareness of identity factors informs how you carry it out.
+    - prompt: Where does a clinician’s urge to apply their affirming knowledge belong?
+      options:
+        - text: In supervision or consultation
+          correct: true
+        - text: In the session, so the client knows you’re prepared
+        - text: In the client’s treatment goals
+      explanation: The urge is the clinician’s material. Supervision is where to work on it.
+
+case_return:
+  intro: A trans man came to therapy after his mother died. In the seventh session he said his therapist was the first who didn’t try to connect everything to him being trans. Walk through his treatment again.
+  questions:
+    - What did this therapist likely do, session to session, that his earlier therapists didn’t?
+    - If his grief turned out to be tied to how his mother responded to his transition, how would you know, and how would you follow it?
+    - How would you keep what you know about transgender grief in the background while doing grief work with him?
+
+takeaways:
+  - The client decides what therapy is about. Follow their lead on when gender matters.
+  - Centering gender the client hasn’t raised is a clinical error that can look like affirming care.
+  - Use correct names and pronouns without comment. The absence of fanfare is the affirmation.
+  - Hold your knowledge as a hypothesis, and use broad check-ins that leave the door open.
+  - When gender surfaces unexpectedly, give it full attention and let the client decide what comes next.
+  - Lead assessment, conceptualization, and treatment planning with the presenting concern, and take your own urges to supervision.
+
+closing: |
+  This module changes how to read everything else in this course. Every other module is a resource to draw on when it is relevant, and none of them is a checklist to apply to every trans client who walks through the door.
+
+  Use the minority stress framework when the clinical picture calls for it, and reach for the grief work when grief is present. The modality adaptations are adjustments for when standard approaches need modification; they don’t replace your existing clinical training every time you see a trans client.
+
+  This returns to the principle established in Module 1: the client’s self-knowledge is the authority, and that authority extends to what therapy is about. The clinician’s expertise is in the therapeutic framework. The client’s expertise is in their own experience, including which parts of it need therapeutic attention at any given moment.
+
+  Singh (2018) put it plainly: resilience is not the absence of adversity, and wellness is not the absence of identity. Transgender clients who are doing well are people who are doing well, with no “despite being trans” attached. The clinician’s job is to support them in whatever they came in for, with the same skill and attention any client deserves.
+
+  *The deepest form of affirmation is seeing the whole person and trusting them to tell you which parts need your attention today.*
+
+reflection:
+  intro: These questions are designed for individual reflection or group discussion. They do not have right answers; they are meant to surface assumptions and build the clinical judgment this module describes. Your notes stay in this browser on this device; nothing is sent anywhere.
+  questions:
+    - Think about the last time you worked with a client from a marginalized population. Did you find yourself centering their identity in sessions, or following their lead about its relevance? What influenced your approach?
+    - Consider a transgender client who presents with generalized anxiety and makes no mention of gender-related stressors in the first three sessions. What is your instinct? To ask about gender? To wait? What clinical reasoning supports each choice?
+    - How would you describe the difference between being *prepared* to address gender-related concerns and *expecting* to address them? How does this distinction show up in your clinical behavior?
+    - Reflect on your own professional identity. If you have invested significant effort in building affirming competence, how does it feel when that competence isn’t needed in a particular therapeutic relationship? Where does that reaction belong?
+    - Consider the vignette that opens this module. The trans man’s comment, “You’re the first therapist I’ve had who doesn’t try to connect everything to me being trans,” implies a history of clinicians who did. What do you think those clinicians believed they were doing? What might they have done differently?
+    - How might you structure a treatment plan for a transgender client whose goals are entirely unrelated to gender identity? What adaptations, if any, would you include, and how would you decide?
