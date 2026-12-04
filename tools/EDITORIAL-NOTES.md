@@ -176,3 +176,7 @@ Tracked suggestions in Chapters 4 and 5 (21 in all). Once Cort accepts them, syn
 - Ch 5, centering euphoria: Ashley & Ells (2018) → Benestad (2010), “From gender dysphoria to gender euphoria,” *Sexologies*. Benestad added after Beischel; Beischel’s second author corrected to Gauvin, S. E. M.
 - Ch 5, stopping GAHT: MacKinnon et al. (2020) → MacKinnon et al. (2022), *JAMA Network Open*, on discontinuing or reversing gender-affirming treatment.
 - Deleted entries leave empty paragraphs in the reference lists; delete them when accepting.
+
+### Sync, December 4, 2026
+
+Synced the 21 accepted citation suggestions into Modules 4 and 5 (27 edits placed by `sync_from_doc.py`). Reference deletions and the new Ghoneim and Benestad entries were placed by hand because the tool could only partly match them. Removed from Module 4 references: Pfaff 2022, Rachlin 2018, Ashley 2019. Removed from Module 5 references: Ashley & Ells 2018, Defreyne 2019, Motta 2022. Replaced Alegría 2018 with Alegría 2010 and MacKinnon 2020 with MacKinnon 2022. Every in-text citation in both modules now has a reference entry.

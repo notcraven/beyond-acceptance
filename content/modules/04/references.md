@@ -1,4 +1,3 @@
-Ashley, F. (2019). The misuse of gender dysphoria: Toward greater conceptual clarity in transgender health. *Perspectives on Psychological Science, 14*(6), 1099–1116. https://doi.org/10.1177/1745691619872987
 
 Beischel, W. J., Gauvin, S. E. M., & van Anders, S. M. (2022). “A little shiny gender breakthrough”: Community understandings of gender euphoria. *International Journal of Transgender Health, 23*(3), 274–294. https://doi.org/10.1080/26895269.2021.1915223
 
@@ -9,6 +8,8 @@ De Roo, C., Tilleman, K., T’Sjoen, G., & De Sutter, P. (2016). Fertility optio
 Deutsch, M. B. (2012). Use of the informed consent model in the provision of cross-sex hormone therapy: A survey of the practices of selected clinics. *International Journal of Transgenderism, 13*(3), 140–146. https://doi.org/10.1080/15532739.2011.675233
 
 Deutsch, M. B. (Ed.). (2016). *Guidelines for the primary and gender-affirming care of transgender and gender nonbinary people* (2nd ed.). University of California, San Francisco, Center of Excellence for Transgender Health. https://transcare.ucsf.edu/guidelines
+
+Ghoneim, M. M., & O’Hara, M. W. (2016). Depression and postoperative complications: An overview. *BMC Surgery, 16*, Article 5. https://doi.org/10.1186/s12893-016-0120-y
 
 Hembree, W. C., Cohen-Kettenis, P. T., Gooren, L., Hannema, S. E., Meyer, W. J., Murad, M. H., Rosenthal, S. M., Safer, J. D., Tangpricha, V., & T’Sjoen, G. G. (2017). Endocrine treatment of gender-dysphoric/gender-incongruent persons: An Endocrine Society clinical practice guideline. *The Journal of Clinical Endocrinology & Metabolism, 102*(11), 3869–3903. https://doi.org/10.1210/jc.2017-01658
 
@@ -27,10 +28,6 @@ Mizock, L., & Lundquist, C. (2016). Missteps in psychotherapy with transgender c
 Morrison, S. D., Vyas, K. S., Motakef, S., Gast, K. M., Chung, M. T., Rashidi, V., Satterwhite, T., Kuzon, W. M., & Cederna, P. S. (2016). Facial feminization: Systematic review of the literature. *Plastic and Reconstructive Surgery, 137*(6), 1759–1770. https://doi.org/10.1097/PRS.0000000000002171
 
 Nahata, L., Tishelman, A. C., Caltabellotta, N. M., & Quinn, G. P. (2017). Low fertility preservation utilization among transgender youth. *Journal of Adolescent Health, 61*(1), 40–44. https://doi.org/10.1016/j.jadohealth.2016.12.012
-
-Pfaff, K. (2022). Post-surgical depression: Recognizing and managing emotional responses after gender-affirming procedures. *Transgender Health, 7*(4), 295–303. https://doi.org/10.1089/trgh.2021.0055
-
-Rachlin, K. (2018). The gatekeeping role in transgender healthcare. In L. Erickson-Schroth (Ed.), *Trans bodies, trans selves: A resource for the transgender community* (2nd ed., pp. 224–245). Oxford University Press.
 
 Schulz, S. L. (2018). The informed consent model of transgender care: An alternative to the diagnosis of gender dysphoria. *Journal of Humanistic Psychology, 58*(1), 72–92. https://doi.org/10.1177/0022167817745217
 

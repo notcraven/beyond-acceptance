@@ -11,7 +11,7 @@ Module 4 described the emotional trajectories of testosterone and estrogen in cl
 
 For many transgender clients, the period before hormone therapy is marked by emotional distance more than emotional intensity. Dysphoria does not always present as acute distress. Often it feels like muffling: emotions happen behind glass, the body is a vehicle they operate instead of live in, and feelings arrive muted and leave without being fully processed (Bockting et al., 2013). Clients may have spent years in this state without naming it, because it was the only emotional baseline they knew.
 
-When GAHT begins, that muffling often lifts. Feeling the emotional volume rise, gradually for some and dramatically for others, can be one of the most disorienting and meaningful experiences of a client’s life. Qualitative research with transgender adults has consistently documented this phenomenon of emotional “awakening” in the early months of hormone therapy (Defreyne et al., 2019; Motta et al., 2022).
+When GAHT begins, that muffling often lifts. Feeling the emotional volume rise, gradually for some and dramatically for others, can be one of the most disorienting and meaningful experiences of a client’s life. Many clients describe this as an emotional “awakening” in the early months of hormone therapy.
 
 !!! case ""
     Darian, a transmasculine client three months into testosterone, described it this way: “It’s like I’ve been listening to music through a wall my whole life, and someone just opened the door. Everything is louder. Not worse—louder. Sadness is louder. Anger is louder. But so is the good stuff. I heard a song on the way here and I got chills. Actual chills. I don’t think that’s ever happened to me before.”
@@ -27,7 +27,7 @@ For many clients, this reawakening is the point of hormone therapy, or at least 
 
 Of the emotional changes associated with testosterone, the shift in crying is one that clinicians are least prepared for and clients are most affected by, so it gets its own section.
 
-Many clients on testosterone describe a significant reduction in their ability to cry. For most people the tears do not disappear entirely, but the threshold rises, sometimes dramatically (Defreyne et al., 2019). A client who used to cry freely may find that sadness now arrives without that release and sits in the body as pressure, tightness, or a heaviness behind the eyes that never breaks. A client who used to process grief through tears may find that outlet closed without warning and without a replacement.
+Many clients on testosterone describe a significant reduction in their ability to cry. For most people the tears do not disappear entirely, but the threshold rises, sometimes dramatically. A client who used to cry freely may find that sadness now arrives without that release and sits in the body as pressure, tightness, or a heaviness behind the eyes that never breaks. A client who used to process grief through tears may find that outlet closed without warning and without a replacement.
 
 !!! case ""
     Jordan had been on testosterone for eight months when his grandmother died. He described sitting at the funeral, surrounded by family members weeping, feeling the grief as an enormous weight in his chest, and being unable to cry. “I wanted to,” he said. “I could feel it right there. But it wouldn’t come out. And then I felt guilty, like maybe I didn’t love her enough. And then I felt angry—at myself, at the testosterone, at all of it.”
@@ -54,7 +54,7 @@ If testosterone often narrows the channel, estrogen often widens it, and the wid
 
     She laughed about it. But then she got serious. “The thing is, I’ve wanted this my whole life. I’ve wanted to feel things this way. And now that I do, it’s—it’s a lot. It’s amazing. And it’s a lot.”
 
-Clients on estrogen frequently describe emotions as fuller, with more color and more dimension (Motta et al., 2022). Sadness arrives with weight and complexity instead of as a flat, gray mood. Joy becomes physical: a warmth in the chest, a lightness that is not metaphorical. For clients who have spent years experiencing emotions through what felt like a filter, this higher-definition emotional world can be everything they wanted and still genuinely overwhelming.
+Clients on estrogen frequently describe emotions as fuller, with more color and more dimension. Sadness arrives with weight and complexity instead of as a flat, gray mood. Joy becomes physical: a warmth in the chest, a lightness that is not metaphorical. For clients who have spent years experiencing emotions through what felt like a filter, this higher-definition emotional world can be everything they wanted and still genuinely overwhelming.
 
 This creates two clinical challenges. First, the client may not have coping strategies calibrated for this much emotional input; they are learning to regulate a system whose operating parameters just changed. Second, the broadening can make clients more vulnerable to interpersonal hurt, more reactive to conflict, and more easily overwhelmed by stressors that they previously handled with detachment. **This is not pathology.** It is the emotional consequence of having the right hormones in a system that had been running on the wrong ones, and the adjustment period is real.
 

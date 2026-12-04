@@ -61,7 +61,7 @@ During recovery, clients may need more frequent sessions. Post-surgical recovery
 
 After recovery, clients may experience a complex mix of relief, grief, and recalibration. Relief that the procedure is done. Grief that it didn’t resolve everything, or grief about the years before it was possible. Recalibration of identity and body image as they adjust to living in a body that has changed.
 
-Some clients experience a period of post-surgical depression that is distinct from regret and more closely resembles the post-operative emotional dip that is well-documented across many types of surgery (Pfaff, 2022). **Knowing this pattern exists helps you normalize it without dismissing it.**
+Some clients experience a period of post-surgical depression that is distinct from regret and more closely resembles the post-operative emotional dip that is well-documented across many types of surgery (Ghoneim & O’Hara, 2016). **Knowing this pattern exists helps you normalize it without dismissing it.**
 
 #### What You Should Never Do
 

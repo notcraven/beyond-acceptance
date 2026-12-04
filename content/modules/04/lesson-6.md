@@ -37,7 +37,7 @@ The early months of hormone therapy, or the weeks following surgery, are periods
 - joy and relief that may feel unfamiliar or anxiety-producing for clients who have spent years in distress.
 
 !!! important "On Joy"
-    Don’t overlook the positive emotions. Clinicians are trained to look for distress, and that training is important. But clients who are finally accessing care they have needed for years often experience a kind of euphoria that is deeply meaningful: what Ashley (2019) termed gender euphoria. Make space for it. Celebrate what is going well, even as you hold space for what is hard. A client who comes to session grinning because their voice cracked for the first time deserves a therapist who understands why that matters. Joy is clinically significant (Beischel et al., 2022). **If you only ask about what is hard, you’ll only hear about what is hard.**
+    Don’t overlook the positive emotions. Clinicians are trained to look for distress, and that training is important. But clients who are finally accessing care they have needed for years often experience a kind of euphoria that is deeply meaningful: what is often called gender euphoria (Beischel et al., 2022). Make space for it. Celebrate what is going well, even as you hold space for what is hard. A client who comes to session grinning because their voice cracked for the first time deserves a therapist who understands why that matters. Joy is clinically significant (Beischel et al., 2022). **If you only ask about what is hard, you’ll only hear about what is hard.**
 
 ### After Medical Transition
 

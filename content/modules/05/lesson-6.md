@@ -45,7 +45,7 @@ Your role is to help them make the connection if they haven’t, normalize it if
     - Discontinuation is not the same as detransition or regret.
     - Follow the client’s process without reassuring them they are still trans.
 
-Some clients stop GAHT permanently. The reasons are diverse: health complications, a decision that the physical changes are sufficient, a shift in identity or desired presentation, financial barriers that become insurmountable, or any number of other factors specific to the individual (MacKinnon et al., 2020). **A client who stops hormones is still your client.** Their identity has not changed because their medical care has.
+Some clients stop GAHT permanently. The reasons are diverse: health complications, a decision that the physical changes are sufficient, a shift in identity or desired presentation, financial barriers that become insurmountable, or any number of other factors specific to the individual (MacKinnon et al., 2022). **A client who stops hormones is still your client.** Their identity has not changed because their medical care has.
 
 !!! caution "Caution"
     Do not conflate discontinuation with detransition or regret. A client who stops testosterone because they have achieved the changes they wanted is not detransitioning. A client who pauses estrogen for a medical reason is not having second thoughts. And even a client who is genuinely reconsidering their relationship with GAHT deserves a therapist who explores that reconsideration without judgment, without anxiety, and (this is the hard one) without the impulse to reassure them that they are still trans. Follow their process; it belongs to them.

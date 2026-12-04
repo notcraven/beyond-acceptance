@@ -9,7 +9,7 @@ GAHT does not happen in isolation. As the client changes, the people around them
 
 ### Partners
 
-When a client starts hormone therapy, their partner also begins a change they did not choose, may not have anticipated, and may not have language for (Alegría, 2018). A partner who married a woman and is now watching her spouse become a man is facing a reconfiguration of attraction, identity, and the future they imagined.
+When a client starts hormone therapy, their partner also begins a change they did not choose, may not have anticipated, and may not have language for (Alegría, 2010). A partner who married a woman and is now watching her spouse become a man is facing a reconfiguration of attraction, identity, and the future they imagined.
 
 A partner who fell in love with someone before hormones may feel both support for the transition and grief for the body and person they are losing access to. **These are not transphobic reactions. They are human ones, and they deserve clinical space.**
 
