@@ -24,7 +24,7 @@ Light, A. D., Obedin-Maliver, J., Sevelius, J. M., & Kerns, J. L. (2014). Transg
 
 Mizock, L., & Lundquist, C. (2016). Missteps in psychotherapy with transgender clients: Promoting gender sensitivity in counseling and psychological practice. *Psychology of Sexual Orientation and Gender Diversity, 3*(2), 148–155. https://doi.org/10.1037/sgd0000177
 
-Morrison, S. D., Vyas, K. S., Motakef, S., Gould, D. J., Chung, M. T., Rashidi, V., Satterwhite, T., & Kuzon, W. M. (2020). Facial feminization: Systematic review of the literature. *Plastic and Reconstructive Surgery, 145*(3), 663–674. https://doi.org/10.1097/PRS.0000000000006567
+Morrison, S. D., Vyas, K. S., Motakef, S., Gast, K. M., Chung, M. T., Rashidi, V., Satterwhite, T., Kuzon, W. M., & Cederna, P. S. (2016). Facial feminization: Systematic review of the literature. *Plastic and Reconstructive Surgery, 137*(6), 1759–1770. https://doi.org/10.1097/PRS.0000000000002171
 
 Nahata, L., Tishelman, A. C., Caltabellotta, N. M., & Quinn, G. P. (2017). Low fertility preservation utilization among transgender youth. *Journal of Adolescent Health, 61*(1), 40–44. https://doi.org/10.1016/j.jadohealth.2016.12.012
 

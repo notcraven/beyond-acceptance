@@ -33,7 +33,7 @@ The following isn’t exhaustive. **It is designed to give you a working familia
 | --- | --- |
 | Vaginoplasty | Construction of a vagina and vulva, typically using penile and scrotal tissue. A major procedure with significant recovery and aftercare requirements, including a dilation regimen. Some clients pursue this; many don’t. |
 | Breast augmentation | Pursued if hormone therapy doesn’t produce desired development. The same procedure performed for cisgender women. Not unique to trans patients. |
-| Facial feminization surgery (FFS) | A set of procedures to soften facial features shaped by testosterone (brow contouring, rhinoplasty, jaw reshaping, tracheal shave). Often described as one of the most impactful interventions for reducing social dysphoria (Morrison et al., 2020). |
+| Facial feminization surgery (FFS) | A set of procedures to soften facial features shaped by testosterone (brow contouring, rhinoplasty, jaw reshaping, tracheal shave). Often described as one of the most impactful interventions for reducing social dysphoria (Morrison et al., 2016). |
 | Voice surgery | Procedures to raise vocal pitch. Less commonly pursued than voice training. Results vary. |
 | Hair removal (laser/electrolysis) | Not surgery, but a significant component of many transitions. Time-consuming, painful, expensive, and often not covered by insurance. |
 

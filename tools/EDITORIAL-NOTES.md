@@ -136,7 +136,7 @@ Built from the PART TWO section and Chapter 4, using the doc as of December 4 (i
 ### References to check in Chapter 4
 
 - **Pfaff (2022)**, “Post-surgical depression…,” *Transgender Health, 7*(4): I couldn’t find this article, and its DOI (10.1089/trgh.2021.0055) doesn’t resolve to it. It supports the sentence about post-surgical depression in Lesson 4.4. Please confirm the source or replace it.
-- **Morrison et al.**: the systematic review “Facial feminization: Systematic review of the literature” is 2016, *Plastic and Reconstructive Surgery, 137*(6), 1759–1770, https://doi.org/10.1097/PRS.0000000000002171. The 2020 *PRS* article by Morrison and colleagues is a different study (prospective quality-of-life outcomes after FFS). The reference mixes the two.
+- **Morrison et al.**: fixed December 4, 2026, in the doc and on the site (2016, *Plastic and Reconstructive Surgery, 137*(6), 1759–1770; authors corrected to Gast and Cederna). The issue and pages were re-suggested in the doc after the first suggestion lost them.
 - **Rachlin (2018)**: the second edition of *Trans Bodies, Trans Selves* is 2022, subtitled *A Resource by and for Transgender Communities*. The year, subtitle, and page range need checking.
 - **Ashley (2019)** is cited for coining “gender euphoria.” That article is about the misuse of “gender dysphoria”; the term “gender euphoria” predates it. Beischel et al. (2022) may be the better sole citation there.
 - **Mizock & Lundquist (2016)** is a qualitative study of clinician missteps. The sentence citing it says clinician knowledge is “a significant predictor” of trust, disclosure, and retention, which is stronger than that study supports.

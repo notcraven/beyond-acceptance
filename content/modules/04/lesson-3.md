@@ -30,7 +30,7 @@ Feminizing hormone therapy typically involves estrogen (administered orally, sub
 
 **Estrogen doesn’t change the voice.** Vocal cord thickening from testosterone-driven puberty is permanent (Hembree et al., 2017). Clients who want a higher pitch will pursue voice training or, less commonly, surgical intervention. If your client is working on their voice, understand that this is an ongoing, effortful process that can be emotionally exhausting.
 
-**Estrogen doesn’t change bone structure.** Brow ridge, jaw, shoulder width, and height don’t change. This is a significant and persistent source of dysphoria for many transfeminine clients. **Features that estrogen can’t alter are often the ones that most affect how a person is perceived by others**, which is why facial feminization surgery is often described by clients as one of the most impactful interventions available (Morrison et al., 2020).
+**Estrogen doesn’t change bone structure.** Brow ridge, jaw, shoulder width, and height don’t change. This is a significant and persistent source of dysphoria for many transfeminine clients. **Features that estrogen can’t alter are often the ones that most affect how a person is perceived by others**, which is why facial feminization surgery is often described by clients as one of the most impactful interventions available (Morrison et al., 2016).
 
 **Estrogen doesn’t eliminate facial hair.** Hair may become finer, but removal requires separate treatment. Facial hair is often one of the most distressing sources of ongoing dysphoria for transfeminine clients: it requires active, daily management and serves as a persistent reminder of the body’s testosterone-driven history.
 
