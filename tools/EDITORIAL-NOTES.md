@@ -162,3 +162,17 @@ Judging by their titles, several citations don’t support the sentences they’
 - **Alegría (2018)**, on parents of transgender children and youth, is cited for partners.
 - **Ashley & Ells (2018)**, on insurance coverage of facial feminization surgery, is cited for centering euphoria over dysphoria.
 - **MacKinnon et al. (2020)**, on pre-transition assessments, is cited for reasons clients stop GAHT.
+
+### Citation fixes suggested in the doc, December 4, 2026
+
+Tracked suggestions in Chapters 4 and 5 (21 in all). Once Cort accepts them, sync Modules 4 and 5 from the doc and update both references.md files.
+
+- Ch 4, alliance sentence: reworded to what Mizock & Lundquist (2016) found (education burdening). The old wording claimed clinician knowledge “predicts” trust, disclosure, and retention.
+- Ch 4, Rachlin (2018), twice: replaced with Mizock & Lundquist (2016) (gatekeeping is one of the missteps clients reported) and Schulz (2018). Rachlin’s entry deleted. Ashley (2019, *Journal of Medical Ethics*), on gatekeeping and referral letters, is a closer fit for the letter sentence if Cort wants to add it; it is already in Chapter 8’s references.
+- Ch 4, “what Ashley (2019) termed gender euphoria” → “what is often called gender euphoria (Beischel et al., 2022).” **Ashley (2019, *Perspectives*) is now uncited in Chapter 4, but its entry is identical to another chapter’s, so it could not be removed by find-and-replace. Delete it by hand.**
+- Ch 4, Pfaff (2022) → Ghoneim & O’Hara (2016), *BMC Surgery*, a review of depression after surgery. Pfaff’s entry deleted; Ghoneim’s added after Deutsch (2016).
+- Ch 5, emotional “awakening”: “Qualitative research … has consistently documented” → “Many clients describe this as an emotional ‘awakening’.” Defreyne and Motta citations removed here and from the crying and estrogen sentences. No verifiable study was found for those three claims, so they now stand as client descriptions without citations. Both references deleted.
+- Ch 5, partners: Alegría (2018, parents of trans youth) → Alegría (2010), relationship challenges after disclosure, *Journal of Psychiatric and Mental Health Nursing*.
+- Ch 5, centering euphoria: Ashley & Ells (2018) → Benestad (2010), “From gender dysphoria to gender euphoria,” *Sexologies*. Benestad added after Beischel; Beischel’s second author corrected to Gauvin, S. E. M.
+- Ch 5, stopping GAHT: MacKinnon et al. (2020) → MacKinnon et al. (2022), *JAMA Network Open*, on discontinuing or reversing gender-affirming treatment.
+- Deleted entries leave empty paragraphs in the reference lists; delete them when accepting.
