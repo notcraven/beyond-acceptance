@@ -120,6 +120,8 @@ These apply to objectives, key points, quiz items, scenarios, feedback, UI text,
 - No "not X but Y" or "this isn't X, this is Y" constructions.
 - Curly quotes and apostrophes throughout.
 - Cort's preferred deliverable format for documents is docx, and deliverables should be paste-ready.
+
+**Humanizer passes (Cort, December 4, 2026):** the course should sound approachable and conversational, not like a textbook. Use contractions throughout (“let us” → “let’s,” “do not” → “don’t,” “will not” → “won’t,” “should not” → “shouldn’t,” “does not” → “doesn’t,” “it is” → “it’s,” and so on). Keep the full form where it carries emphasis (“Everything was not fine”) or appears in a quoted ethics code, a citation, or a reference entry. Contractions apply to Claude-written course text too: key points, quiz items, scenarios, and feedback.
 - Challenge when appropriate; ask clarifying questions before expensive work.
 
 ## Cross-reference map
