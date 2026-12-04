@@ -224,13 +224,13 @@ Several citations don’t appear to support the sentences they’re attached to.
 
 - **Worthington & Dillon (2011)** is a comment on another article about measuring multicultural competence. It doesn’t describe clinicians “overcentering” identity.
 - **Owen et al. (2011)**, as listed, is about racial and ethnic microaggressions in therapy. It doesn’t draw an enacted versus performed competence distinction.
-- **Kivlighan, Hooley, & Englar-Carlson (2019)**: the chapter, the book title (“The psychology of group perception”), and the editors couldn’t be matched to a real publication. Multicultural orientation is usually credited to Owen and colleagues (Owen, 2013; Owen et al., 2011, “Client perceptions of therapists’ multicultural orientation”).
+- **Kivlighan, Hooley, & Englar-Carlson (2019)**: the chapter, the book title (“The psychology of group perception”), and the editors couldn’t be matched to a real publication. The multicultural orientation framework is usually credited to Jesse Owen and colleagues; the right source still needs to be found and checked.
 - **Rider et al. (2019)** surveyed nurses and physicians about adolescent transgender health. It doesn’t address affirming versus identity-focused care or what clients hear.
 - **Shelton & Delgado-Romero (2011)** studied sexual orientation microaggressions reported by LGBQ clients. It doesn’t cover clients “across marginalized identities” or clinicians advertising their competence.
 - **Hansen et al. (2006)** surveyed psychologists’ multicultural practices. It doesn’t show clinicians struggling with clients who lack the expected presentation.
 - **Katz-Wise et al. (2018)** is about sexual orientation fluidity among gender minority adults. It doesn’t validate the PHQ-9.
 - **Persons, Hong, & Guthrie (2018)** is a general CBT case formulation chapter. It doesn’t present a model “for transgender clients.”
-- **Burkard et al. (2006)**, as listed, is about therapist self-disclosure in cross-cultural counseling. A different 2006 Burkard et al. article on culturally responsive supervision (Journal of Counseling Psychology, 53(3), 288–301) may be the intended source.
+- **Burkard et al. (2006)**, as listed, is about therapist self-disclosure in cross-cultural counseling. A different 2006 Burkard et al. article on culturally responsive and unresponsive cross-cultural supervision, also in the Journal of Counseling Psychology, may be the intended source; check it before swapping.
 - **Matsuno & Israel (2018)** is the TRIM resilience intervention model. Whether it draws the identity-affirming versus identity-focused distinction should be confirmed.
 - **Singh (2018)** is quoted as saying “resilience is not the absence of adversity, and wellness is not the absence of identity.” Confirm the wording exists in the workbook or rephrase it as a paraphrase.
 - **Applegarth & Nuttall (2016):** confirm the “whole person, not a transition story” client statement.
