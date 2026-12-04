@@ -76,14 +76,14 @@ lessons:
           feedback: You make room for the joy and invite him to say what it means.
           correct: true
         - text: Say it’s great, then ask what has been hard this week
-          feedback: Moving past joy to get to the “real” work teaches clients to bring only what is hard.
+          feedback: Moving past joy to get to the “real” work teaches clients to bring only what’s hard.
         - text: “Wow, you look so much more masculine!”
           feedback: Commenting on a client’s body, even positively, can feel invasive. Invite his experience instead.
   - slug: lesson-4
     title: Partners and family
     summary: How a client’s changes ripple through partners and family, and how to hold more than one person’s experience.
     check:
-      prompt: In a couples session, a partner says she misses her partner’s old laugh and doesn’t feel allowed to say so. What is your role?
+      prompt: In a couples session, a partner says she misses her partner’s old laugh and doesn’t feel allowed to say so. What’s your role?
       options:
         - text: Encourage her to focus on supporting her partner through the transition
           feedback: This silences grief she is already holding back. It tends to come out elsewhere.
@@ -109,13 +109,13 @@ lessons:
     title: When the plan changes
     summary: Dose changes, method switches, breaks, and discontinuation, and the emotions each can carry.
     check:
-      prompt: A client pausing testosterone to pursue pregnancy says her anxiety is back and she feels ashamed of needing hormones to feel stable. What is your role?
+      prompt: A client pausing testosterone to pursue pregnancy says her anxiety is back and she feels ashamed of needing hormones to feel stable. What’s your role?
       options:
         - text: Help her connect the anxiety to the hormonal shift and normalize it without shame
           feedback: The hormonal environment that reshaped her emotions is temporarily absent. Making that connection eases the shame.
           correct: true
         - text: Explore whether the pause reflects doubt about her transition
-          feedback: A break from hormones is not evidence of doubt about identity.
+          feedback: A break from hormones isn’t evidence of doubt about identity.
         - text: Treat it as a recurrence of her earlier anxiety disorder
           feedback: The underlying conditions haven’t returned. The hormonal environment has changed.
   - slug: lesson-7
@@ -164,7 +164,7 @@ practice:
           feedback: You validate a common nonbinary experience and stay within your scope.
           best: true
         - text: Ask whether wanting a lower dose means they’re unsure about transitioning
-          feedback: Wanting some changes and not others is not uncertainty about identity.
+          feedback: Wanting some changes and not others isn’t uncertainty about identity.
     - title: The pause
       setup: A client paused estrogen for a medical reason. She says some features she was relieved to lose are coming back, and she feels like she is going backward.
       options:
@@ -174,7 +174,7 @@ practice:
           feedback: The in-between can be a painful place to live. Holding it is the work.
           best: true
         - text: Explore whether the medical issue might be a reason to reconsider estrogen
-          feedback: A medical pause is not second thoughts. This introduces a doubt she didn’t bring.
+          feedback: A medical pause isn’t second thoughts. This introduces a doubt she didn’t bring.
     - title: Stopping
       setup: A client has decided to stop testosterone because he has the changes he wanted. You notice an urge to reassure him that he is still trans.
       options:
@@ -204,7 +204,7 @@ quiz:
           correct: true
         - text: Crying becomes more frequent at first
       explanation: For most people the tears don’t disappear entirely, but they become harder to reach.
-    - prompt: What is the clinical risk when a client on testosterone can’t cry during grief?
+    - prompt: What’s the clinical risk when a client on testosterone can’t cry during grief?
       options:
         - text: Missing a medication side effect that needs a dose change
         - text: Misreading it either as depression or as “just the hormones”
@@ -231,7 +231,7 @@ quiz:
         - text: A human reaction that deserves clinical space
           correct: true
         - text: A reason to slow the client’s transition
-      explanation: These are not transphobic reactions. The partner’s grief and the client’s transition are both real.
+      explanation: These aren’t transphobic reactions. The partner’s grief and the client’s transition are both real.
     - prompt: What new experience does the module describe for many transfeminine clients after transition?
       options:
         - text: A fear of men that now lives in the body, often with guilt
@@ -239,7 +239,7 @@ quiz:
         - text: Relief at no longer being noticed in public
         - text: Less concern for personal safety than before
       explanation: Many understood the dangers women face long before transition. What changes is feeling it from the inside.
-    - prompt: In the minority stress framework, what is the social world’s response to a client’s changing body?
+    - prompt: In the minority stress framework, what’s the social world’s response to a client’s changing body?
       options:
         - text: A proximal stressor rooted in the client’s own beliefs
         - text: A distal stressor that shapes the client’s internal experience
@@ -253,13 +253,13 @@ quiz:
         - text: The hormonal environment that changed how anxiety moved through the body is temporarily absent
           correct: true
       explanation: The body doesn’t know about the plan to resume. It responds to the hormones it has now.
-    - prompt: A client stops testosterone because they have the changes they wanted. What is this?
+    - prompt: A client stops testosterone because they have the changes they wanted. What’s this?
       options:
         - text: A decision about medical care that says nothing definitive about identity
           correct: true
         - text: A form of detransition
         - text: A sign of regret to explore gently
-      explanation: Discontinuation is not detransition or regret. Follow the client’s process.
+      explanation: Discontinuation isn’t detransition or regret. Follow the client’s process.
 
 case_return:
   intro: AJ came in four months into testosterone, having almost punched a wall. Marty started forming a mood disorder checklist, then slowed down and asked how the anger felt different. Walk through the session again.

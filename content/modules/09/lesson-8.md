@@ -49,7 +49,7 @@ Your clinical work with these clients requires cultural humility, a willingness 
 ### Working with Interpreters and Across Language
 
 !!! keypoints "Key points"
-    - Gender vocabulary does not always translate.
+    - Gender vocabulary doesn’t always translate.
     - Brief interpreters and check that the interpretation feels accurate to the client.
     - Small communities can make interpreter confidentiality a real concern.
 
@@ -78,7 +78,7 @@ Others find that weight gain from hormone therapy triggers complex feelings, bot
 
 !!! keypoints "Key points"
     - Rural clients may have few affirming providers and little anonymity.
-    - Telehealth helps but does not solve privacy, internet, or pharmacy access.
+    - Telehealth helps but doesn’t solve privacy, internet, or pharmacy access.
 
 Transgender people in rural areas face a distinct set of challenges: fewer or no affirming medical providers within a reasonable distance, limited mental health options, smaller and more visible communities where anonymity is impossible, and often more socially conservative environments where the cost of visibility is higher (Horvath et al., 2014). A client who must drive three hours to see an endocrinologist, who has no local support group, and who is the only visibly transgender person in their town is managing a form of isolation that shapes every aspect of their experience.
 

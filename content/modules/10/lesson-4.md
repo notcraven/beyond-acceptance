@@ -44,9 +44,9 @@ Transgender clients, particularly those who feel guilty about the impact of thei
 ### When the Relationship Ends
 
 !!! keypoints "Key points"
-    - An ending can reflect needs that cannot coexist in this relationship.
+    - An ending can reflect needs that can’t coexist in this relationship.
     - Support both partners’ grief without casting transition as a mistake or as the cause.
-    - A partner who leaves is not automatically transphobic.
+    - A partner who leaves isn’t automatically transphobic.
 
 Sometimes, despite love and genuine effort, the relationship does not survive. The ending is no failure; it recognizes that the partners need different things that cannot coexist within this particular relationship. The clinical work in this scenario includes grief support for both parties, helping the transitioning partner process the guilt and loss without internalizing it as evidence that transition was a mistake, and helping the non-transitioning partner grieve without positioning the other person’s identity as the thing that “destroyed” the relationship.
 

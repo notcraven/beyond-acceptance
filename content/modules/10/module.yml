@@ -34,7 +34,7 @@ lessons:
           feedback: A parent afraid for their child’s safety needs help with the fear itself.
           correct: true
         - text: As a sign the family is in the immediate acceptance pattern
-          feedback: Fear can show up in several patterns, and it is distinct from acceptance.
+          feedback: Fear can show up in several patterns, and it’s distinct from acceptance.
   - slug: lesson-2
     title: Bringing family into the room
     summary: What to settle with the client first, and a structure for the family session.
@@ -42,9 +42,9 @@ lessons:
       prompt: When a family member joins a session, whose relationship with you takes priority?
       options:
         - text: The family’s, since you are now doing family therapy
-          feedback: A family session does not make you a family therapist with equal allegiance to everyone.
+          feedback: A family session doesn’t make you a family therapist with equal allegiance to everyone.
         - text: Your client’s, and everyone in the room should know that
-          feedback: You are your client’s clinician, inviting others in for the client’s benefit.
+          feedback: You’re your client’s clinician, inviting others in for the client’s benefit.
           correct: true
         - text: Whoever is most distressed in the session
           feedback: Following the distress is how a family member’s grief takes over the room.
@@ -65,11 +65,11 @@ lessons:
     title: Romantic partnerships
     summary: The partner’s experience, supporting couples, endings, and when to refer.
     check:
-      prompt: A partner decides they cannot stay in the relationship after their spouse transitions. How does the module frame this?
+      prompt: A partner decides they can’t stay in the relationship after their spouse transitions. How does the module frame this?
       options:
         - text: As transphobia the clinician should challenge
-          feedback: A partner who leaves is not automatically transphobic. Orientation and attraction are not choices.
-        - text: As a decision that reflects the partner’s autonomy, even when it is painful
+          feedback: A partner who leaves isn’t automatically transphobic. Orientation and attraction aren’t choices.
+        - text: As a decision that reflects the partner’s autonomy, even when it’s painful
           feedback: Respecting the transitioning partner’s identity also means respecting the other partner’s autonomy.
           correct: true
         - text: As evidence that the transition was a mistake
@@ -85,8 +85,8 @@ lessons:
         - text: The parent-child relationship, family stability, and the level of conflict between parents
           feedback: Children with a loving, present, consistent parent do as well as children of cisgender parents.
           correct: true
-        - text: The child’s age when they are told
-          feedback: Age shapes how you explain things. It is not the main predictor of adjustment.
+        - text: The child’s age when they’re told
+          feedback: Age shapes how you explain things. It’s not the main predictor of adjustment.
   - slug: lesson-6
     title: Siblings, extended family, and chosen family
     summary: The wider family circle, chosen family as family, and grief for the family that could have been.
@@ -117,7 +117,7 @@ lessons:
     title: Coming out at work
     summary: The stakes of workplace disclosure, institutional systems, and the range of colleague responses.
     check:
-      prompt: A client is weighing when to come out at work. What is your role?
+      prompt: A client is weighing when to come out at work. What’s your role?
       options:
         - text: Encourage early disclosure to reduce concealment stress
           feedback: The decision is the client’s. Pushing toward a milestone takes it from them.
@@ -132,7 +132,7 @@ lessons:
     check:
       prompt: A client says, “I’m finally myself at work, so why do I feel like I lost something?” What fits best?
       options:
-        - text: Remind them that they are finally being themselves
+        - text: Remind them that they’re finally being themselves
           feedback: That skips the loss, which is real even when the transition is right.
         - text: Name the grief for the professional identity they built
           feedback: This is disenfranchised grief in a professional context, real and socially unrecognized.
@@ -157,7 +157,7 @@ practice:
       setup: In a family session, a mother weeps that she is “losing my son.” Your client, her daughter, sits silent beside her.
       options:
         - text: Comfort the mother and ask your client to reassure her
-          feedback: That asks your client to absorb grief that is being placed on her.
+          feedback: That asks your client to absorb grief that’s being placed on her.
         - text: Validate the grief, and name that the person beside her is the same child she has always loved
           feedback: This holds the grief and redirects it to her expectations, where it belongs.
           best: true
@@ -167,7 +167,7 @@ practice:
       setup: A client tells you she has paused hormones because her wife is struggling, and she plans to wait until her wife is ready.
       options:
         - text: Support the pause, since the marriage comes first
-          feedback: A relationship cannot be built on one person’s suppression.
+          feedback: A relationship can’t be built on one person’s suppression.
         - text: Gently name the pattern and explore what the pause is costing her
           feedback: Naming it lets her look at whose adjustment is setting the pace of her transition.
           best: true
@@ -179,7 +179,7 @@ practice:
         - text: Explain gender identity thoroughly so the child understands
           feedback: Young children think concretely. Reassurance matters more than a full explanation.
         - text: Keep it simple, name what will change, and make clear that her love stays the same
-          feedback: Young children mainly want to know that their parent is still their parent and that they are safe.
+          feedback: Young children mainly want to know that their parent is still their parent and that they’re safe.
           best: true
         - text: Wait until the child is old enough to understand
           feedback: Children notice changes and tension. Honest, simple answers help more than silence.
@@ -192,7 +192,7 @@ practice:
           feedback: The decision is hers, and permission to change it from year to year eases the pressure.
           best: true
         - text: Tell her that skipping it is the healthiest choice
-          feedback: There is no universally correct answer. Help her find hers.
+          feedback: There’s no universally correct answer. Help her find hers.
 
 quiz:
   pass: 80
@@ -214,7 +214,7 @@ quiz:
       explanation: In conditional acceptance, the client has to keep calculating which parts of themselves are welcome.
     - prompt: Which ground rule belongs in place before a family member joins a session?
       options:
-        - text: Correct name and pronouns will be used, and the client’s identity is not up for debate
+        - text: Correct name and pronouns will be used, and the client’s identity isn’t up for debate
           correct: true
         - text: Each person may question the other’s life choices
         - text: The family member speaks last
@@ -233,7 +233,7 @@ quiz:
         - text: The client’s full medical plan, so the family can prepare
         - text: Whatever the clinician thinks the family needs to know
       explanation: The client controls the information flow, even in a family session.
-    - prompt: You are a client’s individual therapist, and the couple wants relationship work. What is often the best structure?
+    - prompt: You’re a client’s individual therapist, and the couple wants relationship work. What’s often the best structure?
       options:
         - text: Refer to a couples therapist with competence in gender transition and continue the individual work
           correct: true
@@ -245,9 +245,9 @@ quiz:
         - text: Keep them out of managing the parent’s emotions and out of parental conflict
           correct: true
         - text: Ask them to act as an ally in disputes with the other parent
-        - text: Wait until they are adults to tell them
+        - text: Wait until they’re adults to tell them
       explanation: Adolescents need honesty, space, and room for anger, embarrassment, and confusion.
-    - prompt: A client’s chosen family distrusts her biological family. What is your role?
+    - prompt: A client’s chosen family distrusts her biological family. What’s your role?
       options:
         - text: Help her see what each system provides and resist pressure to choose one
           correct: true
@@ -256,14 +256,14 @@ quiz:
       explanation: Both forms of family can coexist if the client can navigate the different demands of each.
     - prompt: Most of a client’s colleagues are supportive, and one is actively hostile. How does the module frame this?
       options:
-        - text: It is still a workplace with an active threat
+        - text: It’s still a workplace with an active threat
           correct: true
         - text: The support balances out the hostility
         - text: One hostile colleague is an HR matter outside clinical work
       explanation: Workplace harassment is a clinical problem as well as an HR one, and the treatment plan should account for it.
     - prompt: You notice you want a client’s parent to come around. What should you do?
       options:
-        - text: Ask whose need that hope serves, and take it to supervision if it is yours
+        - text: Ask whose need that hope serves, and take it to supervision if it’s yours
           correct: true
         - text: Steer sessions toward reconciliation
         - text: Share the hope with the client as encouragement
@@ -279,7 +279,7 @@ case_return:
 takeaways:
   - The client’s identity is the reality the family adjusts to. Support the family’s process without asking the client to shrink.
   - Family responses shift over time. Fear, grief, and misinformation often drive resistance, and each responds to a different intervention.
-  - Client first, always. Settle what the client wants, whether it is safe, and the ground rules before anyone else joins a session.
+  - Client first, always. Settle what the client wants, whether it’s safe, and the ground rules before anyone else joins a session.
   - Partners, children, siblings, and chosen family each go through their own adjustment, and each deserves clinical attention.
   - Prepare clients for family events and workplace transition ahead of time, and make room for the grief that comes with them.
   - Notice when your own family history pulls you toward an outcome, and keep the work centered on the client’s wellbeing.

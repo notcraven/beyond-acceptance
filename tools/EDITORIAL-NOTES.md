@@ -414,3 +414,15 @@ Differences from the doc:
   - Kept as is: Brill & Pepper for the parent reframe and for misinformation, since both claims are about parents. Malpas (2011) is kept for family-session structure, because no adult-focused source found supports those specific points as well.
   - Reference list: five entries added and De Cuypere removed. Cheso sits one place out of order (after Coleman), and so does Thornton (after Wahlig).
 - After Cort resolves the suggestions, sync Module 10 and fix its references.md by hand.
+
+## Contraction pass, Chapters 5 to 10, December 4, 2026
+
+Cort asked for an approachable, conversational voice: contractions throughout (“do not” → “don’t,” “it is” → “it’s,” “let us” → “let’s”). Chapters 1 to 4 are already in Cort’s voice and were left alone.
+- **Doc:** about 600 tracked suggestions across Chapters 5 to 10, made with `tools/contractions.py`. It skips headings, reference lists, and text inside quotation marks. It also leaves the full form where contracting reads wrong:
+  - “who they are.” and “the person they are now”
+  - “work on it is,” where “it” is an object
+  - “arriving there is,” where “there” is a place
+  - two emphatic lines in Chapter 10: “Everything was not fine” and “the client’s identity is not negotiable”
+- One borderline suggestion Cort may want to reject: “all of it’s the work” (Chapter 5).
+- Mechanics: a suggestion’s find text can’t reach into an earlier pending suggestion or across a hidden line break inside a callout box, and list markers (“- ”) aren’t doc text. The script handles all three. Already-sent requests are in `contr_sent.json`.
+- **Site:** contractions applied to Claude-written text in Modules 5 to 10, 99 lines in all (key points, objectives, quick checks, scenarios, quiz items, case-return intros, takeaways), using `tools/contract_site.py`. Cort’s lesson prose, openings, closings, and reflection questions will arrive through the doc sync once he resolves the suggestions.

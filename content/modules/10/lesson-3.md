@@ -3,7 +3,7 @@
 !!! keypoints "Key points"
     - Validate a parent’s grief without positioning the client as its cause.
     - The parent is gaining a truer picture of their child; the grief belongs with their expectations.
-    - Some families will not shift, and then the work turns to supporting the client through that loss.
+    - Some families won’t shift, and then the work turns to supporting the client through that loss.
 
 This is one of the most common and most delicate dynamics in family work around gender transition. A parent sits in your office, weeping, talking about how they are “losing their daughter” or “losing their son.” The grief is genuine. It fills the room. And sitting beside them is your client, watching a parent mourn the person they never actually were, trying to decide whether to comfort the parent or defend themselves.
 

@@ -31,7 +31,7 @@ lessons:
       prompt: A colleague says a transgender client’s depression must come from the stress of being trans. How does the minority stress model reframe this?
       options:
         - text: Being transgender is a risk factor for depression in its own right
-          feedback: The model places the excess stress in the social environment. Being transgender does not cause mental illness.
+          feedback: The model places the excess stress in the social environment. Being transgender doesn’t cause mental illness.
         - text: The distress comes from living in a society structured around cisgender norms
           feedback: Locating the distress in the environment tells the client their pain makes sense given what they are facing.
           correct: true
@@ -58,7 +58,7 @@ lessons:
       options:
         - text: Explore whether the reaction reflects a cognitive distortion
           feedback: The client is reacting to the comment plus everything before it. Calling it a distortion misses the accumulation.
-        - text: Ask how this one landed on top of everything else they have been carrying
+        - text: Ask how this one landed on top of everything else they’ve been carrying
           feedback: You see the accumulation as well as the trigger.
           correct: true
         - text: Help them see that the stranger probably meant no harm
@@ -75,7 +75,7 @@ lessons:
           feedback: Neither tracking nor avoidance is pathological, and both deserve exploration.
           correct: true
         - text: Redirect to coping skills, since politics falls outside therapy
-          feedback: Redirecting tells the client their political reality is not a legitimate clinical concern, when it is one.
+          feedback: Redirecting tells the client their political reality isn’t a legitimate clinical concern, when it’s one.
   - slug: lesson-5
     title: Proximal stressors and the cascade
     summary: Internalized transphobia, concealment, hypervigilance, and the anticipation of rejection, and how they feed on the stressors outside.
@@ -88,7 +88,7 @@ lessons:
           feedback: A resolved past trauma and an ongoing threat call for different interventions.
           correct: true
         - text: Treat it as PTSD with standard trauma-focused care
-          feedback: That assessment might be correct, or it might be describing a threat that is still present.
+          feedback: That assessment might be correct, or it might be describing a threat that’s still present.
   - slug: lesson-6
     title: Resilience factors
     summary: Community, affirming relationships, identity pride, and affirming care, and why each is an intervention target.
@@ -96,7 +96,7 @@ lessons:
       prompt: A Black nonbinary client says the local trans support group didn’t feel like it was for them. What does the module recommend?
       options:
         - text: Encourage them to keep attending, since community is protective
-          feedback: Community protects only when it is affirming and accessible for this specific client.
+          feedback: Community protects only when it’s affirming and accessible for this specific client.
         - text: Assess whether the community spaces available to them are affirming and accessible, and explore other options
           feedback: You assess fit as well as availability.
           correct: true
@@ -111,10 +111,10 @@ lessons:
         - text: As wrong, since the anxiety is a response to the environment
           feedback: The diagnosis can be correct. Without the environmental context it is incomplete.
         - text: As correct and incomplete until you account for the stressors maintaining the anxiety
-          feedback: The minority stress lens adds context that shapes the treatment plan. It is not an alternative diagnosis.
+          feedback: The minority stress lens adds context that shapes the treatment plan. It’s not an alternative diagnosis.
           correct: true
         - text: As secondary to exploring the client’s gender identity
-          feedback: The client’s gender identity is not the problem being treated.
+          feedback: The client’s gender identity isn’t the problem being treated.
   - slug: lesson-8
     title: Treatment planning and common misses
     summary: Two-track treatment plans in practice, and the patterns that undermine the framework even when clinicians know it.
@@ -133,10 +133,10 @@ practice:
   intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
   scenarios:
     - title: The distortion that isn’t
-      setup: You are using CBT with a client who says, “People at work will always see me as a fraud.” It looks like a distortion. A coworker misgenders them every week.
+      setup: You’re using CBT with a client who says, “People at work will always see me as a fraud.” It looks like a distortion. A coworker misgenders them every week.
       options:
         - text: Challenge the thought with evidence against it
-          feedback: First check whether the thought is an accurate reading of a hostile environment. Here, there is evidence for it.
+          feedback: First check whether the thought is an accurate reading of a hostile environment. Here, there’s evidence for it.
         - text: Ask what has happened at work that supports the thought before deciding whether to challenge it
           feedback: You check the intervention against the framework before you apply it.
           best: true
@@ -161,7 +161,7 @@ practice:
           feedback: A framework helps the client understand why it hurts as much as it does.
           best: true
         - text: Suggest they skip holidays until she changes
-          feedback: That may be a decision for later. Leading with it skips the loss they are describing.
+          feedback: That may be a decision for later. Leading with it skips the loss they’re describing.
     - title: No obvious trigger
       setup: A client who was managing well comes in sleeping worse and pulling away from friends, with no clear trigger. Their state legislature just introduced a bill on gender-affirming care.
       options:
@@ -177,7 +177,7 @@ practice:
       options:
         - text: Keep the focus on their stated goals, since their resilience is high
           feedback: Resilience moderates stress without eliminating it.
-        - text: Keep asking about stressors over time, alongside what is going well
+        - text: Keep asking about stressors over time, alongside what’s going well
           feedback: Minority stress is chronic, and it shifts with the political climate and the client’s visibility.
           best: true
         - text: Have them rate their minority stress at every session
@@ -210,7 +210,7 @@ quiz:
       explanation: Proximal stressors are the internal processes that develop under chronic external threat.
     - prompt: Why might a client’s reaction to one incident of misgendering look out of proportion?
       options:
-        - text: It is a response to the accumulation of many similar events
+        - text: It’s a response to the accumulation of many similar events
           correct: true
         - text: It reflects a cognitive distortion
         - text: Hormones have heightened their sensitivity
@@ -231,11 +231,11 @@ quiz:
       explanation: The client is using past rejection to predict the future. Validate the pattern without reinforcing the expectation.
     - prompt: When is relaxation-focused treatment for hypervigilance likely to feel dismissive or even dangerous?
       options:
-        - text: When the hypervigilance responds to a threat that is still present
+        - text: When the hypervigilance responds to a threat that’s still present
           correct: true
         - text: When the original trauma has been resolved
         - text: When the client is new to therapy
-      explanation: You cannot ask a client to lower their guard where their guard is keeping them safe.
+      explanation: You can’t ask a client to lower their guard where their guard is keeping them safe.
     - prompt: Which protective factor does the module call one of the most consistently documented?
       options:
         - text: Completing medical transition
@@ -249,8 +249,8 @@ quiz:
         - text: Family involvement in treatment
         - text: The environmental and structural context producing and maintaining the symptoms
           correct: true
-      explanation: Track one treats the presenting symptoms. Track two addresses what is producing them, and each informs the other.
-    - prompt: What does it mean that you are part of the model?
+      explanation: Track one treats the presenting symptoms. Track two addresses what’s producing them, and each informs the other.
+    - prompt: What does it mean that you’re part of the model?
       options:
         - text: Your competence is a resilience factor and your incompetence is a stressor
           correct: true
@@ -268,7 +268,7 @@ case_return:
 takeaways:
   - Minority stress places much of a client’s distress in their environment. Ask what stressors you aren’t accounting for.
   - Distal stressors are what happens to the client, and clients often won’t mention them unless you ask.
-  - Proximal stressors are adaptations. Before you challenge a belief, check whether it is an accurate reading of a hostile environment.
+  - Proximal stressors are adaptations. Before you challenge a belief, check whether it’s an accurate reading of a hostile environment.
   - The political climate is a chronic stressor for transgender clients, whether or not a law names them.
   - Resilience factors are intervention targets, and your competence is one of them.
   - A complete plan treats the symptoms and addresses the context producing them.
@@ -285,7 +285,7 @@ closing: |
   The model is a lens for every session, every presenting concern, and every case conceptualization, well beyond a single “minority stress session.” It changes how you see everything else.
 
 reflection:
-  intro: Think about a transgender or nonbinary client you are currently working with, or a hypothetical one based on what you have read. If your answers to questions five or six lead to changes in your clinical approach, that is a sign that you are growing, which is what this module is for. Your notes stay in this browser on this device; nothing is sent anywhere.
+  intro: Think about a transgender or nonbinary client you’re currently working with, or a hypothetical one based on what you have read. If your answers to questions five or six lead to changes in your clinical approach, that’s a sign that you’re growing, which is what this module is for. Your notes stay in this browser on this device; nothing is sent anywhere.
   questions:
     - "What distal stressors are active in this client’s life right now? Not historically: right now."
     - What proximal stressors might be present that I have not yet explored? Where might internalized transphobia, concealment burden, or anticipation of rejection be operating beneath the surface of what the client is telling me?

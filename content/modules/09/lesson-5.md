@@ -30,7 +30,7 @@ Some clients with chronic illness describe what might be called *body fatigue:* 
 
 !!! keypoints "Key points"
     - Mental health conditions were long used to deny or delay transition.
-    - A diagnosis does not invalidate gender identity or justify withholding care.
+    - A diagnosis doesn’t invalidate gender identity or justify withholding care.
     - Treat both at once; affirming care often helps the mental health condition.
 
 This intersection requires particular care because of the historical entanglement between mental health diagnosis and access to gender-affirming care. For decades, mental health conditions were used as reasons to deny or delay transition (Ashley, 2019). The legacy of that gatekeeping means that many transgender clients with mental health disabilities (depression, anxiety, PTSD, bipolar disorder, personality disorders, psychotic disorders) arrive in your office with a reasonable fear that their mental health history will be used against them.

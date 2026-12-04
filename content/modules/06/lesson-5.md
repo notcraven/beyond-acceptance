@@ -23,7 +23,7 @@ A single reframe will not resolve it. The work needs a clinician who can sit wit
 
 !!! keypoints "Key points"
     - Concealment means constant self-monitoring that never stops.
-    - Hypervigilance may be a response to a threat that is still present.
+    - Hypervigilance may be a response to a threat that’s still present.
     - Ask where hypervigilance comes from before deciding how to treat it.
 
 The cognitive and emotional labor of concealment is one of the most underappreciated stressors in transgender experience. For clients who are not out in all contexts, or who are out but do not consistently “pass” as cisgender, daily life involves constant calculation: Is this environment safe? Can I use my real name here? Will this person react? What happens if they notice? What am I revealing right now that I did not intend to reveal?

@@ -34,7 +34,7 @@ The Human Rights Campaign’s tracking of fatal violence against transgender peo
 ### Compounded Minority Stress
 
 !!! keypoints "Key points"
-    - Racism and transphobia interact; they do not simply add together.
+    - Racism and transphobia interact; they don’t simply add together.
     - Clients like Cam track gender safety and racial safety at the same time.
     - Trans women of color face transmisogyny layered on racism.
 

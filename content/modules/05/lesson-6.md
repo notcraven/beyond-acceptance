@@ -42,8 +42,8 @@ Your role is to help them make the connection if they haven’t, normalize it if
 
 !!! keypoints "Key points"
     - Clients stop GAHT for many reasons; their identity doesn’t change with their care.
-    - Discontinuation is not the same as detransition or regret.
-    - Follow the client’s process without reassuring them they are still trans.
+    - Discontinuation isn’t the same as detransition or regret.
+    - Follow the client’s process without reassuring them they’re still trans.
 
 Some clients stop GAHT permanently. The reasons are diverse: health complications, a decision that the physical changes are sufficient, a shift in identity or desired presentation, financial barriers that become insurmountable, or any number of other factors specific to the individual (MacKinnon et al., 2022). **A client who stops hormones is still your client.** Their identity has not changed because their medical care has.
 

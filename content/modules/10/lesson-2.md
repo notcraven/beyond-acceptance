@@ -2,7 +2,7 @@
 
 !!! keypoints "Key points"
     - Settle four questions with the client before any family member joins a session.
-    - Ask what the client wants, whether it is safe, who the client is, and what the ground rules are.
+    - Ask what the client wants, whether it’s safe, who the client is, and what the ground rules are.
     - Your allegiance stays with your client, and everyone in the room should know it.
 
 This is where the clinical work gets complicated. You may have a client who wants their family involved in therapy. You may have a family member who reaches out independently, like the wife in the opening vignette. You may be asked to facilitate a conversation that both parties are dreading. Each scenario requires careful thinking about structure, boundaries, and therapeutic goals.

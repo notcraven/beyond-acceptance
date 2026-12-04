@@ -42,7 +42,7 @@ lessons:
       prompt: Before referring a client of color to a trans support group, what should you ask yourself?
       options:
         - text: Whether the group is affirming of gender identity
-          feedback: That matters, and it is only part of the question.
+          feedback: That matters, and it’s only part of the question.
         - text: Whether the space is safe for all of who the client is, or only one part
           feedback: A space affirming of gender and unprepared for race is a partial resource.
           correct: true
@@ -52,7 +52,7 @@ lessons:
     title: Race, culture, and gender beyond the binary
     summary: Considerations across specific communities, and gender frameworks that predate Western transgender identity.
     check:
-      prompt: A client describes their gender using a culturally specific identity and does not call themselves transgender. What fits best?
+      prompt: A client describes their gender using a culturally specific identity and doesn’t call themselves transgender. What fits best?
       options:
         - text: Explain how their identity fits the Western transgender framework
           feedback: Translating their experience into Western categories can erase it.
@@ -83,7 +83,7 @@ lessons:
         - text: Stabilize the PTSD first, then revisit transition
           feedback: Sequencing care this way repeats the old gatekeeping pattern.
         - text: Treat the PTSD and support the transition at the same time
-          feedback: A mental health condition does not invalidate gender identity or justify delaying care.
+          feedback: A mental health condition doesn’t invalidate gender identity or justify delaying care.
           correct: true
         - text: Refer out, since the case is too complex for one therapist
           feedback: Complexity calls for holding both needs, and often for coordination with other providers.
@@ -91,7 +91,7 @@ lessons:
     title: Faith and spirituality
     summary: Religious harm, holding the tension between faith and identity, and faith-integrated affirming care.
     check:
-      prompt: A client is still attending a church that isn’t fully affirming. What is your role?
+      prompt: A client is still attending a church that isn’t fully affirming. What’s your role?
       options:
         - text: Help them see that staying is a form of denial
           feedback: Assuming denial closes doors that should stay open.
@@ -111,13 +111,13 @@ lessons:
         - text: As possible ambivalence about transition
           feedback: A cost barrier is a cost barrier. It says nothing about readiness.
         - text: As therapeutic material, including grief and frustration about cost
-          feedback: The grief of wanting care you cannot afford is grief.
+          feedback: The grief of wanting care you can’t afford is grief.
           correct: true
   - slug: lesson-8
     title: Immigration and other intersections
     summary: Documents, asylum, isolation, interpreters, body size, rural life, and the justice system.
     check:
-      prompt: An undocumented client says the trans support group keeps urging everyone to call their senator. What is going on?
+      prompt: An undocumented client says the trans support group keeps urging everyone to call their senator. What’s going on?
       options:
         - text: The group is asking for visibility that carries deportation risk for this client
           feedback: Visibility means something different when it can lead to detention or deportation.
@@ -172,7 +172,7 @@ practice:
           feedback: Theological questions are clinical territory for the client. Staying with them honors that.
           best: true
         - text: Suggest the client find a more affirming church before going further
-          feedback: That may come later, and it skips the meaning they are making right now.
+          feedback: That may come later, and it skips the meaning they’re making right now.
     - title: Triage
       setup: A client says their landlord is being racist this week, they can’t deal with gender stuff on top of it, and their last therapist kept bringing up dysphoria anyway.
       options:
@@ -204,7 +204,7 @@ quiz:
           correct: true
         - text: Ilan Meyer, to describe minority stress in LGB populations
         - text: Derald Wing Sue, to describe multicultural counseling competence
-      explanation: Crenshaw introduced intersectionality in 1989 to show that discrimination against Black women could not be understood through race alone or gender alone.
+      explanation: Crenshaw introduced intersectionality in 1989 to show that discrimination against Black women couldn’t be understood through race alone or gender alone.
     - prompt: Which group faces the highest rates of violence, homelessness, poverty, and HIV within the LGBTQ+ community?
       options:
         - text: White transgender men
@@ -226,7 +226,7 @@ quiz:
           correct: true
         - text: Research on Arab Americans is restricted by privacy law
       explanation: Being counted as White makes their health disparities invisible in the data that should inform practice.
-    - prompt: What is the most important clinical implication of the overlap between autism and gender diversity?
+    - prompt: What’s the most important clinical implication of the overlap between autism and gender diversity?
       options:
         - text: Autistic clients need longer assessment before transition
         - text: Autism is no reason to question the validity of a client’s gender identity
@@ -236,9 +236,9 @@ quiz:
     - prompt: A client’s depression is significant. How does the module say gender-affirming care fits?
       options:
         - text: It should wait until the depression is in remission
-        - text: It is often itself an intervention for the depression
+        - text: It’s often itself an intervention for the depression
           correct: true
-        - text: It is unrelated to the client’s mental health
+        - text: It’s unrelated to the client’s mental health
       explanation: A mental health condition is no reason to delay care, and affirming care often helps the condition.
     - prompt: What is “body fatigue” in clients with chronic illness?
       options:
@@ -252,7 +252,7 @@ quiz:
         - text: As a stressor, since religious institutions often harm trans people
         - text: As a resilience factor, a stressor, or both, depending on the client
           correct: true
-        - text: Outside the conceptualization, since it is a personal matter
+        - text: Outside the conceptualization, since it’s a personal matter
       explanation: Faith often sustains and harms at once. Your job is to help the client hold that complexity.
     - prompt: What does an intersectional treatment plan look like?
       options:
@@ -270,7 +270,7 @@ quiz:
       explanation: A referral made with honesty and care is a better outcome than well-intentioned incompetence.
 
 case_return:
-  intro: Cam left a support group after twenty minutes, welcomed as trans and unseen as Black, and asked why every space that is safe for one part of him is unsafe for another. Walk through that moment again.
+  intro: Cam left a support group after twenty minutes, welcomed as trans and unseen as Black, and asked why every space that’s safe for one part of him is unsafe for another. Walk through that moment again.
   questions:
     - Which systems of power are active in Cam’s life, and how do they interact in his relationship with his mother?
     - How would you revisit the referral with him, and what would you look for in the next space you suggest?

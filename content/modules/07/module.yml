@@ -24,7 +24,7 @@ lessons:
     title: Sometimes gender isn’t the point
     summary: The paradox at the center of this module, and what overcorrection looks like in practice.
     check:
-      prompt: A trans client reports insomnia after a car accident. What is the affirming response?
+      prompt: A trans client reports insomnia after a car accident. What’s the affirming response?
       options:
         - text: Explore whether hypervigilance related to being trans is behind the sleep problem
           feedback: This reaches for gender before the client has indicated it matters.
@@ -106,7 +106,7 @@ lessons:
       options:
         - text: Raise it once to clear the air
           feedback: This acts on your anxiety in the client’s session.
-        - text: Bring the urge to supervision and explore what is driving it
+        - text: Bring the urge to supervision and explore what’s driving it
           feedback: The urge is the clinician’s material. Supervision is the place to work on it.
           correct: true
         - text: Read more about transgender experience until the worry settles
@@ -124,7 +124,7 @@ practice:
           feedback: You treat the presenting concern and keep the door open.
           best: true
         - text: Steer away from gender, even if the client mentions it
-          feedback: If the client raises it, it is relevant. Avoiding it fails the client too.
+          feedback: If the client raises it, it’s relevant. Avoiding it fails the client too.
     - title: The opening line
       setup: A client seven years into transition comes weekly for panic attacks. You’ve been opening every session with “How are things going with your transition?”
       options:
@@ -149,7 +149,7 @@ practice:
       setup: You’re curious what dysphoria feels like for trans people in general, and you consider asking your client to explain it.
       options:
         - text: Ask, since the client is the expert on their experience
-          feedback: They are the expert on their own experience. Trans experience as a category is a different question, and the client isn’t your teacher.
+          feedback: They’re the expert on their own experience. Trans experience as a category is a different question, and the client isn’t your teacher.
         - text: Ask about their own experience only when it’s relevant, and learn the rest through reading, training, and consultation
           feedback: That investment belongs outside the session.
           best: true
@@ -196,7 +196,7 @@ quiz:
         - text: It turns a baseline expectation into a performance
           correct: true
         - text: It may not be true in every session
-        - text: It is too informal for a first session
+        - text: It’s too informal for a first session
       explanation: Just use the correct pronouns. The absence of fanfare is the affirmation.
     - prompt: How does the module suggest holding your knowledge about transgender experience?
       options:
@@ -212,7 +212,7 @@ quiz:
         - text: Asking about gender, transition, or identity directly
           correct: true
       explanation: Each prompt opens a door the client can walk through or not.
-    - prompt: What is the risk of using minority stress as the default lens?
+    - prompt: What’s the risk of using minority stress as the default lens?
       options:
         - text: It can position the client’s identity as the problem
           correct: true
@@ -268,7 +268,7 @@ closing: |
   *The deepest form of affirmation is seeing the whole person and trusting them to tell you which parts need your attention today.*
 
 reflection:
-  intro: These questions are designed for individual reflection or group discussion. They do not have right answers; they are meant to surface assumptions and build the clinical judgment this module describes. Your notes stay in this browser on this device; nothing is sent anywhere.
+  intro: These questions are designed for individual reflection or group discussion. They don’t have right answers; they’re meant to surface assumptions and build the clinical judgment this module describes. Your notes stay in this browser on this device; nothing is sent anywhere.
   questions:
     - Think about the last time you worked with a client from a marginalized population. Did you find yourself centering their identity in sessions, or following their lead about its relevance? What influenced your approach?
     - Consider a transgender client who presents with generalized anxiety and makes no mention of gender-related stressors in the first three sessions. What is your instinct? To ask about gender? To wait? What clinical reasoning supports each choice?

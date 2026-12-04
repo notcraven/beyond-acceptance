@@ -53,7 +53,7 @@ lessons:
           feedback: Something essential is gone, and no one in his life recognizes it as a loss.
           correct: true
         - text: Grief for a living person isn’t real grief
-          feedback: It is real grief. Others not recognizing it is what makes it disenfranchised.
+          feedback: It’s real grief. Others not recognizing it is what makes it disenfranchised.
         - text: He could repair the relationship if he corrected her less
           feedback: This puts the work on David and misses the loss.
   - slug: lesson-3
@@ -99,14 +99,14 @@ lessons:
     title: Meaning-making and grief alongside joy
     summary: Constructing meaning from loss, finding the through line, and holding grief and joy at once.
     check:
-      prompt: Talking about a joyful birthday party, Sofia cries about her mother, who died before she came out. What is the clinical task?
+      prompt: Talking about a joyful birthday party, Sofia cries about her mother, who died before she came out. What’s the clinical task?
       options:
         - text: Return to the joy of the party so the session ends on a positive note
           feedback: Choosing the joy tells her the grief doesn’t belong.
         - text: Hold both without collapsing either one
           feedback: The tears belong to the same moment as the joy.
           correct: true
-        - text: Focus on the grief, since it is more clinically significant
+        - text: Focus on the grief, since it’s more clinically significant
           feedback: Prioritizing the grief is still choosing sides.
   - slug: lesson-7
     title: Collective grief and working with grief
@@ -116,7 +116,7 @@ lessons:
       options:
         - text: Suggest they cut back on watching the news
           feedback: This minimizes a proportionate reaction to real conditions.
-        - text: Acknowledge that what they feel makes sense, given what is happening to their community
+        - text: Acknowledge that what they feel makes sense, given what’s happening to their community
           feedback: Collective grief is proportionate, and it deserves space.
           correct: true
         - text: Tell them it must be so hard, in a tone of shared helplessness
@@ -199,7 +199,7 @@ quiz:
           correct: true
         - text: Elisabeth Kübler-Ross
         - text: Robert Neimeyer
-      explanation: Doka described grief that is not socially sanctioned, openly acknowledged, or publicly mourned.
+      explanation: Doka described grief that’s not socially sanctioned, openly acknowledged, or publicly mourned.
     - prompt: Why does disenfranchised grief often look like treatment-resistant depression?
       options:
         - text: Grief always turns into depression over time
@@ -218,7 +218,7 @@ quiz:
       options:
         - text: They tell the client their grief is excessive
           correct: true
-        - text: They are factually inaccurate
+        - text: They’re factually inaccurate
         - text: They take too much session time
       explanation: Sit with the grief before moving to hope. Hope comes once the client has been allowed to grieve.
     - prompt: What does grieving a prior self indicate?
@@ -235,12 +235,12 @@ quiz:
         - text: Oscillation between loss and restoration orientations
           correct: true
       explanation: Healthy grieving moves back and forth between confronting loss and building forward.
-    - prompt: A client grieves for most of a session, then asks brightly about their next medical appointment. What is happening?
+    - prompt: A client grieves for most of a session, then asks brightly about their next medical appointment. What’s happening?
       options:
-        - text: They are moving to restoration
+        - text: They’re moving to restoration
           correct: true
-        - text: They are avoiding their feelings
-        - text: They are in denial
+        - text: They’re avoiding their feelings
+        - text: They’re in denial
       explanation: Both movements are therapeutic. Follow the oscillation without directing it.
     - prompt: In meaning-making work, whose work is constructing meaning?
       options:
@@ -248,7 +248,7 @@ quiz:
         - text: The client’s
           correct: true
         - text: The family’s, with the clinician’s guidance
-      explanation: The clinician creates the conditions. Some losses are simply endured, and that is acceptable too.
+      explanation: The clinician creates the conditions. Some losses are simply endured, and that’s acceptable too.
     - prompt: How should a client’s grief after news of anti-trans legislation be understood?
       options:
         - text: As an overreaction to news coverage
@@ -260,7 +260,7 @@ quiz:
       options:
         - text: Its criteria assume a discrete bereavement event
           correct: true
-        - text: It is not in the DSM-5-TR
+        - text: It’s not in the DSM-5-TR
         - text: It applies only to children
       explanation: Trans grief is rarely discrete and may oscillate for years as healthy processing.
 
@@ -275,7 +275,7 @@ takeaways:
   - Much of what transgender clients grieve is disenfranchised, so name it as grief when you hear it.
   - Trans grief takes many forms, including lost relationships, lost safety, lost time, a prior self, the body’s limits, and the unlived life.
   - Grief often arrives looking like depression, anger, numbness, or avoidance.
-  - Follow the client’s oscillation between loss and restoration; it is how healthy grieving works.
+  - Follow the client’s oscillation between loss and restoration; it’s how healthy grieving works.
   - Grief and joy coexist. Hold both without choosing sides or rushing to silver linings.
   - Collective and political grief is proportionate to real conditions. Check your assessment before you pathologize grief.
 

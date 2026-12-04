@@ -16,7 +16,7 @@ The clinical impact of religious rejection is significant and specific. **Along 
 ### Holding the Tension
 
 !!! keypoints "Key points"
-    - Do not assume a religious client is in denial or that leaving faith settled anything.
+    - Don’t assume a religious client is in denial or that leaving faith settled anything.
     - Place faith in the resilience column, the stressor column, or both.
     - Theological questions are clinical territory for the client.
 

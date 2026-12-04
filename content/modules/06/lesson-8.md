@@ -35,7 +35,7 @@ Track two might include strategies for managing news exposure without complete a
 !!! keypoints "Key points"
     - Reassess minority stress over time.
     - Attend to distal and proximal stressors alike.
-    - Resilience moderates stress without erasing it, and you are part of the model.
+    - Resilience moderates stress without erasing it, and you’re part of the model.
 
 Even clinicians who are aware of the minority stress model can fall into patterns that undermine its application. These are the most common errors. If you recognize yourself in any of them, treat it as a growth edge.
 

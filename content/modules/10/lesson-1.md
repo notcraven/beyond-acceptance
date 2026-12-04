@@ -3,7 +3,7 @@
 !!! keypoints "Key points"
     - Transition belongs to the client, and its effects move through the whole relational system.
     - The client’s identity is the reality the system adjusts to, and never the problem to manage.
-    - Hold both truths: the family’s pain is real, and the client’s identity is not negotiable.
+    - Hold both truths: the family’s pain is real, and the client’s identity isn’t negotiable.
 
 Gender transition is often discussed as an individual experience, one person’s journey toward authenticity, and it is that. It is also relational. Every transgender person exists within a web of relationships, and when they begin to live as themselves, the whole web feels it: parents recalibrate, siblings reconsider, partners renegotiate, children adapt, and friends decide. The transition belongs to the client, but its effects belong to the system (Lev, 2004; Zamboni, 2006).
 

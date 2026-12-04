@@ -16,7 +16,7 @@ It is grief for things that never happened and for people who are still alive; g
 ## Disenfranchised Grief: When the World Does Not Recognize Your Loss
 
 !!! keypoints "Key points"
-    - Disenfranchised grief is grief that society does not recognize as legitimate.
+    - Disenfranchised grief is grief that society doesn’t recognize as legitimate.
     - Transgender grief is disenfranchised in nearly every way Doka described.
     - Name it as grief before you reframe, reassure, or fix.
 

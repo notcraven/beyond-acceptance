@@ -1,7 +1,7 @@
 ## Socioeconomic Status and Economic Realities
 
 !!! keypoints "Key points"
-    - Money shapes what is possible, prioritized, and deferred in nearly every session.
+    - Money shapes what’s possible, prioritized, and deferred in nearly every session.
     - Transition costs touch hormones, surgery, documents, and more.
     - Financial grief, anger, and shame are therapeutic material.
 
