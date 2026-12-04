@@ -265,11 +265,17 @@ def build():
         render("wrapup.html", base + "wrap-up.html", step=sp["wrap-up"],
                refs_html=md(refs), closing_html=link_chapters(markdown.markdown(data["closing"]), n, "../../"), **ctx)
         m["steps"] = [f"{m['slug']}/{s['slug']}" for s in steps if s["kind"] != "overview"]
+        m["step_titles"] = {f"{m['slug']}/{s['slug']}": (f"Lesson {n}.{s['n']}: {s['title']}" if s["kind"] == "lesson" else s["title"])
+                            for s in steps if s["kind"] != "overview"}
     render("progress.html", "progress.html", page_id="progress",
            live_modules=[m for m in modules.values() if m.get("steps")])
     # step keys for home-page progress bars
     write("assets/js/curriculum.js", "window.BA_STEPS=" + json.dumps(
-        {m["slug"]: m.get("steps", []) for m in modules.values() if m.get("steps")}) + ";")
+        {m["slug"]: m.get("steps", []) for m in modules.values() if m.get("steps")}) + ";"
+          + "window.BA_TITLES=" + json.dumps(
+        {k: smart(v) for m in modules.values() for k, v in m.get("step_titles", {}).items()}, ensure_ascii=False) + ";"
+          + "window.BA_MODS=" + json.dumps(
+        {m["slug"]: m["title"] for m in modules.values() if m.get("steps")}, ensure_ascii=False) + ";")
     # narration: what needs audio, and which audio exists
     write("narration-needed.json", json.dumps(NARRATION, ensure_ascii=False, indent=0))
     have = sorted(p.stem for p in (ROOT / "assets" / "audio").glob("*.mp3"))

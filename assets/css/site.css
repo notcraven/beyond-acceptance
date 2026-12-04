@@ -774,3 +774,6 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 .rq-n{background:var(--pcf,var(--pc))}
 .toc a[aria-current] .toc-n{background:var(--pcf,var(--pc))}
 .mod-n{background:var(--pcf,var(--pc))}
+
+/* Home page: where a returning learner left off */
+.hero-resume{margin:12px 0 0;color:#F1E9FF;font-size:calc(16px * var(--ts))}

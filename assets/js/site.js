@@ -54,9 +54,34 @@
         a.textContent = "Module complete. Review anytime";
       }
     });
+    /* Home page button: new learners start Module 1; returning learners pick up where they are. */
     $$("[data-resume]").forEach((a) => {
-      const steps = STEPS["01"] || [];
-      if (steps.some(isDone)) a.textContent = steps.every(isDone) ? "Review Module 1" : "Continue Module 1";
+      const note = $("[data-resume-note]");
+      const titles = window.BA_TITLES || {}, mods = window.BA_MODS || {};
+      const order = Object.keys(STEPS).sort();
+      const num = (slug) => String(+slug);
+      const touched = order.filter((m) => STEPS[m].some(isDone));
+      if (!touched.length) return;
+      const current = order.find((m) => STEPS[m].some(isDone) && !STEPS[m].every(isDone));
+      const fresh = order.find((m) => !STEPS[m].some(isDone));
+      let text, href, msg;
+      if (current) {
+        const next = STEPS[current].find((k) => !isDone(k));
+        text = "Continue Module " + num(current);
+        href = "modules/" + next + ".html";
+        msg = "Pick up at " + (titles[next] || "your next step") + ".";
+      } else if (fresh) {
+        text = "Start Module " + num(fresh);
+        href = "modules/" + fresh + "/index.html";
+        msg = "Next up: " + (mods[fresh] || "Module " + num(fresh)) + ".";
+      } else {
+        text = "See your progress";
+        href = "progress.html";
+        msg = "You’ve completed every module available so far. New modules are added as they’re built.";
+      }
+      a.textContent = text;
+      a.href = href;
+      if (note) { note.textContent = msg; note.hidden = false; }
     });
   }
 
