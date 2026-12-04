@@ -19,7 +19,7 @@ parts:
     modules:
       - {number: 4, title: Medical Literacy for Clinicians, subtitle: "What a therapist needs to know about hormones, surgery, letters, and access", live: true}
       - {number: 5, title: Hormones and the Shift in Emotions, subtitle: "The previous module gave you the map. This one puts you in the car.", live: true}
-      - {number: 6, title: The Minority Stress Framework, subtitle: "Understanding what your client is actually dealing with"}
+      - {number: 6, title: The Minority Stress Framework, subtitle: "Understanding what your client is actually dealing with", live: true}
       - {number: 7, title: When Gender Isn't the Presenting Concern, subtitle: "Working with transgender clients who are in your office for everything else"}
   - number: 3
     title: The Deeper Work

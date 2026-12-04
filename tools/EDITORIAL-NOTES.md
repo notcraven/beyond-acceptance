@@ -192,3 +192,17 @@ The builder now splits callout boxes at their internal line breaks so no suggest
 - Ryan et al. (2009) studied White and Latino lesbian, gay, and bisexual young adults and measured depression, suicide attempts, illegal drug use, and unprotected sex. The sentence citing it claims transgender youth and adults and lists homelessness. Either narrow the claim or add a trans-specific source.
 - Restar et al. (2024) uses "..." in the author list. APA 7 lists up to 20 authors in full.
 - Beischel et al. (2022) is missing its issue number, (3).
+
+## Module 6, December 4, 2026
+
+Built from the accepted Chapter 6 text. Eight lessons instead of seven, because the applied half of the chapter (presentations table, assessment, conceptualization, treatment planning, common misses) runs about 2,000 words.
+
+- Lesson split: 6.1 Framework and Model; 6.2 Distal intro, Discrimination, Violence and Harassment; 6.3 Rejection, Systemic Erasure, Cumulative Weight; 6.4 Political Environment; 6.5 Proximal Stressors and the Stress Cascade; 6.6 Resilience Factors; 6.7 Presentations table, Applying the Framework, Assessment, Case Conceptualization; 6.8 Treatment Planning and What Clinicians Commonly Miss.
+- Added subheads: "Discrimination in Healthcare" (6.2), "Three Clinical Implications" (6.4), "Treatment Planning in Practice" (6.8).
+- Rejoined paragraphs the importer split mid-list ("If someone confronts me", "Some follow every bill", "When a state bans", "The internalized transphobia reduces", "Standard depression treatment").
+- "In session" boxes use the note style (the case style italicizes every paragraph); the scenario lines stay italic. Antonio is a plain `case` vignette. Aisha’s conceptualization is a `case` box titled "Conceptualization example" with labeled bullets and a numbered list of targets.
+- The four assessment areas are bullets with bold labels. The five common misses have bold lead-in sentences.
+- Cross-reference: "Chapter 12 addresses these modality-specific adaptations" now points to Module 14.
+- "Returning to Aisha from the opening vignette" became "opening case". "this book" became "this course" in 6.1, 6.6, 6.8, and the closing.
+- Opening holds the Aisha box. Closing holds the Chapter Summary, with the three key concepts as bullets and the final "lens" paragraph. The reflection intro combines the box’s opening line with its closing line about questions five and six.
+- References copied as they stand in the doc. The three Chapter 6 reference issues logged above (Ryan 2009 scope, Restar "...", Beischel issue number) are still open.

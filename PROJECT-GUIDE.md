@@ -27,9 +27,9 @@ The course links back to the practice site from a yellow strip at the top of the
 
 ## Status
 
-- **Live:** Before We Begin, Part One introduction, Module 1 (What You Need to Understand First), Module 2 (Your Ethical Obligations), Module 3 (Making Your Practice Affirming), Part Two introduction, Module 4 (Medical Literacy for Clinicians), Module 5 (Hormones and the Shift in Emotions), Glossary (60 terms from Appendix A), Practice audit (Appendix C, `practice-audit.html`), My progress page.
+- **Live:** Before We Begin, Part One introduction, Module 1 (What You Need to Understand First), Module 2 (Your Ethical Obligations), Module 3 (Making Your Practice Affirming), Part Two introduction, Module 4 (Medical Literacy for Clinicians), Module 5 (Hormones and the Shift in Emotions), Module 6 (The Minority Stress Framework, eight lessons), Glossary (60 terms from Appendix A), Practice audit (Appendix C, `practice-audit.html`), My progress page.
 - **In development:** Modules 6 to 22 show placeholder pages.
-- **Next up:** Chapter 6 humanizer pass (tracked suggestions in the doc), then Module 6 once Cort has accepted or rejected them. **Workflow agreed December 4, 2026:** for each remaining chapter, humanize → Cort reviews → build the module from the final text. Chapters 1 to 4 get their humanizer pass last, as a separate job, because those modules are live and the edits must be synced into finished lessons (and key points or quiz feedback that quote old wording checked). Chapter 4 and 5 references need Cort's review (see `tools/EDITORIAL-NOTES.md`).
+- **Next up:** Chapter 7 humanizer pass (tracked suggestions in the doc), then Module 7 once Cort has accepted or rejected them. **Workflow agreed December 4, 2026:** for each remaining chapter, humanize → Cort reviews → build the module from the final text. Chapters 1 to 4 get their humanizer pass last, as a separate job, because those modules are live and the edits must be synced into finished lessons (and key points or quiz feedback that quote old wording checked). Chapter 4, 5, and 6 references need Cort's review (see `tools/EDITORIAL-NOTES.md`).
 - **Practice audit:** Module 3 has an extra step, “Your practice audit” (the chapter's 27-item checklist, from `audit:` in its module.yml), and links to the full 68-item Appendix C tool. Both use `templates/_audit.html` and the audit code in `site.js`, and save to `ba-audit-m3` and `ba-audit-full` in localStorage, which Save progress already covers. Any module can add an `audit:` block the same way.
 
 ## Decisions already made
@@ -146,6 +146,8 @@ December 4, 2026 (accepted by Cort the same day): Claude added tracked suggestio
 ## Syncing edits from the Google Doc
 
 Cort keeps editing the manuscript in Google Docs. Never re-import a live module; that would wipe the chunking, key points, and fixes.
+
+**Callout boxes with both a scenario and clinician guidance** (Chapter 6’s “In session” boxes) use `!!! note "In session"` with the scenario lines in italics. The `case` style italicizes every paragraph, so keep it for pure vignettes.
 
 1. Export the current doc (Drive `read_file_content`) and save the text as `source/doc-export-new.md`.
 2. `python tools/sync_from_doc.py source/doc-export.md source/doc-export-new.md` previews; add `--apply` to write.
