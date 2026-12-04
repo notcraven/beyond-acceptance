@@ -11,7 +11,7 @@
           <a href="{{ s.slug }}.html" {% if s.slug == step.slug %}aria-current="page"{% endif %}>
             <span class="step-dot" aria-hidden="true"></span>
             <span class="step-t">{% if s.kind == 'lesson' %}<span class="step-n">{{ m.number }}.{{ s.n }}</span> {% endif %}{{ s.title }}</span>
-            <span class="vh step-done-label">(completed)</span>
+            <span class="vh step-done-label">(completed)</span><span class="vh step-started-label">(in progress)</span>
           </a>
         </li>
         {% endfor %}

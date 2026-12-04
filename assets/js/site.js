@@ -21,9 +21,22 @@
   let progress = store.get(PKEY, {});
   const isDone = (k) => !!progress[k];
   const setDone = (k, v) => { if (v) progress[k] = true; else delete progress[k]; store.set(PKEY, progress); paint(); };
+  /* Partial progress: steps the learner has opened, and the exact place they were last. */
+  const started = store.get("ba-started-v1", {});
+  const isStarted = (k) => !!started[k] && !isDone(k);
+  const markStarted = (k) => { if (!started[k]) { started[k] = true; store.set("ba-started-v1", started); } };
+  const setLast = (step, screen, total) => store.set("ba-last", { step, screen: screen || null, total: total || null });
+  const lastPlace = () => { const l = store.get("ba-last", null); return l && l.step && !isDone(l.step) ? l : null; };
+  const placeHref = (l) => l.step.split("/")[1] + ".html" + (l.screen ? "#s" + l.screen : "");
+  const placeText = (l) => ((window.BA_TITLES || {})[l.step] || "your last step")
+    + (l.screen && l.total > 1 ? `, section ${l.screen} of ${l.total}` : "");
+  const canStore = (() => { try { localStorage.setItem("ba-test", "1"); localStorage.removeItem("ba-test"); return true; } catch (e) { return false; } })();
 
   function paint() {
-    $$("[data-step]").forEach((el) => el.classList.toggle("is-done", isDone(el.dataset.step)));
+    $$("[data-step]").forEach((el) => {
+      el.classList.toggle("is-done", isDone(el.dataset.step));
+      el.classList.toggle("is-started", isStarted(el.dataset.step));
+    });
     $$("[data-progress]").forEach((el) => {
       const steps = STEPS[el.dataset.progress] || [];
       const n = steps.filter(isDone).length;
@@ -42,8 +55,13 @@
     $$("[data-resume-module]").forEach((a) => {
       const steps = STEPS[a.dataset.resumeModule] || [];
       const next = steps.find((k) => !isDone(k));
-      const started = steps.some(isDone);
-      if (!started) return;
+      const here = lastPlace();
+      if (here && here.step.startsWith(a.dataset.resumeModule + "/")) {
+        a.href = placeHref(here);
+        a.textContent = "Continue: " + placeText(here);
+        return;
+      }
+      if (!steps.some((k) => isDone(k) || started[k])) return;
       if (next) {
         const slug = next.split("/")[1];
         a.href = slug + ".html";
@@ -60,12 +78,18 @@
       const titles = window.BA_TITLES || {}, mods = window.BA_MODS || {};
       const order = Object.keys(STEPS).sort();
       const num = (slug) => String(+slug);
-      const touched = order.filter((m) => STEPS[m].some(isDone));
+      const used = (k) => isDone(k) || !!started[k];
+      const touched = order.filter((m) => STEPS[m].some(used));
       if (!touched.length) return;
-      const current = order.find((m) => STEPS[m].some(isDone) && !STEPS[m].every(isDone));
-      const fresh = order.find((m) => !STEPS[m].some(isDone));
+      const current = order.find((m) => STEPS[m].some(used) && !STEPS[m].every(isDone));
+      const fresh = order.find((m) => !STEPS[m].some(used));
+      const here = lastPlace();
       let text, href, msg;
-      if (current) {
+      if (here) {
+        text = "Continue Module " + num(here.step.split("/")[0]);
+        href = "modules/" + here.step.split("/")[0] + "/" + placeHref(here);
+        msg = "Pick up at " + placeText(here) + ".";
+      } else if (current) {
         const next = STEPS[current].find((k) => !isDone(k));
         text = "Continue Module " + num(current);
         href = "modules/" + next + ".html";
@@ -492,6 +516,20 @@
     });
   }
 
+  /* ---------- remember the module page the learner is on ---------- */
+  const curStep = $(".steps a[aria-current='page']");
+  const curKey = curStep && curStep.closest("[data-step]").dataset.step;
+  if (curKey && !curKey.endsWith("/index")) { markStarted(curKey); if (!$("[data-lesson]")) setLast(curKey); }
+
+  /* ---------- this browser won't keep progress ---------- */
+  if (!canStore && $("main")) {
+    const w = document.createElement("p");
+    w.className = "storage-warn";
+    w.setAttribute("role", "note");
+    w.textContent = "This browser isn’t letting the course save your progress. Private browsing or strict privacy settings can cause this. Your place won’t be kept after you close the tab.";
+    $("main").prepend(w);
+  }
+
   /* ---------- lesson stepper: one section at a time ---------- */
   const lesson = $("[data-lesson]");
   if (lesson) {
@@ -507,6 +545,14 @@
     const tocLinks = $$("[data-goto]", lesson);
     const toc = $("[data-toc]", lesson);
     const posKey = "ba-pos-" + lesson.dataset.lesson;
+    /* Reaching the end of a lesson counts it as complete; the button below still undoes it. */
+    const autoComplete = () => {
+      const k = lesson.dataset.lesson;
+      if (isDone(k)) return;
+      setDone(k, true);
+      const msg = $(".complete-msg", end);
+      if (msg) msg.textContent = "Marked complete because you reached the end. Use the button to undo.";
+    };
     let view = store.get("ba-view", "step");
     let cur = 1;
     const seen = new Set(store.get(posKey + "-seen", []));
@@ -536,6 +582,8 @@
         a.classList.toggle("is-seen", seen.has(n));
       });
       if (step) store.set(posKey, cur);
+      setLast(lesson.dataset.lesson, step ? cur : null, total);
+      if (step && cur === total) autoComplete();
       if (focus) {
         const target = step ? screens[cur - 1] : screens[cur - 1];
         const top = lesson.getBoundingClientRect().top + window.scrollY - 80;
@@ -564,6 +612,15 @@
       window.addEventListener("hashchange", () => { const h = fromHash(); if (h && h !== cur) go(h); });
       toc.open = !(view === "step");
       render(!!fromHash());
+    } else {
+      setLast(lesson.dataset.lesson, null, total);
+    }
+    // Whole-lesson view (or a one-section lesson): complete once the end of the lesson scrolls into view.
+    if ("IntersectionObserver" in window) {
+      const endSeen = new IntersectionObserver((es) => {
+        if (es.some((e) => e.isIntersecting) && !end.hidden && (total <= 1 || !lesson.classList.contains("is-step"))) autoComplete();
+      });
+      endSeen.observe(end);
     }
   }
 
