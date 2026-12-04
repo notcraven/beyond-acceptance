@@ -1,0 +1,282 @@
+number: 4
+part: 2
+title: Medical Literacy for Clinicians
+subtitle: What a therapist needs to know about hormones, surgery, letters, and access
+time: About 65 to 105 minutes (35 to 60 reading, 30 to 45 practice and reflection)
+
+objectives:
+  - Explain how the shift from gatekeeping to informed consent shapes the therapeutic relationship, and respond to a client who made a medical decision without telling you.
+  - Describe the typical changes, timelines, and limits of masculinizing and feminizing hormone therapy, including which effects are permanent.
+  - Apply the second puberty framework when you assess emotional change during the first year of hormone therapy.
+  - Identify common gender-affirming surgeries and the support clients need before surgery, during recovery, and afterward.
+  - Raise fertility preservation before hormone therapy begins, and draft a letter of support that is factual, affirming, and shaped with the client’s input.
+  - Recognize insurance, geographic, and legislative barriers to care, and coordinate with medical providers with written consent and within your scope.
+
+opening: |
+  Rosa nodded along as her client, Kiley, described the medication adjustment.
+
+  “My doctor switched me from oral to sublingual,” Kiley said. “And she’s adding progesterone now, too. I’m a little nervous about it, but mostly just…relieved, I guess? The levels weren’t where they should have been.”
+
+  Rosa kept her face neutral and said, “Tell me more about that.”
+
+  It was a reasonable therapeutic response. But Kiley noticed something. She noticed her therapist’s face: the subtle confusion she’s seen many times before, the sense that Rosa didn’t understand why any of this was relevant or why Kiley might be relieved.
+
+  Kiley didn’t stop talking. But she narrowed what she was willing to share. She moved the conversation to something her therapist could follow. Work stress, her mother’s phone call. And the medication adjustment, which was the thing she had actually come to talk about, quietly slid off the table.
+
+  Rosa didn’t mean any harm. She was doing her best with what she knew. But what she knew wasn’t enough, and her client could tell.
+
+lessons:
+  - slug: lesson-1
+    title: Why medical literacy matters, and informed consent
+    summary: What confusion costs in session, the move from gatekeeping to informed consent, and what the gatekeeping legacy looks like in your office.
+    check:
+      prompt: A client you have seen for a year tells you he started testosterone while you were on vacation. He hadn’t mentioned the plan. How does the module suggest you understand this?
+      options:
+        - text: As a rupture to name and repair, since he left you out
+          feedback: Expressing hurt asks the client to manage your feelings. The module frames this choice as self-protection.
+        - text: As a rational adaptation to a history of gatekeeping, answered by showing over time that he needs no protection from you
+          feedback: He may trust you and still distrust the system you represent. Repair comes through consistency over time.
+          correct: true
+        - text: As a sign of impulsivity worth assessing before he continues
+          feedback: Timing a decision to avoid a gatekeeping conversation is a learned strategy. Treating it as impulsivity repeats the gatekeeping it was meant to avoid.
+  - slug: lesson-2
+    title: Masculinizing hormone therapy
+    summary: How testosterone is given, typical changes and timelines, and what testosterone doesn’t do.
+    check:
+      prompt: A client four months into testosterone says he has been irritable at work. What does the module recommend?
+      options:
+        - text: Suggest he ask his prescriber about lowering the dose
+          feedback: You aren’t his prescriber, and this assumes the hormone is the cause before you know what is happening.
+        - text: Explore the irritability clinically, as you would with any client
+          feedback: Testosterone doesn’t change who someone is. Explore what is going on before attributing it to hormones.
+          correct: true
+        - text: Reassure him that testosterone makes everyone more aggressive at first
+          feedback: That idea is a persistent myth, and repeating it in session undermines the relationship.
+  - slug: lesson-3
+    title: Feminizing hormone therapy and the second puberty
+    summary: Estrogen and anti-androgens, typical changes and timelines, what estrogen doesn’t do, and the second puberty framework.
+    check:
+      prompt: Three months into estrogen, a client says she cried at a commercial and is alarmed by how intense it felt. Which response fits the module?
+      options:
+        - text: Screen for a depressive episode before anything else
+          feedback: Tearfulness early in hormone therapy isn’t necessarily depression. Start with the physiological process she is in.
+        - text: Offer the second puberty framing respectfully and ask what the intensity has been like for her
+          feedback: The framing normalizes the experience, and asking keeps her in charge of its meaning.
+          correct: true
+        - text: Joke that she is fourteen again
+          feedback: The framework is a clinical tool, not a joke. It must come from the client or be offered with respect.
+  - slug: lesson-4
+    title: Surgical options
+    summary: Common transmasculine and transfeminine procedures, the arc from preparation through recovery, and what never to do.
+    check:
+      prompt: Two weeks before chest surgery, a client says he is excited and also scared. What is your role?
+      options:
+        - text: Ask whether the fear means he isn’t sure
+          feedback: Anxiety before major surgery is a normal human experience. Treating it as doubt positions you as a gatekeeper.
+        - text: Help him hold both the excitement and the fear without reading either as a verdict on the surgery
+          feedback: Both feelings are expected. Your job is to hold them without treating either as a signal about the procedure.
+          correct: true
+        - text: Suggest postponing until the fear settles
+          feedback: Fear before surgery is common and doesn’t indicate the surgery is wrong. Postponing could cost him coverage and time.
+  - slug: lesson-5
+    title: Fertility preservation and letters of support
+    summary: Raising fertility before hormones begin, when letters are needed, what to include, a sample letter, and what to notice in it.
+    check:
+      prompt: Which sentence fits a letter of support written within an informed consent framework?
+      options:
+        - text: “I have determined that she is eligible for vaginoplasty.”
+          feedback: This frames you as granting permission. The letter should confirm readiness and support her decision.
+        - text: “I support her decision to proceed.”
+          feedback: Supportive language reflects that the client is making the decision and you have no clinical concerns about it.
+          correct: true
+        - text: “After extensive evaluation, I am satisfied that she is truly transgender.”
+          feedback: This evaluates her identity and repeats the gatekeeping the module describes.
+  - slug: lesson-6
+    title: Supporting clients through medical decisions
+    summary: Emotions before an intervention, themes during active transition, gender euphoria, life after transition, and the weight of care a client can’t get.
+    check:
+      prompt: A client arrives grinning because her voice cracked into a higher register for the first time. What does the module recommend?
+      options:
+        - text: Celebrate it with her and ask what it meant
+          feedback: Joy is clinically significant. A client who brings it deserves a therapist who understands why it matters.
+          correct: true
+        - text: Note it briefly, then turn to the week’s stressors
+          feedback: Moving past joy teaches clients to bring you only what is hard.
+        - text: Ask what has been hard about the changes, to keep the session balanced
+          feedback: There is room for what is hard later. Following her joy first shows her you can hold it too.
+  - slug: lesson-7
+    title: Access, coordination, and what not to say
+    summary: Insurance, geography, and legislation as sources of distress, coordinating with medical providers, the SOC-8, and comments to avoid.
+    check:
+      prompt: A client asks you to let her endocrinologist know about mood changes she has noticed. What comes first?
+      options:
+        - text: Call the endocrinologist with your view on the dose
+          feedback: Dosage is outside your scope, and you need written consent before any contact.
+        - text: Get a signed release and agree with the client on what to share
+          feedback: Written consent comes first, and involving the client keeps her in control of her information.
+          correct: true
+        - text: Tell her to raise it herself, since medical questions aren’t your lane
+          feedback: Coordination is appropriate when hormonal changes may affect mental health. It also spares her from carrying information between providers.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: The route change
+      setup: A client mentions that her doctor switched her from injections to patches and says she feels relieved. You aren’t sure why the switch matters.
+      options:
+        - text: Keep a neutral face and say, “Tell me more about that.”
+          feedback: The words are reasonable, but if your face shows confusion, the client may narrow what she shares, as Kiley did in the opening case.
+        - text: “Changing how estrogen is given can change how steady things feel. What has the switch been like for you?”
+          feedback: You show enough understanding to follow her and invite her to say what the change means to her.
+          best: true
+        - text: “I don’t know much about hormones, so you’ll have to explain it to me.”
+          feedback: Honesty about a gap is better than pretending. Opening with it puts the job of educating you on the client.
+    - title: The letter request
+      setup: You have seen a client weekly for eight months. His insurer requires a letter before chest surgery. He says the process feels humiliating.
+      options:
+        - text: Write the letter on your own and send it, to spare him the process
+          feedback: This removes the burden and also removes his voice. He will likely read the letter.
+        - text: Acknowledge the frustration and draft the letter with him, asking what to emphasize and leave out
+          feedback: You meet the requirement while returning some agency to a process that often strips it away.
+          best: true
+        - text: Tell him you need a few more sessions to assess his readiness before you write
+          feedback: After eight months of weekly work, more assessment adds delay and repeats the gatekeeping he expects.
+    - title: The revoked authorization
+      setup: Three weeks before her surgery date, a client’s pre-authorization is revoked. She has already arranged time off and told her family. She says, “I can’t keep doing this.”
+      options:
+        - text: Help her reframe the setback as temporary to ease the distress
+          feedback: A revoked authorization is a real loss. Reframing it too soon can feel like dismissal.
+        - text: Name it as a betrayal by the system, check how she is coping, and help her map next steps such as an appeal or advocacy organizations
+          feedback: You validate the distress as rational, attend to her safety and coping, and help her find pathways she may not know about.
+          best: true
+        - text: Wonder aloud whether the delay might give her useful time to reflect
+          feedback: This treats a financial and systemic barrier as a question about readiness.
+    - title: Before the first injection
+      setup: A client plans to start testosterone next month. Fertility hasn’t come up with you or, as far as you know, with his prescriber.
+      options:
+        - text: Leave it alone, since fertility is a medical topic
+          feedback: The medical details belong to the prescriber, but the emotional side belongs in your office, and timing matters.
+        - text: Ask gently whether he has talked with his doctor about fertility and whether preservation is something he wants to think about
+          feedback: You make sure the topic is on the table before options narrow, then follow his lead.
+          best: true
+        - text: Encourage him to freeze eggs before he starts
+          feedback: This assumes every client wants biological children. Egg retrieval also involves hormonal stimulation that some clients find intolerable.
+    - title: “Should we look at your dosage?”
+      setup: A client six months into estrogen is tearful and irritable this week. A colleague suggests you ask whether her dose needs adjusting.
+      options:
+        - text: Ask her whether she should talk to her prescriber about lowering the dose
+          feedback: You aren’t her prescriber, and this treats expected emotional change as a problem with the medication.
+        - text: Explore what is happening this week with the second puberty framework in mind, and offer to coordinate with her prescriber if she wants
+          feedback: You keep hormones as context without using them to dismiss her experience, and coordination stays her choice.
+          best: true
+        - text: Reassure her that it’s just a side effect of the hormones
+          feedback: Hormones are the context, not the dismissal. This reduces her experience to pharmacology.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Under the informed consent model, what role does therapy play in access to hormones?
+      options:
+        - text: A support the client may choose, not a prerequisite
+          correct: true
+        - text: A required readiness assessment before prescribing
+        - text: A safeguard that must confirm the client’s identity
+      explanation: The client is treated as a competent adult who makes their own medical decisions. Therapy can help them process the experience.
+    - prompt: Which change from testosterone is permanent?
+      options:
+        - text: Body fat redistribution
+        - text: Voice deepening
+          correct: true
+        - text: Cessation of menstruation
+      explanation: Voice deepening, facial hair growth, and clitoral growth are permanent. Fat redistribution, menstrual changes, and skin changes can reverse if testosterone stops.
+    - prompt: Which of the following does estrogen not change?
+      options:
+        - text: Breast development
+        - text: Skin texture
+        - text: Vocal pitch
+          correct: true
+      explanation: Vocal cord thickening from testosterone-driven puberty is permanent. Clients who want a higher pitch pursue voice training or, less often, surgery.
+    - prompt: A client who completed natal puberty starts testosterone at 5 feet 2 inches tall. What happens to their height?
+      options:
+        - text: It stays the same
+          correct: true
+        - text: It increases by an inch or two over several years
+        - text: It depends on dosage
+      explanation: Testosterone doesn’t change skeletal frame, height, hand size, or foot size after natal puberty. For some clients, that is a lasting source of grief.
+    - prompt: During the first year of hormone therapy, a client is unusually tearful. What does the second puberty framework suggest?
+      options:
+        - text: Diagnose a mood disorder so treatment can start
+        - text: Consider the physiological process the client is in before reaching for a diagnosis
+          correct: true
+        - text: Recommend pausing hormones until the tearfulness passes
+      explanation: Hormone therapy starts the same cascade of changes as adolescent puberty. You wouldn’t diagnose a fourteen-year-old for crying unpredictably during puberty.
+    - prompt: When should fertility preservation be discussed?
+      options:
+        - text: After the first year of hormones, once changes are clear
+        - text: Before the client starts hormone therapy
+          correct: true
+        - text: Only if the client says they want children
+      explanation: Some preservation options become more complex or less viable once hormones start. Raise it gently, then follow the client’s lead.
+    - prompt: Which belongs in a well-written letter of support?
+      options:
+        - text: The client’s full diagnostic history since adolescence
+        - text: A detailed account of the client’s suffering, to show they deserve care
+        - text: Your clinical assessment that the client is prepared for the intervention
+          correct: true
+      explanation: Include mental health history only as far as it is currently relevant. The letter confirms readiness; it doesn’t argue that the client deserves care.
+    - prompt: A client has postponed a surgery they clearly want for over a year. What does the module ask you to consider?
+      options:
+        - text: The delay may be financial rather than ambivalence
+          correct: true
+        - text: The delay signals doubt that should be explored first
+        - text: The client may need a different procedure
+      explanation: Many clients pay out of pocket, and surgery can cost from several thousand to well over a hundred thousand dollars.
+    - prompt: What must you have before contacting a client’s surgeon?
+      options:
+        - text: A referral from the client’s primary care provider
+        - text: Explicit, written consent from the client
+          correct: true
+        - text: The surgeon’s request for information
+      explanation: Always get a signed release. The client’s medical care may involve information they haven’t shared with everyone in their life.
+    - prompt: Which comment does the module recommend about a client’s physical changes?
+      options:
+        - text: “I can really see the changes!”
+        - text: “How are you feeling about the changes you’re noticing?”
+          correct: true
+        - text: “Are you sure you’re ready for all these changes?”
+      explanation: Commenting on a client’s body can feel invasive, even when it is positive. An open question lets them tell you what they notice.
+
+case_return:
+  intro: Kiley came to session to talk about a medication adjustment. When Rosa’s face showed confusion, Kiley moved to topics Rosa could follow, and the adjustment slid off the table. Walk through that moment again.
+  questions:
+    - Using what you learned about feminizing hormone therapy, what might “the levels weren’t where they should have been” have meant for Kiley’s body and mood, and why might she feel relieved?
+    - Write the response Rosa could have given that would have kept the medication adjustment in the room.
+    - When you notice a client narrowing what they share, how could you name it and invite the topic back?
+
+takeaways:
+  - Medical literacy lets you follow your client. Each time they stop to educate you, you lose ground and some of their trust.
+  - Under informed consent, therapy supports medical care and is not a prerequisite. Saying so early can reshape the relationship.
+  - Know what hormones change, roughly when, and what they can’t change, and expect wide individual variation.
+  - Read emotional change in the first year of hormones through the second puberty framework before reaching for a diagnosis.
+  - Raise fertility before hormones begin, and write letters of support with the client, in language that supports their decision.
+  - Treat barriers to care as real sources of distress, make room for joy, and coordinate with providers only with written consent and within your scope.
+
+closing: |
+  You now have a working understanding of the medical landscape your transgender clients are navigating. You understand the informed consent model and why it matters. You know what hormone therapy does and doesn't do, and you understand the emotional trajectory of both masculinizing and feminizing therapy. You have a basic familiarity with the most commonly discussed surgical procedures, including the arc of preparation and recovery. You understand the barriers (financial, geographic, legislative) that shape your clients’ access to care. And you understand your role in writing letters of support and coordinating with medical providers.
+
+  None of this makes you a medical expert, and it isn't intended to. It makes you a therapist who can sit with a client describing their experience and actually understand what they are talking about. That is the difference between abstract empathy and informed, effective care.
+
+  Medical literacy for mental health clinicians working with transgender clients isn't about mastering clinical protocols. It's about knowing enough to be present, informed, and useful when your client shares the medical dimensions of their experience. The informed consent model has shifted the clinician’s role from gatekeeper to support (Deutsch, 2012; Schulz, 2018). Hormone therapy, both masculinizing and feminizing, produces physical and emotional changes that follow predictable timelines but vary significantly by individual (Hembree et al., 2017; T’Sjoen et al., 2019). Surgical options are diverse, and no client’s path looks the same. Insurance and access barriers are real, politically shaped, and a legitimate source of clinical distress (James et al., 2016). And your role throughout is to understand, support, and advocate, never to evaluate, gatekeep, or project your own discomfort onto your client’s decisions.
+
+  *You don't need to know everything. You need to know enough to follow where your client leads. They will teach you the rest: the specifics of their experience, the weight of their decisions, the meaning of their changes. But only if you've demonstrated that you're someone worth teaching. The medical literacy you have built in this module is your foundation. Your client’s trust is the structure you build on top of it.*
+
+reflection:
+  intro: These questions are designed for individual reflection or group discussion. Your notes stay in this browser on this device; nothing is sent anywhere.
+  questions:
+    - If a client described a medication adjustment to their hormone therapy, would you understand the clinical context of what they were telling you? If not, where are the gaps in your knowledge?
+    - How comfortable are you sitting with a client’s joy about physical changes? Is your clinical instinct to celebrate or to look for problems? What does that tell you about the field’s relationship to distress versus well-being?
+    - If asked to write a letter of support, could you do so in a way that is factual, professional, and affirming, without pathologizing your client’s identity? Have you seen examples of letters that do this well?
+    - Do you understand the insurance and access landscape in your state well enough to anticipate the barriers your clients might face? If not, who could you consult?
+    - Think about the last time a client shared something you didn't understand. What did you do? Did you ask, acknowledge the gap, or let the moment pass? What would you do differently now?
+    - How do you think the second puberty framework might change the way you conceptualize a client’s emotional volatility during the first year of hormone therapy?

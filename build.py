@@ -36,9 +36,31 @@ MD_EXT = ["tables", "admonition", "attr_list", "md_in_html", "sane_lists",
 MD_CFG = {"toc": {"permalink": False, "toc_depth": "2-3"}}
 
 
+def label_cells(html):
+    """In tables with three or more columns, give each cell after the first a data-label
+    from its column header, so phones (where the header row is hidden) still say which
+    column a value belongs to."""
+    def one(m):
+        t = m.group(0)
+        heads = [re.sub(r"<[^>]+>", "", h).strip() for h in re.findall(r"<th[^>]*>(.*?)</th>", t, re.S)]
+        if len(heads) < 3:
+            return t
+
+        def row(r):
+            i = iter(range(len(heads)))
+            def cell(c):
+                k = next(i, None)
+                if not k:
+                    return c.group(0)
+                return c.group(0).replace("<td", f'<td data-label="{heads[k]}"', 1)
+            return re.sub(r"<td[^>]*>", cell, r.group(0))
+        return re.sub(r"<tr>.*?</tr>", row, t, flags=re.S)
+    return re.sub(r"<table>.*?</table>", one, html, flags=re.S)
+
+
 def md(text, chapter=None, root=""):
     html = markdown.markdown(text, extensions=MD_EXT, extension_configs=MD_CFG)
-    return link_chapters(html, chapter, root)
+    return link_chapters(label_cells(html), chapter, root)
 
 
 def md_inline(text):

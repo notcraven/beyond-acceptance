@@ -757,3 +757,20 @@ h1,h2,h3,.lc-t,.gl-term{hyphens:auto}
 @media (max-width:420px){.audit-key th,.audit-key td{padding:8px}}
 /* Headings keep a fixed size; the text-size setting scales everything else */
 h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
+
+/* Module 4: in-lesson case vignettes, sample documents, and labeled cells in wide tables on phones */
+.admonition.case{border:0;box-shadow:none;background:none;border-radius:0;padding:6px 0 6px 24px;border-left:6px solid var(--purple);margin:1.8em 0}
+.admonition.case p{font:italic 400 calc(19px * var(--ts))/1.65 var(--sans);color:var(--ink)}
+.admonition.letter{border:3px solid var(--edge);box-shadow:5px 5px 0 var(--line);background:var(--paper)}
+.admonition.letter .admonition-title{background:#FFF8E7}
+.admonition.letter p{font:400 calc(16px * var(--ts))/1.6 var(--sans);margin:0 0 1em}
+@media (max-width:600px){
+  .prose td[data-label]::before{content:attr(data-label) ": ";font-weight:700}
+}
+
+/* Fill-safe part color: chips with #141414 text need a fill of 4.5:1 or better. Purple #7B4AE2 is 3.44:1, so Part Two chips use the light purple already used for callout stickers. */
+.part-1,.part-3,.part-4,.part-5{--pcf:var(--pc)}
+.part-2{--pcf:#B59CFF}
+.rq-n{background:var(--pcf,var(--pc))}
+.toc a[aria-current] .toc-n{background:var(--pcf,var(--pc))}
+.mod-n{background:var(--pcf,var(--pc))}

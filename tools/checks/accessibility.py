@@ -1,7 +1,7 @@
 import asyncio
 from playwright.async_api import async_playwright
 src=open('/tmp/node_modules/axe-core/axe.min.js').read()
-pages=['progress.html','modules/01/index.html','index.html','before-you-begin.html','glossary.html']+[f'modules/0{m}/lesson-{i}.html' for m in (1,2,3) for i in range(1,8)]+['modules/01/practice.html','modules/02/check.html','modules/02/wrap-up.html','modules/03/index.html','modules/03/audit.html','modules/03/practice.html','modules/03/check.html','modules/03/wrap-up.html','practice-audit.html']
+pages=['progress.html','modules/01/index.html','index.html','before-you-begin.html','glossary.html']+[f'modules/0{m}/lesson-{i}.html' for m in (1,2,3,4) for i in range(1,8)]+['modules/01/practice.html','parts/part-2.html','modules/04/index.html','modules/04/practice.html','modules/04/check.html','modules/04/wrap-up.html','modules/02/check.html','modules/02/wrap-up.html','modules/03/index.html','modules/03/audit.html','modules/03/practice.html','modules/03/check.html','modules/03/wrap-up.html','practice-audit.html']
 async def run(b,scheme,setup):
     ctx=await b.new_context(color_scheme=scheme); pg=await ctx.new_page()
     await pg.goto('http://localhost:8765/index.html'); await pg.evaluate(setup)

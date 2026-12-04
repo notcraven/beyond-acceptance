@@ -51,6 +51,10 @@ Not every chapter uses the old numbers (the Chapter 1 nonbinary table already us
 - Appendix C, Domain 5 item: “(see Chapter 12)” for adapting modalities → Module 14.
 - Appendix C, Domain 9 intro: “(see Chapter 15)” for advocacy → Module 17.
 
+### Fixed in Module 4
+
+None needed. Chapter 4 and the Part Two introduction refer only to Chapters 4–7, which keep their numbers.
+
 ### Fixed in the glossary
 
 All chapter references remapped with the table above.
@@ -111,3 +115,28 @@ Built from Chapter 3 and Appendix C. Choices made along the way:
 - **Appendix C** is a standalone page, practice-audit.html, linked from Module 3 and the home page. Every item, intro, and band uses your wording. Cuts for the interactive version: “At the end of each domain, tally your results and transfer them to the summary scoring table at the end of the checklist.” and “Transfer your domain tallies to the table below.” (the page tallies automatically). Changed: “the fact that you are holding this document” → “the fact that you are working through this audit.” The page highlights the interpretation band that matches the In Place count once any item is answered.
 - **No references file:** Chapter 3 has no in-text citations.
 - **Doc sync:** two Module 2 edits from the doc were applied (“neurotypical, because” and “aren’t” in Lesson 2.5). The sync tool now covers Chapter 3 and Appendix C.
+
+## Module 4 and the Part Two introduction, December 4, 2026
+
+Built from the PART TWO section and Chapter 4, using the doc as of December 4 (it includes your new Chapter 4 edits: contractions, and parentheses or colons in place of dashes). Choices made along the way:
+
+- **Part Two introduction** (`content/pages/part-2.md`): the “*Chapters 4–7*” line is dropped; the page kicker already says “Modules 4–7.” Course framing: “These four chapters” → modules, “This is the chapter that” → module, “three chapters of” → modules (twice), “The chapters in Part Two” → modules, and “who has read Parts One and Two” → “who has completed Parts One and Two.”
+- **Opening case:** the Rosa and Kiley vignette, split into six paragraphs at the doc’s breaks.
+- **Lessons:** seven. 4.1 literacy and informed consent; 4.2 testosterone; 4.3 estrogen and the second puberty; 4.4 surgery; 4.5 fertility and letters of support; 4.6 supporting medical decisions; 4.7 access, coordination, and what not to say.
+- **Headings:** in 4.4, “Transmasculine Surgeries,” “Transfeminine Surgeries,” and “What You Should Never Do” became smaller headings so both procedure tables share one screen. One added subhead: “During and After Recovery” in 4.4, where the preparation and recovery section ran past 450 words.
+- **Formatting only:** bold lead-ins on the parallel items in 4.2 (what testosterone doesn’t do), 4.3 (what estrogen doesn’t do), 4.4 (never do), 4.5 (a few things to notice), 4.6 (after medical transition), and 4.7 (how to coordinate). Lists written as sentences became bullets: when letters are needed and what a letter should include (4.5), emotions before an intervention and themes during transition (4.6), and when coordination is appropriate (4.7).
+- **Sample letter:** the export flattened it into one line. It now has its line breaks back (letterhead, recipient block, paragraphs, signature) in a new “Sample letter” callout style. Wording unchanged.
+- **Gatekeeping vignette (4.1):** shown in a new “case” style (body font, italic, purple rule) instead of the large display-font quote style. Module 3’s two client-journey vignettes in Lesson 3.7 still use the display-font quote style; worth switching them for readability.
+- **Hormone timeline tables (4.2, 4.3):** on phones, each value now carries its column name (“Onset,” “Full Effect,” “Clinical Notes”), since the header row is hidden there. This applies to any table with three or more columns.
+- **Escapes:** stray backslashes in the “What not to say” table were removed.
+- **Straight apostrophes** in your new edits were curled to match the rest of the site.
+- **Wrap-up:** the closing holds Moving Forward, the Chapter Summary paragraph, and the closing pull quote (“in this chapter” → module). Chapter 4 has no pointer to Chapter 5, so the wrap-up doesn’t either.
+- **Part Two color:** purple #7B4AE2 behind dark text is 3.44:1, below AA. Numbered chips (reflection letters, the current lesson number, home-page module numbers) now use light purple #B59CFF in Part Two.
+
+### References to check in Chapter 4
+
+- **Pfaff (2022)**, “Post-surgical depression…,” *Transgender Health, 7*(4): I couldn’t find this article, and its DOI (10.1089/trgh.2021.0055) doesn’t resolve to it. It supports the sentence about post-surgical depression in Lesson 4.4. Please confirm the source or replace it.
+- **Morrison et al.**: the systematic review “Facial feminization: Systematic review of the literature” is 2016, *Plastic and Reconstructive Surgery, 137*(6), 1759–1770, https://doi.org/10.1097/PRS.0000000000002171. The 2020 *PRS* article by Morrison and colleagues is a different study (prospective quality-of-life outcomes after FFS). The reference mixes the two.
+- **Rachlin (2018)**: the second edition of *Trans Bodies, Trans Selves* is 2022, subtitled *A Resource by and for Transgender Communities*. The year, subtitle, and page range need checking.
+- **Ashley (2019)** is cited for coining “gender euphoria.” That article is about the misuse of “gender dysphoria”; the term “gender euphoria” predates it. Beischel et al. (2022) may be the better sole citation there.
+- **Mizock & Lundquist (2016)** is a qualitative study of clinician missteps. The sentence citing it says clinician knowledge is “a significant predictor” of trust, disclosure, and retention, which is stronger than that study supports.

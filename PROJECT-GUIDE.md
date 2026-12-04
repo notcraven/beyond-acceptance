@@ -2,7 +2,7 @@
 
 Read this first in any new chat about the Beyond Acceptance course site. It covers where everything lives, the decisions already made, how a module gets built, and the traps that have already been hit once.
 
-Last updated: December 3, 2026.
+Last updated: December 4, 2026.
 
 ## What this is
 
@@ -27,9 +27,9 @@ The course links back to the practice site from a yellow strip at the top of the
 
 ## Status
 
-- **Live:** Before We Begin, Part One introduction, Module 1 (What You Need to Understand First), Module 2 (Your Ethical Obligations), Module 3 (Making Your Practice Affirming), Glossary (60 terms from Appendix A), Practice audit (Appendix C, `practice-audit.html`), My progress page.
-- **In development:** Modules 4 to 22 show placeholder pages.
-- **Next up:** Module 4 (Medical Transition), the first module of Part Two. Part Two needs its own introduction page (`content/pages/part-2.md`) from the doc's PART TWO section.
+- **Live:** Before We Begin, Part One introduction, Module 1 (What You Need to Understand First), Module 2 (Your Ethical Obligations), Module 3 (Making Your Practice Affirming), Part Two introduction, Module 4 (Medical Literacy for Clinicians), Glossary (60 terms from Appendix A), Practice audit (Appendix C, `practice-audit.html`), My progress page.
+- **In development:** Modules 5 to 22 show placeholder pages.
+- **Next up:** Module 5 (Hormones and the Shift in Emotions). Chapter 4's references need Cort's review (see `tools/EDITORIAL-NOTES.md`, “References to check in Chapter 4”).
 - **Practice audit:** Module 3 has an extra step, “Your practice audit” (the chapter's 27-item checklist, from `audit:` in its module.yml), and links to the full 68-item Appendix C tool. Both use `templates/_audit.html` and the audit code in `site.js`, and save to `ba-audit-m3` and `ba-audit-full` in localStorage, which Save progress already covers. Any module can add an `audit:` block the same way.
 
 ## Decisions already made
@@ -63,7 +63,7 @@ The course links back to the practice site from a yellow strip at the top of the
 ```
 build.py                    builds _site/ from content/ and templates/
 content/curriculum.yml      parts, module titles, which modules are live
-content/pages/              before-you-begin.md, part-1.md
+content/pages/              before-you-begin.md, part-1.md, part-2.md
 content/modules/NN/         lesson-1.md ... lesson-7.md, module.yml, references.md
 content/glossary.json       glossary entries
 content/practice-audit.yml  Appendix C, the full practice audit (Cort's wording)
@@ -173,4 +173,7 @@ Watch for: the doc uses straight apostrophes in new edits (the tool curls them);
 - **Text size scales everything except headings.** h1 to h4, the sidebar module title, and the header wordmark (`.brand`) set `--ts:1` so they stay fixed. Write every new font size as `calc(17px * var(--ts))` (or wrap a clamp the same way); `--ts` is 1, 1.12, or 1.25 from Reading settings. A bare px size won't grow with the setting.
 - Focus mode originally dimmed text below WCAG contrast; it now dims paragraphs to 0.8 opacity, desaturates callouts without fading them (their sticker labels would fail contrast), and highlights the active paragraph. Keep it that way.
 - `tools/checks/accessibility.py` audits dark, light, and focus modes; run all four combinations after any style change.
+- **Part colors as fills:** Part Two's purple #7B4AE2 fails behind #141414 text (3.44:1). Chips with dark text use `--pcf` (fill-safe part color; light purple #B59CFF in Part Two). Use `--pcf` for any new filled element that carries text.
+- **Callout kinds added in Module 4:** `case` (in-lesson case vignettes, body font; use this instead of `quote` for anything longer than a sentence or two) and `letter` (sample documents; keep line breaks with two trailing spaces). Tables with three or more columns get per-cell labels on phones automatically (`label_cells` in build.py).
+- **contrast.py writes to /home/claude/contrast/**; create that folder first. Five focus/hover flags from `contrast_states.py` (Stop and Next buttons in Module 1, the first unbuilt module card on the home page) predate Module 4.
 - Progress lives in localStorage, which is tied to the site address. Moving from the github.io address to learn.creativemodecounseling.com started everyone fresh; Save progress / Restore progress carries it over. All keys start with `ba-`.
