@@ -326,3 +326,15 @@ Removed lines worth Cort’s eye: “It means they are a human being dealing wit
 - Abboud et al. (2024), Chaudhry et al. (2025), and Warrier et al. (2020) are cited in the text but have no reference entries.
 - van der Miesen et al. (2016): co-author names in the entry look wrong; worth checking.
 - Ashley (2019) here is the Journal of Medical Ethics article on gatekeeping, a different source from the Ashley (2019) removed from Chapter 8.
+
+## Chapter 9 citation fixes, December 4, 2026
+
+13 tracked suggestions (`tools/cite_fix_9.py`), each applied once. Sent while the Chapter 9 humanizer suggestions were still pending; no find text overlapped them.
+- Physical disability: Kattari et al. (2020) → Kattari, Walls, & Speer (2017, disability and discrimination in social services) and Mulcahy et al. (2022, unmet health care needs of disabled transgender people). Kattari 2020 entry replaced with the 2017 one.
+- Body size: Kattari → Brownstone et al. (2021), BMI requirements for surgery.
+- Rural: Kattari → Horvath et al. (2014), rural vs non-rural transgender adults.
+- Familismo: Domínguez et al. (2016) → McCandless-Chapman et al. (2024), “precarious familismo.” Domínguez entry deleted.
+- Insurance denials: Baker et al. (2021) → James et al. (2016) (USTS: 55% of those seeking surgery coverage and 25% seeking hormone coverage were denied). **Baker entry is now uncited in Chapter 9 but identical to another chapter’s entry, so delete it by hand.**
+- Added missing entries: Abboud et al. (2024; sample is Arab sexual minority cisgender men), Chaudhry et al. (2025; Culture, Health & Sexuality, on health care use by Arab sexual minority women migrants, a looser fit for the visibility sentence), Warrier et al. (2020).
+- van der Miesen et al. (2016): replaced the unverifiable book chapter with the same group’s narrative review (International Review of Psychiatry 28(1)).
+- New entries Brownstone and Chaudhry sit one line out of order (after Coleman); Warrier sits after White, M.
