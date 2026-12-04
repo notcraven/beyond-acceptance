@@ -310,3 +310,19 @@ Sent to the Google Doc as 32 tracked suggestions (`tools/cite_fix_678.py`), each
 - Prolonged grief caution: Stroebe & Schut (2010) → Norwood (2013); Stroebe & Schut (1999).
 - Lev (2004) publisher → Haworth Clinical Practice Press.
 - **Singh (2018) for collective grief is unchanged.** No verified replacement found.
+
+## Chapter 9 humanizer pass, December 4, 2026
+
+213 tracked suggestions across 93 paragraphs (`tools/ch9_rewrite.py`, `tools/build_ch9.py`; verified with `verify.py`, every rewritten paragraph reproduced exactly, each request applied once). Dialogue boxes and the Cam vignette left as written; “Full stop.” in the autism Clinical Note kept as Cort’s voice. All dashes outside dialogue removed. The Arab American paragraph’s straight quotes and apostrophes are now curly.
+
+Content fix riding along: “The CBT adaptation discussed in Chapter 12” → Chapter 14 (Adapting What You Already Know).
+
+Removed lines worth Cort’s eye: “It means they are a human being dealing with a lot.” (body fatigue paragraph), “Resilience born of necessity is not the same as thriving” became “is different from thriving.”
+
+**Citation flags, not changed:**
+- Kattari et al. (2020): the entry’s title, volume, and DOI are a 2015 article on racial and ethnic differences in health-care discrimination. It is cited for physical disability, body size, and rural access.
+- Domínguez et al. (2016): the entry is a positive psychology framework (Psychological Services 12(2), which is 2015). It is cited for familismo.
+- Baker et al. (2021) is a review of hormone therapy and mental health outcomes. It is cited for insurance coverage and denials.
+- Abboud et al. (2024), Chaudhry et al. (2025), and Warrier et al. (2020) are cited in the text but have no reference entries.
+- van der Miesen et al. (2016): co-author names in the entry look wrong; worth checking.
+- Ashley (2019) here is the Journal of Medical Ethics article on gatekeeping, a different source from the Ashley (2019) removed from Chapter 8.
