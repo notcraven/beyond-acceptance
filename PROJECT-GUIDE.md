@@ -141,7 +141,7 @@ Many manuscript cross-references use an earlier chapter order. Check every "Chap
 | 19 | 21 Digital Identity and Online Spaces |
 | 20 | 22 Gaming and Interactive Media |
 
-Known unfixed ones in later chapters: Chapter 5 and Chapter 11 point to "Chapter 9" for family systems (should be 10); Chapters 16 and 17 point to "Chapter 16" for self-care (should be 18).
+December 4, 2026: Claude added tracked suggestions in the Google Doc for the known wrong references (Chapter 1’s grief and family upheaval pointers, Chapter 5 and 11’s “Chapter 9” → 10, the glossary’s chosen family “See Chapter 9” → 10, and “Chapter 16” → 18 for self-care in Chapters 16, 17, and the advocacy appendix), plus the ACA A.11 citation and the Morrison reference (2016, corrected authors). **Until Cort accepts or rejects them, the Drive export shows old and new text glued together, so don’t run a doc sync while suggestions are pending.**
 
 ## Syncing edits from the Google Doc
 
