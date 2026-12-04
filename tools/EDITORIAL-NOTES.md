@@ -180,3 +180,15 @@ Tracked suggestions in Chapters 4 and 5 (21 in all). Once Cort accepts them, syn
 ### Sync, December 4, 2026
 
 Synced the 21 accepted citation suggestions into Modules 4 and 5 (27 edits placed by `sync_from_doc.py`). Reference deletions and the new Ghoneim and Benestad entries were placed by hand because the tool could only partly match them. Removed from Module 4 references: Pfaff 2022, Rachlin 2018, Ashley 2019. Removed from Module 5 references: Ashley & Ells 2018, Defreyne 2019, Motta 2022. Replaced Alegría 2018 with Alegría 2010 and MacKinnon 2020 with MacKinnon 2022. Every in-text citation in both modules now has a reference entry.
+
+## Chapter 6 humanizer pass, December 4, 2026
+
+Full pass on Chapter 6 (The Minority Stress Framework), sent to the Google Doc as 261 tracked suggestions across 87 paragraphs. Source script: `tools/ch6_rewrite.py`, request builder: `tools/build_ch6.py`. Every citation and number was checked against the original; none changed. All em dashes outside quoted titles were removed. Headings, the presentations table, the Aisha conceptualization box, the assessment list items, and the DMV client quote were left as written. The en dashes in "minority stress–informed" were kept.
+
+The builder now splits callout boxes at their internal line breaks so no suggestion crosses one.
+
+### References to check in Chapter 6
+
+- Ryan et al. (2009) studied White and Latino lesbian, gay, and bisexual young adults and measured depression, suicide attempts, illegal drug use, and unprotected sex. The sentence citing it claims transgender youth and adults and lists homelessness. Either narrow the claim or add a trans-specific source.
+- Restar et al. (2024) uses "..." in the author list. APA 7 lists up to 20 authors in full.
+- Beischel et al. (2022) is missing its issue number, (3).
