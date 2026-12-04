@@ -28,7 +28,7 @@ The course links back to the practice site from a yellow strip at the top of the
 ## Status
 
 - **Live:** Before We Begin, Part One introduction, Module 1 (What You Need to Understand First), Module 2 (Your Ethical Obligations), Module 3 (Making Your Practice Affirming), Part Two introduction, Module 4 (Medical Literacy for Clinicians), Module 5 (Hormones and the Shift in Emotions), Module 6 (The Minority Stress Framework, eight lessons), Glossary (60 terms from Appendix A), Practice audit (Appendix C, `practice-audit.html`), My progress page.
-- **In development:** Modules 6 to 22 show placeholder pages.
+- **In development:** Modules 7 to 22 show placeholder pages.
 - **Next up:** Chapter 7 humanizer pass (tracked suggestions in the doc), then Module 7 once Cort has accepted or rejected them. **Workflow agreed December 4, 2026:** for each remaining chapter, humanize → Cort reviews → build the module from the final text. Chapters 1 to 4 get their humanizer pass last, as a separate job, because those modules are live and the edits must be synced into finished lessons (and key points or quiz feedback that quote old wording checked). Chapter 4, 5, and 6 references need Cort's review (see `tools/EDITORIAL-NOTES.md`).
 - **Practice audit:** Module 3 has an extra step, “Your practice audit” (the chapter's 27-item checklist, from `audit:` in its module.yml), and links to the full 68-item Appendix C tool. Both use `templates/_audit.html` and the audit code in `site.js`, and save to `ba-audit-m3` and `ba-audit-full` in localStorage, which Save progress already covers. Any module can add an `audit:` block the same way.
 
@@ -67,7 +67,7 @@ The course links back to the practice site from a yellow strip at the top of the
 build.py                    builds _site/ from content/ and templates/
 content/curriculum.yml      parts, module titles, which modules are live
 content/pages/              before-you-begin.md, part-1.md, part-2.md
-content/modules/NN/         lesson-1.md ... lesson-7.md, module.yml, references.md
+content/modules/NN/         lesson-1.md ... lesson-7.md (Module 6 has eight), module.yml, references.md
 content/glossary.json       glossary entries
 content/practice-audit.yml  Appendix C, the full practice audit (Cort's wording)
 templates/                  Jinja templates
@@ -147,8 +147,6 @@ December 4, 2026 (accepted by Cort the same day): Claude added tracked suggestio
 
 Cort keeps editing the manuscript in Google Docs. Never re-import a live module; that would wipe the chunking, key points, and fixes.
 
-**Callout boxes with both a scenario and clinician guidance** (Chapter 6’s “In session” boxes) use `!!! note "In session"` with the scenario lines in italics. The `case` style italicizes every paragraph, so keep it for pure vignettes.
-
 1. Export the current doc (Drive `read_file_content`) and save the text as `source/doc-export-new.md`.
 2. `python tools/sync_from_doc.py source/doc-export.md source/doc-export-new.md` previews; add `--apply` to write.
 3. Handle the "manual pass" list by hand. Expect items where an edit lands on a bolded sentence, a split paragraph, or text Claude changed on purpose (course framing, module numbers, the ACA citation).
@@ -181,6 +179,6 @@ Watch for: the doc uses straight apostrophes in new edits (the tool curls them);
 - Focus mode originally dimmed text below WCAG contrast; it now dims paragraphs to 0.8 opacity, desaturates callouts without fading them (their sticker labels would fail contrast), and highlights the active paragraph. Keep it that way.
 - `tools/checks/accessibility.py` audits dark, light, and focus modes; run all four combinations after any style change.
 - **Part colors as fills:** Part Two's purple #7B4AE2 fails behind #141414 text (3.44:1). Chips with dark text use `--pcf` (fill-safe part color; light purple #B59CFF in Part Two). Use `--pcf` for any new filled element that carries text.
-- **Callout kinds added in Module 4:** `case` (in-lesson case vignettes, body font; use this instead of `quote` for anything longer than a sentence or two) and `letter` (sample documents; keep line breaks with two trailing spaces). Tables with three or more columns get per-cell labels on phones automatically (`label_cells` in build.py).
+- **Callout kinds added in Module 4:** `case` (in-lesson case vignettes, body font; use this instead of `quote` for anything longer than a sentence or two) and `letter` (sample documents; keep line breaks with two trailing spaces). Tables with three or more columns get per-cell labels on phones automatically (`label_cells` in build.py). The `case` style italicizes every paragraph, so boxes that mix a scenario with clinician guidance (Chapter 6’s “In session” boxes) use `!!! note "In session"` with only the scenario lines in italics.
 - **contrast.py writes to /home/claude/contrast/**; create that folder first. Five focus/hover flags from `contrast_states.py` (Stop and Next buttons in Module 1, the first unbuilt module card on the home page) predate Module 4.
 - Progress lives in localStorage, which is tied to the site address. Moving from the github.io address to learn.creativemodecounseling.com started everyone fresh; Save progress / Restore progress carries it over. All keys start with `ba-`.
