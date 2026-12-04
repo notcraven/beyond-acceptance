@@ -248,3 +248,21 @@ Built from the accepted Chapter 7 text, seven lessons: 7.1 Introduction and The 
 - Opening holds the vignette. Closing holds “The Bigger Picture” with course framing, ending on the pull quote. The reflection intro keeps the doc’s wording.
 - Title uses a curly apostrophe (“Isn’t”) in curriculum.yml and module.yml.
 - References copied as they stand in the doc. The Chapter 7 citation problems logged above are still open.
+
+## Part Three introduction and Chapter 8 humanizer pass, December 4, 2026
+
+Full pass on the Part Three introduction and Chapter 8 (Grief, Loss, and the Meaning of Time), sent to the Google Doc as 272 tracked suggestions across 84 paragraphs. Source: `tools/ch8_rewrite.py`, builder: `tools/build_ch8.py`. No citation or number changed. Every em dash outside client dialogue and the references was removed; dialogue inside the vignettes (Mara, David, Janelle, Alex, Marcus, Sofia, Theo) keeps its dashes. Headings were not changed.
+
+- Two figurative uses of “texture” were rewritten (“the default texture of daily life,” “the texture of a life”).
+- Lost-time grief was “the most acute and least well-understood” form and prior-self grief “the most complex and least understood.” Lost time is now “the most acute”; prior self is “among the most complex.”
+- The closing “A Final Thought” box and the “Your role when a client is holding grief and joy” paragraph were tightened the most.
+
+**Builder bug caught before sending.** One request (the “Medical transition has limits” paragraph) came out misaligned, because Chapter 18 repeats that paragraph’s opening sentences and the builder widened the find text without keeping the replacement in step. It was fixed by hand before sending. `tools/verify.py` now applies every request to the export and confirms each rewritten paragraph comes out exactly; run it before sending any pass. Chapters 6 and 7 were re-checked against the accepted doc and match exactly.
+
+### References to check in Chapter 8
+
+- **Ashley (2019)** is cited for gender euphoria (“The Grief That Coexists with Joy”). Chapter 4’s matching citation was replaced with Beischel et al. (2022) for the same reason; the same swap would fit here.
+- **James et al. (2016)**, the 2015 survey, is cited for the current political hostility (“Grief in the Current Political Moment”). The 2022 U.S. Trans Survey report or the Movement Advancement Project citation alone would fit the claim better.
+- **Stroebe & Schut (2010)** is cited for the caution about prolonged grief disorder, which entered the DSM in 2022. The 2010 paper can support the oscillation point but not anything about the diagnosis.
+- **Lev (2004)** is listed with Routledge as publisher here and Haworth Clinical Practice Press in Chapter 7. The original publisher was Haworth; pick one.
+- **Singh (2018)**, a workbook, is the only source for collective grief. Worth checking it covers the concept.
