@@ -257,7 +257,7 @@ Full pass on the Part Three introduction and Chapter 8 (Grief, Loss, and the Mea
 - Lost-time grief was “the most acute and least well-understood” form and prior-self grief “the most complex and least understood.” Lost time is now “the most acute”; prior self is “among the most complex.”
 - The closing “A Final Thought” box and the “Your role when a client is holding grief and joy” paragraph were tightened the most.
 
-**Builder bug caught before sending.** One request (the “Medical transition has limits” paragraph) came out misaligned, because Chapter 18 repeats that paragraph’s opening sentences and the builder widened the find text without keeping the replacement in step. It was fixed by hand before sending. `tools/verify.py` now applies every request to the export and confirms each rewritten paragraph comes out exactly; run it before sending any pass. Chapters 6 and 7 were re-checked against the accepted doc and match exactly.
+**Builder bug caught before sending.** One request (the “Medical transition has limits” paragraph) came out misaligned, because Chapter 14 repeats that paragraph’s opening sentences and the builder widened the find text without keeping the replacement in step. It was fixed by hand before sending. `tools/verify.py` now applies every request to the export and confirms each rewritten paragraph comes out exactly; run it before sending any pass. Chapters 6 and 7 were re-checked against the accepted doc and match exactly.
 
 ### References to check in Chapter 8
 
