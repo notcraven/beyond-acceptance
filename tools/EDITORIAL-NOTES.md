@@ -279,3 +279,34 @@ Full pass on the Part Three introduction and Chapter 8 (Grief, Loss, and the Mea
 - “covered later in this chapter” (meaning-making) → “covered in Lesson 8.6.”
 - Opening holds the Mara box (“the subject of this chapter” → “this module”). Closing holds “A Final Thought.” The reflection intro keeps the doc’s wording.
 - References copied as they stand in the doc. The Chapter 8 citation problems logged above are still open.
+
+## Citation fixes for Chapters 6, 7, and 8, December 4, 2026
+
+Sent to the Google Doc as 32 tracked suggestions (`tools/cite_fix_678.py`), each applied once except the Lev publisher fix, which also corrected a second Routledge copy of the same entry in a later chapter. Not yet synced to Modules 6–8: sync after Cort resolves them.
+
+**Chapter 6**
+- Family rejection sentence: added Klein & Golub (2016, trans and gender nonconforming adults, suicide attempts and substance misuse) and James et al. (2016, USTS: 8% of those out to family were kicked out) beside Ryan et al. (2009). Klein entry added; it sits one line out of alphabetical order (before Price) because the neighboring entries also appear in other chapters.
+- Restar et al. (2024): the author list in the doc was wrong (Everhart, Evans, Jackson, Dierst-Davies, Benson, Corliss). Replaced with the 17 actual authors.
+- Beischel et al. (2022): issue (3) added.
+
+**Chapter 7** (some citing sentences reworded so the claim matches the source)
+- Worthington & Dillon (2011) → Mizock & Lundquist (2016), “gender inflation.”
+- Matsuno & Israel (2018) as source of the identity-affirming/identity-focused distinction → distinction kept, unattributed. Matsuno & Israel now cited for resilience beside Singh.
+- Owen et al. (2011) enacted vs performed competence → distinction kept, unattributed; outcome claim now cites Davis et al. (2018), the multicultural orientation review. **Owen 2011 entry is now uncited in Chapter 7 but identical to another chapter’s entry, so it couldn’t be deleted by find-and-replace. Delete it by hand.**
+- Kivlighan et al. (2019, unverifiable) → Davis et al. (2018).
+- Rider et al. (2019), twice → Mizock & Lundquist (2016).
+- Applegarth & Nuttall (2016) client quote (unverifiable) → sentence replaced, cites Mizock & Lundquist.
+- Shelton & Delgado-Romero (2011): sentence now states what the study found (LGBQ clients; overidentifying and overemphasis as microaggressions).
+- Hansen et al. (2006) → Mizock & Lundquist (2016), “gender generalizing.”
+- Katz-Wise et al. (2018) for PHQ-9 validity → Borgogna, Brenner, & McDermott (2021); sentence now flags item 9’s heavier weight for gender minority respondents.
+- Persons et al. (2018): sentence no longer claims a trans-specific model.
+- Burkard et al. (2006): reference swapped to the supervision article (JCP 53(3), 288–301) and the sentence rewritten to its findings.
+- Singh (2018) “put it plainly” attribution removed.
+- New entries Borgogna, Davis, Mizock; Davis and Mizock each sit one line out of alphabetical order.
+
+**Chapter 8**
+- Ashley (2019) → Beischel et al. (2022) for gender euphoria; Ashley entry deleted, Beischel added.
+- James et al. (2016) dropped from the political-moment sentence (Movement Advancement Project 2024 stays).
+- Prolonged grief caution: Stroebe & Schut (2010) → Norwood (2013); Stroebe & Schut (1999).
+- Lev (2004) publisher → Haworth Clinical Practice Press.
+- **Singh (2018) for collective grief is unchanged.** No verified replacement found.
