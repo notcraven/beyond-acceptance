@@ -29,7 +29,7 @@ The course links back to the practice site from a yellow strip at the top of the
 
 - **Live:** Before We Begin, Part One introduction, Module 1 (What You Need to Understand First), Module 2 (Your Ethical Obligations), Module 3 (Making Your Practice Affirming), Part Two introduction, Module 4 (Medical Literacy for Clinicians), Glossary (60 terms from Appendix A), Practice audit (Appendix C, `practice-audit.html`), My progress page.
 - **In development:** Modules 5 to 22 show placeholder pages.
-- **Next up:** Module 5 (Hormones and the Shift in Emotions). Chapter 4's references need Cort's review (see `tools/EDITORIAL-NOTES.md`, “References to check in Chapter 4”).
+- **Next up:** Module 5 (Hormones and the Shift in Emotions). **Chapter 5 has about 218 pending humanizer suggestions in the Google Doc (December 4, 2026, full edit: dashes, contrasts, closers, triads; dialogue, scripts, and citations untouched). Build Module 5 only after Cort accepts or rejects them, from a fresh export.** One duplicate “and” insertion in the first paragraph of “Beyond the Timeline” should be rejected. Humanizer edits are made chapter by chapter, as tracked suggestions, and only on chapters not yet built. Chapter 4's references need Cort's review (see `tools/EDITORIAL-NOTES.md`, “References to check in Chapter 4”).
 - **Practice audit:** Module 3 has an extra step, “Your practice audit” (the chapter's 27-item checklist, from `audit:` in its module.yml), and links to the full 68-item Appendix C tool. Both use `templates/_audit.html` and the audit code in `site.js`, and save to `ba-audit-m3` and `ba-audit-full` in localStorage, which Save progress already covers. Any module can add an `audit:` block the same way.
 
 ## Decisions already made
@@ -141,7 +141,7 @@ Many manuscript cross-references use an earlier chapter order. Check every "Chap
 | 19 | 21 Digital Identity and Online Spaces |
 | 20 | 22 Gaming and Interactive Media |
 
-December 4, 2026: Claude added tracked suggestions in the Google Doc for the known wrong references (Chapter 1’s grief and family upheaval pointers, Chapter 5 and 11’s “Chapter 9” → 10, the glossary’s chosen family “See Chapter 9” → 10, and “Chapter 16” → 18 for self-care in Chapters 16, 17, and the advocacy appendix), plus the ACA A.11 citation and the Morrison reference (2016, corrected authors). **Until Cort accepts or rejects them, the Drive export shows old and new text glued together, so don’t run a doc sync while suggestions are pending.**
+December 4, 2026 (accepted by Cort the same day): Claude added tracked suggestions in the Google Doc for the known wrong references (Chapter 1’s grief and family upheaval pointers, Chapter 5 and 11’s “Chapter 9” → 10, the glossary’s chosen family “See Chapter 9” → 10, and “Chapter 16” → 18 for self-care in Chapters 16, 17, and the advocacy appendix), plus the ACA A.11 citation and the Morrison reference (2016, corrected authors). **General rule: while any suggestions are pending, the Drive export shows old and new text glued together, so don’t run a doc sync or build a module from it.**
 
 ## Syncing edits from the Google Doc
 
@@ -162,10 +162,12 @@ Watch for: the doc uses straight apostrophes in new edits (the tool curls them);
 - **Intersex statistic** in Chapter 1 (about 1.7%, Blackless et al., 2000) is contested (Sax, 2002); a qualifying clause was suggested, not made.
 - **NASW 1.05:** the text credits the 2017 revision with naming gender identity and expression; worth confirming which revision added it.
 - **Early Standards of Care** are cited as Coleman et al. (2022), the SOC-8; an early edition would fit better.
-- **ACA citation** was corrected on the site from the 2005 numbering ("A.11.b: Inability to Assist Clients") to the 2014 code's A.11.a and A.11.b. The doc still has the old version.
+- **ACA citation** was corrected on the site and, on December 4, 2026, in the doc (2014 code's A.11.a and A.11.b).
 - **Saved material:** the rest of the cut "Who Is Talking to You" section (accessibility background, autism and directness, hormone therapy, "why transgender therapists matter") is available for reuse; see `claude/saved-material-for-modules.md`.
 
 ## Gotchas already hit
+
+- **Editing the Google Doc:** `read_doc` fails (too large), so edits use `replaceAllText` with `writeMode: SUGGEST` and find text that matches exactly once. Send at most about 20 requests per call: a 109-request batch reported “service unavailable” but was applied anyway. After any error, re-export and check before retrying, because `replaceAllText` also matches text inside pending suggested deletions and will duplicate a suggestion. Clinical Note and Caution labels are separated from their text by a line break in the doc, so never include a label in find text.
 
 - The local test server (`python -m http.server -d _site`) dies on every build because the build deletes `_site`. Restart it after each build.
 - The Claude preview sandbox blocks downloads, so "Save progress" and "Download notes" only work on the GitHub Pages site.
