@@ -206,3 +206,32 @@ Built from the accepted Chapter 6 text. Eight lessons instead of seven, because 
 - "Returning to Aisha from the opening vignette" became "opening case". "this book" became "this course" in 6.1, 6.6, 6.8, and the closing.
 - Opening holds the Aisha box. Closing holds the Chapter Summary, with the three key concepts as bullets and the final "lens" paragraph. The reflection intro combines the box’s opening line with its closing line about questions five and six.
 - References copied as they stand in the doc. The three Chapter 6 reference issues logged above (Ryan 2009 scope, Restar "...", Beischel issue number) are still open.
+
+## Chapter 7 humanizer pass, December 4, 2026
+
+Full pass on Chapter 7 (When Gender Isn’t the Presenting Concern), sent to the Google Doc as 124 tracked suggestions across 61 paragraphs. Source: `tools/ch7_rewrite.py`, builder: `tools/build_ch7.py`. No citation or number changed. All em and en dashes outside the references were removed. The overcorrection table (apart from one dash), the three check-in prompts, the composite scenario, and the supervision questions were left as written. The Part Three introduction that follows the chapter was not touched.
+
+Two content fixes rode along as suggestions:
+
+- **Introduction, second paragraph:** the original gave the “deficit of knowledge” to the clinician who can only see transness and the “surplus” to the one who won’t see it. The rewrite puts them the right way round.
+- **Reflection question 5** quoted the vignette as “doesn’t make every session about me being trans.” It now matches the vignette: “doesn’t try to connect everything to me being trans.”
+
+Two headings changed: “The Basics Are Background, Not Foreground” → “The Basics Stay in the Background,” and “Periodic Check-Ins, Not Constant Inquiry” → “Periodic Check-Ins.” The closing pull quote was cut to its last sentence. “Earlier chapters” became “other chapters,” because the modality adaptations chapter comes later.
+
+### References to check in Chapter 7
+
+Several citations don’t appear to support the sentences they’re attached to. None were changed.
+
+- **Worthington & Dillon (2011)** is a comment on another article about measuring multicultural competence. It doesn’t describe clinicians “overcentering” identity.
+- **Owen et al. (2011)**, as listed, is about racial and ethnic microaggressions in therapy. It doesn’t draw an enacted versus performed competence distinction.
+- **Kivlighan, Hooley, & Englar-Carlson (2019)**: the chapter, the book title (“The psychology of group perception”), and the editors couldn’t be matched to a real publication. Multicultural orientation is usually credited to Owen and colleagues (Owen, 2013; Owen et al., 2011, “Client perceptions of therapists’ multicultural orientation”).
+- **Rider et al. (2019)** surveyed nurses and physicians about adolescent transgender health. It doesn’t address affirming versus identity-focused care or what clients hear.
+- **Shelton & Delgado-Romero (2011)** studied sexual orientation microaggressions reported by LGBQ clients. It doesn’t cover clients “across marginalized identities” or clinicians advertising their competence.
+- **Hansen et al. (2006)** surveyed psychologists’ multicultural practices. It doesn’t show clinicians struggling with clients who lack the expected presentation.
+- **Katz-Wise et al. (2018)** is about sexual orientation fluidity among gender minority adults. It doesn’t validate the PHQ-9.
+- **Persons, Hong, & Guthrie (2018)** is a general CBT case formulation chapter. It doesn’t present a model “for transgender clients.”
+- **Burkard et al. (2006)**, as listed, is about therapist self-disclosure in cross-cultural counseling. A different 2006 Burkard et al. article on culturally responsive supervision (Journal of Counseling Psychology, 53(3), 288–301) may be the intended source.
+- **Matsuno & Israel (2018)** is the TRIM resilience intervention model. Whether it draws the identity-affirming versus identity-focused distinction should be confirmed.
+- **Singh (2018)** is quoted as saying “resilience is not the absence of adversity, and wellness is not the absence of identity.” Confirm the wording exists in the workbook or rephrase it as a paraphrase.
+- **Applegarth & Nuttall (2016):** confirm the “whole person, not a transition story” client statement.
+- **McLemore (2018)** is about misgendering. It supports pre-transition photos loosely at best.
