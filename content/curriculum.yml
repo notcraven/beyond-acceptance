@@ -27,7 +27,7 @@ parts:
     modules:
       - {number: 8, title: "Grief, Loss, and the Meaning of Time", subtitle: "Disenfranchised grief and holding sorrow and joy together", live: true}
       - {number: 9, title: Intersectionality in Practice, subtitle: "When one identity is never the whole story", live: true}
-      - {number: 10, title: Family Systems and Relationship Work, subtitle: "When one person transitions, every relationship responds"}
+      - {number: 10, title: Family Systems and Relationship Work, subtitle: "When one person transitions, every relationship responds", live: true}
       - {number: 11, title: Across the Lifespan, subtitle: "There is no age at which authenticity expires"}
       - {number: 12, title: "Sexuality, Intimacy, and the Body", subtitle: "Affirming work with desire, intimacy, and embodiment"}
       - {number: 13, title: Trauma-Informed Practice with Transgender Clients, subtitle: "Adapting trauma work for bodies, systems, and histories standard protocols were not built for"}

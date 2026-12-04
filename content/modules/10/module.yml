@@ -1,0 +1,301 @@
+number: 10
+part: 3
+title: Family Systems and Relationship Work
+subtitle: When one person transitions, every relationship responds
+time: About 80 to 130 minutes (50 to 85 reading, 30 to 45 practice and reflection)
+
+objectives:
+  - Describe common family response patterns and the factors that drive them, and distinguish fear-driven from rejection-driven resistance.
+  - Prepare a client for a family session, set ground rules with them, and structure the session around the client’s needs.
+  - Respond to a family member’s grief without positioning the client as its cause, and handle outside requests to join therapy by going to the client first.
+  - Support partners, couples, and transgender parents, including age-appropriate disclosure to children and decisions about couples referral.
+  - Assess chosen family with the same weight as biological family, and help clients prepare for family events.
+  - Help clients prepare for and recover from workplace transition, and recognize how your own family history shapes your work with families.
+
+opening: |
+  Your client has been in session with you for four months. Tonight, he sits down and says, without preamble: “I told my wife last weekend.”
+
+  He doesn’t need to say what he told her. You have been working toward this moment together, or more precisely, alongside him as he found his way to it. The disclosure was his, on his timeline, in his words.
+
+  Now he tells you what happened after. She didn’t yell. She didn’t leave the room. She sat very still for a long time and then said, “I think I need to talk to someone.” He pauses. “She asked if she could come to one of my sessions.”
+
+  What you do next matters for the therapeutic relationship you have built with your client and for a marriage that is about to enter territory neither person has a map for. The request sounds simple. The clinical considerations behind it are not.
+
+lessons:
+  - slug: lesson-1
+    title: How families respond
+    summary: The system adjusts to the client’s identity. Common family response patterns and what drives them.
+    check:
+      prompt: A parent says “I don’t want you to do this” because they fear for their child’s safety. How does the module treat this kind of resistance?
+      options:
+        - text: As rejection, to be addressed the same way as any other rejection
+          feedback: Fear-driven resistance differs from rejection-driven resistance and calls for a different intervention.
+        - text: As fear, which calls for a different approach than rejection
+          feedback: A parent afraid for their child’s safety needs help with the fear itself.
+          correct: true
+        - text: As a sign the family is in the immediate acceptance pattern
+          feedback: Fear can show up in several patterns, and it is distinct from acceptance.
+  - slug: lesson-2
+    title: Bringing family into the room
+    summary: What to settle with the client first, and a structure for the family session.
+    check:
+      prompt: When a family member joins a session, whose relationship with you takes priority?
+      options:
+        - text: The family’s, since you are now doing family therapy
+          feedback: A family session does not make you a family therapist with equal allegiance to everyone.
+        - text: Your client’s, and everyone in the room should know that
+          feedback: You are your client’s clinician, inviting others in for the client’s benefit.
+          correct: true
+        - text: Whoever is most distressed in the session
+          feedback: Following the distress is how a family member’s grief takes over the room.
+  - slug: lesson-3
+    title: Grief in the room, client first, and psychoeducation
+    summary: Holding a family member’s grief, handling outside requests, and sharing accurate information with consent.
+    check:
+      prompt: Your client’s wife calls asking to join a session. What comes first?
+      options:
+        - text: Schedule the session so she feels welcome
+          feedback: Scheduling before you talk with your client takes the decision out of their hands.
+        - text: Call your client, explore what they want, and plan together
+          feedback: Client first, always. The client decides who enters their therapeutic space.
+          correct: true
+        - text: Call her back and summarize the client’s treatment so far
+          feedback: You share nothing about the client’s treatment without their permission.
+  - slug: lesson-4
+    title: Romantic partnerships
+    summary: The partner’s experience, supporting couples, endings, and when to refer.
+    check:
+      prompt: A partner decides they cannot stay in the relationship after their spouse transitions. How does the module frame this?
+      options:
+        - text: As transphobia the clinician should challenge
+          feedback: A partner who leaves is not automatically transphobic. Orientation and attraction are not choices.
+        - text: As a decision that reflects the partner’s autonomy, even when it is painful
+          feedback: Respecting the transitioning partner’s identity also means respecting the other partner’s autonomy.
+          correct: true
+        - text: As evidence that the transition was a mistake
+          feedback: Help both partners grieve without treating the transition as the mistake.
+  - slug: lesson-5
+    title: Children and parental transition
+    summary: What predicts children’s adjustment, disclosure at different ages, and supporting the transgender parent.
+    check:
+      prompt: What most strongly predicts how children adjust to a parent’s transition?
+      options:
+        - text: The parent’s gender transition itself
+          feedback: The research points to the family environment around the transition.
+        - text: The parent-child relationship, family stability, and the level of conflict between parents
+          feedback: Children with a loving, present, consistent parent do as well as children of cisgender parents.
+          correct: true
+        - text: The child’s age when they are told
+          feedback: Age shapes how you explain things. It is not the main predictor of adjustment.
+  - slug: lesson-6
+    title: Siblings, extended family, and chosen family
+    summary: The wider family circle, chosen family as family, and grief for the family that could have been.
+    check:
+      prompt: How should chosen family appear in your assessment?
+      options:
+        - text: As friendships, noted under social support
+          feedback: Treating chosen family as friendship undervalues bonds that often work as family.
+        - text: With the same clinical weight as biological family, including in genograms
+          feedback: Ask about it and map it with the same seriousness as the family of origin.
+          correct: true
+        - text: Only when the client is estranged from their biological family
+          feedback: Chosen family matters even when biological family is present.
+  - slug: lesson-7
+    title: Family events
+    summary: Preparing clients for holidays, weddings, funerals, and other gatherings.
+    check:
+      prompt: A family holiday is a month away and your client is anxious. What helps most?
+      options:
+        - text: Waiting to process what happens afterward
+          feedback: Preparation before an event is far more effective than crisis management after it.
+        - text: Clarifying the client’s bottom line, exit plan, limits, and support afterward
+          feedback: Planning ahead protects the client from in-the-moment compromises that cost them.
+          correct: true
+        - text: Encouraging the client to attend to keep the peace
+          feedback: Attending is the client’s decision, and it can change from year to year.
+  - slug: lesson-8
+    title: Coming out at work
+    summary: The stakes of workplace disclosure, institutional systems, and the range of colleague responses.
+    check:
+      prompt: A client is weighing when to come out at work. What is your role?
+      options:
+        - text: Encourage early disclosure to reduce concealment stress
+          feedback: The decision is the client’s. Pushing toward a milestone takes it from them.
+        - text: Help the client map the real risks, supports, finances, and the cost of waiting
+          feedback: An honest map lets the client make an informed decision.
+          correct: true
+        - text: Advise the client on their legal options
+          feedback: Legal guidance belongs with an employment attorney.
+  - slug: lesson-9
+    title: Career disruption and your own family lens
+    summary: Professional identity, industry risks, what the clinician can do, and how your own family history shapes the work.
+    check:
+      prompt: A client says, “I’m finally myself at work, so why do I feel like I lost something?” What fits best?
+      options:
+        - text: Remind them that they are finally being themselves
+          feedback: That skips the loss, which is real even when the transition is right.
+        - text: Name the grief for the professional identity they built
+          feedback: This is disenfranchised grief in a professional context, real and socially unrecognized.
+          correct: true
+        - text: Explore whether they regret transitioning
+          feedback: The grief has nothing to do with regret about transitioning.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: The voicemail
+      setup: A week after your client tells you he came out to his wife, she leaves you a voicemail asking to join one of his sessions.
+      options:
+        - text: Call her back and find a time that works for both of them
+          feedback: Scheduling first decides for your client who enters his therapeutic space.
+        - text: Call your client first, explore what he wants, and plan the session with him if he agrees
+          feedback: Client first, always. If he agrees, you call her back and explain your role and what the session will be.
+          best: true
+        - text: Leave the call unanswered, since family members are outside your role
+          feedback: If he wants her there, a structured session can help. If he doesn’t, you can offer her a referral.
+    - title: Losing my son
+      setup: In a family session, a mother weeps that she is “losing my son.” Your client, her daughter, sits silent beside her.
+      options:
+        - text: Comfort the mother and ask your client to reassure her
+          feedback: That asks your client to absorb grief that is being placed on her.
+        - text: Validate the grief, and name that the person beside her is the same child she has always loved
+          feedback: This holds the grief and redirects it to her expectations, where it belongs.
+          best: true
+        - text: Tell the mother her grief is misplaced
+          feedback: The grief is real. Dismissing it closes the door you need open.
+    - title: Waiting until she’s ready
+      setup: A client tells you she has paused hormones because her wife is struggling, and she plans to wait until her wife is ready.
+      options:
+        - text: Support the pause, since the marriage comes first
+          feedback: A relationship cannot be built on one person’s suppression.
+        - text: Gently name the pattern and explore what the pause is costing her
+          feedback: Naming it lets her look at whose adjustment is setting the pace of her transition.
+          best: true
+        - text: Tell her to resume hormones right away
+          feedback: The decision stays hers. Your role is to help her see the pattern.
+    - title: Telling a six-year-old
+      setup: A transgender parent asks how to tell her six-year-old about her transition.
+      options:
+        - text: Explain gender identity thoroughly so the child understands
+          feedback: Young children think concretely. Reassurance matters more than a full explanation.
+        - text: Keep it simple, name what will change, and make clear that her love stays the same
+          feedback: Young children mainly want to know that their parent is still their parent and that they are safe.
+          best: true
+        - text: Wait until the child is old enough to understand
+          feedback: Children notice changes and tension. Honest, simple answers help more than silence.
+    - title: Thanksgiving
+      setup: A client dreads Thanksgiving because her family uses her deadname around extended family. She is thinking about not going.
+      options:
+        - text: Encourage her to go so the family can keep adjusting
+          feedback: Pushing toward reconciliation may reflect your hopes more than her needs.
+        - text: Help her clarify her bottom line and decide, knowing she can choose differently next year
+          feedback: The decision is hers, and permission to change it from year to year eases the pressure.
+          best: true
+        - text: Tell her that skipping it is the healthiest choice
+          feedback: There is no universally correct answer. Help her find hers.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: How does the module describe the client’s gender identity in relation to the family system?
+      options:
+        - text: A reality the system is adjusting to
+          correct: true
+        - text: A disruption the family has to manage
+        - text: Something to slow down until the family is ready
+      explanation: The client’s identity is the reality. The family’s response is the process that needs support.
+    - prompt: Which family response pattern does the module call often the most painful, because the love is real and incomplete?
+      options:
+        - text: Conditional acceptance
+          correct: true
+        - text: Active rejection
+        - text: Oscillation
+      explanation: In conditional acceptance, the client has to keep calculating which parts of themselves are welcome.
+    - prompt: Which ground rule belongs in place before a family member joins a session?
+      options:
+        - text: Correct name and pronouns will be used, and the client’s identity is not up for debate
+          correct: true
+        - text: Each person may question the other’s life choices
+        - text: The family member speaks last
+      explanation: Ground rules set in advance give you something to return to when the conversation drifts.
+    - prompt: A family member says the problem is “this gender thing.” What does the module suggest?
+      options:
+        - text: Look for the underlying concern, such as fear, grief, confusion, or social pressure
+          correct: true
+        - text: Debate the family member’s beliefs about gender
+        - text: Accept that framing and move on
+      explanation: Naming the underlying concern gives you something workable. “You’re afraid” is a clinical door.
+    - prompt: What can psychoeducation for family members include?
+      options:
+        - text: Only information the client has consented to share
+          correct: true
+        - text: The client’s full medical plan, so the family can prepare
+        - text: Whatever the clinician thinks the family needs to know
+      explanation: The client controls the information flow, even in a family session.
+    - prompt: You are a client’s individual therapist, and the couple wants relationship work. What is often the best structure?
+      options:
+        - text: Refer to a couples therapist with competence in gender transition and continue the individual work
+          correct: true
+        - text: Take on the couples work without discussing the dual role
+        - text: End the individual work and become the couple’s therapist
+      explanation: Your primary allegiance is to your individual client, and the partner will likely sense it.
+    - prompt: Which guideline fits adolescents whose parent is transitioning?
+      options:
+        - text: Keep them out of managing the parent’s emotions and out of parental conflict
+          correct: true
+        - text: Ask them to act as an ally in disputes with the other parent
+        - text: Wait until they are adults to tell them
+      explanation: Adolescents need honesty, space, and room for anger, embarrassment, and confusion.
+    - prompt: A client’s chosen family distrusts her biological family. What is your role?
+      options:
+        - text: Help her see what each system provides and resist pressure to choose one
+          correct: true
+        - text: Help her decide which family is healthier
+        - text: Suggest she step back from chosen family until things settle
+      explanation: Both forms of family can coexist if the client can navigate the different demands of each.
+    - prompt: Most of a client’s colleagues are supportive, and one is actively hostile. How does the module frame this?
+      options:
+        - text: It is still a workplace with an active threat
+          correct: true
+        - text: The support balances out the hostility
+        - text: One hostile colleague is an HR matter outside clinical work
+      explanation: Workplace harassment is a clinical problem as well as an HR one, and the treatment plan should account for it.
+    - prompt: You notice you want a client’s parent to come around. What should you do?
+      options:
+        - text: Ask whose need that hope serves, and take it to supervision if it is yours
+          correct: true
+        - text: Steer sessions toward reconciliation
+        - text: Share the hope with the client as encouragement
+      explanation: The goal is the client’s wellbeing, which sometimes includes letting go.
+
+case_return:
+  intro: Your client came out to his wife, and she asked to join one of his sessions. Walk through that request again.
+  questions:
+    - What would you need to know from your client before agreeing to a joint session, and how would you find out?
+    - If the session goes ahead, what ground rules and structure would you set, and how would you hold his wife’s grief without centering it?
+    - If the couple later wants to work on the marriage, are you the right clinician for that? What would you weigh?
+
+takeaways:
+  - The client’s identity is the reality the family adjusts to. Support the family’s process without asking the client to shrink.
+  - Family responses shift over time. Fear, grief, and misinformation often drive resistance, and each responds to a different intervention.
+  - Client first, always. Settle what the client wants, whether it is safe, and the ground rules before anyone else joins a session.
+  - Partners, children, siblings, and chosen family each go through their own adjustment, and each deserves clinical attention.
+  - Prepare clients for family events and workplace transition ahead of time, and make room for the grief that comes with them.
+  - Notice when your own family history pulls you toward an outcome, and keep the work centered on the client’s wellbeing.
+
+closing: |
+  The relational side of transition is one of the most complex and emotionally demanding areas of this work. Families are messy. Partnerships are complicated. Children are perceptive and vulnerable. Chosen families carry enormous meaning. All of it (every relationship, every event, every negotiation) happens against a culture that often treats the transgender person’s existence as the disruption instead of the family’s rigidity.
+
+  You cannot fix every family, and some will not be fixed. Your role is to help your client navigate the relationships they have, grieve the relationships they have lost, build the relationships they need, and make decisions about who gets access to their life and on what terms. That is relational work at its deepest, and it is some of the most important clinical work you will do.
+
+  The relationships that matter most to your client may not look like the relationships you expect. Biological family is not inherently more meaningful than chosen family. A partnership that ends is not inherently a failure. A family that comes together after years of distance is not inherently a success story. What matters is whether the client’s relationships allow them to be fully themselves.
+
+reflection:
+  intro: These questions are designed for individual reflection or group discussion. There are no correct answers, only honest ones. Your notes stay in this browser on this device; nothing is sent anywhere.
+  questions:
+    - Think about a transgender client you have worked with, or might work with, who has a complex family dynamic. How would you assess which family members to involve in the therapeutic process, and on what terms?
+    - When a family member’s grief about a loved one’s transition fills the room, what is your instinct? Do you tend to comfort the grieving person, redirect attention to the client, or try to hold both? How does your own family-of-origin experience shape that instinct?
+    - How do you currently assess chosen family in your clinical work? If you do a genogram or family map, do you include chosen family members? If not, what would change in your conceptualization if you did?
+    - Consider a scenario where a partner of a transgender client tells you they cannot continue the relationship because they are not attracted to their partner’s changing body. How do you hold space for both the partner’s honesty and the client’s potential feelings of rejection?
+    - A client tells you they are dreading the upcoming holidays because their family insists on using their deadname around extended family. They are considering not attending. What is your role in this decision? What questions do you ask? What outcome, if any, are you hoping for, and whose need does that hope serve?

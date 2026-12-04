@@ -379,3 +379,25 @@ Sent 164 tracked suggestions covering 97 paragraphs (`tools/ch10_rewrite.py`, `b
 - Citation flags, left unchanged:
   - De Cuypere & Vercruysse (2009) is cited for regret rates, but the paper is about eligibility criteria.
   - Brill & Pepper and Malpas (2011) focus on children but are cited for claims about adult families.
+
+## Module 10: Family Systems and Relationship Work, December 4, 2026
+
+Built from the resolved Chapter 10 (all 97 rewritten paragraphs accepted as suggested). Structure pass in `tools/m10_structure.py`, key points and bold in `tools/m10_edit.py`. Nine lessons:
+- 10.1: lines 3748–3792
+- 10.2: 3793–3829
+- 10.3: 3830–3871
+- 10.4: 3872–3923
+- 10.5: 3924–3967
+- 10.6: 3968–4016
+- 10.7: 4017–4051
+- 10.8: 4052–4107
+- 10.9: 4108–4166
+
+Differences from the doc:
+- Both tables rebuilt with the cell spacing the plain export drops (“isauthentic”); text taken from the comment-mode export, which keeps the line breaks as spaces. Header row is sentence case.
+- Course framing: “This chapter addresses” → “This module addresses”; “Chapter 12 addresses this” → “Module 12”; “Chapter 8” → “Module 8”; “described elsewhere in this book” → “elsewhere in this course.”
+- Bold subheads in the doc became `####` under their section: the four family-session steps (10.2), three couples principles (10.4), the three age groups (10.5), and the three event types (10.7).
+- Callouts: the clinician lines in 10.2 and 10.4 are `script "In session"`; “Instead of / Try” is `script "Instead of, try"`; the six-year-old script is `script "What a parent might say"`; the workplace rehearsal is `script "Rehearsing the conversation"` with one speaker per paragraph and its commentary as a regular paragraph under a new subhead, “What Rehearsal Sounds Like.” The workplace summary box is a `takeaway`.
+- Titled callouts keep the doc label: “Caution: Centering the Wrong Process,” “Clinical Note: The Limits of Family Work,” and so on.
+- Bold lead-ins on every labeled bullet list.
+- The opening vignette is the module’s opening case; “Moving Forward” and the final pull box are the closing; reflection questions and references moved to module.yml and references.md (italics added).
