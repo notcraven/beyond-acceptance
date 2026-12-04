@@ -1,0 +1,290 @@
+number: 5
+part: 2
+title: Hormones and the Shift in Emotions
+subtitle: The previous module gave you the map. This one puts you in the car.
+time: About 55 to 85 minutes (25 to 40 reading, 30 to 45 practice and reflection)
+
+objectives:
+  - Describe how clients may experience the first dose of hormone therapy, and respond without imposing a story on the moment.
+  - Distinguish expected emotional changes on testosterone and estrogen, including changes in crying, from signs that call for a mood assessment.
+  - Treat gender euphoria as clinical data, and explore it in session as fully as distress.
+  - Support partners and family members whose grief about specific changes exists alongside support for the client’s transition.
+  - Identify how being perceived as a different gender changes a client’s social world, including new fears and the loss of unwanted privilege.
+  - Respond to dose changes, method switches, breaks, and discontinuation without reading them as doubt about identity.
+
+opening: |
+  AJ had been on testosterone for four months when he showed up to his session visibly agitated. He sat down, crossed his arms, and said, “I almost punched a wall yesterday.”
+
+  His therapist, Marty, thought of a mood disorder assessment. Irritability. Aggression. Impulsivity. The checklist was already forming in his mind.
+
+  “Tell me what happened,” he said.
+
+  “My roommate left dishes in the sink again. And I just—I felt it in my whole body. Like the anger was right there, right at the surface. I’ve never felt anything that fast before.”
+
+  Marty paused. He was about to ask whether AJ had ever experienced episodes like this before. But something made him slow down.
+
+  “Is this different from how anger used to feel for you?” he asked instead.
+
+  AJ uncrossed his arms. “Yeah. It’s—it’s not that I’m more angry. It’s that anger gets to me faster. Like there used to be this buffer, and now it’s thinner. Everything is thinner. The good stuff too. Like the other day, we finished a D&D campaign, and I was really happy with it but it felt…less? Not like it mattered less, but it was a smaller feeling, I guess.”
+
+  He paused.
+
+  “Is that normal?”
+
+  Marty knew the answer because he had done the reading. “Yes,” he said. “What you’re describing is very consistent with what a lot of people experience in the first six months on testosterone. The emotional buffer you’re talking about—that recalibration is real. Doesn’t mean there’s anything wrong. It’s your body adjusting to a new hormonal environment.”
+
+  AJ exhaled. “Okay. Okay, that’s really good to hear.”
+
+  “That said,” he added, “the fact that it’s expected doesn’t mean you have to white-knuckle through it. Let’s talk about what you can do when the anger shows up that fast.”
+
+  That session became one of the most productive they had ever had.
+
+lessons:
+  - slug: lesson-1
+    title: Beyond the timeline and the first dose
+    summary: Why the felt experience matters alongside the medical map, and what starting hormones can be like.
+    check:
+      prompt: A client tells you their first injection felt like “nothing, just a Tuesday,” and they feel silly for expecting more. What fits the module?
+      options:
+        - text: Explore whether the flat reaction points to ambivalence about transition
+          feedback: Anticlimax is one of the normal responses to a first dose. Reading it as ambivalence imposes a story on the moment.
+        - text: Treat the anticlimax as a normal response and ask what they had hoped to feel
+          feedback: Every response is normal, and the clinical move is the same for each. Make space and follow their lead.
+          correct: true
+        - text: Reassure them that the real feelings will come once changes begin
+          feedback: This predicts how they should feel later and skips how they feel now.
+  - slug: lesson-2
+    title: The emotional changes from the inside
+    summary: Emotions waking up after years of muffling, the loss of crying on testosterone, and the broadening on estrogen.
+    check:
+      prompt: Eight months into testosterone, a client couldn’t cry at his grandmother’s funeral. He feels guilty, as if he didn’t love her enough. What does the module recommend?
+      options:
+        - text: Start with a depression screen, since flat affect after a loss is a warning sign
+          feedback: Reaching for a depression assessment first is one of the two misreadings the module warns about.
+        - text: Help him separate the layers, the grief, the hormonal change, the guilt, and the anger, and build other ways to release emotion
+          feedback: The grief is real and the inability to cry is a known change. Both need holding, along with new outlets.
+          correct: true
+        - text: Reassure him that it’s just the testosterone
+          feedback: Dismissing his distress as “just the hormones” is the other misreading. He is grieving twice.
+  - slug: lesson-3
+    title: Euphoria as a clinical event
+    summary: Why gender euphoria is clinical data, and what to do when a client brings you joy.
+    check:
+      prompt: A client opens his phone to show you a photo of his sharper jawline. What response does the module model?
+      options:
+        - text: “That’s amazing. What does it feel like to see that?”
+          feedback: You make room for the joy and invite him to say what it means.
+          correct: true
+        - text: Say it’s great, then ask what has been hard this week
+          feedback: Moving past joy to get to the “real” work teaches clients to bring only what is hard.
+        - text: “Wow, you look so much more masculine!”
+          feedback: Commenting on a client’s body, even positively, can feel invasive. Invite his experience instead.
+  - slug: lesson-4
+    title: Partners and family
+    summary: How a client’s changes ripple through partners and family, and how to hold more than one person’s experience.
+    check:
+      prompt: In a couples session, a partner says she misses her partner’s old laugh and doesn’t feel allowed to say so. What is your role?
+      options:
+        - text: Encourage her to focus on supporting her partner through the transition
+          feedback: This silences grief she is already holding back. It tends to come out elsewhere.
+        - text: Make space for her grief while holding the transition as necessary and non-negotiable
+          feedback: Both realities are true. The therapy room may be the only place both can be said.
+          correct: true
+        - text: Ask the client whether they could adjust some changes for the partner’s comfort
+          feedback: The partner’s comfort doesn’t determine the client’s care.
+  - slug: lesson-5
+    title: The social world
+    summary: Being read as male or female by strangers, what it reveals, and why it belongs in therapy.
+    check:
+      prompt: A transmasculine client says women now seem wary when he says hello on the street, and it upsets him. What does the module suggest?
+      options:
+        - text: Reassure him he’s doing nothing wrong, so there’s nothing to worry about
+          feedback: He knows he isn’t doing anything wrong. The disorientation is that the same gesture now means something different.
+        - text: Explore the disorientation of a gesture whose social meaning has changed, including any guilt
+          feedback: This treats the social shift as part of the GAHT experience and a real stressor.
+          correct: true
+        - text: Suggest he stop greeting strangers to avoid the discomfort
+          feedback: Avoidance skips the meaning of the change and narrows his life.
+  - slug: lesson-6
+    title: When the plan changes
+    summary: Dose changes, method switches, breaks, and discontinuation, and the emotions each can carry.
+    check:
+      prompt: A client pausing testosterone to pursue pregnancy says her anxiety is back and she feels ashamed of needing hormones to feel stable. What is your role?
+      options:
+        - text: Help her connect the anxiety to the hormonal shift and normalize it without shame
+          feedback: The hormonal environment that reshaped her emotions is temporarily absent. Making that connection eases the shame.
+          correct: true
+        - text: Explore whether the pause reflects doubt about her transition
+          feedback: A break from hormones is not evidence of doubt about identity.
+        - text: Treat it as a recurrence of her earlier anxiety disorder
+          feedback: The underlying conditions haven’t returned. The hormonal environment has changed.
+  - slug: lesson-7
+    title: The language of presence
+    summary: Moving from observation to invitation, and what to say when a client is struggling or joyful.
+    check:
+      prompt: A client mentions their voice is changing. Which response follows the module’s pattern?
+      options:
+        - text: “Your voice sounds so much deeper.”
+          feedback: This is your observation of their body. The pattern moves to their experience.
+        - text: “You’ve mentioned your voice is changing. What has that been like for you?”
+          feedback: You invite their experience instead of commenting on their body.
+          correct: true
+        - text: “Wow, you really sound different!”
+          feedback: Commenting on the change, even with enthusiasm, keeps the focus on how they look and sound to you.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: Tears at the checkout
+      setup: Five months into estrogen, a client teared up watching a stranger buy a birthday cake. She says, “I wanted to feel things. Now I feel everything, and I’m scared I’m falling apart.”
+      options:
+        - text: Start emotion regulation skills to bring the intensity down
+          feedback: Regulation has its place, but she may not be dysregulated. She may be feeling at full intensity for the first time.
+        - text: Help her name and tell apart what she is feeling, now that she can feel it
+          feedback: Emotional literacy often helps more than regulation in the early months of estrogen.
+          best: true
+        - text: Reassure her that the hormones will settle and it will pass
+          feedback: This dismisses what she is experiencing now and treats the change as something to wait out.
+    - title: Thanksgiving
+      setup: A client three months into testosterone is dreading Thanksgiving. Extended family still read him as female, and he says he’ll feel invisible all day.
+      options:
+        - text: Suggest he skip the gathering this year
+          feedback: Skipping may be right for him, but suggesting it first closes the conversation about what the day means.
+        - text: Explore what being unseen by family means to him, and plan with him for the day
+          feedback: You treat the invisibility as clinical material and help him prepare on his own terms.
+          best: true
+        - text: Encourage him to come out to everyone at dinner so they see him correctly
+          feedback: Disclosure is his decision and timing. Pushing it at a holiday table risks a hard day getting worse.
+    - title: Some changes, not all
+      setup: A nonbinary client wants a lower testosterone dose because they want some changes and not others. Their prescriber has been hesitant.
+      options:
+        - text: Explain that a standard dose is how hormone therapy usually works
+          feedback: Dosing is the prescriber’s call, and this repeats the all-or-nothing model the client is up against.
+        - text: Support them through a system built around all-or-nothing care, and offer to coordinate with the prescriber if they want
+          feedback: You validate a common nonbinary experience and stay within your scope.
+          best: true
+        - text: Ask whether wanting a lower dose means they’re unsure about transitioning
+          feedback: Wanting some changes and not others is not uncertainty about identity.
+    - title: The pause
+      setup: A client paused estrogen for a medical reason. She says some features she was relieved to lose are coming back, and she feels like she is going backward.
+      options:
+        - text: Remind her the pause is temporary and focus on the restart date
+          feedback: The plan to resume is true, but the body responds to the hormones it has now. Her distress needs room first.
+        - text: Acknowledge how painful the in-between is and stay with it without rushing to fix it
+          feedback: The in-between can be a painful place to live. Holding it is the work.
+          best: true
+        - text: Explore whether the medical issue might be a reason to reconsider estrogen
+          feedback: A medical pause is not second thoughts. This introduces a doubt she didn’t bring.
+    - title: Stopping
+      setup: A client has decided to stop testosterone because he has the changes he wanted. You notice an urge to reassure him that he is still trans.
+      options:
+        - text: “Stopping doesn’t change who you are. You’re still trans.”
+          feedback: The module names this impulse as the hard one. Reassurance centers your anxiety and assumes a doubt he didn’t raise.
+        - text: Ask what stopping means to him, and follow his process
+          feedback: His process belongs to him. Exploring without judgment or anxiety lets him tell you what this is.
+          best: true
+        - text: Ask whether he has any regrets about starting
+          feedback: Stopping after reaching his goals isn’t detransition or regret.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Before hormone therapy, how do many transgender clients describe their emotions?
+      options:
+        - text: Muffled, as if happening behind glass
+          correct: true
+        - text: Constantly overwhelming
+        - text: Mostly absent except for anger
+      explanation: Dysphoria often feels like emotional distance. When GAHT begins, that muffling often lifts.
+    - prompt: What change in crying do many clients on testosterone describe?
+      options:
+        - text: Crying stops completely for almost everyone
+        - text: The threshold for crying rises, sometimes dramatically
+          correct: true
+        - text: Crying becomes more frequent at first
+      explanation: For most people the tears don’t disappear entirely, but they become harder to reach.
+    - prompt: What is the clinical risk when a client on testosterone can’t cry during grief?
+      options:
+        - text: Missing a medication side effect that needs a dose change
+        - text: Misreading it either as depression or as “just the hormones”
+          correct: true
+        - text: Assuming the grief is less intense than it is
+      explanation: Neither response helps. The client is grieving the loss and the way they used to process grief.
+    - prompt: For a client in the early months of estrogen who feels emotionally overwhelmed, what often helps most?
+      options:
+        - text: Emotional literacy, naming and telling apart what they feel
+          correct: true
+        - text: Reducing input by limiting social contact
+        - text: A referral for a medication evaluation
+      explanation: The client may not be dysregulated. They may be feeling emotions at full intensity for the first time.
+    - prompt: How does the module describe gender euphoria?
+      options:
+        - text: A pleasant but clinically minor experience
+        - text: A sign that therapy is no longer needed
+        - text: Clinical data about the fit between identity and body
+          correct: true
+      explanation: Euphoria tells you the intervention is working and the client is connecting with their body.
+    - prompt: A partner grieves specific changes while supporting the client’s transition. How does the module frame this?
+      options:
+        - text: A sign of hidden opposition to the transition
+        - text: A human reaction that deserves clinical space
+          correct: true
+        - text: A reason to slow the client’s transition
+      explanation: These are not transphobic reactions. The partner’s grief and the client’s transition are both real.
+    - prompt: What new experience does the module describe for many transfeminine clients after transition?
+      options:
+        - text: A fear of men that now lives in the body, often with guilt
+          correct: true
+        - text: Relief at no longer being noticed in public
+        - text: Less concern for personal safety than before
+      explanation: Many understood the dangers women face long before transition. What changes is feeling it from the inside.
+    - prompt: In the minority stress framework, what is the social world’s response to a client’s changing body?
+      options:
+        - text: A proximal stressor rooted in the client’s own beliefs
+        - text: A distal stressor that shapes the client’s internal experience
+          correct: true
+        - text: A protective factor once the client passes
+      explanation: The hormones change the body, the body changes how the world treats the person, and the client processes all of it at once.
+    - prompt: During a break from testosterone, a client’s anxiety starts to feel the way it did before GAHT. Why?
+      options:
+        - text: The underlying anxiety condition has returned
+        - text: The client is doubting the transition
+        - text: The hormonal environment that changed how anxiety moved through the body is temporarily absent
+          correct: true
+      explanation: The body doesn’t know about the plan to resume. It responds to the hormones it has now.
+    - prompt: A client stops testosterone because they have the changes they wanted. What is this?
+      options:
+        - text: A decision about medical care that says nothing definitive about identity
+          correct: true
+        - text: A form of detransition
+        - text: A sign of regret to explore gently
+      explanation: Discontinuation is not detransition or regret. Follow the client’s process.
+
+case_return:
+  intro: AJ came in four months into testosterone, having almost punched a wall. Marty started forming a mood disorder checklist, then slowed down and asked how the anger felt different. Walk through the session again.
+  questions:
+    - What from this module would help you consider the hormonal context before a mood disorder assessment, the way Marty eventually did?
+    - AJ said the good feelings were smaller too. How does that fit what the module describes about testosterone and emotion, and how would you explore it with him?
+    - Marty told AJ that expected doesn’t mean he has to white-knuckle through it. What tools would you build with AJ for anger that arrives that fast?
+
+takeaways:
+  - The timeline tells you where a client is. Ask what the changes feel like.
+  - On hormones, many clients feel emotions at full volume for the first time. Meet that with understanding before diagnosis.
+  - The loss of crying on testosterone and the broadening on estrogen are expected. Help clients build tools that fit their current body.
+  - Euphoria is clinical data. Ask about it, and when a client shares joy, try “Tell me everything.”
+  - Partners, family, and strangers all respond to a client’s changes. Make room for the relational and social layers.
+  - Adjusting, pausing, or stopping GAHT says nothing definitive about identity.
+
+closing: |
+  *Your client is not a timeline or a table of expected changes. They are a person living inside a body that is becoming, for the first time, a body they can recognize as their own. The confusion, the euphoria, the grief about what hormones cannot fix, the joy about what they can: all of it is the work, and all of it deserves your full attention. Simply being a clinician who understands what they are going through well enough to be present for it, actually there instead of performing presence, may be one of the most therapeutic things you do.*
+
+reflection:
+  intro: These questions are designed for individual reflection or group discussion. Your notes stay in this browser on this device; nothing is sent anywhere.
+  questions:
+    - When a client shares something joyful about their transition, what is your instinct? Do you lean in, or do you move toward the next problem? What might that pattern tell you about how you were trained?
+    - If a client on testosterone told you they could not cry at a family member’s funeral, what would your first clinical hypothesis be? Would you consider the hormonal context before or after considering depression?
+    - How would you respond if a client raised hair loss or facial hair as a primary source of distress? Do you have the clinical framework to take it seriously, or would part of you be tempted to redirect toward “bigger” concerns?
+    - Think about a time in your own life when your body changed in a way that was wanted but still disorienting—puberty, pregnancy, aging, surgery, weight change. What did you need from the people around you during that time? How might that inform how you show up for a client going through GAHT?
+    - If a client’s partner expressed grief about a physical change—a voice that sounds different, a body that feels different—how would you hold that grief without invalidating the client’s transition? Where is the line between making space for the partner and centering their comfort?
+    - How comfortable are you with the idea that a client might adjust, pause, or stop GAHT—and that none of those decisions tell you anything definitive about their identity?

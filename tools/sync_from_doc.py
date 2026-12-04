@@ -39,6 +39,9 @@ SECTIONS = {
     "Chapter 4": (r"^# CHAPTER 4$", r"^# CHAPTER 5$",
                   ["modules/04/module.yml"] + [f"modules/04/lesson-{i}.md" for i in range(1, 8)]
                   + ["modules/04/references.md"]),
+    "Chapter 5": (r"^# CHAPTER 5$", r"^# CHAPTER 6$",
+                  ["modules/05/module.yml"] + [f"modules/05/lesson-{i}.md" for i in range(1, 8)]
+                  + ["modules/05/references.md"]),
     "Appendix C": (r"^# Appendix C$", r"^# Appendix D$", ["practice-audit.yml"]),
 }
 MIN_BLOCK = {"module.yml": 6}

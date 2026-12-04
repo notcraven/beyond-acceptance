@@ -140,3 +140,25 @@ Built from the PART TWO section and Chapter 4, using the doc as of December 4 (i
 - **Rachlin (2018)**: the second edition of *Trans Bodies, Trans Selves* is 2022, subtitled *A Resource by and for Transgender Communities*. The year, subtitle, and page range need checking.
 - **Ashley (2019)** is cited for coining “gender euphoria.” That article is about the misuse of “gender dysphoria”; the term “gender euphoria” predates it. Beischel et al. (2022) may be the better sole citation there.
 - **Mizock & Lundquist (2016)** is a qualitative study of clinician missteps. The sentence citing it says clinician knowledge is “a significant predictor” of trust, disclosure, and retention, which is stronger than that study supports.
+
+## Module 5, December 4, 2026
+
+Built from Chapter 5 after Cort accepted the humanizer suggestions (the doc as of 9:30 a.m.).
+
+- **Opening case:** Marty’s pronoun in “The checklist was already forming in her mind” → “his,” to match the rest of the case. The doc still says “her.”
+- **Course framing:** “That chapter is the map” → “That module is the map.” Chapter 4 references → Module 4, and Chapter 10 → Module 10, as the import does.
+- **Lessons:** seven, following the chapter’s sections. 5.1 the timeline and the first dose; 5.2 the emotional changes from the inside; 5.3 euphoria; 5.4 partners and family; 5.5 the social world; 5.6 when the plan changes; 5.7 the language of presence.
+- **Vignettes** (Elise, Darian, Jordan, Nadia, Terrence, Mia) use the case style. The paragraph splitter had divided Elise’s vignette; it is one block again.
+- **Added subheads** in 5.5: “Being Read as Male” and “Being Read as Female,” because the section ran to 618 words.
+- **Scripts in 5.7:** the three script tables are script callouts with one line per item. The “Instead of / Try” pairs are on separate lines. Wording unchanged.
+- **Wrap-up:** the closing pull quote is the closing. Chapter 5 has no Moving Forward section.
+
+### References to check in Chapter 5
+
+Judging by their titles, several citations don’t support the sentences they’re attached to:
+
+- **Defreyne et al. (2019)**, a study of prolactin and cyproterone acetate, is cited for reduced crying on testosterone and for emotional “awakening.”
+- **Motta et al. (2022)**, a review of psychological assessment tools, is cited for emotional awakening and for how emotions feel on estrogen.
+- **Alegría (2018)**, on parents of transgender children and youth, is cited for partners.
+- **Ashley & Ells (2018)**, on insurance coverage of facial feminization surgery, is cited for centering euphoria over dysphoria.
+- **MacKinnon et al. (2020)**, on pre-transition assessments, is cited for reasons clients stop GAHT.
