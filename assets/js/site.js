@@ -692,6 +692,9 @@
     const previewText = $("[data-pp-preview-text]");
     const restoreStatus = $("[data-pp-restore-status]");
     let pending = null;
+    let pendingMode = "file";
+    const DEVICE_KEYS = ["ba-reading", "ba-view", "ba-listen-rate"];
+    const isNote = (k) => k.startsWith("ba-notes-");
     const fail = (msg) => { pending = null; preview.hidden = true; restoreStatus.classList.add("is-error"); restoreStatus.textContent = msg; fileInput.value = ""; };
     fileInput.addEventListener("change", () => {
       restoreStatus.textContent = ""; restoreStatus.classList.remove("is-error");
@@ -709,7 +712,8 @@
           if (typeof k === "string" && k.startsWith("ba-") && typeof v === "string") data[k] = v;
         }
         if (!Object.keys(data).length) return fail("That progress file is empty.");
-        pending = data;
+        pending = data; pendingMode = "file";
+        $("[data-pp-restore]").textContent = "Replace my progress with this file";
         const when = parsed.saved ? new Date(parsed.saved) : null;
         const whenText = when && !isNaN(when) ? ` It was saved ${when.toLocaleString([], { dateStyle: "long", timeStyle: "short" })}.` : "";
         previewText.textContent = `This file has: ${summarize(data)}.${whenText}`;
@@ -723,14 +727,107 @@
     $("[data-pp-restore]").addEventListener("click", () => {
       if (!pending) return;
       try {
-        Object.keys(ours()).forEach((k) => localStorage.removeItem(k));
+        const sentNotes = Object.keys(pending).some(isNote);
+        Object.keys(ours()).forEach((k) => {
+          if (pendingMode === "transfer" && (DEVICE_KEYS.includes(k) || (isNote(k) && !sentNotes))) return;
+          localStorage.removeItem(k);
+        });
         for (const [k, v] of Object.entries(pending)) localStorage.setItem(k, v);
-        sessionStorage.setItem("ba-flash", JSON.stringify({ where: "restore", text: "Progress restored. Everything from the file is back in place." }));
+        sessionStorage.setItem("ba-flash", JSON.stringify({ where: "restore", text: pendingMode === "transfer"
+          ? "Progress moved. Everything from your other device is now in this browser."
+          : "Progress restored. Everything from the file is back in place." }));
       } catch (e) {
         return fail("This browser isn't allowing saved progress, so the file couldn't be restored here. Private windows often block it.");
       }
       location.reload();
     });
+
+    /* ---------- move to another device: progress carried inside a QR code or link ---------- */
+    const b64u = (bytes) => { let s = ""; for (let i = 0; i < bytes.length; i += 0x8000) s += String.fromCharCode.apply(null, bytes.subarray(i, i + 0x8000));
+      return btoa(s).replace(/\+/g, "-").replace(/\//g, "_").replace(/=+$/, ""); };
+    const unb64u = (s) => { const b = atob(s.replace(/-/g, "+").replace(/_/g, "/")); const out = new Uint8Array(b.length); for (let i = 0; i < b.length; i++) out[i] = b.charCodeAt(i); return out; };
+    const pack = async (obj) => {
+      const bytes = new TextEncoder().encode(JSON.stringify(obj));
+      if (!("CompressionStream" in window)) return "0" + b64u(bytes);
+      const z = new Blob([bytes]).stream().pipeThrough(new CompressionStream("deflate-raw"));
+      return "1" + b64u(new Uint8Array(await new Response(z).arrayBuffer()));
+    };
+    const unpack = async (code) => {
+      let bytes = unb64u(code.slice(1));
+      if (code[0] === "1") {
+        if (!("DecompressionStream" in window)) throw new Error("old");
+        const z = new Blob([bytes]).stream().pipeThrough(new DecompressionStream("deflate-raw"));
+        bytes = new Uint8Array(await new Response(z).arrayBuffer());
+      } else if (code[0] !== "0") throw new Error("bad");
+      return JSON.parse(new TextDecoder().decode(bytes));
+    };
+    const moveStatus = $("[data-pp-move-status]");
+    const transfer = $("[data-pp-transfer]");
+    const qrBox = $("[data-pp-qr]");
+    let link = "";
+    const say = (msg, err) => { moveStatus.classList.toggle("is-error", !!err); moveStatus.textContent = msg; };
+    const drawQR = (text) => {
+      if (typeof window.qrcode !== "function") return false;
+      let q;
+      try { q = window.qrcode(0, "L"); q.addData(text); q.make(); } catch (e) { return false; }
+      const n = q.getModuleCount(), pad = 4, size = n + pad * 2;
+      let d = "";
+      for (let r = 0; r < n; r++) for (let c = 0; c < n; c++) if (q.isDark(r, c)) d += `M${c + pad} ${r + pad}h1v1h-1z`;
+      qrBox.innerHTML = `<svg viewBox="0 0 ${size} ${size}" shape-rendering="crispEdges" aria-hidden="true" focusable="false"><rect width="${size}" height="${size}" fill="#fff"/><path d="${d}" fill="#141414"/></svg>`;
+      return true;
+    };
+    $("[data-pp-move]").addEventListener("click", async () => {
+      const withNotes = $("[data-pp-notes]").checked;
+      const data = {};
+      for (const [k, v] of Object.entries(ours())) {
+        if (DEVICE_KEYS.includes(k) || (isNote(k) && !withNotes)) continue;
+        // a finished lesson doesn't need its saved section, which keeps the code small enough to scan
+        const pos = k.match(/^ba-pos-(.+?)(-seen)?$/);
+        if (pos && progress[pos[1]]) continue;
+        data[k] = v;
+      }
+      if (!Object.keys(data).length) { transfer.hidden = true; return say("There’s no progress in this browser to move yet.", true); }
+      try {
+        const code = await pack({ app: APP, version: 1, saved: new Date().toISOString(), data });
+        link = location.origin + location.pathname + "#t=" + code;
+      } catch (e) { transfer.hidden = true; return say("This browser couldn’t create a transfer code. Use a progress file instead.", true); }
+      transfer.hidden = false;
+      if (link.length <= 1500 && drawQR(link)) {
+        qrBox.hidden = false;
+        say(`Ready: ${summarize(data)}. Scan the code with your other device’s camera.`);
+      } else {
+        qrBox.hidden = true;
+        say(`Your progress is too large for a QR code${withNotes ? ", usually because of long reflection notes. Turn off notes, or" : "."} Copy the transfer link instead, or use a progress file.`, true);
+      }
+    });
+    $("[data-pp-copy]").addEventListener("click", async () => {
+      if (!link) return;
+      try { await navigator.clipboard.writeText(link); say("Link copied. Open it in the browser you want your progress in."); }
+      catch (e) { say("This browser didn’t allow copying. Use the QR code or a progress file instead.", true); }
+    });
+
+    // Arriving from a transfer code: preview it, and let the learner choose.
+    if (location.hash.startsWith("#t=")) {
+      const code = location.hash.slice(3);
+      try { history.replaceState(null, "", location.pathname); } catch (e) { /* ignore */ }
+      unpack(code).then((parsed) => {
+        if (!parsed || parsed.app !== APP || typeof parsed.data !== "object" || parsed.data === null) throw new Error("bad");
+        const data = {};
+        for (const [k, v] of Object.entries(parsed.data)) if (k.startsWith("ba-") && typeof v === "string") data[k] = v;
+        if (!Object.keys(data).length) throw new Error("bad");
+        pending = data; pendingMode = "transfer";
+        const when = new Date(parsed.saved);
+        const whenText = !isNaN(when) ? ` It was created ${when.toLocaleString([], { dateStyle: "long", timeStyle: "short" })}.` : "";
+        const notesText = Object.keys(data).some(isNote) ? "" : " Reflection notes already in this browser will stay.";
+        previewText.textContent = `This transfer code has: ${summarize(data)}.${whenText} Bringing it in replaces the progress in this browser.${notesText}`;
+        $("[data-pp-restore]").textContent = "Bring this progress into this browser";
+        preview.hidden = false;
+        preview.closest(".pp-block").scrollIntoView();
+        $("[data-pp-restore]").focus({ preventScroll: true });
+      }).catch((e) => fail(e && e.message === "old"
+        ? "This browser is too old to open transfer codes. Update it, or move your progress with a progress file."
+        : "That transfer link is incomplete or damaged. Make a new code on your other device and try again."));
+    }
 
     const clearBtn = $("[data-pp-clear]");
     const clearStatus = $("[data-pp-clear-status]");
