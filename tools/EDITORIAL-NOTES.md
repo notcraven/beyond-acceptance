@@ -266,3 +266,16 @@ Full pass on the Part Three introduction and Chapter 8 (Grief, Loss, and the Mea
 - **Stroebe & Schut (2010)** is cited for the caution about prolonged grief disorder, which entered the DSM in 2022. The 2010 paper can support the oscillation point but not anything about the diagnosis.
 - **Lev (2004)** is listed with Routledge as publisher here and Haworth Clinical Practice Press in Chapter 7. The original publisher was Haworth; pick one.
 - **Singh (2018)**, a workbook, is the only source for collective grief. Worth checking it covers the concept.
+
+## Part Three page and Module 8, December 4, 2026
+
+**Part Three page** (`content/pages/part-3.md`) holds the Part Three introduction as accepted, with course framing: “The chapters that follow” → “The modules that follow” (twice), “The chapter teaches you” → “The module teaches you,” “All six chapters” → “All six modules,” and the importer’s Chapter 8–13 → Module 8–13 and “this book” → “this course.”
+
+**Module 8** was built from the accepted Chapter 8 text in eight lessons: 8.1 The Grief No One Prepared You For and Disenfranchised Grief; 8.2 Taxonomy intro, Lost Relationships, Lost Safety; 8.3 Lost Time and Prior Self; 8.4 The Body, the Unlived Life, and How Grief Enters the Room; 8.5 the Dual Process Model; 8.6 Meaning-Making and The Grief That Coexists with Joy; 8.7 Collective Grief and Working with Grief; 8.8 the Political Moment, Pathologizing, and the Lifespan.
+
+- The seven vignettes use the `case` style without the doc’s italics markup (the style italicizes them anyway).
+- Bold lead-ins replaced subheads where sections were too short to stand as screens: the six clinical principles in 8.7 (Name it, Validate the loss, Do not rush to silver linings, Follow the client’s oscillation, Be prepared for grief that is not linear, Hold the paradox) and the three lifespan stages in 8.8. Bold lead-ins were also added to the five ways grief enters the room (8.4) and the DPM orientation labels (8.5).
+- Added subheads: “When Grief Doesn’t Follow a Script” (8.7, before the last three principles) and “Lost Faith in Progress” (8.8).
+- “covered later in this chapter” (meaning-making) → “covered in Lesson 8.6.”
+- Opening holds the Mara box (“the subject of this chapter” → “this module”). Closing holds “A Final Thought.” The reflection intro keeps the doc’s wording.
+- References copied as they stand in the doc. The Chapter 8 citation problems logged above are still open.

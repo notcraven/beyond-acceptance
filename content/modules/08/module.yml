@@ -1,0 +1,295 @@
+number: 8
+part: 3
+title: Grief, Loss, and the Meaning of Time
+subtitle: Disenfranchised grief and holding sorrow and joy together
+time: About 60 to 95 minutes (30 to 50 reading, 30 to 45 practice and reflection)
+
+objectives:
+  - Recognize disenfranchised grief in transgender clients, including grief that presents as depression, anger, numbness, or avoidance.
+  - Identify common forms of trans grief, including lost relationships, lost safety, lost time, a prior self, the body’s limits, and the unlived life.
+  - Apply the Dual Process Model to follow a client’s oscillation between loss and restoration.
+  - Support meaning-making without rushing toward silver linings, and hold grief and joy together.
+  - Respond to collective and political grief as proportionate reactions to real conditions.
+  - Distinguish grief from pathology, and use the prolonged grief disorder diagnosis with caution.
+
+opening: |
+  Mara has been on estrogen for fourteen months. She is thriving. She laughs more easily now, cries more freely, sleeps without the weight she carried for thirty years. Her friends say she seems lighter. Her therapist has noted, in supervision, that Mara is one of the most engaged clients on the caseload.
+
+  Today, she sits in the chair across from you and says, quietly, almost as an aside: “I can’t look at my childhood photos anymore.”
+
+  You wait.
+
+  “They’re not… they’re not me. But they are. That boy in the photos—he went through all of that. He held on for decades so I could be here. And I can’t even look at him.”
+
+  Her eyes fill. She does not look away.
+
+  “Is it weird to grieve someone who’s still alive? Someone who is you?”
+
+  It is not weird; it is one of the most human things a client will ever say to you. If you do not know what you are hearing, and you reach for a mood disorder assessment, a reassurance, or a redirect to the “progress” she has made, you will miss the most important clinical moment of the session.
+
+  What Mara is describing is grief, the subject of this module.
+
+lessons:
+  - slug: lesson-1
+    title: The grief no one prepared you for
+    summary: Why so much trans grief goes unrecognized, and what disenfranchised grief is.
+    check:
+      prompt: A client who lost family support after coming out has depression that hasn’t responded to treatment. What does the module suggest?
+      options:
+        - text: Consider a different antidepressant or a higher dose
+          feedback: Medication may be part of care, and it may be targeting the wrong thing if the depression is unprocessed grief.
+        - text: Ask about loss, and name what you hear as grief
+          feedback: Naming the grief is often the first intervention that matches the client’s inner experience.
+          correct: true
+        - text: Reframe the loss as an opportunity for growth
+          feedback: Reframing before naming tells the client their grief should be moved past.
+  - slug: lesson-2
+    title: Lost relationships and lost safety
+    summary: Grief for relationships that couldn’t survive authenticity, and for the ease of moving through the world unnoticed.
+    check:
+      prompt: David’s mother still calls every Sunday but uses his old name. Why is his grief disenfranchised?
+      options:
+        - text: She is alive and the relationship exists, so no one recognizes what he has lost
+          feedback: Something essential is gone, and no one in his life recognizes it as a loss.
+          correct: true
+        - text: Grief for a living person isn’t real grief
+          feedback: It is real grief. Others not recognizing it is what makes it disenfranchised.
+        - text: He could repair the relationship if he corrected her less
+          feedback: This puts the work on David and misses the loss.
+  - slug: lesson-3
+    title: Lost time and the prior self
+    summary: Grief for the years lived as someone else, and for the self who held on long enough to transition.
+    check:
+      prompt: Janelle, who began hormones at fifty-nine, says she is angry about the fifty years she lost. What response fits?
+      options:
+        - text: “But you’re here now, and you have so much time ahead of you.”
+          feedback: This tells her the grief is excessive and should be tempered by gratitude.
+        - text: Stay with the grief and the anger before moving toward hope
+          feedback: The grief is valid and needs no silver lining. Hope comes after she has been allowed to grieve.
+          correct: true
+        - text: Explore whether the anger points to regret about transitioning
+          feedback: Grief about lost time is separate from doubt about transition.
+  - slug: lesson-4
+    title: The body, the unlived life, and how grief shows up
+    summary: Grief for what medicine can’t change and for a life that never happened, and the forms grief takes in session.
+    check:
+      prompt: A client avoids music from their childhood and says they just don’t care about the past. What might this be?
+      options:
+        - text: A simple preference to respect and leave alone
+          feedback: It may be, and it often turns out to be grief packaged as indifference.
+        - text: Grief packaged as indifference
+          feedback: Feeling the full weight of those memories may be more than the client has been equipped to manage.
+          correct: true
+        - text: Dissociation that calls for a referral
+          feedback: Avoidance like this is common in unacknowledged grief. Explore before you refer.
+  - slug: lesson-5
+    title: The Dual Process Model
+    summary: Why stage models fit trans grief poorly, and how oscillation between loss and restoration works.
+    check:
+      prompt: Two weeks after a joyful top surgery, a client is shaken by old college photos and says he should be done grieving. What fits the module?
+      options:
+        - text: Treat it as a setback in his adjustment
+          feedback: Moving back toward loss after restoration is oscillation, and the oscillation is the work.
+        - text: Normalize the movement between restoration and loss
+          feedback: Grief doesn’t run on the timeline of medical milestones.
+          correct: true
+        - text: Explore whether he has doubts about the surgery
+          feedback: Grief is separate from doubt about transition.
+  - slug: lesson-6
+    title: Meaning-making and grief alongside joy
+    summary: Constructing meaning from loss, finding the through line, and holding grief and joy at once.
+    check:
+      prompt: Talking about a joyful birthday party, Sofia cries about her mother, who died before she came out. What is the clinical task?
+      options:
+        - text: Return to the joy of the party so the session ends on a positive note
+          feedback: Choosing the joy tells her the grief doesn’t belong.
+        - text: Hold both without collapsing either one
+          feedback: The tears belong to the same moment as the joy.
+          correct: true
+        - text: Focus on the grief, since it is more clinically significant
+          feedback: Prioritizing the grief is still choosing sides.
+  - slug: lesson-7
+    title: Collective grief and working with grief
+    summary: Grief the community carries, and clinical principles for naming, validating, and following grief.
+    check:
+      prompt: A client is shaken after watching a legislative hearing on transgender healthcare. What response fits?
+      options:
+        - text: Suggest they cut back on watching the news
+          feedback: This minimizes a proportionate reaction to real conditions.
+        - text: Acknowledge that what they feel makes sense, given what is happening to their community
+          feedback: Collective grief is proportionate, and it deserves space.
+          correct: true
+        - text: Tell them it must be so hard, in a tone of shared helplessness
+          feedback: Catastrophizing leaves the client alone with it.
+  - slug: lesson-8
+    title: Political grief, pathology, and the lifespan
+    summary: Grief in the current political moment, the risk of pathologizing grief, and how grief differs by age.
+    check:
+      prompt: Your treatment plan for a trans client with depression doesn’t mention grief or loss. What does the module suggest?
+      options:
+        - text: Proceed, since grief wasn’t a presenting concern
+          feedback: Grief rarely announces itself, and its absence may reflect a gap in assessment.
+        - text: Stop and ask whether you have assessed for grief
+          feedback: Grief missing from the conceptualization may mean it is missing from the assessment.
+          correct: true
+        - text: Add prolonged grief disorder as a rule-out
+          feedback: That diagnosis assumes a discrete bereavement event and fits trans grief poorly.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: The aside
+      setup: Fourteen months into estrogen and thriving, a client says quietly, “I can’t look at my childhood photos anymore. Is it weird to grieve someone who’s still alive?”
+      options:
+        - text: Remind her how much progress she has made
+          feedback: Redirecting to progress misses the most important moment of the session.
+        - text: Tell her it isn’t weird, and name what she is describing as grief
+          feedback: Naming it gives her a framework for an experience that has been formless.
+          best: true
+        - text: Screen for depression, since she can’t look at the photos
+          feedback: Avoiding old photos is often grief. A mood screen first misses it.
+    - title: Sunday calls
+      setup: A client’s mother still calls every week but uses his deadname. He says he feels silly being upset, since she still shows up.
+      options:
+        - text: Help him plan how to correct her more effectively
+          feedback: Planning may help later. First, his loss needs recognition.
+        - text: Validate that he has lost something real, even though she is still alive
+          feedback: Naming the loss tells him it is real enough to grieve.
+          best: true
+        - text: Point out that many families take time to adjust
+          feedback: That may be true, and it moves past the grief he is describing.
+    - title: The work shirts
+      setup: A nonbinary client cried while throwing out the work shirts they wore for fifteen years. They worry this means they regret transitioning.
+      options:
+        - text: Explore the possible regret
+          feedback: Grief for a prior self is separate from regret. Exploring regret introduces a doubt they don’t hold.
+        - text: Name it as grief for the self who held on, distinct from regret
+          feedback: Mourning that self is what a human being does in the face of profound change.
+          best: true
+        - text: Suggest they keep a few shirts so the change feels less abrupt
+          feedback: Practical steps can come later. The grief comes first.
+    - title: Another bill
+      setup: A client says they know they should be used to anti-trans legislation by now, but this week it felt like the ground shifted under them.
+      options:
+        - text: Suggest a break from news and social media
+          feedback: Media boundaries can help, and the legislation is still the source of the grief.
+        - text: Name the grief for a broken assumption, and validate how proportionate it is
+          feedback: Lost faith in progress is a real loss, even without a clinical name.
+          best: true
+        - text: Explore why they haven’t gotten used to it
+          feedback: Expecting them to get used to it implies their reaction is the problem.
+    - title: Mood instability?
+      setup: A client moves between joy about their transition and deep sorrow, sometimes in the same session. A colleague suggests assessing for a mood disorder.
+      options:
+        - text: Assess for a mood disorder first
+          feedback: An assessment may have its place, and oscillation between loss and restoration is the expected pattern of grief.
+        - text: Consider the Dual Process Model before reaching for a mood diagnosis
+          feedback: The client may be oscillating, and the oscillation is healthy.
+          best: true
+        - text: Help the client stay with one feeling at a time
+          feedback: Trying to stop the oscillation disrupts the natural rhythm of healing.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Who developed the concept of disenfranchised grief?
+      options:
+        - text: Kenneth Doka
+          correct: true
+        - text: Elisabeth Kübler-Ross
+        - text: Robert Neimeyer
+      explanation: Doka described grief that is not socially sanctioned, openly acknowledged, or publicly mourned.
+    - prompt: Why does disenfranchised grief often look like treatment-resistant depression?
+      options:
+        - text: Grief always turns into depression over time
+        - text: The treatment plan targets the depression and leaves the unprocessed loss untouched
+          correct: true
+        - text: Clients hide their grief from therapists
+      explanation: When grief goes underground, treatment aimed only at the depression improves it partially at best.
+    - prompt: What paradox compounds grief for lost relationships?
+      options:
+        - text: The relationships were never real
+        - text: The client chose to lose them
+        - text: The losses came from the client being honest about who they are
+          correct: true
+      explanation: The most authentic act of the client’s life produced the losses they now carry.
+    - prompt: Why avoid reframes like “But you’re here now” for lost-time grief?
+      options:
+        - text: They tell the client their grief is excessive
+          correct: true
+        - text: They are factually inaccurate
+        - text: They take too much session time
+      explanation: Sit with the grief before moving to hope. Hope comes once the client has been allowed to grieve.
+    - prompt: What does grieving a prior self indicate?
+      options:
+        - text: Ambivalence about transition
+        - text: A human response to profound change
+          correct: true
+        - text: Regret about transition
+      explanation: The prior self held on long enough for the client to transition. Mourning that self says nothing about ambivalence.
+    - prompt: What does the Dual Process Model describe?
+      options:
+        - text: Five stages ending in acceptance
+        - text: Tasks completed in a fixed order
+        - text: Oscillation between loss and restoration orientations
+          correct: true
+      explanation: Healthy grieving moves back and forth between confronting loss and building forward.
+    - prompt: A client grieves for most of a session, then asks brightly about their next medical appointment. What is happening?
+      options:
+        - text: They are moving to restoration
+          correct: true
+        - text: They are avoiding their feelings
+        - text: They are in denial
+      explanation: Both movements are therapeutic. Follow the oscillation without directing it.
+    - prompt: In meaning-making work, whose work is constructing meaning?
+      options:
+        - text: The clinician’s
+        - text: The client’s
+          correct: true
+        - text: The family’s, with the clinician’s guidance
+      explanation: The clinician creates the conditions. Some losses are simply endured, and that is acceptable too.
+    - prompt: How should a client’s grief after news of anti-trans legislation be understood?
+      options:
+        - text: As an overreaction to news coverage
+        - text: As a sign of an anxiety disorder
+        - text: As a proportionate response to real conditions
+          correct: true
+      explanation: Collective grief is the predictable response of a person whose community is under sustained pressure.
+    - prompt: Why use the prolonged grief disorder diagnosis with caution for transgender clients?
+      options:
+        - text: Its criteria assume a discrete bereavement event
+          correct: true
+        - text: It is not in the DSM-5-TR
+        - text: It applies only to children
+      explanation: Trans grief is rarely discrete and may oscillate for years as healthy processing.
+
+case_return:
+  intro: Fourteen months into estrogen and thriving, Mara said she couldn’t look at her childhood photos, and asked whether it was weird to grieve someone who is still alive. Walk through that moment again.
+  questions:
+    - Which forms of grief from this module might Mara be carrying, and how would you name them with her?
+    - How would you hold her joy about her transition and her grief for the boy in the photos without choosing between them?
+    - What might pull you toward a mood assessment, a reassurance, or a redirect in that moment, and what would you do instead?
+
+takeaways:
+  - Much of what transgender clients grieve is disenfranchised, so name it as grief when you hear it.
+  - Trans grief takes many forms, including lost relationships, lost safety, lost time, a prior self, the body’s limits, and the unlived life.
+  - Grief often arrives looking like depression, anger, numbness, or avoidance.
+  - Follow the client’s oscillation between loss and restoration; it is how healthy grieving works.
+  - Grief and joy coexist. Hold both without choosing sides or rushing to silver linings.
+  - Collective and political grief is proportionate to real conditions. Check your assessment before you pathologize grief.
+
+closing: |
+  Grief is evidence that something mattered enough to be mourned, and it is part of healing. The transgender clients who sit in your office and grieve (for lost time, for lost relationships, for a prior self, for the body’s limits, for a community under siege) are doing the work of integrating a life that has been marked by both extraordinary courage and extraordinary cost.
+
+  You do not need to fix their grief, resolve it, reframe it, or move past it. You need to see it, name it, and sit with them inside it for as long as they need. It is some of the most important work you will ever do.
+
+reflection:
+  intro: These questions are designed for individual reflection or group discussion, as invitations to examine your own assumptions and expand your clinical readiness. Your notes stay in this browser on this device; nothing is sent anywhere.
+  questions:
+    - When you think about grief, what kinds of loss come most naturally to mind? Are there losses you tend to see as “more legitimate” than others? How might that hierarchy affect the way you respond to a transgender client’s grief?
+    - Have you ever experienced a loss that no one around you recognized as a real loss? What was it like to carry that grief without social support? How might that experience inform your work with clients whose grief is disenfranchised?
+    - Think about a transgender client you are currently working with or a hypothetical one. What losses might they be carrying that have not yet been named in session? What might change if you named them?
+    - How comfortable are you sitting with grief that does not resolve? Can you hold space for a client’s sorrow without needing to move toward hope, gratitude, or silver linings? What would help you build that capacity if it is not yet strong?
+    - When grief and joy are present simultaneously, which do you tend to prioritize clinically? Why? What would it look like to hold both with equal attention?
+    - How does collective grief (grief for the community’s losses, for political erasure, for violence against transgender people) show up in your clinical work? Do you have the tools and the language to address it? What might you need to develop?

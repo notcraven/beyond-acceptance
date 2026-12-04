@@ -27,9 +27,9 @@ The course links back to the practice site from a yellow strip at the top of the
 
 ## Status
 
-- **Live:** Before We Begin, Part One introduction, Module 1 (What You Need to Understand First), Module 2 (Your Ethical Obligations), Module 3 (Making Your Practice Affirming), Part Two introduction, Module 4 (Medical Literacy for Clinicians), Module 5 (Hormones and the Shift in Emotions), Module 6 (The Minority Stress Framework, eight lessons), Module 7 (When Gender Isn’t the Presenting Concern), Glossary (60 terms from Appendix A), Practice audit (Appendix C, `practice-audit.html`), My progress page.
-- **In development:** Modules 8 to 22 show placeholder pages.
-- **Next up:** Humanizer pass on the Part Three introduction and Chapter 8 (tracked suggestions in the doc), then the Part Three page (`content/pages/part-3.md`, like part-2.md) and Module 8. **Workflow agreed December 4, 2026:** for each remaining chapter, humanize → Cort reviews → build the module from the final text. Chapters 1 to 4 get their humanizer pass last, as a separate job, because those modules are live and the edits must be synced into finished lessons (and key points or quiz feedback that quote old wording checked). Chapter 4, 5, 6, and 7 references need Cort's review (see `tools/EDITORIAL-NOTES.md`).
+- **Live:** Before We Begin, Part One introduction, Module 1 (What You Need to Understand First), Module 2 (Your Ethical Obligations), Module 3 (Making Your Practice Affirming), Part Two introduction, Module 4 (Medical Literacy for Clinicians), Module 5 (Hormones and the Shift in Emotions), Module 6 (The Minority Stress Framework, eight lessons), Module 7 (When Gender Isn’t the Presenting Concern), Part Three introduction, Module 8 (Grief, Loss, and the Meaning of Time, eight lessons), Glossary (60 terms from Appendix A), Practice audit (Appendix C, `practice-audit.html`), My progress page.
+- **In development:** Modules 9 to 22 show placeholder pages.
+- **Next up:** Chapter 9 humanizer pass (tracked suggestions in the doc), then Module 9. Chapter 9 is marked DRAFT in the doc and its heading is formatted differently (a plain `CHAPTER 9` line). **Workflow agreed December 4, 2026:** for each remaining chapter, humanize → Cort reviews → build the module from the final text. Chapters 1 to 4 get their humanizer pass last, as a separate job, because those modules are live and the edits must be synced into finished lessons (and key points or quiz feedback that quote old wording checked). Chapter 4, 5, 6, 7, and 8 references need Cort's review (see `tools/EDITORIAL-NOTES.md`).
 - **Practice audit:** Module 3 has an extra step, “Your practice audit” (the chapter's 27-item checklist, from `audit:` in its module.yml), and links to the full 68-item Appendix C tool. Both use `templates/_audit.html` and the audit code in `site.js`, and save to `ba-audit-m3` and `ba-audit-full` in localStorage, which Save progress already covers. Any module can add an `audit:` block the same way.
 
 ## Decisions already made
@@ -66,8 +66,8 @@ The course links back to the practice site from a yellow strip at the top of the
 ```
 build.py                    builds _site/ from content/ and templates/
 content/curriculum.yml      parts, module titles, which modules are live
-content/pages/              before-you-begin.md, part-1.md, part-2.md
-content/modules/NN/         lesson-1.md ... lesson-7.md (Module 6 has eight), module.yml, references.md
+content/pages/              before-you-begin.md, part-1.md, part-2.md, part-3.md
+content/modules/NN/         lesson-1.md ... lesson-7.md (Modules 6 and 8 have eight), module.yml, references.md
 content/glossary.json       glossary entries
 content/practice-audit.yml  Appendix C, the full practice audit (Cort's wording)
 templates/                  Jinja templates
