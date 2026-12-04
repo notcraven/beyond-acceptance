@@ -3849,7 +3849,7 @@ The reframe is subtle and essential: the parent who says they are losing a child
 
 Let us return to the opening vignette: your client’s wife has called asking to come to a session. Here is what should happen:
 
-You do not schedule the session. Not yet. You call your client first. You let them know their wife reached out. You ask how they feel about it. You explore what they want from that conversation, what they are afraid of, and whether they feel safe having their partner in the room. You discuss the ground rules together. You develop a plan (ACA, 2014).
+You do not schedule the session. Not yet. You call your client first. You let him know his wife reached out. You ask how he feels about it. You explore what he wants from that conversation, what he is afraid of, and whether he feels safe having his partner in the room. You discuss the ground rules together. You develop a plan (ACA, 2014).
 
 Then, if the client consents, you call the wife back. You are transparent about your role: you are the client’s therapist, this is the client’s therapeutic space, and she is being invited in to support a conversation that the client wants to have. You let her know what the session will and will not be. You give her space to ask questions about the structure, but you do not provide information about the client’s treatment.
 

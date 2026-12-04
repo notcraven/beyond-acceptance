@@ -401,3 +401,16 @@ Differences from the doc:
 - Titled callouts keep the doc label: “Caution: Centering the Wrong Process,” “Clinical Note: The Limits of Family Work,” and so on.
 - Bold lead-ins on every labeled bullet list.
 - The opening vignette is the module’s opening case; “Moving Forward” and the final pull box are the closing; reflection questions and references moved to module.yml and references.md (italics added).
+
+## Chapter 10 pronoun sync and citation suggestions, December 4, 2026
+
+- Synced Cort’s edit to “Returning the Voicemail” (they/them → he/him for the client) into Lesson 10.3 with `sync_from_doc.py`.
+- Sent nine citation suggestions to the doc (`tools/cite_fix_10.py`), pending Cort’s review:
+  - Foundational principle: Brill & Pepper → Dierckx et al. (2017) and Lev (2004).
+  - Prior contact: Brill & Pepper → Cheso et al. (2024). This study measured contact and prejudice in general samples, not in families.
+  - Regret rates: De Cuypere & Vercruysse → Thornton et al. (2024), which compares regret across surgeries and life decisions, and Wiepjes et al. (2018). Bustos stays.
+  - Disclosure principles: Brill & Pepper → Dierckx et al. (2016, 2017).
+  - Trusted adult outside the family: Brill & Pepper → Dierckx et al. (2016).
+  - Kept as is: Brill & Pepper for the parent reframe and for misinformation, since both claims are about parents. Malpas (2011) is kept for family-session structure, because no adult-focused source found supports those specific points as well.
+  - Reference list: five entries added and De Cuypere removed. Cheso sits one place out of order (after Coleman), and so does Thornton (after Wahlig).
+- After Cort resolves the suggestions, sync Module 10 and fix its references.md by hand.
