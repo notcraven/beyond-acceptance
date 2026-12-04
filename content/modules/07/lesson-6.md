@@ -11,7 +11,7 @@ How do you build a treatment plan that acknowledges a client’s identity withou
 
 A thorough intake assessment captures the client’s full identity, including gender identity, as part of understanding who they are. This information belongs in the same place demographic information always belongs: in the clinician’s understanding of the person in front of them. **It does not automatically become a treatment target.**
 
-Choose standard assessment instruments based on the presenting concern. A trans client presenting with depressive symptoms receives the same depression screening as any client presenting with depressive symptoms. The PHQ-9 does not require a gender-identity modification to be valid (Katz-Wise et al., 2018). If the assessment reveals that gender-related stressors are contributing to the depression, that information becomes part of the case conceptualization because the assessment revealed it.
+Choose standard assessment instruments based on the presenting concern. A trans client presenting with depressive symptoms receives the same depression screening as any client presenting with depressive symptoms. The PHQ-9 needs no gender-identity modification, but read item 9 with care: one large study found that the self-harm item weighs more heavily in the scores of gender minority respondents (Borgogna et al., 2021). If the assessment reveals that gender-related stressors are contributing to the depression, that information becomes part of the case conceptualization because the assessment revealed it.
 
 ### Case Conceptualization
 
@@ -24,7 +24,7 @@ The case conceptualization for a transgender client whose presenting concern is 
 
 In practical terms, this means the minority stress framework functions as *background awareness* rather than the organizing principle. The clinician knows that this client may be navigating additional stressors related to their identity. The clinician is attuned to indicators that those stressors are relevant to the presenting concern. **But the case conceptualization leads with the presenting concern, because that is what the client came in for.**
 
-Persons and colleagues (2018) described a biopsychosocial case conceptualization model for transgender clients that integrates identity-related factors without privileging them over other clinical dimensions. Their model positions gender identity as one element in a comprehensive understanding of the client, alongside attachment history, coping patterns, social support, medical status, and the presenting concern itself. This is the appropriate level of integration for a client whose gender is not the focus of treatment.
+Persons and colleagues (2018) described a cognitive behavioral case formulation approach that can integrate identity-related factors without privileging them over other clinical dimensions. Applied to a transgender client, it positions gender identity as one element in a comprehensive understanding of the client, alongside attachment history, coping patterns, social support, medical status, and the presenting concern itself. This is the appropriate level of integration for a client whose gender is not the focus of treatment.
 
 ### Treatment Planning
 

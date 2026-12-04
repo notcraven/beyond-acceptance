@@ -11,7 +11,7 @@ The two ideas fit together. A clinician who will not see a client’s transness 
 
 Transgender people come to therapy for the same reasons anyone does: life is difficult, relationships are complicated, grief is disorienting, anxiety is exhausting, and patterns that once served them no longer do. Some of these concerns will intersect with gender identity, and many won’t. **The clinician’s task is to be prepared for both and to let the client determine which is which.**
 
-Sue and Sue (2019) described multicultural competence as involving awareness, knowledge, *and* skills, a triad that includes knowing when to foreground cultural identity and when to follow the client’s lead. This module applies that skill to work with transgender clients, drawing on person-centered principles (Rogers, 1957) and on literature that distinguishes affirming care from identity-focused care (Matsuno & Israel, 2018; Rider et al., 2019).
+Sue and Sue (2019) described multicultural competence as involving awareness, knowledge, *and* skills, a triad that includes knowing when to foreground cultural identity and when to follow the client’s lead. This module applies that skill to work with transgender clients, drawing on person-centered principles (Rogers, 1957) and on literature that distinguishes affirming care from identity-focused care (Mizock & Lundquist, 2016).
 
 ## The Overcorrection Problem
 
@@ -24,7 +24,7 @@ A clinician who has recently invested significant effort in learning about trans
 
 Sometimes these connections are real and clinically significant. Perhaps their grief is compounded by the loss of hope that the lost person will ever accept them. Or perhaps their anxiety *is* GAD, but it’s being intensified by living in an environment that is hostile to transgender people. But sometimes the client is anxious about a job interview, depressed because of a seasonal pattern, or grieving because someone they loved has died, and gender has nothing to do with it.
 
-The broader multicultural literature has a name for this. Worthington and Dillon (2011) described the tendency for clinicians newly trained in multicultural competence to *overcenter* identity characteristics, applying their new learning to every client whether or not it fits. The result is othering dressed up as its opposite. The clinician believes they are being affirming; the client experiences being reduced to a single characteristic.
+Research on transgender clients’ experiences of therapy has a name for this: gender inflation, an exaggerated focus on gender (Mizock & Lundquist, 2016). It often shows up in clinicians newly trained in multicultural competence, who *overcenter* identity characteristics, applying their new learning to every client whether or not it fits. The result is othering dressed up as its opposite. The clinician believes they are being affirming; the client experiences being reduced to a single characteristic.
 
 **Centering gender when the client hasn’t is a clinical error in its own right.** It tells the client that the clinician sees their transness as the defining characteristic that must explain everything, which is a failure of affirming care that looks like success.
 

@@ -5,7 +5,7 @@
     - It works on concrete, existential, and anticipatory levels.
     - Clients carry it into every session.
 
-Grief produced by the political environment itself has intensified in recent years. Transgender people in the United States and elsewhere are living through a period of sustained legislative and rhetorical hostility directed at their existence, their healthcare, and their right to participate in public life (James et al., 2016; Movement Advancement Project, 2024). **It is an active, ongoing source of grief that your clients carry into every session.**
+Grief produced by the political environment itself has intensified in recent years. Transgender people in the United States and elsewhere are living through a period of sustained legislative and rhetorical hostility directed at their existence, their healthcare, and their right to participate in public life (Movement Advancement Project, 2024). **It is an active, ongoing source of grief that your clients carry into every session.**
 
 Political grief works on several levels at once. There is the concrete, material grief of rights revoked or threatened: the client in a state where gender-affirming care for minors has been banned grieves for the teenagers who will not receive the care that saved their own life.
 
@@ -47,7 +47,7 @@ None of these diagnoses are necessarily wrong. A client can have adjustment diso
 If you are writing a treatment plan for a transgender client that does not mention grief, loss, or mourning of any kind, stop and ask yourself whether you have assessed for it. Grief missing from your conceptualization may mean it is missing from your assessment while it is still present in the client’s experience.
 
 !!! caution "Clinical Caution"
-    The *DSM-5-TR*’s prolonged grief disorder diagnosis (American Psychiatric Association, 2022), added in 2022, should be applied with extreme caution to transgender clients. The diagnostic criteria assume a discrete bereavement event and a timeline of dysfunction following it. Transgender grief is rarely discrete, rarely follows a single event, and may oscillate over years in ways that look like dysfunction and are in fact healthy processing of losses the diagnostic framework was not designed to capture (Stroebe & Schut, 2010). Use the diagnosis if it genuinely fits, and never as clinical shorthand for “this client’s grief makes me uncomfortable and I need a code for it.”
+    The *DSM-5-TR*’s prolonged grief disorder diagnosis (American Psychiatric Association, 2022), added in 2022, should be applied with extreme caution to transgender clients. The diagnostic criteria assume a discrete bereavement event and a timeline of dysfunction following it. Transgender grief is rarely discrete, rarely follows a single event, and may oscillate over years in ways that look like dysfunction and are in fact healthy processing of losses the diagnostic framework was not designed to capture (Norwood, 2013; Stroebe & Schut, 1999). Use the diagnosis if it genuinely fits, and never as clinical shorthand for “this client’s grief makes me uncomfortable and I need a code for it.”
 
 ## Grief Across the Lifespan
 

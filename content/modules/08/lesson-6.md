@@ -40,7 +40,7 @@ Many clients struggle with the feeling that their life is broken into two parts:
     - The same act that brought authenticity often brought loss.
     - Don’t choose sides between grief and joy.
 
-Transgender grief can sit alongside joy. Many transgender clients are grieving and thriving at the same time, building lives they love while carrying losses that cannot be undone. They experience gender euphoria, the deep, embodied rightness of living as themselves (Ashley, 2019; Riggle et al., 2011), alongside sorrow for what it cost them to get there.
+Transgender grief can sit alongside joy. Many transgender clients are grieving and thriving at the same time, building lives they love while carrying losses that cannot be undone. They experience gender euphoria, the deep, embodied rightness of living as themselves (Beischel et al., 2022; Riggle et al., 2011), alongside sorrow for what it cost them to get there.
 
 This simultaneity confuses clinicians who are trained to see grief and happiness as sequential: you grieve, you process, you heal, and then you are happy. Trans grief rarely works that way. The client who is overjoyed about their name change may also be heartbroken that their father will not use it.
 

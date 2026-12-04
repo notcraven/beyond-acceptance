@@ -1,0 +1,300 @@
+number: 9
+part: 3
+title: Intersectionality in Practice
+subtitle: When one identity is never the whole story
+time: About 70 to 115 minutes (40 to 70 reading, 30 to 45 practice and reflection)
+
+objectives:
+  - Explain intersectionality, and describe how compounded minority stress differs from stressors that simply add together.
+  - Assess whether a community resource or referral is safe for all of a client’s identities before recommending it.
+  - Identify race, culture, and community-specific factors that shape gender experience, including gender frameworks outside the Western binary.
+  - Support autistic and disabled transgender clients without questioning their gender identity, and adapt therapy to sensory, executive function, and access needs.
+  - Address faith, economic, immigration, and other structural realities as clinical material.
+  - Build an intersectional case conceptualization and treatment plan, and respond honestly to the limits of your own knowledge.
+
+opening: |
+  Cam is a twenty-eight-year-old Black transmasculine client who has been in therapy for four months. Today he arrives looking frustrated. When you ask what’s going on, he tells you he finally went to the LGBTQ+ support group you’d suggested. He lasted twenty minutes.
+
+  “It’s not that they were transphobic,” he says. “They were actually really welcoming about the trans thing. But I was the only Black person in the room. And the way they talked about family—like, ‘just cut off anyone who doesn’t support you’—that’s not how it works in my family. That’s not how it works in my community. I can’t just walk away from my mother because she’s struggling with this. And nobody in that room understood that.”
+
+  He pauses, then adds: “Why is it that every space that’s safe for one part of me is unsafe for another?”
+
+  That question is the clinical territory of this module.
+
+lessons:
+  - slug: lesson-1
+    title: The single story and compounded stress
+    summary: Why one identity is never the whole story, and how racism and transphobia compound.
+    check:
+      prompt: How does the module describe the stress a Black transgender man carries from transphobia and racism?
+      options:
+        - text: Two separate stressors that add together like weights on a scale
+          feedback: The module rejects the additive picture. The stressors interact.
+        - text: Stressors that interact and compound into a qualitatively different experience
+          feedback: Racism and transphobia shape each other, so the experience differs from either one alone.
+          correct: true
+        - text: Mostly transphobia, since gender is the reason he came to therapy
+          feedback: For many clients of color, racism is the more persistent and pressing stressor.
+  - slug: lesson-2
+    title: Community, whiteness, and working across race
+    summary: Why mainstream trans spaces can fail clients of color, and what working across race asks of you.
+    check:
+      prompt: Before referring a client of color to a trans support group, what should you ask yourself?
+      options:
+        - text: Whether the group is affirming of gender identity
+          feedback: That matters, and it is only part of the question.
+        - text: Whether the space is safe for all of who the client is, or only one part
+          feedback: A space affirming of gender and unprepared for race is a partial resource.
+          correct: true
+        - text: Whether the client is ready to cut off unsupportive family
+          feedback: That advice reflects a white, individualistic framework that may not fit the client’s community.
+  - slug: lesson-3
+    title: Race, culture, and gender beyond the binary
+    summary: Considerations across specific communities, and gender frameworks that predate Western transgender identity.
+    check:
+      prompt: A client describes their gender using a culturally specific identity and does not call themselves transgender. What fits best?
+      options:
+        - text: Explain how their identity fits the Western transgender framework
+          feedback: Translating their experience into Western categories can erase it.
+        - text: Understand their experience on its own terms, in their language
+          feedback: These identities carry their own histories and meanings.
+          correct: true
+        - text: Treat the identity as a stage before a transgender identity
+          feedback: The client may or may not also identify as transgender. Follow their lead.
+  - slug: lesson-4
+    title: Autism and gender
+    summary: Why autism is no reason to question gender identity, and how to adapt therapy for autistic trans clients.
+    check:
+      prompt: An autistic client describes their gender in precise, systematic terms. What does this indicate?
+      options:
+        - text: A less stable gender identity that needs further exploration
+          feedback: Communication style says nothing about the authenticity or stability of an identity.
+        - text: Rigid thinking that may be driving the gender identity
+          feedback: Treating gender as a symptom of autism is the harmful pattern the module describes.
+        - text: An autistic person communicating in their own way
+          feedback: Precise or categorical language is how many autistic people communicate.
+          correct: true
+  - slug: lesson-5
+    title: Physical disability, chronic illness, and mental health
+    summary: Overlapping systems, body fatigue, and why a mental health condition is no reason to delay care.
+    check:
+      prompt: A client with PTSD wants to start hormones. What does the module recommend?
+      options:
+        - text: Stabilize the PTSD first, then revisit transition
+          feedback: Sequencing care this way repeats the old gatekeeping pattern.
+        - text: Treat the PTSD and support the transition at the same time
+          feedback: A mental health condition does not invalidate gender identity or justify delaying care.
+          correct: true
+        - text: Refer out, since the case is too complex for one therapist
+          feedback: Complexity calls for holding both needs, and often for coordination with other providers.
+  - slug: lesson-6
+    title: Faith and spirituality
+    summary: Religious harm, holding the tension between faith and identity, and faith-integrated affirming care.
+    check:
+      prompt: A client is still attending a church that isn’t fully affirming. What is your role?
+      options:
+        - text: Help them see that staying is a form of denial
+          feedback: Assuming denial closes doors that should stay open.
+        - text: Hold the tension with them without trying to resolve it
+          feedback: Faith may be a source of strength, harm, or both, and the client gets to work that out.
+          correct: true
+        - text: Keep the focus on clinical material and away from theology
+          feedback: For the client, questions about God and belonging are clinical territory.
+  - slug: lesson-7
+    title: Economic realities
+    summary: The cost of transition, employment discrimination, and housing instability as therapeutic material.
+    check:
+      prompt: A client keeps postponing a name change. They say they can’t afford the fees right now. How should you treat this?
+      options:
+        - text: As a practical issue to handle outside of therapy
+          feedback: Financial pressure shapes pace, mental health, and identity. It belongs in the room.
+        - text: As possible ambivalence about transition
+          feedback: A cost barrier is a cost barrier. It says nothing about readiness.
+        - text: As therapeutic material, including grief and frustration about cost
+          feedback: The grief of wanting care you cannot afford is grief.
+          correct: true
+  - slug: lesson-8
+    title: Immigration and other intersections
+    summary: Documents, asylum, isolation, interpreters, body size, rural life, and the justice system.
+    check:
+      prompt: An undocumented client says the trans support group keeps urging everyone to call their senator. What is going on?
+      options:
+        - text: The group is asking for visibility that carries deportation risk for this client
+          feedback: Visibility means something different when it can lead to detention or deportation.
+          correct: true
+        - text: The client is avoiding advocacy out of internalized shame
+          feedback: This misreads a rational safety calculation as a symptom.
+        - text: The client needs encouragement to get more involved
+          feedback: Encouragement here ignores the real risk the client is managing.
+  - slug: lesson-9
+    title: Putting it together in practice
+    summary: Intersectional case conceptualization, intervention, and the limits of your knowledge.
+    check:
+      prompt: A Black trans client says, “People are judging me everywhere I go.” What does the module caution against?
+      options:
+        - text: Asking how racism and transphobia show up in their day
+          feedback: Asking about both opens the intersection for discussion.
+        - text: Challenging the thought as a cognitive distortion
+          feedback: The thought may be an accurate appraisal of both racism and transphobia.
+          correct: true
+        - text: Validating the exhaustion of navigating both
+          feedback: Validating the exhaustion is itself an intervention.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: Twenty minutes
+      setup: Cam tells you he left the support group you suggested after twenty minutes. Everyone was welcoming about him being trans, he says, but he was the only Black person there, and they told him to cut off his mother.
+      options:
+        - text: Encourage him to give the group a few more weeks
+          feedback: Returning asks him to leave part of himself at the door.
+        - text: Ask what it was like to be welcome as trans and unseen as Black, and explore other spaces with him
+          feedback: This names the partial belonging he felt and treats the referral as something to revisit together.
+          best: true
+        - text: Agree that setting boundaries with his mother may be healthy
+          feedback: That repeats the advice that didn’t fit his family or community.
+    - title: Just the autism
+      setup: An autistic client says that for years they assumed their trouble “performing woman” was an autism thing, and they now realize they were never a woman. A colleague suggests the gender identity may be a special interest.
+      options:
+        - text: Explore with the client whether this could be a fixation
+          feedback: Treating gender as a symptom of autism has delayed care and broken trust.
+        - text: Wait until you can rule out autism as the cause
+          feedback: Autism is no reason to question or delay affirmation of gender identity.
+        - text: Affirm the distinction the client is drawing between the two experiences
+          feedback: Their autism and their gender were tangled together for years. Helping separate them affirms both.
+          best: true
+    - title: The pastor’s words
+      setup: A client says, “My pastor said God doesn’t make mistakes. What if God made me trans, and the mistake was everyone assuming otherwise?”
+      options:
+        - text: Steer the conversation back to coping skills
+          feedback: Redirecting tells the client their spiritual questions don’t belong in therapy.
+        - text: Stay with the reframe and ask how it feels to hold it
+          feedback: Theological questions are clinical territory for the client. Staying with them honors that.
+          best: true
+        - text: Suggest the client find a more affirming church before going further
+          feedback: That may come later, and it skips the meaning they are making right now.
+    - title: Triage
+      setup: A client says their landlord is being racist this week, they can’t deal with gender stuff on top of it, and their last therapist kept bringing up dysphoria anyway.
+      options:
+        - text: Follow their lead and focus on the landlord situation
+          feedback: Progress may look like stability this month. Following the client’s priority is good triage.
+          best: true
+        - text: Gently remind them that dysphoria still needs attention
+          feedback: This repeats what made the last therapy feel like the wrong fit.
+        - text: Explore why they avoid talking about gender
+          feedback: Labeling triage as avoidance misreads a reasonable choice.
+    - title: The wrong name
+      setup: A client who arrived on a visa has immigration documents with their old name and gender. They say a routine traffic stop last month left them shaking for days.
+      options:
+        - text: Reassure them that traffic stops are usually routine
+          feedback: For this client, any contact with a government system can carry consequences far beyond the moment.
+        - text: Validate the fear as proportionate and explore what support they need, including legal resources
+          feedback: Mismatched documents can lead to suspicion, harassment, or detention. The fear is grounded.
+          best: true
+        - text: Assess for generalized anxiety disorder
+          feedback: A diagnosis that captures the symptom can miss the real danger the client is responding to.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Who introduced the concept of intersectionality, and to describe what?
+      options:
+        - text: Kimberlé Crenshaw, to describe Black women’s experiences of discrimination
+          correct: true
+        - text: Ilan Meyer, to describe minority stress in LGB populations
+        - text: Derald Wing Sue, to describe multicultural counseling competence
+      explanation: Crenshaw introduced intersectionality in 1989 to show that discrimination against Black women could not be understood through race alone or gender alone.
+    - prompt: Which group faces the highest rates of violence, homelessness, poverty, and HIV within the LGBTQ+ community?
+      options:
+        - text: White transgender men
+        - text: Transgender women of color, particularly Black transgender women
+          correct: true
+        - text: Nonbinary youth in rural areas
+      explanation: National survey and violence-tracking data consistently show the greatest burden falls on transgender women of color.
+    - prompt: Why can advice to cut off unsupportive family harm clients of color?
+      options:
+        - text: In many communities, family is also a safety net, a cultural anchor, and protection against racism
+          correct: true
+        - text: Clients of color are always closer to their families
+        - text: Family therapy is always the better option
+      explanation: The advice reflects a white, individualistic framework. For Cam, leaving his mother would mean losing community, culture, and protection.
+    - prompt: Why is health data on Arab Americans hard to find in U.S. research?
+      options:
+        - text: Arab Americans rarely take part in research studies
+        - text: Arab Americans are classified as White in federal data collection
+          correct: true
+        - text: Research on Arab Americans is restricted by privacy law
+      explanation: Being counted as White makes their health disparities invisible in the data that should inform practice.
+    - prompt: What is the most important clinical implication of the overlap between autism and gender diversity?
+      options:
+        - text: Autistic clients need longer assessment before transition
+        - text: Autism is no reason to question the validity of a client’s gender identity
+          correct: true
+        - text: Gender identity in autistic clients is usually a special interest
+      explanation: Treating gender identity as a symptom of autism has delayed care, undermined trust, and taught clients their self-knowledge is suspect.
+    - prompt: A client’s depression is significant. How does the module say gender-affirming care fits?
+      options:
+        - text: It should wait until the depression is in remission
+        - text: It is often itself an intervention for the depression
+          correct: true
+        - text: It is unrelated to the client’s mental health
+      explanation: A mental health condition is no reason to delay care, and affirming care often helps the condition.
+    - prompt: What is “body fatigue” in clients with chronic illness?
+      options:
+        - text: A sign of ambivalence about transition
+        - text: Exhaustion from years of medicalization, alongside the need for more medical intervention
+          correct: true
+        - text: A side effect of hormone therapy
+      explanation: Body fatigue is real, and it says nothing about whether the client is ambivalent about transition.
+    - prompt: How does the module suggest placing a client’s faith in a case conceptualization?
+      options:
+        - text: As a stressor, since religious institutions often harm trans people
+        - text: As a resilience factor, a stressor, or both, depending on the client
+          correct: true
+        - text: Outside the conceptualization, since it is a personal matter
+      explanation: Faith often sustains and harms at once. Your job is to help the client hold that complexity.
+    - prompt: What does an intersectional treatment plan look like?
+      options:
+        - text: Gender dysphoria on Mondays and racial stress on Wednesdays
+        - text: A plan that addresses how the client’s identities interact in their lived experience
+          correct: true
+        - text: A plan focused on the identity the clinician knows best
+      explanation: Addressing identities one at a time misses how they shape each other.
+    - prompt: A client’s needs at an intersection exceed your competence, and you can’t build it quickly. What fits?
+      options:
+        - text: Ask the client to teach you about their culture
+        - text: Refer honestly and with care
+          correct: true
+        - text: Continue and learn as you go
+      explanation: A referral made with honesty and care is a better outcome than well-intentioned incompetence.
+
+case_return:
+  intro: Cam left a support group after twenty minutes, welcomed as trans and unseen as Black, and asked why every space that is safe for one part of him is unsafe for another. Walk through that moment again.
+  questions:
+    - Which systems of power are active in Cam’s life, and how do they interact in his relationship with his mother?
+    - How would you revisit the referral with him, and what would you look for in the next space you suggest?
+    - What would an intersectional treatment plan for Cam include that a plan focused only on gender would miss?
+
+takeaways:
+  - Every client brings more than gender identity, and those identities interact in ways no single framework explains.
+  - Racism and transphobia compound. Ask which stressor weighs most today instead of defaulting to gender.
+  - Before you refer, ask whether a space is safe for all of who the client is.
+  - Autism, disability, and mental health conditions are no reason to question gender identity or delay care.
+  - Faith, money, immigration status, and other structural realities are clinical material.
+  - Build the treatment plan around the intersection, keep learning, and refer when a need exceeds your competence.
+
+closing: |
+  If there is a single takeaway from this module, it is that the most respectful thing you can do as a clinician is to see your client as a whole person, living at the intersection of all of their identities in a society that presses on some of those identities harder than others. That person is more than a transgender client who also happens to be Black, or a disabled client who also happens to be nonbinary. Your job is to see the whole picture, to name the systems that are active, to center the client’s own understanding of their experience, and to build a treatment plan that matches the life they are actually living instead of the simpler version that is easier for you to conceptualize.
+
+  The work is ongoing. You will encounter intersections this module did not cover, and clients whose experiences challenge your assumptions and exceed your knowledge. That is the nature of clinical work with human beings, who are always more complex than any framework can fully contain. What matters is whether you are willing to keep learning.
+
+reflection:
+  intro: These questions are designed for individual reflection or group discussion. There are no correct answers, only honest ones. Your notes stay in this browser on this device; nothing is sent anywhere.
+  questions:
+    - Think about a transgender client you are currently working with, or a hypothetical one. What identities beyond gender are shaping their experience? How are those identities interacting with their gender identity to create their specific set of barriers, resources, and needs?
+    - Where are the gaps in your own intersectional competence? Which of the intersections discussed in this module do you feel least prepared to hold? What is one concrete step you could take in the next month to begin filling that gap?
+    - Have you ever made a clinical recommendation to a transgender client (such as a referral to a support group, a suggestion to set a boundary with family, or an intervention targeting a specific behavior) that did not account for an intersection the client was navigating? What would you do differently now?
+    - Consider your own identities. What systems of power benefit you? How might your positionality create blind spots in your work with clients who hold different identities? What practices do you have in place to check those blind spots?
+    - How does your practice’s physical environment, intake process, and therapeutic approach communicate to clients with intersecting marginalized identities? Is there anything that signals competence with one identity while overlooking others?
+    - What would it mean for your clinical work to be truly intersectional, with intersectionality as the default framework through which you conceptualize every case?

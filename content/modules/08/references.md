@@ -1,6 +1,6 @@
 American Psychiatric Association. (2022). *Diagnostic and statistical manual of mental disorders* (5th ed., text rev.). American Psychiatric Association. https://doi.org/10.1176/appi.books.9780890425787
 
-Ashley, F. (2019). The misuse of gender dysphoria: Toward greater conceptual clarity in transgender health. *Perspectives on Psychological Science, 14*(6), 1099–1116. https://doi.org/10.1177/1745691619872987
+Beischel, W. J., Gauvin, S. E. M., & van Anders, S. M. (2022). “A little shiny gender breakthrough”: Community understandings of gender euphoria. *International Journal of Transgender Health, 23*(3), 274–294. https://doi.org/10.1080/26895269.2021.1915223
 
 Bowlby, J. (1980). *Attachment and loss: Vol. 3. Loss: Sadness and depression*. Basic Books.
 
@@ -18,7 +18,7 @@ Klein, A., & Golub, S. A. (2016). Family rejection as a predictor of suicide att
 
 Kübler-Ross, E. (1969). *On death and dying*. Macmillan.
 
-Lev, A. I. (2004). *Transgender emergence: Therapeutic guidelines for working with gender-variant people and their families*. Routledge.
+Lev, A. I. (2004). *Transgender emergence: Therapeutic guidelines for working with gender-variant people and their families*. Haworth Clinical Practice Press.
 
 Meyer, I. H. (2003). Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations: Conceptual issues and research evidence. *Psychological Bulletin, 129*(5), 674–697. https://doi.org/10.1037/0033-2909.129.5.674
 

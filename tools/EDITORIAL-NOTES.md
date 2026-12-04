@@ -338,3 +338,30 @@ Removed lines worth Cort’s eye: “It means they are a human being dealing wit
 - Added missing entries: Abboud et al. (2024; sample is Arab sexual minority cisgender men), Chaudhry et al. (2025; Culture, Health & Sexuality, on health care use by Arab sexual minority women migrants, a looser fit for the visibility sentence), Warrier et al. (2020).
 - van der Miesen et al. (2016): replaced the unverifiable book chapter with the same group’s narrative review (International Review of Psychiatry 28(1)).
 - New entries Brownstone and Chaudhry sit one line out of order (after Coleman); Warrier sits after White, M.
+
+## Citation sync to Modules 6 to 8, December 4, 2026
+
+Synced from the resolved doc with `tools/sync_from_doc.py` (58 edits). The sync tool can’t insert new reference entries, so Klein & Golub (M6), Borgogna and Mizock & Lundquist (M7), and the Burkard, Davis, Beischel, and Lev entries were fixed by hand with italics. Uncited entries removed from the Module 7 list: Applegarth, Katz-Wise, Kivlighan, Rider, Worthington & Dillon, and Owen et al. (2011). **Owen (2011) is still in the doc’s Chapter 7 list and is uncited there.**
+`sync_from_doc.py`: the Chapter 8 end pattern now accepts `# CHAPTER 9` (Cort made it a heading).
+
+## Module 9: Intersectionality in Practice, December 4, 2026
+
+Built from the resolved Chapter 9 (humanizer pass and citation fixes accepted). Nine lessons:
+- 9.1: lines 3253–3284
+- 9.2: 3285–3320
+- 9.3: 3321–3342
+- 9.4: 3343–3384
+- 9.5: 3385–3408
+- 9.6: 3409–3464
+- 9.7: 3465–3498
+- 9.8: 3499–3552
+- 9.9: 3553–3624
+
+Differences from the doc:
+- Lesson 2 drops “The reading list in Appendix F includes resources.” The manuscript has no Appendix F (A to E are glossary, intake form, practice audit, modality table, advocacy self-assessment). Flagged for Cort.
+- Kai’s vignette is a `case` box; the guidance paragraph after it (“No single chapter in this course…” → “No single module in this course…”) is regular text.
+- Four dialogue boxes became `script "In session"` boxes, one speaker per paragraph.
+- Added subheads: “Asian American, Arab American, and Indigenous Clients” (9.3) and “How Autism Shapes Gender Experience” (9.4).
+- Bold lead-ins for the working-across-race guidance, the autism paragraphs and accommodations, the case conceptualization questions, the interventions, and the limits principles.
+- References sorted alphabetically with italics added (the doc list had Brownstone, Chaudhry, Mulcahy, Warrier, Hayek, and Meyer out of order).
+- The DRAFT line under the chapter title is not on the site.

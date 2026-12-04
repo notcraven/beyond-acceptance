@@ -13,7 +13,7 @@ Correct pronouns, the correct name, and appropriate language are the baseline co
 
 A clinician who says, “I want you to know I’m going to use your correct pronouns,” has turned a baseline expectation into a performance. By showing up, the client asked to be treated with basic respect; they didn’t ask for a declaration. **Just use the correct pronouns.** The absence of fanfare *is* the affirmation.
 
-This parallels the distinction Owen and colleagues (2011) drew between enacted multicultural competence (what the clinician actually does in session) and performed competence (what the clinician signals about their own awareness). Clients consistently rate enacted competence as more important (Owen et al., 2011): do it, don’t announce it.
+This parallels a useful distinction between enacted multicultural competence (what the clinician actually does in session) and performed competence (what the clinician signals about their own awareness). Research on multicultural orientation centers on the first, and early evidence links it to therapy outcomes (Davis et al., 2018): do it, don’t announce it.
 
 ### Informed Awareness Without Assumption
 
@@ -53,7 +53,7 @@ The frequency of these check-ins should be calibrated to the therapeutic relatio
     - Respond to identity-related material as it emerges.
     - The client signals which moment is which.
 
-The skill is recognizing when gender becomes clinically relevant without forcing the connection. It requires what Kivlighan and colleagues (2019) called *multicultural orientation*, a moment-to-moment awareness of cultural dynamics in session that allows the clinician to respond to identity-related material as it emerges naturally.
+The skill is recognizing when gender becomes clinically relevant without forcing the connection. It requires what Davis and colleagues (2018) describe as *multicultural orientation*, a moment-to-moment awareness of cultural dynamics in session that allows the clinician to respond to identity-related material as it emerges naturally.
 
 If a client discussing workplace conflict mentions that a colleague has started misgendering them, that is relevant. If a client discussing workplace conflict is dealing with a difficult project deadline, the clinician does not need to wonder aloud whether being trans makes deadlines harder.
 

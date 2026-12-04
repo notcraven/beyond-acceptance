@@ -11,7 +11,7 @@ These patterns are common among clinicians who have worked hard to build affirmi
 
 **“How are things going with your transition?” as a routine session opener signals that the clinician views the client’s gender as their most important characteristic.** For a client who has come in for help with panic attacks, this is the therapeutic equivalent of asking a client with diabetes how their blood sugar is doing every session, regardless of what they’re there for: technically relevant to their health, and unresponsive to what they asked for help with.
 
-For a client who is years into their transition and well past the acute adjustment period, a routine gender check-in can feel particularly reductive. It suggests the clinician cannot conceive of this person outside the frame of their gender history. As one client in a study by Applegarth and Nuttall (2016) put it, they came to be seen as a whole person, not as a transition story.
+For a client who is years into their transition and well past the acute adjustment period, a routine gender check-in can feel particularly reductive. It suggests the clinician cannot conceive of this person outside the frame of their gender history. Transgender clients name this kind of overfocus on gender among the missteps therapists make (Mizock & Lundquist, 2016).
 
 ### Attributing All Distress to Minority Stress
 
@@ -24,13 +24,13 @@ The minority stress framework (Meyer, 2003; Hendricks & Testa, 2012) is a powerf
 
 Trans clients get depressed for all the reasons anyone gets depressed. They experience anxiety for all the reasons anyone does. A trans client with seasonal affective disorder has seasonal affective disorder. A trans client with ADHD has ADHD. A trans client whose marriage is struggling may be struggling because of communication patterns, financial stress, or incompatible attachment styles, the same things that bring cisgender couples to therapy.
 
-Used as a default lens, minority stress can subtly position the client’s identity as inherently pathological, the very framing affirming care is supposed to counteract. **If every problem is attributed to being trans, the implicit message is that being trans is the problem.** The framework doesn’t argue that, and competent clinicians don’t intend it, but clients sometimes hear it (Rider et al., 2019).
+Used as a default lens, minority stress can subtly position the client’s identity as inherently pathological, the very framing affirming care is supposed to counteract. **If every problem is attributed to being trans, the implicit message is that being trans is the problem.** The framework doesn’t argue that, and competent clinicians don’t intend it, but clients sometimes hear it (Mizock & Lundquist, 2016).
 
 ### Overexplaining Affirming Behavior
 
 “I want you to know that I’ve done training in transgender-affirming care.” “I use your pronouns because I believe in respecting identity.” These statements center the clinician’s learning and ask for credit. They set up a dynamic in which the client is expected to acknowledge the clinician’s effort, a burden that belongs nowhere in the therapeutic relationship.
 
-Shelton and Delgado-Romero (2011) found that clients across marginalized identities reported discomfort when clinicians drew explicit attention to their multicultural competence instead of simply demonstrating it. Clients valued the competence itself and not the performance of it. Enact your competence without comment. Just use the correct pronouns.
+Shelton and Delgado-Romero (2011) found that lesbian, gay, bisexual, and queer clients experienced therapists’ attempts to overidentify with them, and an overemphasis on their sexual orientation, as microaggressions. Clients valued the competence itself and not the performance of it. Enact your competence without comment. Just use the correct pronouns.
 
 ### Treating the Client as an Educator
 

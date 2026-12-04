@@ -26,7 +26,7 @@ parts:
     blurb: Grief, intersectionality, families, the lifespan, sexuality, and trauma.
     modules:
       - {number: 8, title: "Grief, Loss, and the Meaning of Time", subtitle: "Disenfranchised grief and holding sorrow and joy together", live: true}
-      - {number: 9, title: Intersectionality in Practice, subtitle: "When one identity is never the whole story"}
+      - {number: 9, title: Intersectionality in Practice, subtitle: "When one identity is never the whole story", live: true}
       - {number: 10, title: Family Systems and Relationship Work, subtitle: "When one person transitions, every relationship responds"}
       - {number: 11, title: Across the Lifespan, subtitle: "There is no age at which authenticity expires"}
       - {number: 12, title: "Sexuality, Intimacy, and the Body", subtitle: "Affirming work with desire, intimacy, and embodiment"}
