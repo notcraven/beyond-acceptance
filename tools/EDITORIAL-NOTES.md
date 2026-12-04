@@ -365,3 +365,17 @@ Differences from the doc:
 - Bold lead-ins for the working-across-race guidance, the autism paragraphs and accommodations, the case conceptualization questions, the interventions, and the limits principles.
 - References sorted alphabetically with italics added (the doc list had Brownstone, Chaudhry, Mulcahy, Warrier, Hayek, and Meyer out of order).
 - The DRAFT line under the chapter title is not on the site.
+
+## Chapter 10 humanizer pass, December 4, 2026
+
+Sent 164 tracked suggestions covering 97 paragraphs (`tools/ch10_rewrite.py`, `build_ch10.py`, `ch10_requests.json`). Every suggestion matched exactly once.
+- Removed em dashes and “not X but Y” constructions throughout. Dialogue and script boxes keep Cort’s dashes.
+- Content fixes:
+  - Cut the reference to “the framework introduced in Part Four of the guide set.”
+  - “Chapter 11 addresses this” now reads Chapter 12.
+  - “disenfranchised grief from Chapter 7” now reads Chapter 8.
+- Cut the closing line “Everything else is detail.”
+- Both tables are untouched in the doc. The export loses line breaks inside cells (“isauthentic”), so the cells need spaces added when Module 10 is built.
+- Citation flags, left unchanged:
+  - De Cuypere & Vercruysse (2009) is cited for regret rates, but the paper is about eligibility criteria.
+  - Brill & Pepper and Malpas (2011) focus on children but are cited for claims about adult families.
