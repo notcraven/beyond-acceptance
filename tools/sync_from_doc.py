@@ -23,6 +23,10 @@ from import_chapter import convert, course_language  # noqa: E402
 ROOT = HERE.parent / "content"
 
 # name: (start pattern, end pattern, files in reading order)
+# Modules whose master copy is the site (edited in Pages CMS since December 5, 2026).
+# The sync skips them so doc changes can't overwrite site edits. Add each new module here once it's built.
+SITE_MASTER = tuple(f"modules/{n:02d}/" for n in range(1, 11)) + ("pages/", "practice-audit.yml", "glossary.json")
+
 SECTIONS = {
     # The headshot story moved from the Author's Note to Lesson 1.6.
     "Author's Note": (r"^#+ ?Author’s Note", r"^# PART ONE", ["pages/before-you-begin.md", "modules/01/lesson-6.md"]),
@@ -118,6 +122,8 @@ def sync(old_path, new_path, apply):
     new_all = Path(new_path).read_text(encoding="utf-8").split("\n")
     report, manual = [], []
     for name, (start, end, files) in SECTIONS.items():
+        if any(f.startswith(SITE_MASTER) for f in files) and "--include-site-master" not in sys.argv:
+            continue  # these modules are edited on the site now; the doc is only an archive for them
         o_lines, n_lines = section(old_all, start, end), section(new_all, start, end)
         if name == "Author's Note":
             o_lines = dedupe_contract(o_lines)

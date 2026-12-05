@@ -10,11 +10,15 @@ Budge, S. L., Tebbe, E. N., & Howard, K. A. S. (2010). The work experiences of t
 
 Bustos, V. P., Bustos, S. S., Mascaro, A., Del Corral, G., Forte, A. J., Ciudad, P., Kim, E. A., Langstein, H. N., & Manrique, O. J. (2021). Regret after gender-affirmation surgery: A systematic review and meta-analysis of prevalence. *Plastic and Reconstructive Surgery–Global Open, 9*(3), e3477. https://doi.org/10.1097/GOX.0000000000003477
 
-Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(Suppl. 1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644
+Cheso, D., Zagefka, H., & Bjornsdottir, R. T. (2024). Exploring the relations among knowledge, contact, and transgender prejudice. *Sex Roles, 90*(10), 1464–1482. https://doi.org/10.1007/s11199-024-01513-x
+
+Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(Suppl. 1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644 Cheso, D., Zagefka, H., & Bjornsdottir, R. T. (2024). Exploring the relations among knowledge, contact, and transgender prejudice. Sex Roles, 90(10), 1464–1482. https://doi.org/10.1007/s11199-024-01513-x
 
 Coolhart, D., Ritenour, K., & Grodzinski, A. (2018). Experiences of ambiguous loss for parents of transgender male youth: A phenomenological exploration. *Contemporary Family Therapy, 40*(1), 28–41. https://doi.org/10.1007/s10591-017-9426-x
 
-De Cuypere, G., & Vercruysse, H. (2009). Eligibility and readiness criteria for sex reassignment surgery: Recommendations for revision of the WPATH Standards of Care. *International Journal of Transgenderism, 11*(3), 194–205. https://doi.org/10.1080/15532730903383781
+Dierckx, M., Mortelmans, D., Motmans, J., & T’Sjoen, G. (2017). Resilience in families in transition: What happens when a parent is transgender? *Family Relations, 66*(3), 399–411. https://doi.org/10.1111/fare.12282
+
+Dierckx, M., Motmans, J., Mortelmans, D., & T’Sjoen, G. (2016). Families in transition: A literature review. *International Review of Psychiatry, 28*(1), 36–43. https://doi.org/10.3109/09540261.2015.1102716
 
 Doka, K. J. (2002). *Disenfranchised grief: New directions, challenges, and strategies for practice*. Research Press.
 
@@ -36,12 +40,16 @@ Platt, L. F., & Bolland, K. S. (2018). Relationship partners of transgender indi
 
 Singh, A. A. (2013). Transgender youth of color and resilience: Negotiating oppression and finding support. *Sex Roles, 68*(11–12), 690–702. https://doi.org/10.1007/s11199-012-0149-z
 
-Wahlig, J. L. (2015). Losing the child they thought they had: Therapeutic suggestions for an ambiguous loss perspective with parents of a transgender child. *Journal of GLBT Family Studies, 11*(4), 305–326. https://doi.org/10.1080/1550428X.2014.945676
+Thornton, S. M., Edalatpour, A., & Gast, K. M. (2024). A systematic review of patient regret after surgery—A common phenomenon in many specialties but rare within gender-affirmation surgery. *The American Journal of Surgery, 234*, 68–73. https://doi.org/10.1016/j.amjsurg.2024.04.021
+
+Wahlig, J. L. (2015). Losing the child they thought they had: Therapeutic suggestions for an ambiguous loss perspective with parents of a transgender child. *Journal of GLBT Family Studies, 11*(4), 305–326. https://doi.org/10.1080/1550428X.2014.945676 Thornton, S. M., Edalatpour, A., & Gast, K. M. (2024). A systematic review of patient regret after surgery—A common phenomenon in many specialties but rare within gender-affirmation surgery. The American Journal of Surgery, 234, 68–73. https://doi.org/10.1016/j.amjsurg.2024.04.021
 
 Weston, K. (1991). *Families we choose: Lesbians, gays, kinship*. Columbia University Press.
 
 White, T., & Ettner, R. (2007). Adaptation and adjustment in children of transsexual parents. *European Child & Adolescent Psychiatry, 16*(4), 215–221. https://doi.org/10.1007/s00787-006-0591-y
 
-White Hughto, J. M., & Reisner, S. L. (2016). A systematic review of the effects of hormone therapy on psychological functioning and quality of life in transgender individuals. *Transgender Health, 1*(1), 21–31. https://doi.org/10.1089/trgh.2015.0008
+White Hughto, J. M., & Reisner, S. L. (2016). A systematic review of the effects of hormone therapy on psychological functioning and quality of life in transgender individuals. *Transgender Health, 1*(1), 21–31. https://doi.org/10.1089/trgh.2015.0008 Wiepjes, C. M., Nota, N. M., de Blok, C. J. M., Klaver, M., de Vries, A. L. C., Wensing-Kruger, S. A., de Jongh, R. T., Bouman, M.-B., Steensma, T. D., Cohen-Kettenis, P., Gooren, L. J. G., Kreukels, B. P. C., & den Heijer, M. (2018). The Amsterdam Cohort of Gender Dysphoria Study (1972–2015): Trends in prevalence, treatment, and regrets. The Journal of Sexual Medicine, 15(4), 582–590. https://doi.org/10.1016/j.jsxm.2018.01.016
+
+Wiepjes, C. M., Nota, N. M., de Blok, C. J. M., Klaver, M., de Vries, A. L. C., Wensing-Kruger, S. A., de Jongh, R. T., Bouman, M.-B., Steensma, T. D., Cohen-Kettenis, P., Gooren, L. J. G., Kreukels, B. P. C., & den Heijer, M. (2018). The Amsterdam Cohort of Gender Dysphoria Study (1972–2015): Trends in prevalence, treatment, and regrets. *The Journal of Sexual Medicine, 15*(4), 582–590. https://doi.org/10.1016/j.jsxm.2018.01.016
 
 Zamboni, B. D. (2006). Therapeutic considerations in working with the family, friends, and partners of transgendered individuals. *The Family Journal, 14*(2), 174–179. https://doi.org/10.1177/1066480705285251

@@ -32,8 +32,10 @@ env = Environment(loader=FileSystemLoader(ROOT / "templates"),
                   autoescape=select_autoescape(["html"]), trim_blocks=True, lstrip_blocks=True)
 
 MD_EXT = ["tables", "admonition", "attr_list", "md_in_html", "sane_lists",
-          "toc"]
-MD_CFG = {"toc": {"permalink": False, "toc_depth": "2-3"}}
+          "toc", "smarty"]
+# smarty curls any straight quotes typed in the editor; dashes and ellipses are left as written
+MD_CFG = {"toc": {"permalink": False, "toc_depth": "2-3"},
+          "smarty": {"smart_dashes": False, "smart_ellipses": False, "smart_angled_quotes": False}}
 
 
 def label_cells(html):
@@ -217,13 +219,19 @@ def build():
             render("stub.html", base + "index.html", m=m, page_id="modules")
             continue
         data = smarten(yaml.safe_load((mdir / "module.yml").read_text(encoding="utf-8")))
-        for key in ("objectives", "takeaways"):
-            for item in data[key]:
-                if not isinstance(item, str):
-                    raise SystemExit(f"module {m['slug']}: an item in '{key}' contains ': ' and needs quotes: {item}")
-        for item in data["reflection"]["questions"]:
+        # An unquoted list item containing ": " parses as a one-key mapping; rejoin it into the sentence it was.
+        def as_text(item, where):
+            if isinstance(item, dict) and len(item) == 1:
+                (k, v), = item.items()
+                return f"{k}: {v}"
             if not isinstance(item, str):
-                raise SystemExit(f"module {m['slug']}: a reflection question contains ': ' and needs quotes: {item}")
+                raise SystemExit(f"module {m['slug']}: an item in {where} isn't plain text: {item}")
+            return item
+        for key in ("objectives", "takeaways"):
+            data[key] = [as_text(x, key) for x in data[key]]
+        for sect in ("reflection", "case_return"):
+            if data.get(sect):
+                data[sect]["questions"] = [as_text(x, sect) for x in data[sect]["questions"]]
         # Stable shuffle so the right answer doesn't sit in a predictable position.
         groups = [q for q in data["quiz"]["questions"]] + [les["check"] for les in data["lessons"] if les.get("check")]
         groups += [{"prompt": s["setup"], "options": s["options"]} for s in data["practice"]["scenarios"]]

@@ -55,7 +55,7 @@ Intersectional thinking must translate into intersectional practice. A conceptua
 !!! script "In session"
     **Client:** I feel like I’m always performing triage on my own identity. Like, today the biggest problem is that my landlord is being racist, and I can’t deal with the gender stuff on top of it, and my therapist keeps wanting to talk about dysphoria, and I’m like—I can’t afford to be dysphoric right now. I’m trying not to be homeless.
 
-    **Clinician:** That makes complete sense. You are managing multiple urgent things at once, and it sounds like you need the space in here to bring whatever is most pressing right now—not just the parts that fit neatly into one box. Can we start with the housing situation today?
+    **Clinician:** That makes complete sense. You’re managing multiple urgent things at once, and it sounds like you need the space in here to bring whatever is most pressing right now—not just the parts that fit neatly into one box. Can we start with the housing situation today?
 
     **Client:** Yeah. Yes. Thank you for not making me justify that.
 
@@ -69,21 +69,21 @@ Intersectional thinking must translate into intersectional practice. A conceptua
     - Learn, consult, and refer when a need exceeds your competence.
     - Know what your own identities bring into the room.
 
-No clinician can be an expert in every intersection their clients carry, and this module does not try to make you one. It gives you a framework for thinking intersectionally, specific knowledge in several key areas, and, most important, a commitment to the ongoing work of expanding what you know.
+No clinician can be an expert in every intersection their clients carry, and this module doesn’t try to make you one. It gives you a framework for thinking intersectionally, specific knowledge in several key areas, and, most important, a commitment to the ongoing work of expanding what you know.
 
-When you encounter an intersection you do not understand, the following principles apply:
+When you encounter an intersection you don’t understand, the following principles apply:
 
-**Ask the client, with humility and without burden.** There is a difference between asking a client to educate you about their culture and asking a client to help you understand their specific experience. The first places labor on the client. The second opens a therapeutic conversation. “Help me understand how your faith and your gender interact in your daily life” is a clinical question. “Teach me about Islam” is not your client’s job.
+**Ask the client, with humility and without burden.** There’s a difference between asking a client to educate you about their culture and asking a client to help you understand their specific experience. The first places labor on the client. The second opens a therapeutic conversation. “Help me understand how your faith and your gender interact in your daily life” is a clinical question. “Teach me about Islam” is not your client’s job.
 
-**Do your own learning.** When a client introduces you to an intersection you have not studied, take it to your own time. Read. Take a training. Seek consultation. Your client should see the evidence of your learning in subsequent sessions (better questions, fewer assumptions, more accurate attunement) instead of being asked to wait while you catch up.
+**Do your own learning.** When a client introduces you to an intersection you haven’t studied, take it to your own time. Read. Take a training. Seek consultation. Your client should see the evidence of your learning in subsequent sessions (better questions, fewer assumptions, more accurate attunement) instead of being asked to wait while you catch up.
 
-**Seek consultation from clinicians who hold the relevant identities or expertise.** If you are working with a Deaf transgender client and you do not have expertise in Deaf culture, consult with someone who does. If you are working with a transgender client navigating immigration, consult with someone who understands the legal and cultural context. Consultation is a sign of clinical responsibility.
+**Seek consultation from clinicians who hold the relevant identities or expertise.** If you’re working with a Deaf transgender client and you don’t have expertise in Deaf culture, consult with someone who does. If you’re working with a transgender client navigating immigration, consult with someone who understands the legal and cultural context. Consultation is a sign of clinical responsibility.
 
-**Know when to refer.** If a client’s needs at a particular intersection exceed your competence and you cannot develop that competence quickly enough to serve them well, refer. A referral made with honesty and care (“I want to make sure you have a clinician who can fully support this part of your experience”) is a better clinical outcome than well-intentioned incompetence. This is the same principle that governs all clinical referral: do no harm by overreaching your capacity.
+**Know when to refer.** If a client’s needs at a particular intersection exceed your competence and you can’t develop that competence quickly enough to serve them well, refer. A referral made with honesty and care (“I want to make sure you have a clinician who can fully support this part of your experience”) is a better clinical outcome than well-intentioned incompetence. This is the same principle that governs all clinical referral: do no harm by overreaching your capacity.
 
 **Examine your own intersections.** You carry your own identities (your race, your gender, your class, your ability, your faith or lack thereof), and those identities shape what you see, what you miss, and how your clients experience you. A white clinician’s well-meaning silence on race communicates something different than a clinician of color’s. A cisgender clinician’s competence with transgender clients is read differently than a transgender clinician’s.
 
-A clinician who grew up in poverty brings different assumptions to a conversation about financial barriers than one who did not. **None of these positions is disqualifying, and all of them require awareness.** The clinicians who do this work best know what they carry into the room and account for it.
+A clinician who grew up in poverty brings different assumptions to a conversation about financial barriers than one who didn’t. **None of these positions is disqualifying, and all of them require awareness.** The clinicians who do this work best know what they carry into the room and account for it.
 
 !!! important "Encouragement"
     The willingness to say “I don’t know enough about this, and I’m going to learn” is one of the most affirming things a clinician can do. It tells the client that their experience is worth understanding, that you take your responsibility to them seriously, and that you are not going to fake competence at the cost of their care.

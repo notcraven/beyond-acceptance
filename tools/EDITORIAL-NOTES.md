@@ -434,3 +434,12 @@ Cort is handling the voice revision himself, chapter by chapter, and has dropped
 - The doc heading “euphoria as a Clinical Event” is lowercase, which looks like a typo. The site keeps it capitalized. Flagged to Cort.
 - One reflection question gained a colon, so it’s now quoted in module.yml.
 - Not yet synced: the Chapter 10 citation changes (accepted in the doc) and whatever contraction suggestions Cort accepted in Chapters 6 to 10. Sync each chapter when Cort says it’s ready.
+
+## Site becomes the master copy; final doc sync of Chapters 6 to 10, December 5, 2026
+
+- Last doc-to-site sync for Chapters 6 to 10, 126 edits:
+  - Chapter 9: the contraction suggestions Cort accepted.
+  - Chapter 10: the accepted citation changes, the accepted contractions, and Cort’s edit to the voicemail section (“You don’t schedule the session yet.”).
+  - Module 10’s references.md was rebuilt by hand: Cheso, both Dierckx entries, Thornton, and Wiepjes added; De Cuypere removed; sorted and italicized.
+- The doc has “necessarily\s” in 11 places across several chapters, probably from a find-and-replace. Plain spaces were used on the site for the two that fell in synced chapters. Flagged to Cort.
+- From now on, Cort edits built modules in Pages CMS. The doc is an archive for them, and `SITE_MASTER` in the sync tool skips them.

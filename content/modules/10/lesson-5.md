@@ -22,7 +22,7 @@ None of this minimizes the adjustment involved. It tells you where to focus clin
     - Young children need concrete answers about whether their parent and routines stay the same.
     - Older children and teens need room for their feelings and should never manage the parent’s.
 
-One of the most common questions transgender parents bring to therapy is how to tell their children. The answer depends on the child’s age, but the underlying principles are consistent: be honest, be simple, be available for questions, and be clear that the parent’s love is unchanged (Brill & Pepper, 2008).
+One of the most common questions transgender parents bring to therapy is how to tell their children. The answer depends on the child’s age, but the underlying principles are consistent: be honest, be simple, be available for questions, and be clear that the parent’s love is unchanged (Dierckx et al., 2016, 2017).
 
 #### Young Children (approximately ages 3–7)
 
@@ -31,19 +31,19 @@ Young children tend to be concrete thinkers. They understand the world in terms 
 !!! script "What a parent might say"
     *“You know how sometimes people grow and change? Mommy is going through some changes too. I’m going to look a little different, and I have a new name that feels more like me. But the most important thing—the thing that will never, ever change—is how much I love you.”*
 
-Young children often respond with surprising equanimity. Their primary concern is typically whether their parent will still be their parent, whether they are safe, and whether the routine of their daily life will be disrupted (White & Ettner, 2007). **Answering those questions directly and repeatedly is more important than providing a comprehensive explanation of gender identity.**
+Young children often respond with surprising equanimity. Their primary concern is typically whether their parent will still be their parent, whether they’re safe, and whether the routine of their daily life will be disrupted (White & Ettner, 2007). **Answering those questions directly and repeatedly is more important than providing a comprehensive explanation of gender identity.**
 
 #### School-Age Children (approximately ages 8–12)
 
-School-age children have more capacity for abstract thinking and more awareness of social norms. They may have questions about what their friends will think, whether they will be teased, and what this means about the family. They may also have absorbed social messages about gender that make them anxious or confused.
+School-age children have more capacity for abstract thinking and more awareness of social norms. They may have questions about what their friends will think, whether they’ll be teased, and what this means about the family. They may also have absorbed social messages about gender that make them anxious or confused.
 
-At this age, children benefit from honest answers to their questions, permission to have whatever feelings arise, and reassurance that the parent is still the same person in all the ways that matter. They may also benefit from a trusted adult outside the family (a school counselor, a therapist of their own, or a family friend) who can serve as a safe space for processing feelings they may not want to bring to their parent (Brill & Pepper, 2008).
+At this age, children benefit from honest answers to their questions, permission to have whatever feelings arise, and reassurance that the parent is still the same person in all the ways that matter. They may also benefit from a trusted adult outside the family (a school counselor, a therapist of their own, or a family friend) who can serve as a safe space for processing feelings they may not want to bring to their parent (Dierckx et al., 2016).
 
 #### Adolescents (approximately ages 13–18)
 
-Adolescents are navigating their own identity development, which can make a parent’s transition feel particularly disruptive. They are acutely aware of social judgment, deeply invested in fitting in, and may experience a parent’s transition as a source of unwanted visibility (White & Ettner, 2007). They may also have the cognitive capacity to understand the complexity of what is happening, and to feel genuine empathy for their parent, while being furious about how it affects their own life.
+Adolescents are navigating their own identity development, which can make a parent’s transition feel particularly disruptive. They are acutely aware of social judgment, deeply invested in fitting in, and may experience a parent’s transition as a source of unwanted visibility (White & Ettner, 2007). They may also have the cognitive capacity to understand the complexity of what’s happening, and to feel genuine empathy for their parent, while being furious about how it affects their own life.
 
-Adolescents need honesty, space, and the knowledge that their feelings (including anger, embarrassment, and confusion) are welcome. They should not be asked to manage the parent’s emotions about the transition, and they should not be positioned as an ally or adversary in parental conflict. If a teenager is struggling, individual therapy with a clinician who understands both adolescent development and gender transition can help a great deal.
+Adolescents need honesty, space, and the knowledge that their feelings (including anger, embarrassment, and confusion) are welcome. They shouldn’t be asked to manage the parent’s emotions about the transition, and they shouldn’t be positioned as an ally or adversary in parental conflict. If a teenager is struggling, individual therapy with a clinician who understands both adolescent development and gender transition can help a great deal.
 
 ### Supporting the Transgender Parent
 
