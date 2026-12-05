@@ -13,7 +13,7 @@ The resilience of Black transgender communities, including the ballroom scene, t
 
 Latina/o/x transgender clients may be navigating machismo and marianismo, cultural frameworks for masculinity and femininity that can create particular pressure points around gender nonconformity. Family may play an especially central role, with familismo creating both a source of deep connection and a site of intense conflict when a family member comes out as transgender (McCandless-Chapman et al., 2024).
 
-Immigration status may add a layer of vulnerability that shapes everything from the decision to seek medical care to the willingness to report violence. Language barriers may mean that the client’s most nuanced self-understanding exists in a language their clinician does not speak.
+Immigration status may add a layer of vulnerability that shapes everything from the decision to seek medical care to the willingness to report violence. Language barriers may mean that the client’s most nuanced self-understanding exists in a language their clinician doesn’t speak.
 
 ### Asian American, Arab American, and Indigenous Clients
 

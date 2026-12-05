@@ -24,7 +24,7 @@ Clients managing chronic illness alongside gender transition face a particular s
 
 Hormone therapy interacts with many chronic conditions in ways that require careful medical monitoring (Coleman et al., 2022). Testosterone may affect conditions like polycystic ovary syndrome, migraines, or autoimmune disorders. Estrogen carries cardiovascular considerations that are relevant for clients with existing heart conditions. These are medical decisions that belong to the client and their medical team, but as their therapist, you should understand enough to normalize the complexity and support the decision-making process without either minimizing the medical considerations or using them as reasons to discourage transition.
 
-Some clients with chronic illness describe what might be called *body fatigue:* the exhaustion of a body that has been medicalized, poked, scanned, and managed for years, and the complicated feelings that arise when you need to add more medical interventions to pursue something your mental health desperately needs. Sit with that fatigue. **It is real, and it does not mean the client is ambivalent about transition.**
+Some clients with chronic illness describe what might be called *body fatigue:* the exhaustion of a body that has been medicalized, poked, scanned, and managed for years, and the complicated feelings that arise when you need to add more medical interventions to pursue something your mental health desperately needs. Sit with that fatigue. **It is real, and it doesn’t mean the client is ambivalent about transition.**
 
 ### Mental Health Disability
 

@@ -448,3 +448,7 @@ Cort is handling the voice revision himself, chapter by chapter, and has dropped
 
 Synced at Cort’s request with `--include-site-master` (no edits had been made in Pages CMS yet): 73 edits across Modules 6 to 8, part-2.md, and part-3.md. The Part One introduction had no changes in the doc.
 - The earlier “necessarily\s” fix turned into “necessarily \1” plus the rest of the next word (“\1rong,” “\1epressed”) in 10 places. The site uses “wrong” in Lesson 8.8. Tracked suggestions were sent to restore the other nine in the doc.
+
+## Chapters 9 and 10 doc edits pushed (2026-12-05)
+
+Cort edited Chapters 9 and 10 in the Google Doc after restoring it from version history (a regex replace had damaged every apostrophe). Synced with a hybrid export (baseline plus the restored doc's Chapters 9 and 10) and `--include-site-master`; no Pages CMS commits touched Modules 9 or 10. 24 edits, 0 manual: contractions throughout, "First/Second/Third" list openers dropped in 9.6 and 10.5, and a colon replacing a dash in 10.1. Baseline updated.

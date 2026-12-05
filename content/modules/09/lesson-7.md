@@ -13,7 +13,7 @@ Transition costs money. Hormone therapy costs money. Surgery costs money. New cl
 
 When a client is making decisions about transition, financial reality is always part of the calculus. A client who is weighing whether to start hormones may be weighing whether they can afford the lab work. A client who wants top surgery may be calculating how many years of saving that represents.
 
-A client who needs to update their legal documents may be deferring it because they cannot afford the fees while also paying rent. These financial pressures shape the pace and sequence of transition in ways that interact with dysphoria, mental health, and overall wellbeing.
+A client who needs to update their legal documents may be deferring it because they can’t afford the fees while also paying rent. These financial pressures shape the pace and sequence of transition in ways that interact with dysphoria, mental health, and overall wellbeing.
 
 Clinically, this means treating financial concerns as therapeutic material instead of “practical issues” that belong outside the therapy room. **The grief of wanting care you cannot afford is grief.** The frustration of a system that requires you to pay for the right to be recognized as yourself is a legitimate source of anger. The shame some clients feel about not being able to afford transition, in a culture that often treats the visibility and legibility of transition as a measure of authenticity, is a clinical issue that deserves attention.
 
@@ -24,7 +24,7 @@ Clinically, this means treating financial concerns as therapeutic material inste
     - Job searching can bring acute distress around references, gaps, and presentation.
     - Employment instability is a chronic stressor that affects everything else.
 
-Transgender people face discrimination at every stage of employment: hiring, retention, promotion, and termination (James et al., 2016). Many clients experience significant career disruption during or after coming out. Some are fired outright. Others are constructively pushed out through hostile work environments, dead-naming, misgendering, bathroom harassment, or being passed over for advancement. Still others choose to leave jobs where they cannot be themselves, trading economic stability for authenticity.
+Transgender people face discrimination at every stage of employment: hiring, retention, promotion, and termination (James et al., 2016). Many clients experience significant career disruption during or after coming out. Some are fired outright. Others are constructively pushed out through hostile work environments, dead-naming, misgendering, bathroom harassment, or being passed over for advancement. Still others choose to leave jobs where they can’t be themselves, trading economic stability for authenticity.
 
 For clients who are visibly transgender or early in transition, the job search itself can be a source of acute distress. Navigating references from a previous identity, explaining employment gaps, and presenting in a way that feels authentic while knowing it may cost them the position all add to the already stressful experience of job searching.
 
@@ -44,4 +44,4 @@ Shelter systems present their own set of dangers. Many shelters are sex-segregat
 If you are working with a client who is navigating housing instability, your clinical priorities must be responsive to their material reality. Therapy may look different for a period: more practical, more focused on problem-solving, safety, and stability than on deeper exploratory work. **For this client, that is appropriate therapy.** It may also mean connecting your client with resources (transgender-specific housing programs, legal aid for housing discrimination, social services) that address the structural barriers as well as the emotional consequences.
 
 !!! caution "Caution"
-    Be honest with yourself about your own socioeconomic position and how it shapes your clinical assumptions. If you have never worried about how to pay for a prescription, you may underestimate how much that worry dominates a client’s mental landscape. If you assume your client has a car, a stable address, reliable internet, and a private space for telehealth sessions, you may be assuming resources they do not have. Ask. And then adjust your practice accordingly.
+    Be honest with yourself about your own socioeconomic position and how it shapes your clinical assumptions. If you have never worried about how to pay for a prescription, you may underestimate how much that worry dominates a client’s mental landscape. If you assume your client has a car, a stable address, reliable internet, and a private space for telehealth sessions, you may be assuming resources they don’t have. Ask. And then adjust your practice accordingly.

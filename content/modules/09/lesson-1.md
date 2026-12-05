@@ -5,7 +5,7 @@
     - Intersectionality (Crenshaw, 1989) describes how systems of oppression interact and compound.
     - Seeing only gender means missing the client.
 
-Every transgender client who walks into your office carries more than their gender identity. They also carry a race and an ethnicity, a body with its own history and capacities, a relationship to faith or its absence, a socioeconomic position that shapes what is possible for them, a national origin and immigration status, and other identities and experiences. These interact with their gender in ways you cannot understand by looking at any one piece in isolation.
+Every transgender client who walks into your office carries more than their gender identity. They also carry a race and an ethnicity, a body with its own history and capacities, a relationship to faith or its absence, a socioeconomic position that shapes what is possible for them, a national origin and immigration status, and other identities and experiences. These interact with their gender in ways you can’t understand by looking at any one piece in isolation.
 
 The point has direct clinical consequences. If you conceptualize Cam as a “transgender client with family stress,” you will miss how much his relationship to family is shaped by his Blackness as well as his transness. The white-centered advice to simply cut off unsupportive family members ignores the role family plays in Black communities and the cultural cost of that severance.
 
@@ -17,7 +17,7 @@ For your clinical work, intersectionality means you cannot understand what your 
 
 The same systems shape the resources they can reach, the resilience they can draw on, and the barriers they face in pursuing the care and the life they need (Hendricks & Testa, 2012; White Hughto et al., 2015).
 
-No one can be an expert in every intersection, and this module does not try to make you one. It gives you a working framework for thinking intersectionally in your clinical practice, then walks through several specific intersections in enough depth to change how you conceptualize cases, ask questions, and build treatment plans. **If you see only one part of your client, you are missing the client.**
+No one can be an expert in every intersection, and this module doesn’t try to make you one. It gives you a working framework for thinking intersectionally in your clinical practice, then walks through several specific intersections in enough depth to change how you conceptualize cases, ask questions, and build treatment plans. **If you see only one part of your client, you are missing the client.**
 
 ## Race and Ethnicity
 
@@ -38,7 +38,7 @@ The Human Rights Campaign’s tracking of fatal violence against transgender peo
     - Clients like Cam track gender safety and racial safety at the same time.
     - Trans women of color face transmisogyny layered on racism.
 
-The minority stress framework from Module 6 is essential here, but it needs expanding. A white transgender man experiences minority stress from transphobia. A Black transgender man experiences minority stress from transphobia *and* from racism, and these stressors do not simply add together like weights on a scale. They interact and compound, producing experiences that are qualitatively different from what either stressor produces alone (Meyer, 2003; Testa et al., 2015).
+The minority stress framework from Module 6 is essential here, but it needs expanding. A white transgender man experiences minority stress from transphobia. A Black transgender man experiences minority stress from transphobia *and* from racism, and these stressors don’t simply add together like weights on a scale. They interact and compound, producing experiences that are qualitatively different from what either stressor produces alone (Meyer, 2003; Testa et al., 2015).
 
 Consider what it means for Cam to walk into a job interview. He is tracking whether he passes as cisgender, whether his voice is being read the way he needs it to be, whether his documents match his presentation.
 

@@ -82,7 +82,7 @@ Others find that weight gain from hormone therapy triggers complex feelings, bot
 
 Transgender people in rural areas face a distinct set of challenges: fewer or no affirming medical providers within a reasonable distance, limited mental health options, smaller and more visible communities where anonymity is impossible, and often more socially conservative environments where the cost of visibility is higher (Horvath et al., 2014). A client who must drive three hours to see an endocrinologist, who has no local support group, and who is the only visibly transgender person in their town is managing a form of isolation that shapes every aspect of their experience.
 
-**Telehealth has expanded access in meaningful ways, but it has not eliminated the geographic barrier entirely.** A client in a rural area may still lack the privacy needed for a telehealth session, the reliable internet required for video, or the ability to fill prescriptions for hormones at a local pharmacy without being outed. Clinicians serving rural clients, whether in person or via telehealth, should be attentive to these realities and creative about solutions.
+**Telehealth has expanded access in meaningful ways, but it hasn’t eliminated the geographic barrier entirely.** A client in a rural area may still lack the privacy needed for a telehealth session, the reliable internet required for video, or the ability to fill prescriptions for hormones at a local pharmacy without being outed. Clinicians serving rural clients, whether in person or via telehealth, should be attentive to these realities and creative about solutions.
 
 ### Incarceration and Justice System Involvement
 
