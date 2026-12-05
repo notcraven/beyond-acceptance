@@ -426,3 +426,11 @@ Cort asked for an approachable, conversational voice: contractions throughout (�
 - One borderline suggestion Cort may want to reject: “all of it’s the work” (Chapter 5).
 - Mechanics: a suggestion’s find text can’t reach into an earlier pending suggestion or across a hidden line break inside a callout box, and list markers (“- ”) aren’t doc text. The script handles all three. Already-sent requests are in `contr_sent.json`.
 - **Site:** contractions applied to Claude-written text in Modules 5 to 10, 99 lines in all (key points, objectives, quick checks, scenarios, quiz items, case-return intros, takeaways), using `tools/contract_site.py`. Cort’s lesson prose, openings, closings, and reflection questions will arrive through the doc sync once he resolves the suggestions.
+
+## Humanizing scrapped; Chapter 5 hand edits synced, December 5, 2026
+
+Cort is handling the voice revision himself, chapter by chapter, and has dropped the humanizer passes. Chapter 5 now has his hand edits, synced to Module 5 (30 edits). The sync used a Chapter-5-only export: the old baseline with only Chapter 5 swapped in, so half-finished work in other chapters stays off the site.
+- The doc reads “This isn't pathologyThis is not pathology.” This looks like a pending suggestion or leftover text. The site uses “This isn’t pathology.” Flagged to Cort.
+- The doc heading “euphoria as a Clinical Event” is lowercase, which looks like a typo. The site keeps it capitalized. Flagged to Cort.
+- One reflection question gained a colon, so it’s now quoted in module.yml.
+- Not yet synced: the Chapter 10 citation changes (accepted in the doc) and whatever contraction suggestions Cort accepted in Chapters 6 to 10. Sync each chapter when Cort says it’s ready.

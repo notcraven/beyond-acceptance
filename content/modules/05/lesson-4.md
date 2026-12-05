@@ -14,7 +14,7 @@ When a client starts hormone therapy, their partner also begins a change they di
 A partner who fell in love with someone before hormones may feel both support for the transition and grief for the body and person they are losing access to. **These are not transphobic reactions. They are human ones, and they deserve clinical space.**
 
 !!! case ""
-    Mia came to a couples session with her partner, Leo, who had been on testosterone for nine months. She was supportive of his transition—she had helped him research providers, drove him to his first injection, bought him a binder for his birthday. But in session, she was quiet for a long time before she said it.
+    Mia came to a couples session with her partner, Leo, who had been on testosterone for nine months. She was supportive of his transition: she had helped him research providers, drove him to his first injection, bought him a binder for his birthday. But in session, she was quiet for a long time before she said it.
 
     “I miss his laugh. It’s different now. Deeper. And I know it’s—I know this is what he needs. But his laugh used to sound a certain way, and I miss that sound. And I don’t feel like I’m allowed to say that.”
 
@@ -34,6 +34,6 @@ Physical changes also affect sexual dynamics. Testosterone changes libido, body 
 
 Family members who accepted the idea of transition in the abstract sometimes struggle with the concrete, sensory reality of it (Norwood, 2013). A parent who said “I love you no matter what” may falter when their child’s voice drops or their child’s body develops breasts. **The acceptance and the grief are both sincere, and the client is caught between gratitude that their family is trying and pain that trying is not the same as arriving.**
 
-Holidays, family gatherings, and milestone events become especially charged. The client’s body is changing on its own timeline, and family events do not wait for that timeline to complete. A client who is three months on testosterone and still being read as female by extended family at Thanksgiving is navigating a particular kind of invisibility. A client whose body has changed significantly since the last family gathering may be navigating visibility they are not ready for. Both are clinical material.
+Holidays, family gatherings, and milestone events become especially charged. The client’s body is changing on its own timeline, and family events do not wait for that timeline to complete. A client who is three months on testosterone and still being read as female by extended family at Thanksgiving is navigating a particular kind of invisibility. A client whose body has changed significantly since the last family gathering may be navigating visibility they aren’t ready for. Both are clinical material.
 
 Module 10 will explore family systems work in depth. For now, the point is that GAHT is not a solo experience: the hormones enter one body, and the effects ripple through every relationship that body is in.
