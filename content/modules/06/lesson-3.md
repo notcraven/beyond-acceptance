@@ -22,7 +22,7 @@ Rejection is often conditional and still evolving, which makes it a particularly
 
 Systemic erasure is the stressor hardest for cisgender clinicians to see, precisely because the systems were built for them. It is the experience of moving through a world that was not designed to include you, and that communicates that exclusion in a thousand small ways every day.
 
-It is the intake form that asks for “male or female” with no other option, the insurance system that categorizes a medically necessary procedure as “cosmetic,” the state that requires a surgical procedure to change a gender marker on a birth certificate, and the school that does not know how to handle a student whose name does not match the roster. It is the DMV, the TSA, the doctor’s office, the gym, the workplace HR system. **It is everywhere, and its message is consistent: you were not accounted for.**
+It is the intake form that asks for “male or female” with no other option, the insurance system that categorizes a medically necessary procedure as “cosmetic,” the state that requires a surgical procedure to change a gender marker on a birth certificate, and the school that doesn’t know how to handle a student whose name doesn’t match the roster. It is the DMV, the TSA, the doctor’s office, the gym, the workplace HR system. **It is everywhere, and its message is consistent: you were not accounted for.**
 
 Systemic erasure produces a specific kind of exhaustion: the weariness of having to advocate for your own existence in spaces that should be routine. Alongside the emotional weight of being transgender, your client carries the logistical burden of navigating systems that were not built for them, and the cumulative psychological cost of constant reminders that the system treats them as an exception to accommodate.
 
@@ -31,7 +31,7 @@ Systemic erasure produces a specific kind of exhaustion: the weariness of having
 
     *“I had to go to the DMV to update my license. They told me I couldn’t change my gender marker without a letter from a surgeon. I haven’t had surgery. I don’t plan to have surgery. The person at the counter looked at me like I was trying to commit fraud. I just wanted my ID to say who I am.”*
 
-    This client did not experience violence, was not fired, and was not called a slur. A system told them, in the most bureaucratic and impersonal way possible, that their identity is not real unless a surgeon says it is. The emotional weight of that encounter matches the thousandth time a system has said “you don’t fit here,” far beyond what the event alone would mean to a cisgender person. If you treat it as a minor frustration, you will miss the pattern of systemic erasure it belongs to.
+    This client did not experience violence, was not fired, and was not called a slur. A system told them, in the most bureaucratic and impersonal way possible, that their identity isn’t real unless a surgeon says it is. The emotional weight of that encounter matches the thousandth time a system has said “you don’t fit here,” far beyond what the event alone would mean to a cisgender person. If you treat it as a minor frustration, you will miss the pattern of systemic erasure it belongs to.
 
 ## The Cumulative Weight
 
@@ -44,7 +44,7 @@ Minority stress gets its power from accumulation, which is why it is so clinical
 
 If someone steps on your foot once, it hurts and then it stops. If someone steps on your foot once a day, every day, for years (sometimes the same person, sometimes different people, sometimes accidentally, sometimes on purpose), the foot never heals. The pain becomes the baseline. And when you mention that your foot hurts, and someone responds with “Well, it was probably an accident” or “You seem to be walking fine,” that response is its own kind of injury.
 
-Because minority stress is cumulative, your client’s response to a single event may seem disproportionate to that event in isolation. A client who breaks down over a stranger’s comment in a grocery store is responding to the comment plus every other comment, every act of discrimination, every family argument, every news headline, every bathroom they could not safely use, and every form that did not have a space for them. **Your clinical task is to see the accumulation as well as the trigger.**
+Because minority stress is cumulative, your client’s response to a single event may seem disproportionate to that event in isolation. A client who breaks down over a stranger’s comment in a grocery store is responding to the comment plus every other comment, every act of discrimination, every family argument, every news headline, every bathroom they couldn’t safely use, and every form that didn’t have a space for them. **Your clinical task is to see the accumulation as well as the trigger.**
 
 This shapes how you respond in session. When a client brings in what seems like a minor incident, resist the instinct to assess it on its own terms and ask about the accumulation: “What was that like, on top of everything else?” “How does this one land differently because of what you’ve been carrying?”
 

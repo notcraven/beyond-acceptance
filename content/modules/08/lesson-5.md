@@ -26,7 +26,7 @@ The DPM’s central insight, and the reason it suits this work, is that healthy 
 
 For transgender clients, the DPM maps closely onto daily life:
 
-**Loss orientation looks like:** processing the grief of lost time, sitting with sadness about a relationship that did not survive coming out, mourning the body’s limits, confronting anger about the years spent in concealment, allowing themselves to feel the weight of what they have given up or had taken away.
+**Loss orientation looks like:** processing the grief of lost time, sitting with sadness about a relationship that didn’t survive coming out, mourning the body’s limits, confronting anger about the years spent in concealment, allowing themselves to feel the weight of what they have given up or had taken away.
 
 **Restoration orientation looks like:** navigating new social roles and relationships, developing new skills in self-presentation and advocacy, pursuing medical transition, building a wardrobe, choosing a name, finding community, constructing a life that reflects who they actually are.
 
@@ -41,7 +41,7 @@ The client who spends a therapy session grieving and then asks, brightly, about 
 
     “I thought I was past this,” he says. “I had the surgery. I should be done grieving.”
 
-    He is not done. Grief does not run on the timeline of medical milestones, and transition, for all it solves, does not erase the past. Marcus is oscillating between restoration (the joy of his new body, the freedom of the beach) and loss (the college years he spent performing a gender that was not his). The oscillation is the work.
+    He is not done. Grief does not run on the timeline of medical milestones, and transition, for all it solves, does not erase the past. Marcus is oscillating between restoration (the joy of his new body, the freedom of the beach) and loss (the college years he spent performing a gender that wasn’t his). The oscillation is the work.
 
 !!! caution "Clinical Caution"
     Do not read a client’s grief as evidence of doubt about transition; it is one of the most harmful clinical errors you can make. Grief for a prior self, for lost time, or for the body’s limits is separate from ambivalence about identity. Conflating the two, even implicitly and with the best of intentions, tells the client that their sorrow is suspect. **A person can be entirely certain about who they are and entirely heartbroken about what it cost them to get there.**

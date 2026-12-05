@@ -9,7 +9,7 @@ The losses transgender people carry are diverse, specific, and often simultaneou
 
 ### Grief for Lost Relationships
 
-Coming out as transgender can result in the loss of family, partners, friends, and community (James et al., 2016; Klein & Golub, 2016). These losses may be sudden (a parent who cuts contact the day after the conversation) or gradual (a friendship that quietly dies because the other person cannot adjust to who the client actually is).
+Coming out as transgender can result in the loss of family, partners, friends, and community (James et al., 2016; Klein & Golub, 2016). These losses may be sudden (a parent who cuts contact the day after the conversation) or gradual (a friendship that quietly dies because the other person can’t adjust to who the client actually is).
 
 Some clients lose their entire social support system in a matter of weeks. Others lose specific, irreplaceable relationships: the mother who will not use their name, the brother who stops calling, the best friend of twenty years who says she supports them but whose phone calls come less and less frequently until they stop altogether.
 
@@ -31,6 +31,6 @@ Many transgender people experience a loss of physical and social safety that the
 
 Walking down the street, using a public restroom, going to a doctor’s appointment, interacting with law enforcement, traveling through unfamiliar towns, and entering a new workplace all become situations that require calculation and carry risk. Losing the ability to move through the world without thinking about it is a form of grief that is rarely named and consistently present.
 
-This grief is particularly complex because the client often did not realize what they had until it was gone. Walking into a restroom without scanning for threats, handing a cashier a credit card without worrying about the name mismatch, being pulled over for a traffic stop without fearing what happens when the officer reads the ID: cisgender people experience these as the ordinary ease of daily life. **They are the baseline that transgender people are asked to surrender in exchange for authenticity.**
+This grief is particularly complex because the client often didn’t realize what they had until it was gone. Walking into a restroom without scanning for threats, handing a cashier a credit card without worrying about the name mismatch, being pulled over for a traffic stop without fearing what happens when the officer reads the ID: cisgender people experience these as the ordinary ease of daily life. **They are the baseline that transgender people are asked to surrender in exchange for authenticity.**
 
 Some clients carry this grief as chronic hypervigilance, which Hendricks and Testa (2012) identified as a proximal minority stressor with documented mental health consequences. Others carry it as a quiet, daily sadness, or as rage. All of these are understandable responses to a genuine loss. Your role is to help the client recognize what they are grieving, because many have framed it only as the cost of being themselves, a fee they should pay without complaint.

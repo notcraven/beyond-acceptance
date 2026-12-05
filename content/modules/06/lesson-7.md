@@ -5,7 +5,7 @@
     - The minority stress lens adds context to each common presentation.
     - A plan that addresses only one side is half a plan.
 
-The following table is designed to expand your diagnostic thinking without replacing it. A transgender client who presents with depression may indeed meet criteria for major depressive disorder, and that assessment can be correct and still incomplete if it does not account for the environmental stressors driving and maintaining the depression. **The “Minority Stress Lens” column adds clinical context that shapes your treatment plan; it is not an alternative diagnosis.**
+The following table is designed to expand your diagnostic thinking without replacing it. A transgender client who presents with depression may indeed meet criteria for major depressive disorder, and that assessment can be correct and still incomplete if it doesn’t account for the environmental stressors driving and maintaining the depression. **The “Minority Stress Lens” column adds clinical context that shapes your treatment plan; it is not an alternative diagnosis.**
 
 | Presentation | Standard Conceptualization | Minority Stress Lens |
 | --- | --- | --- |
@@ -40,7 +40,7 @@ A minority stress–informed assessment does not require a specialized instrumen
 - **Resilience mapping:** Who in their life is affirming? Are they connected to transgender community? What aspects of their identity bring them joy, pride, or meaning? What coping strategies are working?
 - **Political and environmental context:** Are they affected by current legislative developments? Are they in a geographic area that is safe and supportive, or one that is hostile? Is their workplace affirming? Their school? Their neighborhood?
 
-**You do not need to cover all of this in a single session.** Over your early work together, a comprehensive picture of the stressors and resilience factors in your client’s life will give you a case conceptualization that matches what is actually happening, instead of one that reduces their experience to a diagnosis code.
+**You don’t need to cover all of this in a single session.** Over your early work together, a comprehensive picture of the stressors and resilience factors in your client’s life will give you a case conceptualization that matches what is actually happening, instead of one that reduces their experience to a diagnosis code.
 
 ### Case Conceptualization
 
@@ -61,7 +61,7 @@ This expands how you already conceptualize cases without departing from it. You 
     - **Presenting concerns:** Persistent worry, sleep disturbance, muscle tension, irritability.
     - **Standard formulation:** Meets criteria for generalized anxiety disorder.
     - **Minority stress analysis:** Active distal stressors include workplace discrimination (misgendering, denied promotion), public harassment (transit incidents), and chronic exposure to anti-trans political rhetoric. Proximal stressors include hypervigilance in public spaces, anticipation of rejection in professional settings, and internalized transphobia activated by political messaging. As a Black transgender woman, she experiences compounded minority stress from the intersection of racism and transphobia.
-    - **Resilience:** She has a supportive partner, attends a church that is affirming, and has two close friends who use her correct name and pronouns. She does not currently have access to transgender community.
+    - **Resilience:** She has a supportive partner, attends a church that is affirming, and has two close friends who use her correct name and pronouns. She doesn’t currently have access to transgender community.
     - **Integrated treatment targets:**
         1. Anxiety management skills that validate rather than challenge the environmental basis of her anxiety.
         2. Processing the workplace discrimination and exploring options for addressing it.

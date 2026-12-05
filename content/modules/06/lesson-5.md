@@ -9,15 +9,15 @@ If distal stressors are the external reality, proximal stressors are what the mi
 
 ### Internalized Transphobia
 
-Internalized transphobia is the absorption of societal messages that being transgender is wrong, shameful, disordered, or inferior, turned inward. **The environment installed it; the client did not choose it.** A person who grows up hearing from family, media, institutions, and the broader culture that transgender people are confused, delusional, predatory, or pitiable will internalize some portion of those messages, no matter how strong their sense of self. That is how socialization works.
+Internalized transphobia is the absorption of societal messages that being transgender is wrong, shameful, disordered, or inferior, turned inward. **The environment installed it; the client didn’t choose it.** A person who grows up hearing from family, media, institutions, and the broader culture that transgender people are confused, delusional, predatory, or pitiable will internalize some portion of those messages, no matter how strong their sense of self. That is how socialization works.
 
 In clinical presentation, internalized transphobia can look like persistent self-doubt about the validity of one’s gender identity, reluctance to pursue transition steps despite wanting to, excessive self-criticism around appearance or “passing,” shame about being transgender, the belief that one’s identity is a burden on others, or the conviction that mistreatment is deserved (Hendricks & Testa, 2012).
 
 It can also look like hostility toward other transgender people, particularly those who are more visibly trans or who express their identity in ways the client judges as excessive. This outward expression is painful to witness and important to understand: the client is enforcing on others the same restrictions they have been taught to enforce on themselves.
 
-Clinically, internalized transphobia is treatable, and the work is careful and slow. Arguing the client out of their beliefs will not get you there. Help them identify where those beliefs came from, examine whether the beliefs are serving them, and gradually develop a relationship with their identity grounded in their own experience, separate from the messages they absorbed from a hostile environment.
+Clinically, internalized transphobia is treatable, and the work is careful and slow. Arguing the client out of their beliefs won’t get you there. Help them identify where those beliefs came from, examine whether the beliefs are serving them, and gradually develop a relationship with their identity grounded in their own experience, separate from the messages they absorbed from a hostile environment.
 
-A single reframe will not resolve it. The work needs a clinician who can sit with the client’s shame without colluding with it, and who can gently and consistently return to the question: “Is that what you believe, or is that what you were taught to believe?”
+A single reframe won’t resolve it. The work needs a clinician who can sit with the client’s shame without colluding with it, and who can gently and consistently return to the question: “Is that what you believe, or is that what you were taught to believe?”
 
 ### Concealment and Hypervigilance
 
@@ -26,7 +26,7 @@ A single reframe will not resolve it. The work needs a clinician who can sit wit
     - Hypervigilance may be a response to a threat that’s still present.
     - Ask where hypervigilance comes from before deciding how to treat it.
 
-The cognitive and emotional labor of concealment is one of the most underappreciated stressors in transgender experience. For clients who are not out in all contexts, or who are out but do not consistently “pass” as cisgender, daily life involves constant calculation: Is this environment safe? Can I use my real name here? Will this person react? What happens if they notice? What am I revealing right now that I did not intend to reveal?
+The cognitive and emotional labor of concealment is one of the most underappreciated stressors in transgender experience. For clients who are not out in all contexts, or who are out but do not consistently “pass” as cisgender, daily life involves constant calculation: Is this environment safe? Can I use my real name here? Will this person react? What happens if they notice? What am I revealing right now that I didn’t intend to reveal?
 
 This ongoing self-monitoring is a learned survival strategy, developed in response to a genuinely unsafe environment (Meyer, 2003). It can produce anxiety symptoms without being anxiety in the clinical sense. The client who scans the restaurant before choosing a seat, modulates their voice depending on who is listening, or checks whether the gas station bathroom is a single-stall before stopping is managing real risk.
 
@@ -35,7 +35,7 @@ The cost is that the management never stops. It runs in the background of every 
 Hypervigilance is the clinical expression of this sustained alertness. Clients may present with the classic markers: difficulty relaxing, startle responses, trouble sleeping, a sense that danger is always nearby. A standard trauma assessment would identify these as PTSD symptoms, and that assessment might be correct. It might also be identifying the predictable neurological consequences of living under sustained threat, a threat that is still present and ongoing.
 
 !!! note "Clinical Note"
-    When assessing hypervigilance in a transgender client, ask where it is coming from before deciding how to treat it. If the hypervigilance is a response to a past traumatic event that has been resolved, trauma-focused interventions make sense. If it is a response to an ongoing, real-world threat (the client lives in an unsafe area, works in a hostile environment, or has a family situation that requires constant alertness), relaxation-focused interventions may feel dismissive or even dangerous. **You cannot ask a client to lower their guard in an environment where their guard is keeping them safe.**
+    When assessing hypervigilance in a transgender client, ask where it is coming from before deciding how to treat it. If the hypervigilance is a response to a past traumatic event that has been resolved, trauma-focused interventions make sense. If it is a response to an ongoing, real-world threat (the client lives in an unsafe area, works in a hostile environment, or has a family situation that requires constant alertness), relaxation-focused interventions may feel dismissive or even dangerous. **You can’t ask a client to lower their guard in an environment where their guard is keeping them safe.**
 
 ### Anticipation of Rejection
 
@@ -68,6 +68,6 @@ Add the political environment, and the cascade intensifies. When anti-transgende
 !!! case ""
     Antonio is a twenty-six-year-old white transmasculine client who began testosterone eight months ago. He presents with increasing social isolation, difficulty at work, and low mood. His previous therapist treated him for depression with standard CBT and an SSRI.
 
-    A minority stress assessment reveals: He was outed at work by a coworker who saw his social media post (distal: privacy violation). His manager has since scheduled three “performance reviews” in two months, all focusing on vague “professionalism” concerns (distal: discrimination). He has started binding longer than is safe because he is afraid of being visibly trans at work (proximal: concealment). He stopped attending his support group because he feels he is “not trans enough” compared to other members (proximal: internalized transphobia). He has not told anyone about the workplace situation because he assumes no one will take his side (proximal: anticipation of rejection).
+    A minority stress assessment reveals: He was outed at work by a coworker who saw his social media post (distal: privacy violation). His manager has since scheduled three “performance reviews” in two months, all focusing on vague “professionalism” concerns (distal: discrimination). He has started binding longer than is safe because he is afraid of being visibly trans at work (proximal: concealment). He stopped attending his support group because he feels he is “not trans enough” compared to other members (proximal: internalized transphobia). He hasn’t told anyone about the workplace situation because he assumes no one will take his side (proximal: anticipation of rejection).
 
     Without the minority stress lens, this is a depressed client who is isolating. With it, this is a client under active workplace discrimination who has responded by tightening concealment, withdrawing from his support system, and internalizing the message that he does not deserve protection. The depression is real, and it is one treatment target among several.

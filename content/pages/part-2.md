@@ -4,11 +4,11 @@ Part Two gives you the clinical knowledge to build it.
 
 There is a particular kind of harm that happens when a clinician cares about a transgender client but doesn’t understand what that client is experiencing medically, hormonally, or systemically. It is not the harm of hostility.
 
-It’s the harm of the well-meaning nod: the moment when a client mentions an estrogen adjustment or a testosterone injection cycle and the clinician smiles and moves on, because they don’t know what to do with that information. The client notices. They always notice. And what they learn is that this clinician, however kind, is not equipped to hold the full complexity of their experience.
+It’s the harm of the well-meaning nod: the moment when a client mentions an estrogen adjustment or a testosterone injection cycle and the clinician smiles and moves on, because they don’t know what to do with that information. The client notices. They always notice. And what they learn is that this clinician, however kind, isn’t equipped to hold the full complexity of their experience.
 
 These four modules are designed to close that gap, and then to teach you when to set that knowledge aside.
 
-Module 4 builds your medical literacy. You do not need to become an endocrinologist. You do need to understand, at a clinical level, what hormone therapy does and does not do, what surgical options exist and what they involve, how the informed consent model works, and what your role is when a client is navigating medical decisions.
+Module 4 builds your medical literacy. You do not need to become an endocrinologist. You do need to understand, at a clinical level, what hormone therapy does and doesn’t do, what surgical options exist and what they involve, how the informed consent model works, and what your role is when a client is navigating medical decisions.
 
 You also need to understand the financial, logistical, and geographic barriers that stand between many of your clients and the care they are seeking, because those barriers will show up in your therapy room as frustration, grief, and despair that you can’t treat effectively if you don’t understand their source.
 
@@ -28,8 +28,8 @@ This module teaches you the skill that completes your competence: knowing when t
 
 A clinician who has completed Parts One and Two has something that most graduate programs don’t provide and most continuing education workshops only gesture toward: a genuine clinical foundation for working with transgender and nonbinary clients. Not expertise. That takes years of practice, consultation, and continued learning.
 
-But a foundation solid enough to do competent, informed, non-harmful work. Solid enough to know what you are seeing when a client presents. Solid enough to ask the right questions, interpret the answers accurately, and build a treatment plan that accounts for the full context of your client’s life—or to recognize when the full context isn’t what you assumed.
+But a foundation solid enough to do competent, informed, non-harmful work. Solid enough to know what you are seeing when a client presents. Solid enough to ask the right questions, interpret the answers accurately, and build a treatment plan that accounts for the full context of your client’s life, or to recognize when the full context isn’t what you assumed.
 
-The modules in Part Two are more technical than what came before. They contain timelines, physiological details, and theoretical models. This is deliberate. Your clients deserve a clinician who has done the homework—who can hear “my doctor switched me from injections to patches” and understand what that means, who can hear “everyone is staring at me” and know when that is a distortion and when it is an accurate description of a Tuesday afternoon, and who can hear “I’m here because my mother died” and trust that the client knows what they need.
+The modules in Part Two are more technical than what came before. They contain timelines, physiological details, and theoretical models. This is deliberate. Your clients deserve a clinician who has done the homework: who can hear “my doctor switched me from injections to patches” and understand what that means, who can hear “everyone is staring at me” and know when that is a distortion and when it is an accurate description of a Tuesday afternoon, and who can hear “I’m here because my mother died” and trust that the client knows what they need.
 
 This is the knowledge that turns willingness into competence. It is time to do the homework.

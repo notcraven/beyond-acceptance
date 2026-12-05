@@ -443,3 +443,8 @@ Cort is handling the voice revision himself, chapter by chapter, and has dropped
   - Module 10’s references.md was rebuilt by hand: Cheso, both Dierckx entries, Thornton, and Wiepjes added; De Cuypere removed; sorted and italicized.
 - The doc has “necessarily\s” in 11 places across several chapters, probably from a find-and-replace. Plain spaces were used on the site for the two that fell in synced chapters. Flagged to Cort.
 - From now on, Cort edits built modules in Pages CMS. The doc is an archive for them, and `SITE_MASTER` in the sync tool skips them.
+
+## Cort’s doc edits to Chapters 6 to 8 and the Part Two and Three introductions, December 5, 2026
+
+Synced at Cort’s request with `--include-site-master` (no edits had been made in Pages CMS yet): 73 edits across Modules 6 to 8, part-2.md, and part-3.md. The Part One introduction had no changes in the doc.
+- The earlier “necessarily\s” fix turned into “necessarily \1” plus the rest of the next word (“\1rong,” “\1epressed”) in 10 places. The site uses “wrong” in Lesson 8.8. Tracked suggestions were sent to restore the other nine in the doc.

@@ -28,7 +28,7 @@ The client who spent thirty years in concealment was surviving: making calculati
     - Help them find the through line.
     - Meaning-making is the client’s work, and some losses are simply endured.
 
-Many clients struggle with the feeling that their life is broken into two parts: the “before” and the “after,” with transition as a dividing line. Meaning-making work can help clients find continuity, the through line that connects who they were to who they are. The past does not have to have been fine for this to work. **The person who exists now did not begin at transition; they have a whole history, and that history belongs to them.**
+Many clients struggle with the feeling that their life is broken into two parts: the “before” and the “after,” with transition as a dividing line. Meaning-making work can help clients find continuity, the through line that connects who they were to who they are. The past doesn’t have to have been fine for this to work. **The person who exists now didn’t begin at transition; they have a whole history, and that history belongs to them.**
 
 !!! note "Clinical Note"
     Meaning-making is the client’s work (Neimeyer, 2001). Your role is to create the conditions for it: safety, patience, accurate reflection, and the willingness to sit with the client in the space before meaning arrives. Some clients will construct meaning quickly and with apparent ease; others will take months or years. Some may never arrive at a tidy narrative, and that is also acceptable. Not every loss can be made meaningful, and some losses are simply endured. The clinician who can hold that possibility without needing to fix it is the clinician this work requires.
@@ -42,7 +42,7 @@ Many clients struggle with the feeling that their life is broken into two parts:
 
 Transgender grief can sit alongside joy. Many transgender clients are grieving and thriving at the same time, building lives they love while carrying losses that cannot be undone. They experience gender euphoria, the deep, embodied rightness of living as themselves (Beischel et al., 2022; Riggle et al., 2011), alongside sorrow for what it cost them to get there.
 
-This simultaneity confuses clinicians who are trained to see grief and happiness as sequential: you grieve, you process, you heal, and then you are happy. Trans grief rarely works that way. The client who is overjoyed about their name change may also be heartbroken that their father will not use it.
+This simultaneity confuses clinicians who are trained to see grief and happiness as sequential: you grieve, you process, you heal, and then you are happy. Trans grief rarely works that way. The client who is overjoyed about their name change may also be heartbroken that their father won’t use it.
 
 The client who feels euphoric in their body after surgery may also grieve the adolescence they would have had in the right body. The client who has found community, love, and purpose may still cry about the decades they spent in hiding.
 

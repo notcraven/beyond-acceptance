@@ -29,7 +29,7 @@ These reactions are proportionate to what is happening (Hendricks & Testa, 2012)
 Acknowledge it instead: What you’re feeling makes sense. This is about your community, your safety, and the world you are trying to live in, as well as about you. You are allowed to grieve that.
 
 !!! note "Clinical Note"
-    Collective grief can also manifest as survivor’s guilt. A client who is thriving, with financial resources, family support, passing privilege, or geographic safety, may feel guilty about their relative ease when others in their community do not have the same protections. This guilt is a relational response to systemic injustice, and it makes sense. Help the client find ways to honor both their gratitude for what they have and their sorrow for what others do not, without requiring them to suffer in solidarity or to suppress their own wellbeing.
+    Collective grief can also manifest as survivor’s guilt. A client who is thriving, with financial resources, family support, passing privilege, or geographic safety, may feel guilty about their relative ease when others in their community don’t have the same protections. This guilt is a relational response to systemic injustice, and it makes sense. Help the client find ways to honor both their gratitude for what they have and their sorrow for what others do not, without requiring them to suffer in solidarity or to suppress their own wellbeing.
 
 ## Working with Grief: Clinical Principles
 

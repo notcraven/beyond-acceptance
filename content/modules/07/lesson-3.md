@@ -55,6 +55,6 @@ The frequency of these check-ins should be calibrated to the therapeutic relatio
 
 The skill is recognizing when gender becomes clinically relevant without forcing the connection. It requires what Davis and colleagues (2018) describe as *multicultural orientation*, a moment-to-moment awareness of cultural dynamics in session that allows the clinician to respond to identity-related material as it emerges naturally.
 
-If a client discussing workplace conflict mentions that a colleague has started misgendering them, that is relevant. If a client discussing workplace conflict is dealing with a difficult project deadline, the clinician does not need to wonder aloud whether being trans makes deadlines harder.
+If a client discussing workplace conflict mentions that a colleague has started misgendering them, that is relevant. If a client discussing workplace conflict is dealing with a difficult project deadline, the clinician doesn’t need to wonder aloud whether being trans makes deadlines harder.
 
 The clinical skill is holding the difference between these two moments: one invites exploration; the other imposes a framework. **The client will signal which moment is which, if the clinician is listening.**

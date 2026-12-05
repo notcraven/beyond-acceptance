@@ -9,7 +9,7 @@ How do you build a treatment plan that acknowledges a client’s identity withou
 
 ### Assessment
 
-A thorough intake assessment captures the client’s full identity, including gender identity, as part of understanding who they are. This information belongs in the same place demographic information always belongs: in the clinician’s understanding of the person in front of them. **It does not automatically become a treatment target.**
+A thorough intake assessment captures the client’s full identity, including gender identity, as part of understanding who they are. This information belongs in the same place demographic information always belongs: in the clinician’s understanding of the person in front of them. **It doesn’t automatically become a treatment target.**
 
 Choose standard assessment instruments based on the presenting concern. A trans client presenting with depressive symptoms receives the same depression screening as any client presenting with depressive symptoms. The PHQ-9 needs no gender-identity modification, but read item 9 with care: one large study found that the self-harm item weighs more heavily in the scores of gender minority respondents (Borgogna et al., 2021). If the assessment reveals that gender-related stressors are contributing to the depression, that information becomes part of the case conceptualization because the assessment revealed it.
 
@@ -37,7 +37,7 @@ A trans client’s treatment plan for generalized anxiety should look like a tre
 
 Apply these adaptations as needed. They are available in the clinician’s toolkit because the clinician has done the work to build affirming competence, and they come out when the clinical situation calls for them. The client being trans is not, by itself, that situation.
 
-The treatment plan does not need a “gender identity” goal unless the client identifies one. If a client’s treatment goals are “reduce frequency of panic attacks” and “develop healthier coping strategies for work stress,” those are the treatment goals. The clinician does not add “explore relationship to gender identity” because it seems like something a trans client should be working on. **The client’s goals are the client’s goals.**
+The treatment plan doesn’t need a “gender identity” goal unless the client identifies one. If a client’s treatment goals are “reduce frequency of panic attacks” and “develop healthier coping strategies for work stress,” those are the treatment goals. The clinician doesn’t add “explore relationship to gender identity” because it seems like something a trans client should be working on. **The client’s goals are the client’s goals.**
 
 !!! note "Clinical Note"
     When documenting treatment plans in clinical records, use the same diagnostic frameworks and treatment approaches you would for any client with the presenting concern. A trans client diagnosed with major depressive disorder receives a treatment plan for major depressive disorder. The clinician’s awareness of minority stress and identity-related factors shapes how they carry out the plan, while the plan itself is framed around the clinical need. Nothing about the client’s identity is hidden this way.

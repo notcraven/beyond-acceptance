@@ -5,7 +5,7 @@
     - Resist reframes like “But you’re here now.”
     - Sit with the grief before moving to hope.
 
-This may be the most acute form of grief in transgender experience (Lev, 2004). Clients who come to understand their gender identity in their twenties, thirties, forties, fifties, or beyond often grieve the years they spent living as someone they were not: years spent performing a gender role that did not fit, suppressing knowledge they may not have had language for, watching milestones pass in a body and a life that felt wrong in ways they could not yet articulate.
+This may be the most acute form of grief in transgender experience (Lev, 2004). Clients who come to understand their gender identity in their twenties, thirties, forties, fifties, or beyond often grieve the years they spent living as someone they were not: years spent performing a gender role that didn’t fit, suppressing knowledge they may not have had language for, watching milestones pass in a body and a life that felt wrong in ways they could not yet articulate.
 
 The grief of lost time is specific. It is the prom the client attended in a dress that felt like a costume, the wedding photos that show a stranger, the decades of looking in the mirror and not understanding why the reflection never looked right.
 

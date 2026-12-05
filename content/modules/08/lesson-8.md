@@ -31,7 +31,7 @@ Discovering that rights can be granted and then taken away, that social acceptan
 
 Media boundaries can be a useful coping tool, but suggesting that the client disengage from the news misses the source of the grief: the legislation itself, which reading about it only delivers. **Telling a client to stop watching the news is like telling a person in a burning building to close their eyes.**
 
-The fire is still there. Acknowledge the grief, validate its proportionality, and help the client find ways to carry it that do not consume them, which may include advocacy, community connection, self-care, and the ongoing work of building a life that insists on its own value in a world that periodically questions it.
+The fire is still there. Acknowledge the grief, validate its proportionality, and help the client find ways to carry it that don’t consume them, which may include advocacy, community connection, self-care, and the ongoing work of building a life that insists on its own value in a world that periodically questions it.
 
 ## The Danger of Pathologizing Grief
 
@@ -44,7 +44,7 @@ Be careful about the line between grief and pathology. Transgender grief, becaus
 
 None of these diagnoses are necessarily wrong. A client can have adjustment disorder and be grieving. A client can have a mood disorder and be oscillating between loss and restoration orientations. **The danger comes when the diagnosis captures the symptom and misses the grief, and the treatment plan targets the presentation without ever addressing the loss underneath it.**
 
-If you are writing a treatment plan for a transgender client that does not mention grief, loss, or mourning of any kind, stop and ask yourself whether you have assessed for it. Grief missing from your conceptualization may mean it is missing from your assessment while it is still present in the client’s experience.
+If you are writing a treatment plan for a transgender client that doesn’t mention grief, loss, or mourning of any kind, stop and ask yourself whether you have assessed for it. Grief missing from your conceptualization may mean it is missing from your assessment while it is still present in the client’s experience.
 
 !!! caution "Clinical Caution"
     The *DSM-5-TR*’s prolonged grief disorder diagnosis (American Psychiatric Association, 2022), added in 2022, should be applied with extreme caution to transgender clients. The diagnostic criteria assume a discrete bereavement event and a timeline of dysfunction following it. Transgender grief is rarely discrete, rarely follows a single event, and may oscillate over years in ways that look like dysfunction and are in fact healthy processing of losses the diagnostic framework was not designed to capture (Norwood, 2013; Stroebe & Schut, 1999). Use the diagnosis if it genuinely fits, and never as clinical shorthand for “this client’s grief makes me uncomfortable and I need a code for it.”
