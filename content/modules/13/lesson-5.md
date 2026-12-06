@@ -21,7 +21,7 @@ This doesn’t mean resourcing can’t occur. It means the clinician must expand
 
 Body scan modifications are equally important. Standard EMDR uses a body scan to identify where disturbance is held physically. For a client experiencing gender dysphoria, the body scan may activate distress that is related to their body’s current form rather than the trauma being processed. The clinician must be prepared to distinguish between trauma-related somatic disturbance and dysphoria-related distress, and to help the client navigate both without collapsing them into one.
 
-A practical approach: before beginning the body scan, establish with the client which areas of the body are available for this work and which are not. This is the choice and consent framework from the somatic work section in Module 14, applied to a specific protocol.
+A practical approach: before beginning the body scan, establish with the client which areas of the body are available for this work and which are not. This is the choice and consent framework (covered in more depth in Module 14’s somatic work section), applied to a specific protocol.
 
 ### Target Selection and the Cognitive Interweave
 
@@ -45,7 +45,7 @@ But the belief contains both traumatic material (the overgeneralization that *no
     - Aim for a differentiated assessment of where and with whom the client is safe.
     - Trust, control, esteem, and intimacy all carry added weight.
 
-Cognitive Processing Therapy (Resick et al., 2017) centers on identifying and restructuring “stuck points,” the maladaptive beliefs that develop from traumatic experience and prevent recovery. For transgender clients, the central challenge mirrors the CBT adaptation discussed in Module 14: the stuck-point problem.
+Cognitive Processing Therapy (Resick et al., 2017) centers on identifying and restructuring “stuck points,” the maladaptive beliefs that develop from traumatic experience and prevent recovery. For transgender clients, the central challenge mirrors the CBT adaptation discussed later in Module 14: the stuck-point problem.
 
 When a trans client who has been assaulted holds the belief “The world is not safe for people like me,” this is not a simple cognitive distortion to be restructured. It contains both traumatic overgeneralization (*no* place is safe, *all* people are threats) and accurate appraisal (transgender people do face documented, elevated rates of violence).
 

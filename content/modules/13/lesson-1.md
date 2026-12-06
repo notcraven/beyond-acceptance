@@ -1,13 +1,13 @@
 ## Why Trauma Deserves Its Own Module
 
 !!! keypoints "Key points"
-    - Trauma runs through earlier modules; this module gives it an integrated framework.
+    - Trauma runs through other modules; this module gives it an integrated framework.
     - Transgender people face disproportionate violence, rejection, medical harm, and systemic harm.
     - Standard trauma protocols weren’t built for clients whose bodies and identities are part of both the trauma and the recovery.
 
 If you have worked through the earlier modules of this course, you have already encountered trauma. It appears in the minority stress framework as the cumulative effect of discrimination, violence, and systemic erasure (Meyer, 2003; Hendricks & Testa, 2012). It surfaces in the grief module as one expression of disenfranchised loss.
 
-It is flagged in Module 14’s somatic work section as a reason to proceed with caution, and in its modality adaptations as the context for EMDR’s resourcing challenges. **What you haven’t yet encountered is a sustained, integrated framework for trauma-informed care with transgender clients.** That is the gap this module fills.
+Later in the course, Module 14 flags it in the somatic work section as a reason to proceed with caution, and in the modality adaptations as the context for EMDR’s resourcing challenges. **What you haven’t yet encountered is a sustained, integrated framework for trauma-informed care with transgender clients.** That is the gap this module fills.
 
 The gap matters. Transgender individuals experience disproportionate rates of interpersonal violence, sexual assault, family rejection, medical trauma, and systemic harm (James et al., 2016; Wirtz et al., 2020). The 2022 U.S. Transgender Survey found that in the past year alone, 30% of respondents had been verbally harassed and 3% physically attacked because of their gender identity or expression, and 48% of those who saw a health care provider had at least one negative experience because they were transgender (James et al., 2024). Adverse childhood experiences, family rejection, and institutional violence are elevated across the population (Schnarrs et al., 2019; Testa et al., 2012).
 
