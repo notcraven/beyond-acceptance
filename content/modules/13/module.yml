@@ -1,0 +1,309 @@
+number: 13
+part: 3
+title: Trauma-Informed Practice with Transgender Clients
+subtitle: Adapting trauma work for bodies, systems, and histories that standard protocols were not built for
+time: About 80 to 125 minutes (45 to 75 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Identify the specific categories of trauma transgender clients carry, including interpersonal violence, family rejection, medical and institutional trauma, chronic minority stress, and fetishization.
+  - Recognize clinical presentations of fetishization, including in clinical spaces, and support clients in naming and processing it.
+  - Adapt EMDR, Cognitive Processing Therapy, Prolonged Exposure, somatic work, and IFS for transgender clients while keeping their evidence base.
+  - Reduce the risk of retraumatization in intake, assessment, the therapeutic relationship, and the handling of deadnames and pre-transition material.
+  - Distinguish how trauma affects access to identity from the false idea that trauma causes gender identity, and work with both without collapsing them.
+  - Adapt suicide risk assessment, safety planning, hospitalization, and crisis response for transgender clients, including when trauma and threat are ongoing.
+
+opening: |
+  A trans woman in her thirties begins EMDR for a sexual assault that occurred two years ago. During the resourcing phase, the clinician asks her to identify a safe place. She can’t. Every location she imagines (her apartment, the park she likes, her favorite coffee shop) comes with a scan: Who is looking at me? Do they know? Am I safe here?
+
+  The clinician, trained in trauma but not in transgender experience, interprets this as treatment resistance or a sign that the trauma is more pervasive than initially assessed. Both interpretations miss the point. The client’s inability to locate safety is not a failure of resourcing. It is an accurate reflection of what it means to move through the world as a visibly trans woman.
+
+  The trauma work cannot begin until the clinician understands that.
+
+lessons:
+  - slug: lesson-1
+    title: Why trauma needs its own framework
+    summary: The gap in standard trauma training, interpersonal violence, and family-of-origin trauma.
+    check:
+      prompt: A client’s partner threatens to out her and withholds her hormones. How does the module frame this?
+      options:
+        - text: As ordinary relationship conflict
+          feedback: Using transgender status to control someone is a form of abuse.
+        - text: As identity-specific coercion that standard IPV screening may miss
+          feedback: Outing threats and withheld hormones are tools of control that unadapted frameworks overlook.
+          correct: true
+        - text: As a medical issue for her prescriber
+          feedback: Hormone access is involved, and the pattern itself is abuse.
+  - slug: lesson-2
+    title: Medical, institutional, and chronic trauma
+    summary: Medical and institutional trauma, and chronic minority stress as traumatic exposure.
+    check:
+      prompt: A client is skeptical you’ll be any different from other helping systems. How should you read this?
+      options:
+        - text: As resistance to work through
+          feedback: Calling it resistance ignores the pattern of institutional failure behind it.
+        - text: As a learned response to repeated institutional failure
+          feedback: Expect it, respect it, and earn trust over time.
+          correct: true
+        - text: As a cognitive distortion to challenge
+          feedback: The expectation is grounded in experience.
+  - slug: lesson-3
+    title: Fetishization as trauma
+    summary: What fetishization is, its spectrum, and how it shows up in and outside relationships.
+    check:
+      prompt: A client wonders whether her partner fetishizes her. What’s your role?
+      options:
+        - text: Tell her whether it sounds like fetishization
+          feedback: Delivering a verdict takes the process away from her.
+        - text: Help her examine her experience without dismissing or naming harm for her
+          feedback: Follow her process. She decides what it was.
+          correct: true
+        - text: Reassure her that the relationship sounds healthy
+          feedback: That validates the discomfort away.
+  - slug: lesson-4
+    title: Fetishization in practice
+    summary: Clinical presentations, fetishization in clinical spaces, and treatment.
+    check:
+      prompt: Which is a sign of clinician fetishization to examine in yourself?
+      options:
+        - text: Bringing up gender when the client hasn’t
+          feedback: Steering toward gender centers your curiosity over the client’s concern.
+          correct: true
+        - text: Following the client’s lead on what to discuss
+          feedback: That’s good practice.
+        - text: Seeking supervision on a complex case
+          feedback: Supervision is part of the antidote.
+  - slug: lesson-5
+    title: Adapting EMDR and CPT
+    summary: Resourcing without a safe place, body scans, target selection, the interweave, and stuck points that contain truth.
+    check:
+      prompt: A client in EMDR can’t identify a safe place. What does the module recommend?
+      options:
+        - text: Treat it as resistance and slow the protocol
+          feedback: Her difficulty may accurately reflect her daily life.
+        - text: Expand resourcing to safe moments, relationships, internal states, or imagined futures
+          feedback: Build safety together from the client’s actual experience.
+          correct: true
+        - text: Skip resourcing and go straight to processing
+          feedback: Resourcing still matters. It just takes a different form.
+  - slug: lesson-6
+    title: Adapting PE, somatic work, and IFS
+    summary: Exposure when avoidance is protective, body-based work with trauma and dysphoria, and parts work.
+    check:
+      prompt: A client avoids public restrooms after being harassed there. How should an in-vivo hierarchy treat this?
+      options:
+        - text: Include it as a standard avoidance target
+          feedback: Some avoidance protects against real risk.
+        - text: Separate protective avoidance from avoidance that has grown beyond the actual threat
+          feedback: Build the hierarchy with honest acknowledgment of ongoing risk.
+          correct: true
+        - text: Leave all avoidance alone
+          feedback: Some avoidance has grown past what the threat warrants and can be worked on.
+  - slug: lesson-7
+    title: Retraumatization and the braid of trauma and identity
+    summary: Intake, power, deadnames in trauma processing, and complex trauma alongside identity development.
+    check:
+      prompt: A client with a significant abuse history says her identity surfaced only after she reached safety. What question fits?
+      options:
+        - text: “Did the trauma cause this identity?”
+          feedback: That question leads toward conversion therapy, whatever the intent.
+        - text: “How has trauma affected your ability to access and express your identity?”
+          feedback: Trauma can affect timing and process. It doesn’t produce gender identity.
+          correct: true
+        - text: “Should we wait until the trauma is resolved before exploring identity?”
+          feedback: The two often move together, in both directions.
+  - slug: lesson-8
+    title: Crisis, suicidality, and safety planning
+    summary: What standard risk assessments miss, the clinical tightrope, and adapted safety plans.
+    check:
+      prompt: A suicidal client lists her mother as a support, though her mother still uses her deadname. What should you do?
+      options:
+        - text: Keep her mother on the plan, since family is protective
+          feedback: A support who misgenders her in crisis can deepen it.
+        - text: Ask whether her mother will use her name and pronouns in a crisis, and add affirming supports
+          feedback: Vet each person, and include community and peer resources.
+          correct: true
+        - text: Remove all family from the plan
+          feedback: Ask the question first. The client decides who stays.
+  - slug: lesson-9
+    title: Hospitalization, politics, and making the call
+    summary: Reducing harm in hospitalization, the political climate as a risk amplifier, collective crises, and emergency calls.
+    check:
+      prompt: Before sending a client to an inpatient unit, what does the module recommend?
+      options:
+        - text: Call ahead about names, pronouns, bed assignment, and hormone continuation
+          feedback: If answers fall short and you have latitude, choose another facility.
+          correct: true
+        - text: Let the unit handle identity questions at admission
+          feedback: Don’t assume the facility will ask.
+        - text: Avoid hospitalization entirely
+          feedback: When danger is imminent, hospitalization may be necessary. Your job is to reduce harm.
+  - slug: lesson-10
+    title: When trauma is ongoing
+    summary: Stabilization when threat continues, and a framework for trauma-informed care.
+    check:
+      prompt: A client making progress in processing arrives having been harassed that morning. What’s the right response?
+      options:
+        - text: Continue the planned processing to stay on protocol
+          feedback: The new event needs attention first.
+        - text: Attend to the new event, assess stability, then continue or pause
+          feedback: Flexibility is the protocol adapted to a life where safety isn’t guaranteed.
+          correct: true
+        - text: Treat it as a setback and restart stabilization
+          feedback: It’s the reality of her life, and it doesn’t erase her progress.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: No safe place
+      setup: During EMDR resourcing, a trans woman can’t identify a safe place. Every location comes with a scan for who’s watching.
+      options:
+        - text: Note possible resistance and revisit the target selection
+          feedback: Her scan reflects real conditions. Treating it as resistance misreads her.
+        - text: Name that this makes sense, and look together for safe moments or relationships
+          feedback: Safety can be built from her actual experience.
+          best: true
+        - text: Ask her to imagine a fictional place instead
+          feedback: A made-up place may help some clients, and it skips understanding why real places don’t feel safe.
+    - title: “The world isn’t safe for people like me”
+      setup: In CPT, a client who was assaulted says, “The world is not safe for people like me.”
+      options:
+        - text: Challenge the belief as an overgeneralization
+          feedback: Part of the belief is accurate. Disputing all of it would be dishonest.
+        - text: Help her separate the overgeneralization from the real risk, and map where and with whom she is safe
+          feedback: A differentiated assessment keeps her safe without shrinking her life.
+          best: true
+        - text: Agree that nowhere is safe
+          feedback: That confirms the overgeneralization the trauma installed.
+    - title: The old name
+      setup: While narrating a pre-transition assault, a client says the name people called him then.
+      options:
+        - text: Use that name too, for accuracy
+          feedback: Hearing it from you can pull him back into the trauma.
+        - text: Follow his lead without adopting the name, and keep using his current name and pronouns
+          feedback: He stays himself throughout, then and now.
+          best: true
+        - text: Ask him to avoid the old name
+          feedback: The memory is his to narrate as he needs.
+    - title: “It would be easier if I weren’t trans”
+      setup: A client with suicidal thoughts says, “It would be easier if I weren’t trans.”
+      options:
+        - text: Explore whether stopping transition might ease the pressure
+          feedback: That crosses into conversion therapy territory and raises risk.
+        - text: Validate how exhausting a hostile world is, and keep her identity separate from the source of suffering
+          feedback: Sit with the pain without agreeing that her existence is the problem.
+          best: true
+        - text: Reassure her that things get better
+          feedback: Reassurance skips what she’s carrying.
+    - title: Legislative week
+      setup: A previously stable client arrives anxious and sleepless during a week of hearings on an anti-trans bill.
+      options:
+        - text: “Try to limit your news consumption.”
+          feedback: This frames her distress as self-inflicted.
+        - text: “A lot is happening this week that directly affects your life. How is that landing for you?”
+          feedback: This names the external source and lets her decide what she needs.
+          best: true
+        - text: Increase session frequency without discussing why
+          feedback: Extra support may help, and she needs to know you see the cause.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Why does the module reframe chronic minority stress as traumatic exposure?
+      options:
+        - text: It changes how hypervigilance, constriction, and distrust are understood and treated
+          correct: true
+        - text: It qualifies every transgender client for a PTSD diagnosis
+        - text: It replaces the minority stress framework
+      explanation: Hypervigilance becomes protective, constriction becomes numbing, and distrust becomes earned.
+    - prompt: What distinguishes fetishization from attraction that includes awareness of someone’s gender identity?
+      options:
+        - text: Whether the identity is one part of the person or the whole source of their appeal
+          correct: true
+        - text: Whether the partner is cisgender
+        - text: Whether the relationship is sexual
+      explanation: Fetishization treats transness as the defining source of value and loses the whole person.
+    - prompt: How might fetishization history show up in therapy?
+      options:
+        - text: As distrust of desire, relational body shame, or difficulty with disclosure
+          correct: true
+        - text: Almost always as a named presenting concern
+        - text: Only in clients who were in long-term relationships
+      explanation: Clients rarely arrive naming it. Listen to the structure of the experiences they describe.
+    - prompt: Before an EMDR body scan with a client who has dysphoria, what does the module recommend?
+      options:
+        - text: Agree on which areas of the body are available for the work
+          correct: true
+        - text: Skip the body scan
+        - text: Complete the standard scan and address dysphoria afterward
+      explanation: Distinguish trauma-related disturbance from dysphoria, and use choice and consent.
+    - prompt: In Prolonged Exposure, what assumption needs adapting for transgender clients?
+      options:
+        - text: That the feared situation is no longer objectively dangerous
+          correct: true
+        - text: That imaginal exposure works
+        - text: That avoidance always maintains fear
+      explanation: Many avoided situations are dangerous. Separate protective avoidance from overgeneralized avoidance.
+    - prompt: What happens if body-based work temporarily intensifies dysphoria?
+      options:
+        - text: Treat it as information, name it, and offer the choice to continue or redirect
+          correct: true
+        - text: Stop body-based work permanently
+        - text: Push through to complete the exercise
+      explanation: Increased dysphoria doesn’t mean the approach failed. The client chooses where attention goes.
+    - prompt: When a client uses their former name while narrating a trauma memory, what should the clinician do?
+      options:
+        - text: Follow the client’s lead without adopting the name
+          correct: true
+        - text: Use the former name for accuracy
+        - text: Correct the client
+      explanation: The client keeps their current identity throughout processing.
+    - prompt: According to the module, what does trauma never do?
+      options:
+        - text: Produce gender identity
+          correct: true
+        - text: Affect the timeline of identity exploration
+        - text: Tangle self-knowledge with shame
+      explanation: Trauma can affect timing and process. Asking whether trauma caused an identity leads toward conversion therapy.
+    - prompt: Which safety plan adaptation does the module recommend?
+      options:
+        - text: Vet each support person on whether they’ll use the client’s name and pronouns in a crisis
+          correct: true
+        - text: Leave trans-specific triggers off the plan to avoid focusing on identity
+        - text: Keep the plan verbal for privacy
+      explanation: Include trans-specific warning signs, identity-affirming coping, and private storage.
+    - prompt: For a client whose trauma is ongoing, what does stabilization look like?
+      options:
+        - text: It may be the primary work for extended periods
+          correct: true
+        - text: A brief phase to move through quickly
+        - text: Unnecessary once processing begins
+      explanation: The pace follows the client’s current safety, and processing proceeds when they are stable enough.
+
+case_return:
+  intro: A trans woman in EMDR for a sexual assault can’t identify a safe place. Every location comes with a scan for who’s watching. Walk through her case again.
+  questions:
+    - How would you explain to her why her difficulty makes sense, and what alternative resources would you explore?
+    - What would you agree on before a body scan, and how would you tell trauma-related disturbance from dysphoria?
+    - If she says, “I’m not safe because of who I am,” how would you use the interweave without invalidating real risk?
+
+takeaways:
+  - Transgender clients carry specific categories of trauma, from violence and family rejection to medical, institutional, and chronic minority stress.
+  - Fetishization is a real harm. Help clients name it, follow their process, and watch for it in your own curiosity.
+  - Keep evidence-based protocols, and adapt safe-place resourcing, body work, stuck points, and exposure to transgender clients’ realities.
+  - The therapy room can retraumatize. Fix intake, name the power dynamic, and keep the client’s current identity in trauma processing.
+  - Trauma can affect how identity is accessed. It never causes gender identity.
+  - Adapt risk assessment, safety plans, hospitalization, and crisis calls, and expect stabilization to take longer when trauma is ongoing.
+
+closing: |
+  The goal of trauma-informed care is not to fix the client. It is to create the conditions under which healing becomes possible. For transgender clients, those conditions require a clinician who understands that safety is not a given, that the body is complicated territory, and that the systems meant to help have often been sources of harm. This module equips you to build those conditions—not perfectly, and not without learning as you go, but with the clinical awareness that makes competent care possible.
+
+reflection:
+  intro: The following questions are intended for individual reflection or group discussion in supervision, consultation, or training settings. Your notes stay in this browser on this device; nothing is sent anywhere.
+  questions:
+    - Consider your current trauma assessment process. Does it capture the categories of trauma described in this module (family rejection, medical trauma, institutional trauma, chronic minority stress) or would a transgender client’s most significant traumatic experiences fall outside the items you assess?
+    - Which evidence-based trauma protocol are you most trained in? Identify one assumption embedded in that protocol (about safety, about the body, about the end of threat) that would need adaptation for a transgender client. How would you make that adaptation while preserving the protocol’s evidence base?
+    - Reflect on the power dynamic in your therapeutic relationships. In what ways does your position as a credentialed professional mirror the gatekeeping dynamic that transgender clients may have experienced with other providers? How do you actively work to differentiate your role?
+    - "The module describes the “braided” nature of trauma and identity development. Have you encountered this in your clinical work: a client whose trauma processing surfaced identity material, or whose identity work surfaced traumatic memories? How did you navigate both?"
+    - How prepared are you to support a transgender client through psychiatric hospitalization? Do you know the policies of your local inpatient facilities regarding gender identity, hormone continuation, and unit placement?
+    - The module argues that for some clients, the trauma is ongoing. How does this change your approach to treatment planning? What does “stabilization” look like when the client’s external environment is actively destabilizing?
