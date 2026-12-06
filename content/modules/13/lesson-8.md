@@ -4,7 +4,7 @@
     - Suicide risk is elevated because of what a hostile world costs.
     - Crisis protocols need adapting for clients whose supports and services may themselves be unsafe.
 
-The statistics are unavoidable and they are urgent. The 2022 U.S. Transgender Survey found that 33% of transgender respondents had seriously considered suicide in the past year. Among transgender youth, that number is higher. **These rates do not reflect something inherent to being transgender.** They reflect the accumulated weight of what being transgender in a hostile world costs, and they mean that every clinician working with this population needs a crisis framework that accounts for the specific conditions producing and sustaining that risk.
+The statistics are unavoidable and they are urgent. The 2022 U.S. Transgender Survey found that 39% of transgender respondents had seriously considered suicide in the past year, and 5% had attempted it (Herman et al., 2026). Among transgender youth, that number is higher. **These rates do not reflect something inherent to being transgender.** They reflect the accumulated weight of what being transgender in a hostile world costs, and they mean that every clinician working with this population needs a crisis framework that accounts for the specific conditions producing and sustaining that risk.
 
 Standard crisis intervention protocols were not designed for clients whose safety is compromised by their identity, whose support systems may be the source of harm, and whose access to emergency services may itself be dangerous. This section addresses how to adapt crisis work for transgender clients without pathologizing their identity in the process.
 

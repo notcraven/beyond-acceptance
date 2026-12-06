@@ -22,6 +22,8 @@ Hendricks, M. L., & Testa, R. J. (2012). A conceptual framework for clinical wor
 
 Herman, J. L. (1992). *Trauma and recovery: The aftermath of violence—from domestic abuse to political terror*. Basic Books.
 
+Herman, J. L., Kopparam, R., & Scheim, A. I. (2026). *Suicide thoughts and attempts among transgender people: Findings from the 2022 US Trans Survey*. The Williams Institute, UCLA School of Law. https://williamsinstitute.law.ucla.edu/publications/suicidality-transgender-adults/
+
 James, S. E., Herman, J. L., Durso, L. E., & Heng-Lehtinen, R. (2024). *Early insights: A report of the 2022 U.S. Transgender Survey*. National Center for Transgender Equality. https://ustranssurvey.org/
 
 James, S. E., Herman, J. L., Rankin, S., Keisling, M., Mottet, L., & Anafi, M. (2016). *The report of the 2015 U.S. Transgender Survey*. National Center for Transgender Equality.
@@ -65,3 +67,4 @@ Testa, R. J., Sciacca, L. M., Wang, F., Hendricks, M. L., Goldblum, P., Bradford
 White Hughto, J. M., Reisner, S. L., & Pachankis, J. E. (2015). Transgender stigma and health: A critical review of stigma determinants, mechanisms, and interventions. *Social Science & Medicine, 147*, 222–231. https://doi.org/10.1016/j.socscimed.2015.11.010
 
 Wirtz, A. L., Poteat, T. C., Malik, M., & Glass, N. (2020). Gender-based violence against transgender people in the United States: A call for research and programming. *Trauma, Violence, & Abuse, 21*(2), 227–241. https://doi.org/10.1177/1524838018757749
+
