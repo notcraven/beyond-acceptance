@@ -12,7 +12,7 @@ For many transgender clients, sexual activity is the moment when awareness of th
 
 This can manifest in several ways. Some clients avoid intimacy entirely, constructing lives in which sexual contact simply doesn’t occur, not because they lack desire, but because the cost of engaging with their body in that context is too high. Others dissociate during sex, describing a split between the part of them that is participating and the part that has left the room.
 
-Some clients engage in sex but restrict it: certain body parts are off-limits, certain positions are unbearable, certain acts are possible only in specific conditions (darkness, clothing partially on, eyes closed). Others push through dysphoria by force of will, enduring discomfort in order to maintain a relationship or meet what they perceive as an obligation (Bauer et al., 2024). None of these patterns is pathological in isolation. All of them deserve clinical attention when they are causing distress or limiting the client’s capacity for connection.
+Some clients engage in sex but restrict it: certain body parts are off-limits, certain positions are unbearable, certain acts are possible only in specific conditions (darkness, clothing partially on, eyes closed). Others push through dysphoria by force of will, enduring discomfort in order to maintain a relationship or meet what they perceive as an obligation. None of these patterns is pathological in isolation. All of them deserve clinical attention when they are causing distress or limiting the client’s capacity for connection.
 
 ### The Clinical Work
 
@@ -39,7 +39,7 @@ The therapeutic task here isn’t to eliminate dysphoria—you can’t do that, 
     - Adapt grounding for sexual contexts: pause signals, anchoring touch, verbal connection.
     - Normalize it as protection, and build conditions for staying present.
 
-Dissociation during sexual activity is common enough among transgender clients that it warrants specific attention (Bauer et al., 2024). The client may describe “leaving my body,” feeling as though they are watching from outside themselves, losing track of time during sex, or simply “going somewhere else.” This isn’t a mysterious process. The body is being touched in ways that activate a fundamental conflict between physical reality and identity, and the mind’s response is to leave.
+Dissociation during sexual activity is common enough among transgender clients that it warrants specific attention. The client may describe “leaving my body,” feeling as though they are watching from outside themselves, losing track of time during sex, or simply “going somewhere else.” This isn’t a mysterious process. The body is being touched in ways that activate a fundamental conflict between physical reality and identity, and the mind’s response is to leave.
 
 If a client reports dissociation during sex, several clinical considerations apply. First, assess whether the dissociation is gender-dysphoria-driven, trauma-driven, or both. Many transgender clients have trauma histories that may include sexual trauma, and dissociation during sex may be overdetermined: triggered by both dysphoria and trauma simultaneously. The therapeutic approach differs depending on the driver, and clients deserve a careful assessment rather than an assumption.
 

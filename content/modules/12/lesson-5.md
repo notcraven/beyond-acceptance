@@ -39,7 +39,7 @@ Help the client process rejection without minimizing it. “Their loss” may be
     - Include safety planning when disclosure could be dangerous.
     - Treat safety concerns as information.
 
-Disclosure carries physical risk. Transgender people, particularly transgender women of color, face disproportionate rates of violence, and intimate partner violence or violence from sexual contacts is part of that landscape (Peitzmeier et al., 2020; Boyce et al., 2024). A client who is deciding when and how to disclose may be simultaneously assessing whether doing so puts them in danger.
+Disclosure carries physical risk. Transgender people, particularly transgender women of color, face disproportionate rates of violence, and intimate partner violence or violence from sexual contacts is part of that landscape (Peitzmeier et al., 2020; Closson et al., 2024). A client who is deciding when and how to disclose may be simultaneously assessing whether doing so puts them in danger.
 
 !!! caution "Caution"
     If a client is navigating disclosure in contexts where physical safety is a concern, the clinical work includes safety planning. This isn’t abstract. Help the client identify specific strategies: disclosing in public spaces, informing a trusted person of their plans, having transportation that doesn’t depend on the other person. **Do not treat safety concerns as anxiety to be managed. Treat them as information to be respected.**

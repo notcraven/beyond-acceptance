@@ -111,6 +111,7 @@ source/                     doc export baseline (gitignored; never pushed)
 7. Set `live: true` in `content/curriculum.yml`, add its pages to the check scripts, add the module number to `SITE_MASTER` in `tools/sync_from_doc.py`, and run `python tools/make_pages_cms.py` so the module appears in Pages CMS.
 8. **Build, check, publish:** `python build.py`, run `tools/checks/` (zero axe violations), commit, push to `main`, confirm the Actions run succeeds, then republish the Claude preview with `publish_files` (patch mode) on the artifact slug above.
 9. Log everything that differs from the doc in `tools/EDITORIAL-NOTES.md`.
+10. **Verify every reference (Cort, December 6, 2026: always).** Check each entry against Crossref (`https://api.crossref.org/works/<DOI>` through WebFetch, one at a time, since parallel calls hit a rate limit) or the publisher/PubMed page: authors and their order, year, title, journal, volume, issue, pages, DOI. Then confirm each in-text citation matches an entry and that the cited claim fits the source. Fix what's wrong in `references.md` and the lesson citations, and log every change. A source that can't be found is removed, never replaced with a guess; flag the claim it supported to Cort. The shell can't reach Crossref.
 
 ## Writing rules for anything Claude writes
 
