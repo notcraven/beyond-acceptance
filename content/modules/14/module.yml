@@ -1,0 +1,334 @@
+number: 14
+part: 4
+title: Adapting What You Already Know
+subtitle: Therapeutic modalities and the transgender client
+time: About 95 to 155 minutes (60 to 105 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Sort a transgender client’s thoughts into genuine distortions, accurate minority stress appraisals, and hybrid thoughts before using cognitive restructuring.
+  - Adapt behavioral activation, radical acceptance, distress tolerance, and interpersonal effectiveness skills to transgender clients’ circumstances.
+  - Apply ACT and narrative therapy to internalized transphobia, values-based transition decisions, and dominant narratives about transgender lives.
+  - Modify somatic, mindfulness, and EMDR interventions so clients choose where their attention goes in the body.
+  - Use disenfranchised grief and the Dual Process Model to work with losses that others don’t recognize.
+  - Build a treatment plan from a three-layer case conceptualization, and match each dimension of the client’s needs to an adapted modality.
+
+opening: |
+  Angelo has been seeing Dr. Reeves for six weeks. The therapy is going well: cognitive behavioral, structured, evidence-based. Dr. Reeves is good at this. She has fifteen years of experience and a genuine commitment to helping her clients examine the thoughts that drive their distress.
+
+  Today Angelo mentions that he avoids the break room at work. “I know everyone’s watching me,” he says. “They all notice. They’re talking about me when I leave.”
+
+  Dr. Reeves recognizes the pattern immediately. Spotlight effect. Mind reading. Possibly social anxiety driving avoidance behavior. She reaches for the familiar intervention: “Let’s look at the evidence for that thought. What makes you sure they’re watching you?”
+
+  Angelo shifts in his chair. He has been on testosterone for five months. His voice is changing. His colleagues knew him by a different name two years ago. Three of them still use it. Last Tuesday, he overheard two coworkers in the hallway using his old pronouns. He did not imagine that. He is not mind reading. He is reading the room correctly.
+
+  But Dr. Reeves doesn’t know this, because she didn’t ask. She challenged the thought before she assessed it. And Angelo, who has spent his whole life being told that his perceptions are wrong, does what he has learned to do: he agrees with the authority in the room. “Yeah,” he says quietly. “I guess maybe I’m overthinking it.”
+
+  He is not overthinking it. And the therapy just taught him to stop trusting what he knows.
+
+lessons:
+  - slug: lesson-1
+    title: CBT and the sorting step
+    summary: What changes when the client is transgender, and how to sort distortions from accurate appraisals before you challenge.
+    check:
+      prompt: A client says, “It’s not safe to use the bathroom at work.” What comes first?
+      options:
+        - text: Identify the catastrophizing and look at the evidence against it
+          feedback: That skips assessment. The thought may be an accurate safety appraisal.
+        - text: Assess with the client whether the thought is a distortion, an accurate appraisal, or a mix
+          feedback: Sorting first keeps you from challenging something that’s true.
+          correct: true
+        - text: Reassure the client that most workplaces are safe
+          feedback: Reassurance doesn’t assess the client’s actual workplace and can dismiss a real risk.
+  - slug: lesson-2
+    title: Thought records and behavioral activation
+    summary: The adapted five-column thought record and a behavioral activation menu built from the client’s actual world.
+    check:
+      prompt: What does the fifth column in the adapted thought record add?
+      options:
+        - text: A sort into distortion, accurate, or mix
+          feedback: The sorting column teaches clients the skill of telling their depression’s voice from their lived experience.
+          correct: true
+        - text: A rating of how strongly the client believes the thought
+          feedback: Belief ratings are part of standard thought records. The new column sorts the thought’s accuracy.
+        - text: A record of who the client told about the thought
+          feedback: The added column sorts whether the thought is a distortion, accurate, or a mix.
+  - slug: lesson-3
+    title: DBT and holding the tension
+    summary: Three applications of radical acceptance, the dialectic in practice, distress tolerance, and interpersonal skills adapted for context.
+    check:
+      prompt: Which use of radical acceptance is a misapplication with transgender clients?
+      options:
+        - text: Accepting where the body is right now while working toward change
+          feedback: This acknowledges time and agency, and it’s useful.
+        - text: Accepting one’s identity and ending the fight against it
+          feedback: For clients with internalized transphobia, this can be liberating.
+        - text: Accepting the body as permanent
+          feedback: Right. This asks the client to accept conditions they’re appropriately working to change.
+          correct: true
+  - slug: lesson-4
+    title: ACT as a natural fit
+    summary: Transition as values-driven action, defusion from internalized messages, the passengers on the bus, and willingness versus resignation.
+    check:
+      prompt: A client says, “I’m not really trans. I’m just confused.” What does a defusion response look like?
+      options:
+        - text: Present evidence that the client is transgender
+          feedback: That’s disputation. Defusion loosens the thought without arguing with it.
+        - text: “Notice that you’re having the thought that you’re not really trans.”
+          feedback: This creates distance between the client and the internalized story.
+          correct: true
+        - text: Suggest waiting until the doubt goes away before making decisions
+          feedback: Waiting for doubt to disappear lets the thought steer the bus.
+  - slug: lesson-5
+    title: Narrative therapy and re-authoring
+    summary: Externalizing systemic oppression, naming dominant narratives, and building alternative stories from unique outcomes.
+    check:
+      prompt: A client arrives already rehearsing the “right” story of their gender. Which dominant narrative is likely at work?
+      options:
+        - text: The gatekeeping narrative
+          feedback: Years of having to prove they’re trans enough can teach clients to perform their identity for authority figures.
+          correct: true
+        - text: The family narrative
+          feedback: The family narrative centers relatives’ grief. Rehearsing a story for a provider points to gatekeeping.
+        - text: The suffering narrative
+          feedback: The suffering narrative erases joy. Rehearsing for a provider points to gatekeeping.
+  - slug: lesson-6
+    title: Somatic and body-based work
+    summary: The core tension in body-based work, mapping safe anchors, choice-based instructions, and the body as ally.
+    check:
+      prompt: A client dissociates during a somatic exercise. What should you do?
+      options:
+        - text: Encourage them to stay with the sensation
+          feedback: Pushing through dissociation risks flooding.
+        - text: Stop, ground them with what they can see, hear, and touch, and adjust the pace
+          feedback: Dissociation is protective. It’s information about pace.
+          correct: true
+        - text: Note it as resistance and try again next session
+          feedback: Dissociation here signals that distress exceeded the window of tolerance.
+  - slug: lesson-7
+    title: Grief-informed approaches
+    summary: Disenfranchised grief, the Dual Process Model, meaning-making, and collective grief in the room.
+    check:
+      prompt: A client who is doing well in transition still feels intense grief for a childhood he never had. How does the Dual Process Model frame this?
+      options:
+        - text: As a sign he’s stuck and needs to move on
+          feedback: Grieving alongside building a life is healthy oscillation.
+        - text: As loss orientation, which is healthy when it alternates with restoration
+          feedback: Making room for both orientations is the work.
+          correct: true
+        - text: As a reason to question the transition
+          feedback: Grief for lost time is a response to the past, and it says nothing against the transition.
+  - slug: lesson-8
+    title: Mindfulness modifications
+    summary: Where standard scripts go wrong, and five modifications that keep mindfulness’s benefits.
+    check:
+      prompt: A client who binds tenses when you invite attention to the rise and fall of the chest. What’s a better anchor?
+      options:
+        - text: The air moving through the nostrils, or something they can see or hear in the room
+          feedback: These keep present-moment attention without routing it through the chest.
+          correct: true
+        - text: A full body scan from head to toe
+          feedback: A sequential scan forces attention through areas of dysphoria.
+        - text: The same chest focus, held for longer
+          feedback: More time on a dysphoric area deepens distress.
+  - slug: lesson-9
+    title: EMDR, psychodynamic work, and MI
+    summary: Where EMDR, psychodynamic approaches, and motivational interviewing need adapting.
+    check:
+      prompt: How should motivational interviewing be used with a client deciding about testosterone?
+      options:
+        - text: To evaluate whether the client is ready to be transgender
+          feedback: MI never evaluates identity readiness.
+        - text: To explore ambivalence about this specific step, with the identity treated as settled
+          feedback: MI supports the decision. The identity isn’t part of the ambivalence.
+          correct: true
+        - text: To persuade the client to start right away
+          feedback: MI explores the client’s own reasons. Pushing either way undermines it.
+  - slug: lesson-10
+    title: Treatment planning and conceptualization
+    summary: The three-layer case conceptualization, matching dimensions to modalities, building the plan, and Jaylen’s case.
+    check:
+      prompt: A client comes in for depression and hasn’t named any link to minority stress. What goes on the treatment plan?
+      options:
+        - text: Depression, with any minority stress hypothesis held in the conceptualization
+          feedback: Problems come from the client’s stated concerns. You hold the hypothesis and listen for it.
+          correct: true
+        - text: Minority stress as the primary problem
+          feedback: That writes your theory onto a plan for a client who said “I’m depressed.”
+        - text: A gender identity goal, since every transgender client needs one
+          feedback: Add a gender-related goal when the client identifies it as relevant.
+  - slug: lesson-11
+    title: Integrating modalities
+    summary: Integration within a session, apparent conflicts between modalities, common conceptualization errors, and consultation.
+    check:
+      prompt: A treatment plan is built at intake and never revisited while the client starts hormones and comes out at work. Which error is this?
+      options:
+        - text: The static plan
+          feedback: Plans for clients in active transition need regular review.
+          correct: true
+        - text: Gender as invisible
+          feedback: That error is about missing adaptations. This plan’s problem is that it never changes.
+        - text: The identity-only plan
+          feedback: That error ignores the presenting concern. This plan’s problem is that it never changes.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: “Everyone at work is talking about me”
+      setup: A trans man early in transition says his coworkers talk about him when he leaves the room. You’re working from a CBT frame.
+      options:
+        - text: Ask him to rate how strongly he believes it, then look at the evidence against it
+          feedback: That challenges the thought before you know whether it’s accurate.
+        - text: Ask what has happened at work, and sort the thought together before deciding what to do with it
+          feedback: If coworkers have deadnamed him, the thought is accurate and the work shifts to problem-solving and coping.
+          best: true
+        - text: Tell him he’s probably right and move on
+          feedback: Agreeing without assessment can confirm an amplified fear as easily as dismissing a real one.
+    - title: Radical acceptance in group
+      setup: A nonbinary client in your DBT skills group stops coming after the session on radical acceptance. In an individual check-in, they say, “You want me to accept a body I’m working to change.”
+      options:
+        - text: Explain that radical acceptance applies to everything in the present moment
+          feedback: That repeats the framing that drove them out.
+        - text: Acknowledge how it landed, and separate accepting where their body is now from accepting it as permanent
+          feedback: This repairs the rupture and keeps the skill useful.
+          best: true
+        - text: Suggest they skip the acceptance skills
+          feedback: Present-moment and identity acceptance can still help them.
+    - title: The body scan
+      setup: You usually open sessions with a brief body scan. A new client with active chest dysphoria agrees to try it.
+      options:
+        - text: Run the standard scan and check in afterward
+          feedback: A sequential scan routes attention through areas of dysphoria.
+        - text: Offer a choice of anchor, such as the hands, the feet, or something they can see, with permission to opt out
+          feedback: The client keeps control over where attention goes.
+          best: true
+        - text: Skip grounding entirely with this client
+          feedback: Grounding still helps. It needs an adapted anchor.
+    - title: “Why do you think you’re this way?”
+      setup: You work psychodynamically. A trans woman is exploring her relationship with her father, who was harsh about masculinity.
+      options:
+        - text: Ask whether her relationship with her father explains how she feels about her gender
+          feedback: That treats her gender as a symptom with an explanation.
+        - text: Ask how her relationship with her father has shaped how she experiences her womanhood
+          feedback: This explores the context of her identity and treats the identity as given.
+          best: true
+        - text: Avoid the topic of her father to stay away from gender
+          feedback: Her family history is valid material. The framing of the question is what matters.
+    - title: A plan for Jaylen
+      setup: A Black trans man on testosterone comes in for anxiety. He’s weighing coming out at work, grieving the years before transition, and carrying messages about what Black men are supposed to be.
+      options:
+        - text: Write one goal about gender identity exploration
+          feedback: He knows who he is. His identity isn’t the clinical question.
+        - text: Organize goals by dimension (cognitive, emotional regulation, values, narrative, grief) and match a modality to each
+          feedback: The plan follows his needs and can flex week to week.
+          best: true
+        - text: Use CBT for everything, since it’s the most researched modality
+          feedback: Forcing every need through one modality misses the grief, values, and narrative work.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What is the core risk of standard CBT with transgender clients?
+      options:
+        - text: Challenging accurate appraisals of a hostile environment as if they were distortions
+          correct: true
+        - text: CBT doesn’t work for transgender clients
+        - text: Thought records are too structured for this population
+      explanation: Challenging an accurate thought tells the client their perception is wrong and can teach them to stop reporting real threats.
+    - prompt: How should you respond to a hybrid thought like “No one will ever want to be with me”?
+      options:
+        - text: Validate the real rejection underneath, then examine the absolute language
+          correct: true
+        - text: Restructure it as all-or-nothing thinking
+        - text: Agree with it, since it’s based on real experiences
+      explanation: Hybrid thoughts have an accurate core and distorted amplification. Both get space.
+    - prompt: What does the module add to the standard behavioral activation menu?
+      options:
+        - text: Gender-affirming activities
+          correct: true
+        - text: Exposure to locker rooms and gendered spaces
+        - text: Activities chosen by the clinician
+      explanation: Gender-affirming activities carry a double benefit, mood elevation and identity consolidation.
+    - prompt: How should you frame DBT distress tolerance skills with transgender clients?
+      options:
+        - text: As survival skills for real distress that can’t be changed right away
+          correct: true
+        - text: As tools for correcting irrational distress
+        - text: As a substitute for transition
+      explanation: The distress is real. The skills help the client get through the interval.
+    - prompt: How does acceptance in ACT differ from resignation?
+      options:
+        - text: ACT acceptance is willingness to feel hard internal states in service of values
+          correct: true
+        - text: ACT acceptance means accepting that circumstances won’t change
+        - text: There’s no meaningful difference
+      explanation: “I should accept my family won’t use my pronouns” is resignation. Willingness serves valued action.
+    - prompt: What does externalizing do in narrative therapy with transgender clients?
+      options:
+        - text: Locates the problem in systems and internalized messages instead of the client’s identity
+          correct: true
+        - text: Treats the client’s identity as the problem to be externalized
+        - text: Replaces the client’s story with the clinician’s
+      explanation: The problem lies in how systems and relationships respond to the client’s identity.
+    - prompt: Why should safe anchor maps be revisited over time?
+      options:
+        - text: The client’s relationship with their body changes as transition progresses
+          correct: true
+        - text: Clients forget their safe anchors
+        - text: Safe anchors are only useful for a few sessions
+      explanation: Top surgery or hormone changes can shift which areas feel neutral, positive, or distressing.
+    - prompt: What makes much transgender grief disenfranchised?
+      options:
+        - text: The losses are real, and the social environment doesn’t recognize them
+          correct: true
+        - text: The grief isn’t clinically significant
+        - text: It always follows a death
+      explanation: Lost time, a prior self, relationships, and safety rarely get the recognition other losses receive.
+    - prompt: In EMDR, what may a single target memory stand for?
+      options:
+        - text: A whole category of experiences that may still be occurring
+          correct: true
+        - text: The only trauma that needs processing
+        - text: A false memory
+      explanation: Processing one memory may not resolve distress if the category of experience continues.
+    - prompt: What are the three layers of the case conceptualization?
+      options:
+        - text: The presenting concern, the identity context, and the systemic environment
+          correct: true
+        - text: Assessment, diagnosis, and treatment
+        - text: Cognitive, emotional, and behavioral
+      explanation: Weight the layers by what the client needs. They’re a lens for understanding, with no fixed order.
+
+case_return:
+  intro: Angelo avoids the break room because he’s sure his coworkers are watching him. Dr. Reeves challenged the thought, and he agreed he was overthinking it. Walk through his case again.
+  questions:
+    - What questions would you have asked Angelo before deciding whether his thought was a distortion?
+    - If his thought proves accurate, what would the work look like instead of cognitive restructuring?
+    - How could Dr. Reeves repair the moment in the next session, now that Angelo has learned to doubt what he knows?
+
+takeaways:
+  - Your existing modalities work with transgender clients once you update the assumptions about the body, the environment, and who holds authority.
+  - Sort thoughts before you challenge them. Accurate appraisals call for validation and problem-solving.
+  - Radical acceptance applies to the present moment and to identity. It never applies to the body as permanent.
+  - ACT, narrative therapy, and grief work place the problem in systems and stories, and make room for losses others don’t see.
+  - In somatic work, mindfulness, and EMDR, let the client choose where attention goes, and stop when they dissociate.
+  - Build plans from three layers and eight dimensions, revise them often, and ask the client when in doubt.
+
+closing: |
+  Every adaptation in this module follows the same principle: the therapeutic tools you already have are effective with transgender and nonbinary clients when you account for the fact that the body may be a site of distress rather than a neutral ground, that the social environment may be hostile rather than benign, and that the client’s self-knowledge is the authority in the room (American Psychological Association [APA], 2015).
+
+  You don’t need new tools. You need to use your existing tools with the awareness that your client’s experience of being in a body, in a room, in a relationship, and in the world may be fundamentally different from what your training assumed. The modalities are sound. The assumptions need updating.
+
+  When in doubt, ask the client. They know their body, their triggers, their safe places, and their edges better than any clinical protocol can predict.
+
+  Your expertise is in the therapeutic framework. Their expertise is in their own experience. The best clinical work happens when both forms of expertise are present, respected, and working together.
+
+reflection:
+  intro: These questions are designed for individual reflection or group discussion. They aren’t hypothetical; they ask you to examine your actual practice.
+  questions:
+    - Think of a client whose thought you challenged in CBT. In retrospect, was it a distortion, an accurate appraisal, or a hybrid? How would you approach it differently with the sorting framework?
+    - When you teach radical acceptance, what language do you use? Does your standard framing work for a client whose body is a source of active distress, or does it need adaptation?
+    - Have you ever used a body scan or mindfulness exercise that assumed a neutral relationship with the body? What would a choice-based version of that exercise look like?
+    - Consider a client you are currently working with. If you were to map their treatment across the dimensions in the integration framework (cognitive, emotional regulation, values, narrative, somatic, grief, trauma, interpersonal), which dimensions are you addressing well? Which are you missing?
+    - When you encounter a client’s grief that doesn’t fit standard frameworks (grief for lost time, for a prior self, for safety), do you have the clinical language to name it? If not, what would help you develop that language?
+    - Think about your therapeutic approach with your most recent transgender client. Which modality adaptation from this module would have changed your work? What would you do differently in the next session?

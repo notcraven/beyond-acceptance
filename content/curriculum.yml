@@ -35,7 +35,7 @@ parts:
     title: The Clinician's Work
     blurb: Modalities, repair, the diagnostic and political landscape, advocacy, and sustaining yourself.
     modules:
-      - {number: 14, title: Adapting What You Already Know, subtitle: "Therapeutic modalities and the transgender client"}
+      - {number: 14, title: Adapting What You Already Know, subtitle: "Therapeutic modalities and the transgender client", live: true}
       - {number: 15, title: When You Mess Up, subtitle: "(And you will)"}
       - {number: 16, title: The Diagnostic and Political Landscape, subtitle: "When clinical decisions become political targets"}
       - {number: 17, title: Advocacy as Professional Practice, subtitle: "Micro, meso, and macro advocacy for clinicians"}

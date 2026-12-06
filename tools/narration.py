@@ -44,7 +44,8 @@ SAY = [
 
 # Abbreviations people say as words. Every other all-caps abbreviation is read letter by letter.
 SAY_AS_WORD = {
-    "ACT": "act", "AIDS": "aids", "JAMA": "Jama", "SAGE": "Sage", "ZIP": "zip",
+    "ACT": "act", "AIDS": "aids", "AND": "and", "SUDS": "suds",
+    "DEAR": "dear", "MAN": "man", "GIVE": "give", "FAST": "fast", "TIPP": "tip", "JAMA": "Jama", "SAGE": "Sage", "ZIP": "zip",
     "PFLAG": "P-flag", "SAMHSA": "Samsa", "WPATH": "W-path",
 }
 
