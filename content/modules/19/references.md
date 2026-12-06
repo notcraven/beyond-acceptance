@@ -8,6 +8,8 @@ Beischel, W. J., Gauvin, S. E. M., & van Anders, S. M. (2022). “A little shiny
 
 Bradford, N. J., Rider, G. N., & Spencer, K. G. (2021). Hair removal and psychological well-being in transfeminine adults: Associations with gender dysphoria and gender euphoria. *Journal of Dermatological Treatment, 32*(6), 635–642. https://doi.org/10.1080/09546634.2019.1687823
 
+Caudwell, J. (2020). Transgender and non-binary swimming in the UK: Indoor public pool spaces and un/safety. *Frontiers in Sociology, 5*, Article 64. https://doi.org/10.3389/fsoc.2020.00064
+
 Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(Suppl. 1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644
 
 Hendricks, M. L., & Testa, R. J. (2012). A conceptual framework for clinical work with transgender and gender nonconforming clients: An adaptation of the minority stress model. *Professional Psychology: Research and Practice, 43*(5), 460–467. https://doi.org/10.1037/a0029597
@@ -21,6 +23,8 @@ James, S. E., Herman, J. L., Durso, L. E., & Heng-Lehtinen, R. (2024). *Early in
 James, S. E., Herman, J. L., Rankin, S., Keisling, M., Mottet, L., & Anafi, M. (2016). *The report of the 2015 U.S. Transgender Survey.* National Center for Transgender Equality. https://transequality.org/sites/default/files/docs/usts/USTS-Full-Report-Dec17.pdf
 
 Levitt, H. M., & Ippolito, M. R. (2014). Being transgender: The experience of transgender identity development. *Journal of Homosexuality, 61*(12), 1727–1758. https://doi.org/10.1080/00918369.2014.951262
+
+Lightner, J. S., Schneider, J., Grimes, A., Wigginton, M., Curran, L., Gleason, T., & Prochnow, T. (2024). Physical activity among transgender individuals: A systematic review of quantitative and qualitative studies. *PLoS ONE, 19*(2), Article e0297571. https://doi.org/10.1371/journal.pone.0297571
 
 Meyer, I. H. (2003). Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations: Conceptual issues and research evidence. *Psychological Bulletin, 129*(5), 674–697. https://doi.org/10.1037/0033-2909.129.5.674
 

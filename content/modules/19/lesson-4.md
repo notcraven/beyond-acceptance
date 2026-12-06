@@ -20,7 +20,7 @@ A client can develop strategies for voice, for clothing, for posture, but every 
 
 Laser hair removal and electrolysis are the primary treatments, and they are worth understanding at a basic level because they are a significant part of many transfeminine clients’ lives. Laser is faster but works best on dark hair against light skin. Electrolysis works on all hair and skin types but is slow, painful, and expensive: full facial clearance can take one to three years of regular sessions.
 
-Neither is typically covered by insurance. The financial burden is real and ongoing, and for clients with limited resources, the inability to afford hair removal can be a persistent source of distress that intersects with socioeconomic barriers to transition more broadly (Bradford et al., 2021; James et al., 2024).
+Insurance coverage for either is inconsistent: it varies by plan and state, and many clients pay out of pocket. The financial burden is real and ongoing, and for clients with limited resources, the inability to afford hair removal can be a persistent source of distress that intersects with socioeconomic barriers to transition more broadly (Bradford et al., 2021; James et al., 2024).
 
 ### Scalp Hair Loss
 

@@ -46,6 +46,8 @@ def p1(t):
     t = R(t, "Modules 4 and 5 of this course do the same,", "Modules 4 and 5 do the same,")
     t = R(t, "But if those chapters represent the medical milestones, this module addresses", "But if those modules represent the medical milestones, this module addresses")
     t = R(t, "It is the first chapter in Part Five", "It is the first module in Part Five")
+    # The 2022 USTS Early Insights report doesn't cover swimming; sources found at Cort's request
+    t = R(t, "they deserve clinical attention (James et al., 2024).", "they deserve clinical attention (Caudwell, 2020; Lightner et al., 2024).")
     return dialogue(cases(t))
 
 
@@ -70,6 +72,8 @@ def p4(t):
     t = R(t, "Facial hair is often the single most dysphoria-inducing feature for transfeminine clients: more distressing than voice, more distressing than bone structure, more distressing than any other feature that estrogen cannot change (Bradford et al., 2019).",
           "Facial hair is often one of the most dysphoria-inducing features for transfeminine clients, and one that estrogen cannot change. Hair removal is the most commonly pursued gender-affirming medical intervention among transfeminine people (Bradford et al., 2021).")
     t = t.replace("Bradford et al., 2019", "Bradford et al., 2021")
+    # Coverage varies by plan and state; wording softened at Cort's request
+    t = R(t, "Neither is typically covered by insurance.", "Insurance coverage for either is inconsistent: it varies by plan and state, and many clients pay out of pocket.")
     t = R(t, "\n\nScalp hair loss is the second front,", "\n\n### Scalp Hair Loss\n\nScalp hair loss is the second front,")
     t = cases(t)
     # Danielle and Marcus: one table cell in the doc, separated by a rule; the commentary after Danielle's story is plain text
