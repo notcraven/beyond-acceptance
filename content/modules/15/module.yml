@@ -1,0 +1,278 @@
+number: 15
+part: 4
+title: When You Mess Up
+subtitle: (And you will)
+time: About 75 to 115 minutes (40 to 65 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Use the four-step protocol to correct a misgendering slip briefly and return the focus to the client.
+  - Explain how over-apologizing shifts the emotional labor of a session onto the client.
+  - Identify common microaggressions in clinical speech and the assumptions that produce them.
+  - Apply the three-question test to tell clinical curiosity from voyeurism.
+  - Recognize signs of a therapeutic rupture and carry out the four steps of repair.
+  - Build structural accountability through consultation, self-review, and ongoing education.
+
+opening: |
+  Antoine has been seeing Muhammad for six weeks. He is twenty-four, transmasculine, and three months into testosterone therapy. The sessions have been going well. Muhammad is warm, attentive, clearly trying. Today Antoine is describing an argument with his mother, who still introduces him as her daughter. His voice is tight. He is trusting Muhammad with something that hurts.
+
+  “She keeps saying it’s just hard for her,” Antoine says. “Like she’s the one who—”
+
+  “It sounds like she’s really struggling with the change,” Muhammad says. “And I can see how much it hurts you that she’s not able to see her daughter—”
+
+  The word lands in the room like a dropped glass.
+
+  Muhammad freezes. He heard it as soon as it left his mouth. Daughter. He watches Antoine’s jaw tighten, watches him look down at his hands. He knows he needs to say something, but his mind has gone blank. What comes instead is a flood: Oh God, I can’t believe I said that, I’ve been so careful, what is wrong with me, he’s going to think I don’t respect him, I should apologize, I should—
+
+  Three seconds have passed. They feel like thirty. What Muhammad does in the next five seconds will shape whether Antoine comes back next week.
+
+lessons:
+  - slug: lesson-1
+    title: Mistakes, misgendering, and the protocol
+    summary: Why mistakes are inevitable, why misgendering hurts, and the four-step response.
+    check:
+      prompt: You use the wrong pronoun mid-sentence. What’s the best response?
+      options:
+        - text: Stop and apologize at length so the client knows you care
+          feedback: A long apology centers your discomfort and asks the client to manage it.
+        - text: Correct yourself briefly and keep going
+          feedback: A quick correction shows accountability and keeps the focus on the client.
+          correct: true
+        - text: Explain that you’re still getting used to their pronouns
+          feedback: The client doesn’t need your explanation and shouldn’t have to absorb it.
+  - slug: lesson-2
+    title: Over-apologizing and patterns
+    summary: Why the over-apology backfires, embedded errors, and what to do when misgendering repeats.
+    check:
+      prompt: You keep misgendering one client more than others. What should you examine?
+      options:
+        - text: Whether their voice or appearance is shaping your assumptions
+          feedback: Misgendering one client more often points to implicit bias worth examining.
+          correct: true
+        - text: Whether the client could be more patient with you
+          feedback: The work is yours to do outside the room.
+        - text: Whether to stop using pronouns with them
+          feedback: Avoiding pronouns sidesteps the problem without fixing it.
+  - slug: lesson-3
+    title: Microaggressions in the therapy room
+    summary: What clients hear in well-meant statements, intent versus impact, and microaggressions in the therapeutic frame.
+    check:
+      prompt: A client looks confident after a year on estrogen. Which response avoids a microaggression?
+      options:
+        - text: “You look so natural. No one would ever know.”
+          feedback: This ties your approval to how well she passes.
+        - text: “You seem lighter today. How are you feeling?”
+          feedback: This tracks her emotional state without grading her appearance.
+          correct: true
+        - text: “You’re so brave.”
+          feedback: This frames her existence as unusual and makes her an object of admiration.
+  - slug: lesson-4
+    title: Curiosity and voyeurism
+    summary: The three-question test, common voyeuristic pitfalls, and a question that didn’t need to be asked.
+    check:
+      prompt: You find yourself thinking, “I’ve always wondered about that.” What should you do with the question?
+      options:
+        - text: Ask it, since curiosity builds rapport
+          feedback: Personal curiosity isn’t a clinical justification.
+        - text: Write it down and look it up or bring it to consultation
+          feedback: Route your curiosity to your own learning and keep the session on the client.
+          correct: true
+        - text: Ask it at the end of the session
+          feedback: The timing doesn’t change whose needs the question serves.
+  - slug: lesson-5
+    title: Rupture and repair
+    summary: Why repair matters with transgender clients, signs of rupture, and the four steps of repair.
+    check:
+      prompt: A previously open client gives short answers and cancels the next session. What might this be?
+      options:
+        - text: A rupture worth naming at the start of the next session
+          feedback: Withdrawal and missed sessions are common signs of rupture.
+          correct: true
+        - text: Resistance to the work
+          feedback: Reading a rupture as resistance puts the problem on the client.
+        - text: A normal dip that will pass on its own
+          feedback: Waiting can let a rupture harden until repair isn’t possible.
+  - slug: lesson-6
+    title: When repair fails, and not knowing
+    summary: Respecting a client’s decision to leave, an unnamed rupture, and how to handle what you don’t know.
+    check:
+      prompt: A client mentions microdosing testosterone and you’re not sure what it means. What’s the best response?
+      options:
+        - text: Nod along and look it up later
+          feedback: Pretending to know damages trust when the gap surfaces.
+        - text: “Can you help me understand what that means for you specifically?”
+          feedback: This asks about the client’s experience without asking for a lecture.
+          correct: true
+        - text: “What’s microdosing?”
+          feedback: This asks the client to educate you about the topic in general.
+  - slug: lesson-7
+    title: Accountability and safe enough
+    summary: Consultation, self-review, ongoing education, and the standard of safe enough.
+    check:
+      prompt: What does “safe enough” require?
+      options:
+        - text: Never making a mistake with names or pronouns
+          feedback: Perfection isn’t the standard.
+        - text: Clear effort, quick correction, and taking responsibility when you get something wrong
+          feedback: Safe enough is demanding because it requires honesty and consistency.
+          correct: true
+        - text: Referring transgender clients to specialists
+          feedback: Referral is for genuine lack of competence, which learning and consultation can build.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: “Her daughter”
+      setup: A transmasculine client is describing his mother, who still calls him her daughter. You hear yourself say “her daughter.”
+      options:
+        - text: “I’m so sorry, I can’t believe I said that. Are you okay?”
+          feedback: The session now turns to your distress, and he’ll likely reassure you.
+        - text: “Her son. Sorry. I can see how much it hurts that she’s not seeing you for who you are.”
+          feedback: The correction takes seconds, and his experience stays at the center. Reflect on the slip afterward.
+          best: true
+        - text: Say nothing and hope he didn’t notice
+          feedback: He almost certainly noticed. Silence can read as not caring.
+    - title: “You don’t look nonbinary”
+      setup: A colleague in consultation says they told a client, “Honestly, you don’t look nonbinary,” meaning it as a compliment.
+      options:
+        - text: Reassure them that intent is what counts
+          feedback: Impact is what the client received.
+        - text: Explore what image of nonbinary the statement assumed, and what the client may have heard
+          feedback: Examining the assumption does more than a list of forbidden phrases.
+          best: true
+        - text: Tell them to never mention appearance again
+          feedback: A rule without understanding the assumption won’t carry over to the next situation.
+    - title: The new relationship
+      setup: A nonbinary client mentions a new relationship. You feel the urge to ask whether they’ve talked with their partner about their body.
+      options:
+        - text: Ask, since disclosure is clinically important
+          feedback: They haven’t raised their body as a concern. The question fails the three-question test.
+        - text: Ask how they’re feeling about the relationship and follow their lead
+          feedback: This stays with what they brought and leaves room for them to raise the body if they want to.
+          best: true
+        - text: Ask how their partner feels about their identity
+          feedback: This centers the partner’s reaction over the client’s experience.
+    - title: The week after
+      setup: You realize after a session that you questioned whether a client had “really thought through” top surgery. He seemed quieter afterward.
+      options:
+        - text: Wait to see if he brings it up
+          feedback: Many clients won’t raise it. Unnamed ruptures can end therapy.
+        - text: Open the next session by naming what you said and how it may have landed, then listen
+          feedback: Naming the specific behavior and its impact starts repair without asking him to do the work.
+          best: true
+        - text: Open by telling him how bad you’ve felt all week
+          feedback: That asks him to witness and manage your guilt.
+    - title: “I think I need someone else”
+      setup: After several ruptures, a client says they want to see a different therapist.
+      options:
+        - text: Ask for one more chance and explain what you’ve learned
+          feedback: Persuasion puts your needs ahead of the client’s decision.
+        - text: Respect the decision, offer a warm and easy referral, and take the loss to supervision
+          feedback: Leaving is self-advocacy. Your learning happens afterward, outside the room.
+          best: true
+        - text: Suggest a break instead of ending
+          feedback: This quietly overrides what the client asked for.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What separates harmful care from competent care, according to the module?
+      options:
+        - text: Accountability when mistakes happen
+          correct: true
+        - text: Never making mistakes
+        - text: Years of experience with transgender clients
+      explanation: Competent care is defined by noticing, naming, taking responsibility for, and changing the behavior that caused harm.
+    - prompt: What are the four steps of the misgendering protocol?
+      options:
+        - text: Correct briefly, don’t over-apologize, don’t explain, move on
+          correct: true
+        - text: Stop, apologize, explain, ask how the client feels
+        - text: Ignore it, continue, reflect later, apologize next session
+      explanation: The goal is a response so practiced that it happens before anxiety takes over.
+    - prompt: Why is over-apologizing harmful?
+      options:
+        - text: It shifts the emotional labor onto the client and asks them for reassurance
+          correct: true
+        - text: It takes responsibility too seriously
+        - text: Clients prefer that mistakes go unmentioned
+      explanation: The power differential makes it hard for clients to say “that hurt” when the clinician is asking for absolution.
+    - prompt: What does an embedded error like saying “her daughter” suggest?
+      options:
+        - text: The clinician was holding the wrong frame while forming the response
+          correct: true
+        - text: A simple motor slip that needs no reflection
+        - text: The client was unclear about their identity
+      explanation: Use the same protocol in session, then reflect more deeply afterward.
+    - prompt: “I don’t even think of you as trans.” What might the client hear?
+      options:
+        - text: That being trans is negative and the clinician is generously overlooking it
+          correct: true
+        - text: Full acceptance
+        - text: That the clinician is well informed
+      explanation: The statement treats erasing part of the client’s identity as a compliment.
+    - prompt: Which is a systemic microaggression in the therapeutic frame?
+      options:
+        - text: Steering every session back to gender when the client came for work stress
+          correct: true
+        - text: Asking what a term means to this client specifically
+        - text: Following the client’s lead on topics
+      explanation: Making gender the presenting concern when it isn’t tells the client their transness is the most interesting thing about them.
+    - prompt: Which question belongs in the three-question test?
+      options:
+        - text: Would I ask this question of a cisgender client?
+          correct: true
+        - text: Will the answer make the session more interesting?
+        - text: Has the client answered similar questions before?
+      explanation: The standard of relevance doesn’t change with the client’s gender identity.
+    - prompt: Which of these can be a sign of a rupture?
+      options:
+        - text: A client who was expressive becomes guarded and performatively fine
+          correct: true
+        - text: A client who brings in new material
+        - text: A client who disagrees with you directly about a goal
+      explanation: Emotional flattening, withdrawal, testing, deflection, and missed sessions can all signal rupture.
+    - prompt: When is a repair complete?
+      options:
+        - text: When the behavior that caused the harm has changed
+          correct: true
+        - text: When the clinician has apologized
+        - text: When the client says it’s fine
+      explanation: Clients have learned that apologies are cheap and behavior is expensive.
+    - prompt: How should you handle a transgender colleague when you have clinical questions?
+      options:
+        - text: Bring questions to formal consultation; the colleague isn’t your consultant
+          correct: true
+        - text: Ask them first, since they have lived experience
+        - text: Ask them informally so it isn’t a burden
+      explanation: Turning to the one trans clinician for unpaid education is a dynamic the course exists to address.
+
+case_return:
+  intro: While reflecting Antoine’s pain about his mother, Muhammad said “her daughter” and froze. Walk through the moment again.
+  questions:
+    - What exactly should Muhammad say in the next five seconds, and what should he leave out?
+    - Why does the word “daughter” call for more reflection after the session than a simple pronoun swap would?
+    - If Antoine seems quieter in the following session, how would Muhammad open a repair conversation?
+
+takeaways:
+  - You will make mistakes. Accountability is what separates competent care from harm.
+  - Correct a misgendering slip in seconds, without a long apology or explanation, and return to the client.
+  - Repeated misgendering calls for practice, examining bias, and checking whether you hold the client’s gender as real.
+  - Microaggressions come from embedded assumptions. Learn to hear your words the way the client hears them.
+  - Ask whether a question serves the client’s goals, whether you’d ask a cisgender client, and whether your motive would feel respectful.
+  - Repair means acknowledging, taking responsibility, listening, and changing the behavior. The standard is safe enough.
+
+closing: |
+  Mistakes with transgender clients are inevitable. What matters is the response: brief correction, accountability, behavior change, and structural supports that prevent patterns from forming. Misgendering requires a simple protocol: correct, don’t over-apologize, don’t explain, move on. Microaggressions require self-awareness about the assumptions embedded in your language. The line between clinical curiosity and voyeurism is maintained by consistently asking whether a question serves the client or the clinician. Rupture repair with transgender clients carries additional weight because of histories of professional harm, making the process (acknowledge, take responsibility, listen, change) essential to sustaining the therapeutic relationship. And the standard for working with this population isn’t perfection. It is accountability.
+
+  Do the work. Keep learning. Accept that you will get things wrong and commit to getting them right. Your transgender and nonbinary clients aren’t asking you to be perfect. They are asking you to be honest, accountable, and willing to grow. That willingness (combined with the skills, the knowledge, and the structural supports this module describes) is what makes you safe enough to do this work. And safe enough is where the good clinical work begins.
+
+reflection:
+  intro: These questions are designed for individual reflection or group discussion. There are no right answers—only honest ones.
+  questions:
+    - "Think about the last time you made a mistake in session with any client. What was your first instinct: to correct briefly, to over-apologize, to explain, or to freeze? What does that pattern tell you about how you would handle a pronoun slip?"
+    - Review the microaggressions table. Have you said any of these things, or something similar, to a client? If so, what assumption was behind it? This isn’t a question designed to produce guilt. It is designed to produce awareness.
+    - Apply the three-question test to a question you have asked or wanted to ask a transgender client. Did it pass? If not, what was the actual motivation behind the question?
+    - How would you describe your current consultation resources for gender-affirming care? If you don’t have access to consultation with someone experienced in this work, what would it take to establish that?
+    - Think about a rupture you have experienced in a therapeutic relationship (any therapeutic relationship, not just with a transgender client). Did you lean toward self-centering or client-centering in the repair? What would you do differently now?
+    - What is your honest reaction to the concept of “safe enough, not perfect”? Does it feel freeing, or does it feel like an insufficient standard? What does your reaction tell you about how you relate to professional competence?
