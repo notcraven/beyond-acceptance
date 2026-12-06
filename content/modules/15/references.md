@@ -12,6 +12,8 @@ Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deut
 
 Eubanks, C. F., Muran, J. C., & Safran, J. D. (2018). Alliance rupture repair: A meta-analysis. *Psychotherapy, 55*(4), 508–519. https://doi.org/10.1037/pst0000185
 
+Giovanardi, G., Mirabella, M., Protopapa, G., Di Giannantonio, B., Carone, N., Casini, M. P., Lingiardi, V., Speranza, A. M., & Fortunato, A. (2026). From distance to resonance: A qualitative study on overcoming countertransferential anxieties in therapy with transgender and nonbinary patients. *International Journal of Transgender Health, 27*(3), 1376–1393. https://doi.org/10.1080/26895269.2025.2509907
+
 Hendricks, M. L., & Testa, R. J. (2012). A conceptual framework for clinical work with transgender and gender nonconforming clients: An adaptation of the minority stress model. *Professional Psychology: Research and Practice, 43*(5), 460–467. https://doi.org/10.1037/a0029597
 
 James, S. E., Herman, J. L., Rankin, S., Keisling, M., Mottet, L., & Anafi, M. (2016). *The report of the 2015 U.S. Transgender Survey.* National Center for Transgender Equality. https://transequality.org/sites/default/files/docs/usts/USTS-Full-Report-Dec17.pdf
@@ -30,9 +32,9 @@ Safran, J. D., & Muran, J. C. (2000). *Negotiating the therapeutic alliance: A r
 
 Safran, J. D., Muran, J. C., & Eubanks-Carter, C. (2011). Repairing alliance ruptures. *Psychotherapy, 48*(1), 80–87. https://doi.org/10.1037/a0022140
 
-Shelton, K., & Delgado-Romero, E. A. (2013). Sexual orientation microaggressions: The experience of lesbian, gay, bisexual, and queer clients in psychotherapy. *Psychology of Sexual Orientation and Gender Diversity, 1*(S), 59–70. https://doi.org/10.1037/2329-0382.1.S.59
-
 Singh, A. A., & dickey, l. m. (Eds.). (2017). *Affirmative counseling and psychological practice with transgender and gender nonconforming clients.* American Psychological Association. https://doi.org/10.1037/14957-000
+
+Stryker, S. D., Pallerla, H., Yockey, R. A., Bedard-Thomas, J., & Pickle, S. (2022). Training mental health professionals in gender-affirming care: A survey of experienced clinicians. *Transgender Health, 7*(1), 68–77. https://doi.org/10.1089/trgh.2020.0123
 
 Sue, D. W. (2010). *Microaggressions in everyday life: Race, gender, and sexual orientation*. Wiley.
 

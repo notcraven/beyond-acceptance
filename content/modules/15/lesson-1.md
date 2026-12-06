@@ -9,7 +9,7 @@ You will mess up. This isn’t pessimism. It isn’t an indictment of your train
 
 The question isn’t whether you will make mistakes. **The question is what kind of clinician you will be when you do.**
 
-No module can prevent every possible misstep, and pursuing that goal can actually make things worse. Clinicians who become so anxious about saying the wrong thing often become stilted, avoidant, or unable to be present with their client (Shelton & Delgado-Romero, 2013). They hedge every sentence. They avoid topics the client needs to explore. They become so focused on their own performance that they stop listening to the person sitting across from them. The fear of making a mistake becomes its own kind of harm.
+No module can prevent every possible misstep, and pursuing that goal can actually make things worse. Clinicians who become so anxious about saying the wrong thing often become stilted, avoidant, or unable to be present with their client (Giovanardi et al., 2026; Mizock & Lundquist, 2016). They hedge every sentence. They avoid topics the client needs to explore. They become so focused on their own performance that they stop listening to the person sitting across from them. The fear of making a mistake becomes its own kind of harm.
 
 Instead, this module is about building a clinical practice that can hold imperfection. It is about what to do when mistakes happen, how to repair ruptures in the therapeutic relationship, how to distinguish between the questions that serve your client and the ones that serve your curiosity, and how to develop the habits and structures that catch errors early and prevent them from compounding.
 

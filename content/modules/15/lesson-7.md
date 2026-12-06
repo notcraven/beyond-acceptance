@@ -66,7 +66,7 @@ That reaction is understandable. It is also, in most cases, the wrong conclusion
 
 Referring transgender clients to specialists is appropriate when you genuinely lack the competence to serve them, when the clinical work requires knowledge or training you don’t have. But if you have read this course, if you are doing the ongoing education, if you have access to consultation, and if you are willing to be accountable when you make mistakes, you aren’t lacking competence.
 
-You are building it. And your transgender clients need you to build it, because there aren’t enough specialists in gender-affirming care to serve the population. If every clinician who is still learning refuses to take transgender clients, those clients don’t get care.
+You are building it. And your transgender clients need you to build it, because there aren’t enough specialists in gender-affirming care to serve the population (Stryker et al., 2022). If every clinician who is still learning refuses to take transgender clients, those clients don’t get care.
 
 **The standard isn’t perfection.** The standard is safe enough. Safe enough means you use the right name and pronouns, not perfectly every time, but with clear effort and quick correction. Safe enough means you don’t treat your client’s identity as a curiosity, a debate, or a diagnosis. Safe enough means you take responsibility when you get something wrong. Safe enough means you are willing to sit with the discomfort of not knowing everything and to do the work of learning outside the therapy room.
 

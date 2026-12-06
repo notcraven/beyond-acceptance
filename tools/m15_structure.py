@@ -35,6 +35,7 @@ def p1(t):
     t = t.replace(m.group(0), '!!! script "The four-step protocol"\n' + "\n".join(body) + "\n")
     t = R(t, "“---her son.", "“—her son.")
     t = R(t, "No chapter can prevent", "No module can prevent")
+    t = R(t, "(Shelton & Delgado-Romero, 2013)", "(Giovanardi et al., 2026; Mizock & Lundquist, 2016)")  # Cort asked for a better-fitting source
     return t
 
 
@@ -91,7 +92,7 @@ def p6(t):
 def p7(t):
     t = R(t, "Thificient on its own, and it won’t remain current indefinitels book is a foundation. It isn’t sufficient on its own, andy. ",
           "This course is a foundation. It isn’t sufficient on its own, and it won’t remain current indefinitely. ")
-    t = R(t, " to serve the population (Houghton & Tasker, 2023).", " to serve the population.")  # source not found; flagged
+    t = R(t, "(Houghton & Tasker, 2023)", "(Stryker et al., 2022)")  # Houghton & Tasker not found; Cort asked for a new source
     t = R(t, "the most important section of this entire chapter,", "the most important section of this entire module,")
     for q in ["Was there a moment I felt uncomfortable?",
               "Did I ask any questions that were motivated by my own curiosity rather than the client’s therapeutic goals?",
