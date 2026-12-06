@@ -5,13 +5,13 @@ text=' '.join(open(f).read() for f in glob.glob(f'content/modules/{m}/lesson-*.m
 text+=open(f'content/modules/{m}/module.yml').read() if __import__('os').path.exists(f'content/modules/{m}/module.yml') else ''
 refs=[e for e in open(f'content/modules/{m}/references.md').read().split('\n\n') if e.strip()]
 def rkey(e):
-    y=re.search(r'\((\d{4}[a-z]?)',e).group(1)
+    y=re.search(r'\((\d{4}[a-z]?|n\.d\.)',e).group(1)
     first=re.split(r',|\.\s\(',e)[0].strip()
     return first,y
 cites=set()
-for grp in re.findall(r'\(([^()]*\d{4}[^()]*)\)',text):
+for grp in re.findall(r'\(([^()]*(?:\d{4}|n\.d\.)[^()]*)\)',text):
     for c in grp.split(';'):
-        mm=re.search(r'([A-Z][\w’\'\- ]+?|[a-z]+)(?: et al\.| & [\w’\- ]+| and [\w’\- ]+)?, (\d{4}[a-z]?)',c)
+        mm=re.search(r'([A-Z][\w’\'\- ]+?|[a-z]+)(?: et al\.| & [\w’\- ]+| and [\w’\- ]+)?, (\d{4}[a-z]?|n\.d\.)',c)
         if mm: cites.add((mm.group(1).strip().split(' [')[0],mm.group(2)))
 for mm in re.finditer(r'([A-Z][\w’\'\-]+)(?: et al\.| and [A-Z][\w’\-]+| & [A-Z][\w’\-]+)? \((\d{4})',text): cites.add((mm.group(1),mm.group(2)))
 rk=[rkey(e) for e in refs]
