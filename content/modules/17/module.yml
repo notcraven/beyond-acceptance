@@ -1,0 +1,313 @@
+number: 17
+part: 4
+title: Advocacy as Professional Practice
+subtitle: Micro, meso, and macro advocacy for clinicians
+time: About 65 to 100 minutes (30 to 50 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Identify the advocacy provisions in your own ethical code and explain why they extend beyond the therapy room.
+  - Classify advocacy actions as micro-, meso-, or macro-level and name at least one you already practice at each level you work in.
+  - Describe your state’s current legal landscape for transgender people and explain how it functions as clinical context.
+  - Draft a public comment or legislative letter that uses your professional credential, cites evidence, and protects client confidentiality.
+  - Distinguish professional advocacy from personal activism and set boundaries for each in session, on practice platforms, and in public.
+  - Build a sustainable advocacy plan by choosing one new habit and measuring consistency instead of outcomes.
+
+opening: |
+  Yali scrolls past the headline on a Tuesday morning: “State Senate Advances Bill to Ban Gender-Affirming Care for Minors.” She pauses. She thinks about Adrian, fifteen years old, who sat in her office last week and told her that starting testosterone was the first time he’d ever wanted to look in a mirror.
+
+  She thinks, “That’s terrible.”
+
+  Then she finishes her coffee, drives to the office, sees her first client at nine, and goes about her day.
+
+  Yali is not hostile. She is not indifferent. She genuinely cares about Adrian, and she provides competent, affirming care in every session. But between the therapy room and the legislative chamber, there is a gap, and Adrian is standing in it.
+
+  This module is about that gap.
+
+lessons:
+  - slug: lesson-1
+    title: Advocacy and the ethical mandate
+    summary: The gap between caring and acting, why advocacy gets its own module, and what every major ethical code requires.
+    check:
+      prompt: Which statement best describes how the major ethical codes treat advocacy?
+      options:
+        - text: It’s encouraged for clinicians who are politically inclined
+          feedback: The codes treat advocacy as a professional responsibility, whatever your temperament.
+        - text: Each code requires it in some form, and none limits it to the therapy room
+          feedback: The language differs across the ACA, NASW, AAMFT, and APA codes. The mandate is shared.
+          correct: true
+        - text: Only the NASW code mentions it
+          feedback: Social work has the most explicit mandate, and the other codes require it too.
+  - slug: lesson-2
+    title: Micro- and meso-level advocacy
+    summary: Advocacy in the client relationship, and advocacy within organizations and communities.
+    check:
+      prompt: You rewrite your practice’s intake form so it asks for chosen name and pronouns. What level of advocacy is this?
+      options:
+        - text: Micro-level
+          feedback: Micro-level advocacy happens with an individual client. Changing a practice’s forms reaches every client who walks in.
+        - text: Meso-level
+          feedback: Changing an organization’s policies and environment is meso-level work.
+          correct: true
+        - text: Macro-level
+          feedback: Macro-level advocacy targets laws, policy, and public discourse.
+  - slug: lesson-3
+    title: Macro-level advocacy and finding your level
+    summary: Policy, public comment, professional organizations, research, and choosing the level that fits your capacity.
+    check:
+      prompt: Why does a clinician’s voice matter in policy debates about gender-affirming care?
+      options:
+        - text: Clinicians have more time for politics than other people
+          feedback: Most clinicians have very little spare time. The weight comes from expertise.
+        - text: Clinical training and experience give policymakers evidence they need
+          feedback: Without clinicians, the debate goes on without clinical evidence.
+          correct: true
+        - text: Licensing boards require public testimony
+          feedback: No board requires testimony. The ethical codes require advocacy in some form.
+  - slug: lesson-4
+    title: Advocacy in the current landscape
+    summary: What clients are facing, knowing your state, using your professional voice, documentation, and coalitions.
+    check:
+      prompt: You’re writing to a legislator about a bill that would restrict care. What belongs in the letter?
+      options:
+        - text: A detailed story about one of your clients, to make it vivid
+          feedback: Describe what you observe in practice without identifying any client.
+        - text: Your credentials, the evidence, what you observe in practice without identifying clients, and a clear request
+          feedback: This follows the four-paragraph structure the module lays out.
+          correct: true
+        - text: Your personal political views on the governor
+          feedback: A professional letter speaks from clinical expertise.
+  - slug: lesson-5
+    title: Professional advocacy and personal activism
+    summary: The distinction between the two roles, and boundaries in session, on practice platforms, in public, and around risk.
+    check:
+      prompt: A client mentions an upcoming rally. You support the cause. What fits your role in session?
+      options:
+        - text: Encourage them to attend, since you share the goal
+          feedback: Recruiting clients to causes uses the therapeutic relationship for your agenda, even when you agree.
+        - text: Explore what the rally means to them and how it connects to their goals
+          feedback: In session, advocacy serves the client’s goals and self-determination.
+          correct: true
+        - text: Change the subject, since politics doesn’t belong in therapy
+          feedback: The client’s experience of the political climate is valid clinical material.
+  - slug: lesson-6
+    title: Neutrality and sustainable advocacy
+    summary: Why neutrality isn’t available, starting where you are, building one habit, protecting your energy, and measuring impact.
+    check:
+      prompt: A colleague says they stay out of advocacy to remain professionally neutral. What does the module say about this?
+      options:
+        - text: Neutrality is the most ethical position
+          feedback: Professionalism requires evidence-based practice. It doesn’t require political neutrality.
+        - text: Limiting advocacy is a legitimate choice, and calling that choice neutrality isn’t accurate
+          feedback: Silence in the face of policies that contradict the evidence leaves the field to others.
+          correct: true
+        - text: Every clinician must speak publicly on every issue
+          feedback: Less public forms of advocacy are a legitimate decision about risk and capacity.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: The headline
+      setup: A bill restricting gender-affirming care advances in your state. Your client mentions it in passing and says, “It’s fine, I’m used to it.”
+      options:
+        - text: Move on, since the client says it’s fine
+          feedback: A chronic distal stressor can be minimized by the person carrying it. The news is clinical material.
+        - text: Name the news and ask how it has been landing for them this week
+          feedback: This treats the political climate as clinical context and leaves the client in charge of how far to go.
+          best: true
+        - text: Share how angry the bill makes you
+          feedback: Your reaction puts the focus on you and may leave the client managing your feelings.
+    - title: The staff meeting
+      setup: Your group practice is reviewing its intake paperwork. The only transgender clinician on staff has been asked to fix it.
+      options:
+        - text: Let them handle it, since they know the most
+          feedback: This concentrates the labor of advocacy on the one person with the most at stake.
+        - text: Offer to share the work and suggest the practice review it as a team
+          feedback: Advocacy within an organization works best when the load is distributed.
+          best: true
+        - text: Suggest the forms are fine as they are
+          feedback: Intake forms are often the first signal of whether a practice is safe.
+    - title: The comment period
+      setup: A state agency opens public comment on a rule limiting insurance coverage for gender-affirming care. You have twenty minutes.
+      options:
+        - text: Skip it, since you can’t testify in person
+          feedback: Most comment processes accept written submissions, and a short one counts.
+        - text: Submit a brief comment with your credentials, the evidence, what you observe in practice, and your request
+          feedback: A licensed clinician’s comment carries particular weight, even a short one.
+          best: true
+        - text: Share a client’s story in detail to show the impact
+          feedback: Describe clinical impact without identifying any individual client.
+    - title: The practice account
+      setup: You run your practice’s social media account. A bill you oppose just passed, and you want to post about it.
+      options:
+        - text: Post a partisan reaction from the practice account
+          feedback: Clients who need affirming care shouldn’t have to endorse your politics to find it.
+        - text: Post evidence-based information about what the law changes and where clients can find support
+          feedback: This is professional advocacy that serves clients on your practice platform.
+          best: true
+        - text: Never post anything related to policy
+          feedback: Practice platforms can carry professional advocacy. The question is which role you’re speaking from.
+    - title: Running on empty
+      setup: You’ve written letters, joined two committees, and answered every call for testimony this year. You’re exhausted.
+      options:
+        - text: Push through, since your clients need you
+          feedback: Advocacy that burns you out ends. Advocacy you can sustain for decades matters most.
+        - text: Step back from one commitment and rotate the load with colleagues
+          feedback: Boundaries and shared labor keep advocacy going over the long haul.
+          best: true
+        - text: Quit advocacy entirely
+          feedback: Pacing is an option between doing everything and doing nothing.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Which ethical code has the most explicit mandate for social and political action?
+      options:
+        - text: The NASW Code of Ethics
+          correct: true
+        - text: The AAMFT Code of Ethics
+        - text: None of them mention advocacy
+      explanation: Section 6.04 of the NASW code mandates social and political action on behalf of vulnerable populations.
+    - prompt: What does ACA Standard A.7.a ask of counselors?
+      options:
+        - text: To advocate at individual, group, institutional, and societal levels to address barriers
+          correct: true
+        - text: To avoid public statements on policy
+        - text: To advocate only for clients who request it
+      explanation: The standard places advocacy across levels, well beyond the individual session.
+    - prompt: What do the ACA Advocacy Competencies organize advocacy around?
+      options:
+        - text: Acting with or on behalf of clients, at the micro, meso, and macro levels
+          correct: true
+        - text: The client’s diagnosis and level of care
+        - text: Political party and jurisdiction
+      explanation: The two axes produce six domains of advocacy.
+    - prompt: Which of these is micro-level advocacy?
+      options:
+        - text: Helping a client prepare to correct their name with a medical provider
+          correct: true
+        - text: Testifying before a legislative committee
+        - text: Rewriting your agency’s nondiscrimination policy
+      explanation: Supporting client self-advocacy is micro-level work with effects beyond the session.
+    - prompt: Why does the legislative climate matter clinically?
+      options:
+        - text: It acts as a chronic distal stressor with documented mental health effects
+          correct: true
+        - text: It only affects clients who follow the news
+        - text: It matters only for clients seeking medical care
+      explanation: Research links restrictive legislation to increased distress and suicidality.
+    - prompt: According to the 2022 U.S. Transgender Survey, what share of respondents had considered moving to another state because of anti-transgender legislation?
+      options:
+        - text: 47%
+          correct: true
+        - text: 5%
+        - text: 94%
+      explanation: Forty-seven percent had considered moving, and 5% had already moved (James et al., 2024).
+    - prompt: What should a public comment from a licensed clinician include?
+      options:
+        - text: Your credentials, the evidence, the clinical reality without identifying clients, and a clear request
+          correct: true
+        - text: Personal opinion and moral argument only
+        - text: Detailed client case histories
+      explanation: The four-paragraph structure keeps the comment professional and grounded in evidence.
+    - prompt: What grounds professional advocacy, as distinct from personal activism?
+      options:
+        - text: Clinical expertise, evidence, ethical codes, and standards of care
+          correct: true
+        - text: Personal values and moral argument
+        - text: Party affiliation
+      explanation: Both are legitimate. Your ethics code requires the first, and the second is your choice.
+    - prompt: How does the module answer the claim that professionalism requires political neutrality?
+      options:
+        - text: Professionalism requires evidence-based practice, and stating the evidence is a professional act
+          correct: true
+        - text: Neutrality is required in session and in public
+        - text: Clinicians should avoid any public discussion of gender-affirming care
+      explanation: Therapeutic neutrality in session and advocacy outside it are complementary.
+    - prompt: How should you measure your advocacy over time?
+      options:
+        - text: By consistency, since most advocacy shows no immediate results
+          correct: true
+        - text: By the number of bills defeated
+        - text: By how visible your work is
+      explanation: Systemic change builds up across many actions, most of them unseen.
+
+case_return:
+  intro: Yali read the headline, thought about Adrian, and went about her day. Walk through her Tuesday morning again.
+  questions:
+    - What micro-level advocacy is Yali already doing for Adrian, and what might she add?
+    - What is one meso- or macro-level step Yali could take this week that fits her capacity?
+    - How could Yali talk with Adrian about the bill in session while keeping the focus on his goals?
+
+takeaways:
+  - Every major ethical code requires advocacy in some form, and none limits it to the therapy room.
+  - Advocacy spans micro, meso, and macro levels. If you provide affirming care, you’re already an advocate.
+  - The legislative climate is clinical context. Know your state’s laws and track them.
+  - Your credential gives your voice weight. Cite the evidence and describe what you see without identifying clients.
+  - Professional advocacy and personal activism are both legitimate. Be clear about which role you’re in.
+  - Start where you are, build one habit at a time, protect your energy, and measure consistency.
+
+closing: |
+  Advocacy is not an extracurricular activity for clinicians who happen to be politically inclined. It is a professional obligation embedded in the ethical codes that govern every major mental health license in the United States (ACA, 2014; AAMFT, 2015; APA, 2017; NASW, 2021). The scope of that obligation extends from the micro-level (the choices you make in every clinical session) through meso-level organizational and community engagement to macro-level participation in policy, research, and public discourse (Ratts et al., 2016).
+
+  The current political landscape makes this obligation particularly urgent for clinicians working with transgender and nonbinary clients, whose access to healthcare, legal recognition, and physical safety is under active threat in many jurisdictions (Movement Advancement Project, 2025; ACLU, 2025). Effective advocacy in this context requires knowing your state’s legal environment, using your professional voice in policy settings, documenting care strategically, and building coalitions with other clinicians and community organizations.
+
+  Sustainable advocacy requires pacing, boundaries, and realistic expectations about impact (Gorski, 2019). Start where you are. Build one habit at a time. Protect your energy. And recognize that your contribution matters even when you cannot see its immediate effect: systemic change is cumulative, and the professional voices that enter the record today will shape the landscape your clients navigate tomorrow.
+
+  Your ethical code does not ask you to fix the world. It asks you to address the barriers your clients face: at whatever level you can, with whatever resources you have, using the expertise your training has given you.
+
+  Some of you will testify before legislatures. Some of you will write op-eds and file amicus briefs. Some of you will quietly make your practice the safest, most affirming space in your community. All of it counts. All of it matters. And all of it is part of why you became a clinician in the first place.
+
+  Do not wait until you feel ready. Do not wait until the political environment improves. Do not wait until someone asks you to act. Your clients cannot wait, and your profession’s ethical codes do not include an exception for difficult times.
+
+  Start where you are. Do what you can. And know that showing up (imperfectly, consistently, and with professional integrity) is itself an act of advocacy.
+
+reflection:
+  intro: These questions are for individual reflection or group discussion. They don’t have right answers.
+  questions:
+    - What forms of micro-level advocacy are you already practicing? Are there forms you have not considered that might strengthen your work with individual clients?
+    - Where does your advocacy work currently fall on the micro–meso–macro spectrum? Is there one level where you could expand with relatively low risk and high impact?
+    - Can you accurately describe your state’s current legal landscape for transgender individuals? If not, what is your plan for learning it?
+    - Have you ever declined to engage in advocacy because you framed it as “political” rather than professional? What would shift if you understood advocacy as a clinical competency rather than a political position?
+    - Who in your practice or professional network shares the labor of advocacy? If that labor falls disproportionately on one person (particularly a transgender colleague), what structural changes could distribute it more equitably?
+    - Think about the distinction between professional advocacy and personal activism. When have you operated in each mode? Were you intentional about which role you were occupying, and does that distinction change how you approach advocacy in the future?
+
+audit:
+  step_title: Advocacy self-assessment
+  title: Your advocacy self-assessment
+  intro: The following self-assessment is not a scorecard. It is a reflection tool designed to help you identify where you are, where there is room to grow, and what your next step might be. Complete it honestly. Return to it periodically. Use it as a conversation starter in supervision or consultation.
+  domains:
+    - title: "Micro-Level: Am I Advocating for Individual Clients?"
+      items:
+        - My intake process is inclusive and affirming for transgender and nonbinary clients.
+        - I write letters of support when clinically appropriate, using informed consent principles.
+        - I help clients navigate systems (insurance, legal, medical) when barriers arise.
+        - I make strategic, transparent diagnostic decisions that serve my client’s access needs.
+        - I support clients in developing their own self-advocacy skills.
+        - I stay current on how policy changes in my state affect my clients’ access to care.
+    - title: "Meso-Level: Am I Advocating Within Organizations and Communities?"
+      items:
+        - I have contributed to making my practice’s policies and environment more inclusive.
+        - I actively share knowledge with colleagues to build collective clinical competence.
+        - I have identified and built relationships with affirming referral sources in my area.
+        - I have engaged with at least one community organization serving transgender clients.
+        - I advocate within my workplace or institution for affirming policies and practices.
+        - I ensure that the labor of advocacy within my organization is distributed, not concentrated on one person.
+    - title: "Macro-Level: Am I Addressing Systemic Barriers?"
+      items:
+        - I can accurately describe my state’s current legal landscape regarding gender-affirming care.
+        - I am an active member of at least one professional organization that engages in policy advocacy.
+        - I have submitted at least one public comment, letter, or testimony in the past two years.
+        - I have corrected misinformation about gender-affirming care in a professional or public setting.
+        - I contribute to research, training, or publications that advance affirming clinical practice.
+    - title: "Sustainability: Am I Doing This in a Way I Can Maintain?"
+      items:
+        - I have set boundaries around my advocacy work to protect my personal and professional well-being.
+        - I share the advocacy load with colleagues rather than carrying it alone.
+        - I have a plan for staying current on policy developments without consuming all of my professional energy.
+        - I distinguish between my professional advocacy role and my personal activism, and I am intentional about both.
+        - I evaluate my advocacy capacity regularly and adjust as my circumstances change.
+  priorities_title: Your next steps
+  priorities_intro: Look at the items you left unchecked. Choose up to three you want to work on, and write the first concrete step for each.
+  full_audit_link: false
+  complete_label: Mark self-assessment complete

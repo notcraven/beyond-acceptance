@@ -253,7 +253,7 @@ def build():
             les["n"] = i
             steps.append({"slug": les["slug"], "title": les["title"], "kind": "lesson", "n": i})
         if data.get("audit"):
-            steps.append({"slug": "audit", "title": "Practice audit", "kind": "audit"})
+            steps.append({"slug": "audit", "title": data["audit"].get("step_title", "Practice audit"), "kind": "audit"})
         steps += [{"slug": "practice", "title": "Practice scenarios", "kind": "practice"},
                   {"slug": "check", "title": "Knowledge check", "kind": "check"},
                   {"slug": "wrap-up", "title": "Reflect and wrap up", "kind": "wrap"}]

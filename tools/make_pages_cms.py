@@ -70,7 +70,12 @@ def module_fields(has_audit):
     if has_audit:
         f.append({"name": "audit", "label": "Practice audit", "type": "object", "fields": [
             {"name": "title", "label": "Title", "type": "string"},
+            {"name": "step_title", "label": "Step name (default: Practice audit)", "type": "string"},
             {"name": "intro", "label": "Intro", "type": "text"},
+            {"name": "priorities_title", "label": "Priorities heading (default: Your top three priorities)", "type": "string"},
+            {"name": "priorities_intro", "label": "Priorities intro", "type": "text"},
+            {"name": "full_audit_link", "label": "Link to the full practice audit", "type": "boolean"},
+            {"name": "complete_label", "label": "Complete button text", "type": "string"},
             {"name": "domains", "label": "Domains", "type": "object",
              "list": {"collapsible": {"collapsed": True, "summary": "{title}"}},
              "fields": [{"name": "title", "label": "Domain", "type": "string"},
