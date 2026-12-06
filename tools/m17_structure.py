@@ -30,14 +30,23 @@ def table_header(t):
 
 
 def no_moe(t):
-    # Moe, Perera-Diltz, & Rodriguez (2014) couldn't be found (no such chapter in Parsons & Zhang, 2014); citations removed
-    return t.replace(" (Moe et al., 2014)", "")
+    # Moe, Perera-Diltz, & Rodriguez (2014) couldn't be found (no such chapter in Parsons & Zhang, 2014).
+    # Cort asked for sources that fit each claim (December 6, 2026).
+    for a, b in [("without clinical evidence (Moe et al., 2014)", "without clinical evidence (Oliver et al., 2014)"),
+                 ("carries authority that personal opinion does not (Moe et al., 2014)", "carries authority that personal opinion does not (Fitch et al., 2017)"),
+                 ("changes the weight of the conversation (Moe et al., 2014)", "changes the weight of the conversation (Nelson & Yackee, 2012)")]:
+        t = t.replace(a, b)
+    return t
 
 
 def p1(t):
     t = R(t, "### Why Advocacy Gets Its Own Chapter", "### Why Advocacy Gets Its Own Module")
     t = R(t, "Advocacy is a thread that runs through every chapter.", "Advocacy is a thread that runs through every module.")
     t = R(t, "So why give it a dedicated chapter?", "So why give it a dedicated module?")
+    # Goodrich & Luke (2015), a group counseling book, didn't support the claim; Kozan & Blustein (2018) found
+    # role-scope beliefs among several barriers (institutional barriers were the most critical), so "the single most common" -> "a common"
+    t = R(t, "the single most common barrier to clinician advocacy is the belief that it is someone else’s job (Goodrich & Luke, 2015)",
+          "a common barrier to clinician advocacy is the belief that it is someone else’s job (Kozan & Blustein, 2018)")
     t = R(t, "They are referenced in full in Module 2 and in Appendix E.", "They are referenced in full in Module 2.")  # no Appendix E on the site
     t = R(t, "The ACA Advocacy Competencies (Ratts et al., 2016)", "The ACA Advocacy Competencies (Toporek & Daniels, 2018)")
     t = R(t, "who take scope of competence seriously.\n\nYet these same clinicians", "who take scope of competence seriously. Yet these same clinicians")

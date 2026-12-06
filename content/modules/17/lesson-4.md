@@ -49,7 +49,7 @@ If you can’t answer these questions, you have immediate advocacy homework: not
 
 You hold a professional credential. That credential gives your voice particular weight in policy conversations: not because your opinion is more valuable as a person, but because your clinical training and experience provide expertise that policymakers need to hear.
 
-Many clinicians don’t realize how much their professional standing matters in these contexts. A letter from a licensed mental health professional describing the clinical reality of gender-affirming care is qualitatively different from a general constituent letter. Testimony from a practicing clinician who can describe what they observe in their work carries authority that personal opinion does not.
+Many clinicians don’t realize how much their professional standing matters in these contexts. A letter from a licensed mental health professional describing the clinical reality of gender-affirming care is qualitatively different from a general constituent letter. Testimony from a practicing clinician who can describe what they observe in their work carries authority that personal opinion does not (Fitch et al., 2017).
 
 There are several concrete ways to use that voice:
 
@@ -90,7 +90,7 @@ In a hostile legislative environment, clinical documentation takes on advocacy d
     - Build relationships with clinicians, legal organizations, and trans-led community groups.
     - Support and amplify the affected community.
 
-**Individual advocacy has impact.** Collective advocacy has more. A single clinician’s public comment enters the record. A coordinated statement from twenty licensed professionals in the same jurisdiction changes the weight of the conversation.
+**Individual advocacy has impact.** Collective advocacy has more. A single clinician’s public comment enters the record. A coordinated statement from twenty licensed professionals in the same jurisdiction changes the weight of the conversation (Nelson & Yackee, 2012).
 
 Build relationships with other clinicians who are doing affirming work, within your practice, your professional networks, and your community. Identify legal organizations that advocate for LGBTQ+ rights and offer your clinical expertise as a resource. Engage with your state-level professional association’s advocacy infrastructure. And critically, build relationships with community organizations led by transgender and nonbinary people. Effective advocacy centers the voices of the affected community (Singh, 2016). Your role as a clinician is to support and amplify, not to speak for.
 

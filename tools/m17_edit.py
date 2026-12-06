@@ -28,7 +28,7 @@ E = {
     B("The question is not *whether* you will advocate."),
     head("### Why Advocacy Gets Its Own Module",
          "Advocacy runs through the whole course.",
-         "The most common barrier is believing it’s someone else’s job.",
+         "A common barrier is believing it’s someone else’s job.",
          "This module is the conversation that says it’s part of yours."),
     B("This module is that conversation."),
     head("## The Ethical Mandate, Revisited",

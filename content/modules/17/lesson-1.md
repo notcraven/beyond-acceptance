@@ -17,12 +17,12 @@ This distinction matters. Advocacy is not a personality trait. It is not somethi
 
 !!! keypoints "Key points"
     - Advocacy runs through the whole course.
-    - The most common barrier is believing it’s someone else’s job.
+    - A common barrier is believing it’s someone else’s job.
     - This module is the conversation that says it’s part of yours.
 
 You may have noticed that advocacy has appeared throughout this course. Module 2 named the ethical mandates. Module 3 addressed practice-level changes as a form of organizational advocacy. Module 6 situated individual clinical work within the broader systems that shape your clients’ lives. Module 16 explored the diagnostic and political landscape in which gender-affirming care now operates. Advocacy is a thread that runs through every module.
 
-So why give it a dedicated module? Because the single most common barrier to clinician advocacy is the belief that it is someone else’s job (Goodrich & Luke, 2015). Clinicians who would never dream of skipping continuing education, who dutifully maintain their ethical obligations around confidentiality and informed consent, who take scope of competence seriously. Yet these same clinicians often treat advocacy as optional. Not because they disagree with it in principle, but because no one has ever sat them down and said: this is part of what your license requires, and here is how to do it.
+So why give it a dedicated module? Because a common barrier to clinician advocacy is the belief that it is someone else’s job (Kozan & Blustein, 2018). Clinicians who would never dream of skipping continuing education, who dutifully maintain their ethical obligations around confidentiality and informed consent, who take scope of competence seriously. Yet these same clinicians often treat advocacy as optional. Not because they disagree with it in principle, but because no one has ever sat them down and said: this is part of what your license requires, and here is how to do it.
 
 **This module is that conversation.**
 
