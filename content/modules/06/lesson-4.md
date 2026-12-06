@@ -7,7 +7,7 @@
 
 Any discussion of distal stressors has to address the current political landscape. As of this writing, transgender people in the United States are facing an unprecedented wave of anti-transgender legislation at the state and federal level, with bills targeting healthcare access, restroom use, participation in sports, school curriculum, and the legal recognition of gender identity. Similar legislative movements are occurring internationally. Naming this is a clinical observation.
 
-The mental health impact of anti-transgender legislation is documented and significant. Research published in *Nature Human Behaviour* found that enactment of anti-transgender laws was associated with increases in past-year suicide attempts among transgender and nonbinary young people by as much as 72% (Price et al., 2024).
+The mental health impact of anti-transgender legislation is documented and significant. Research published in *Nature Human Behaviour* found that enactment of anti-transgender laws was associated with increases in past-year suicide attempts among transgender and nonbinary young people by as much as 72% (Lee et al., 2024).
 
 A viewpoint in *JAMA Pediatrics* identified anti-transgender legislation as a public health concern with the potential to exacerbate existing health disparities and facilitate risky health behaviors among transgender youth (Barbee et al., 2022).
 

@@ -1,14 +1,14 @@
-Barlow, D. H., Farchione, T. J., Fairholme, C. P., Ellard, K. K., Boisseau, C. L., Allen, L. B., & Ehrenreich-May, J. (2017). *Unified protocol for transdiagnostic treatment of emotional disorders: Therapist guide* (2nd ed.). Oxford University Press.
+Barlow, D. H., Farchione, T. J., Sauer-Zavala, S., Murray Latin, H., Ellard, K. K., Bullis, J. R., Bentley, K. H., Boettcher, H. T., & Cassiello-Robbins, C. (2018). *Unified protocol for transdiagnostic treatment of emotional disorders: Therapist guide* (2nd ed.). Oxford University Press.
 
 Beck, J. S. (2011). *Cognitive behavior therapy: Basics and beyond* (2nd ed.). Guilford Press.
 
-Benson, K. E. (2013). Seeking support: Transgender client experiences with mental health services. *Journal of Feminist Family Therapy, 25*(1), 17–40. https://doi.org/10.1080/08952833.2013.755081 Borgogna, N. C., Brenner, R. E., & McDermott, R. C. (2021). Sexuality and gender invariance of the PHQ-9 and GAD-7: Implications for 16 identity groups. Journal of Affective Disorders, 278, 122–130. https://doi.org/10.1016/j.jad.2020.09.069
+Benson, K. E. (2013). Seeking support: Transgender client experiences with mental health services. *Journal of Feminist Family Therapy, 25*(1), 17–40. https://doi.org/10.1080/08952833.2013.755081
 
 Borgogna, N. C., Brenner, R. E., & McDermott, R. C. (2021). Sexuality and gender invariance of the PHQ-9 and GAD-7: Implications for 16 identity groups. *Journal of Affective Disorders, 278*, 122–130. https://doi.org/10.1016/j.jad.2020.09.069
 
 Burkard, A. W., Johnson, A. J., Madson, M. B., Pruitt, N. T., Contreras-Tadych, D. A., Kozlowski, J. M., Hess, S. A., & Knox, S. (2006). Supervisor cultural responsiveness and unresponsiveness in cross-cultural supervision. *Journal of Counseling Psychology, 53*(3), 288–301. https://doi.org/10.1037/0022-0167.53.3.288
 
-Burnes, T. R., Singh, A. A., Harper, A. J., Harper, B., Maxon-Kann, W., Pickering, D. L., Moundas, S., McLaughlin, R., & Hosea, J. (2010). American Counseling Association: Competencies for counseling with transgender clients. *Journal of LGBT Issues in Counseling, 4*(3–4), 135–159. https://doi.org/10.1080/15538605.2010.524839
+Burnes, T. R., Singh, A. A., Harper, A. J., Harper, B., Maxon-Kann, W., Pickering, D. L., Moundas, S., Scofield, T. R., Roan, A., & Hosea, J. (2010). American Counseling Association competencies for counseling with transgender clients. *Journal of LGBT Issues in Counseling, 4*(3–4), 135–159. https://doi.org/10.1080/15538605.2010.524839
 
 Davis, D. E., DeBlaere, C., Owen, J., Hook, J. N., Rivera, D. P., Choe, E., Van Tongeren, D. R., Worthington, E. L., Jr., & Placeres, V. (2018). The multicultural orientation framework: A narrative review. *Psychotherapy, 55*(1), 89–100. https://doi.org/10.1037/pst0000160
 
@@ -40,4 +40,4 @@ Shelton, K., & Delgado-Romero, E. A. (2011). Sexual orientation microaggressions
 
 Singh, A. A. (2018). *The queer and transgender resilience workbook: Skills for navigating sexual orientation and gender expression*. New Harbinger Publications.
 
-Sue, D. W., & Sue, D. (2019). *Counseling the culturally diverse: Theory and practice* (8th ed.). Wiley.
+Sue, D. W., Sue, D., Neville, H. A., & Smith, L. (2019). *Counseling the culturally diverse: Theory and practice* (8th ed.). Wiley.

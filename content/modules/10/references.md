@@ -12,7 +12,7 @@ Bustos, V. P., Bustos, S. S., Mascaro, A., Del Corral, G., Forte, A. J., Ciudad,
 
 Cheso, D., Zagefka, H., & Bjornsdottir, R. T. (2024). Exploring the relations among knowledge, contact, and transgender prejudice. *Sex Roles, 90*(10), 1464–1482. https://doi.org/10.1007/s11199-024-01513-x
 
-Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(Suppl. 1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644 Cheso, D., Zagefka, H., & Bjornsdottir, R. T. (2024). Exploring the relations among knowledge, contact, and transgender prejudice. Sex Roles, 90(10), 1464–1482. https://doi.org/10.1007/s11199-024-01513-x
+Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(Suppl. 1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644
 
 Coolhart, D., Ritenour, K., & Grodzinski, A. (2018). Experiences of ambiguous loss for parents of transgender male youth: A phenomenological exploration. *Contemporary Family Therapy, 40*(1), 28–41. https://doi.org/10.1007/s10591-017-9426-x
 
@@ -42,13 +42,13 @@ Singh, A. A. (2013). Transgender youth of color and resilience: Negotiating oppr
 
 Thornton, S. M., Edalatpour, A., & Gast, K. M. (2024). A systematic review of patient regret after surgery—A common phenomenon in many specialties but rare within gender-affirmation surgery. *The American Journal of Surgery, 234*, 68–73. https://doi.org/10.1016/j.amjsurg.2024.04.021
 
-Wahlig, J. L. (2015). Losing the child they thought they had: Therapeutic suggestions for an ambiguous loss perspective with parents of a transgender child. *Journal of GLBT Family Studies, 11*(4), 305–326. https://doi.org/10.1080/1550428X.2014.945676 Thornton, S. M., Edalatpour, A., & Gast, K. M. (2024). A systematic review of patient regret after surgery—A common phenomenon in many specialties but rare within gender-affirmation surgery. The American Journal of Surgery, 234, 68–73. https://doi.org/10.1016/j.amjsurg.2024.04.021
+Wahlig, J. L. (2015). Losing the child they thought they had: Therapeutic suggestions for an ambiguous loss perspective with parents of a transgender child. *Journal of GLBT Family Studies, 11*(4), 305–326. https://doi.org/10.1080/1550428X.2014.945676
 
 Weston, K. (1991). *Families we choose: Lesbians, gays, kinship*. Columbia University Press.
 
 White, T., & Ettner, R. (2007). Adaptation and adjustment in children of transsexual parents. *European Child & Adolescent Psychiatry, 16*(4), 215–221. https://doi.org/10.1007/s00787-006-0591-y
 
-White Hughto, J. M., & Reisner, S. L. (2016). A systematic review of the effects of hormone therapy on psychological functioning and quality of life in transgender individuals. *Transgender Health, 1*(1), 21–31. https://doi.org/10.1089/trgh.2015.0008 Wiepjes, C. M., Nota, N. M., de Blok, C. J. M., Klaver, M., de Vries, A. L. C., Wensing-Kruger, S. A., de Jongh, R. T., Bouman, M.-B., Steensma, T. D., Cohen-Kettenis, P., Gooren, L. J. G., Kreukels, B. P. C., & den Heijer, M. (2018). The Amsterdam Cohort of Gender Dysphoria Study (1972–2015): Trends in prevalence, treatment, and regrets. The Journal of Sexual Medicine, 15(4), 582–590. https://doi.org/10.1016/j.jsxm.2018.01.016
+White Hughto, J. M., & Reisner, S. L. (2016). A systematic review of the effects of hormone therapy on psychological functioning and quality of life in transgender individuals. *Transgender Health, 1*(1), 21–31. https://doi.org/10.1089/trgh.2015.0008
 
 Wiepjes, C. M., Nota, N. M., de Blok, C. J. M., Klaver, M., de Vries, A. L. C., Wensing-Kruger, S. A., de Jongh, R. T., Bouman, M.-B., Steensma, T. D., Cohen-Kettenis, P., Gooren, L. J. G., Kreukels, B. P. C., & den Heijer, M. (2018). The Amsterdam Cohort of Gender Dysphoria Study (1972–2015): Trends in prevalence, treatment, and regrets. *The Journal of Sexual Medicine, 15*(4), 582–590. https://doi.org/10.1016/j.jsxm.2018.01.016
 

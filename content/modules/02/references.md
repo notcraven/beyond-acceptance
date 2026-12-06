@@ -10,7 +10,7 @@ American Psychological Association. (2017). *Ethical principles of psychologists
 
 American Psychological Association. (2021). *APA resolution on gender identity change efforts.* https://www.apa.org/about/policy/resolution-gender-identity-change-efforts.pdf
 
-Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(S1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644
+Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(Suppl. 1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644
 
 Deutsch, M. B. (2012). Use of the informed consent model in the provision of cross-sex hormone therapy: A survey of the practices of selected clinics. *International Journal of Transgenderism, 13*(3), 140–146. https://doi.org/10.1080/15532739.2011.675233
 

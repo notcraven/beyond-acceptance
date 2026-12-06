@@ -11,7 +11,7 @@ The two ideas fit together. A clinician who will not see a client’s transness 
 
 Transgender people come to therapy for the same reasons anyone does: life is difficult, relationships are complicated, grief is disorienting, anxiety is exhausting, and patterns that once served them no longer do. Some of these concerns will intersect with gender identity, and many won’t. **The clinician’s task is to be prepared for both and to let the client determine which is which.**
 
-Sue and Sue (2019) described multicultural competence as involving awareness, knowledge, *and* skills, a triad that includes knowing when to foreground cultural identity and when to follow the client’s lead. This module applies that skill to work with transgender clients, drawing on person-centered principles (Rogers, 1957) and on literature that distinguishes affirming care from identity-focused care (Mizock & Lundquist, 2016).
+Sue et al. (2019) described multicultural competence as involving awareness, knowledge, *and* skills, a triad that includes knowing when to foreground cultural identity and when to follow the client’s lead. This module applies that skill to work with transgender clients, drawing on person-centered principles (Rogers, 1957) and on literature that distinguishes affirming care from identity-focused care (Mizock & Lundquist, 2016).
 
 ## The Overcorrection Problem
 

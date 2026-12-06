@@ -1,8 +1,8 @@
 Abboud, S., Chaudhry, A. B., Taweh, O., & Pachankis, J. E. (2024). “There’s a lot of conflict between your queer identity and also your Muslim or Arab identity”: A qualitative exploration of the intersectional minority stressors of U.S.-born Arab sexual minority cisgender men. *SSM: Qualitative Research in Health, 5*, 100393. https://doi.org/10.1016/j.ssmqr.2024.100393
 
-Abboud, S., Chebli, P., & Rabelais, E. (2019). The contested whiteness of Arab identity in the United States: Implications for health disparities research. *American Journal of Public Health, 109*(11), 1580–1583.https://doi.org/10.2105/AJPH.2019.305285
+Abboud, S., Chebli, P., & Rabelais, E. (2019). The contested whiteness of Arab identity in the United States: Implications for health disparities research. *American Journal of Public Health, 109*(11), 1580–1583. https://doi.org/10.2105/AJPH.2019.305285
 
-Alessi, E. J., Kahn, S., Woolner, L., & Van Der Horn, R. (2018). Traumatic stress among sexual and gender minority refugees from the Middle East, North Africa, and Asia who fled to the European Union. *Journal of Traumatic Stress, 31*(6), 805–815.https://doi.org/10.1002/jts.22346
+Alessi, E. J., Kahn, S., Woolner, L., & Van Der Horn, R. (2018). Traumatic stress among sexual and gender minority refugees from the Middle East, North Africa, and Asia who fled to the European Union. *Journal of Traumatic Stress, 31*(6), 805–815. https://doi.org/10.1002/jts.22346
 
 Ashley, F. (2019). Gatekeeping hormone replacement therapy for transgender patients is dehumanising. *Journal of Medical Ethics, 45*(7), 480–482. https://doi.org/10.1136/medethics-2018-105293
 
@@ -20,11 +20,11 @@ Crenshaw, K. (1989). Demarginalizing the intersection of race and sex: A Black f
 
 Diemer, E. W., Grant, J. D., Munn-Chernoff, M. A., Patterson, D. A., & Duncan, A. E. (2015). Gender identity, sexual orientation, and eating-related pathology in a national sample of college students. *Journal of Adolescent Health, 57*(2), 144–149. https://doi.org/10.1016/j.jadohealth.2015.03.003
 
+El Hayek, S., Kassir, G., Cherro, M., Mourad, M., Soueidy, M., Zrour, C., & Khoury, B. (2023). Mental health of LGBTQ individuals who are Arab or of an Arab descent: A systematic review. *Journal of Homosexuality, 70*(11), 2439–2461. https://doi.org/10.1080/00918369.2022.2060624
+
 Fonrobert, C. E. (2007). Regulating the human body: Rabbinic legal discourse and the making of Jewish gender. In C. E. Fonrobert & M. S. Jaffee (Eds.), *The Cambridge companion to the Talmud and Rabbinic literature* (pp. 270–294). Cambridge University Press.
 
 Grant, J. M., Mottet, L. A., Tanis, J., Harrison, J., Herman, J. L., & Keisling, M. (2011). *Injustice at every turn: A report of the National Transgender Discrimination Survey*. National Center for Transgender Equality and National Gay and Lesbian Task Force.
-
-Hayek, S. E., Kassir, G., Cherro, M., Mourad, M., Soueidy, M., Zrour, C., & Khoury, B. (2022). Mental health of LGBTQ individuals who are Arab or of an Arab descent: A systematic review. *Journal of Homosexuality, 70*(11), 2384–2406.https://doi.org/10.1080/00918369.2022.2060624
 
 Hendricks, M. L., & Testa, R. J. (2012). A conceptual framework for clinical work with transgender and gender nonconforming clients: An adaptation of the minority stress model. *Professional Psychology: Research and Practice, 43*(5), 460–467. https://doi.org/10.1037/a0029597
 
@@ -58,18 +58,18 @@ Singh, A. A. (2013). Transgender youth of color and resilience: Negotiating oppr
 
 Strang, J. F., Kenworthy, L., Dominska, A., Sokoloff, J., Kenealy, L. E., Berl, M., Walsh, K., Menvielle, E., Slesaransky-Poe, G., Kim, K.-E., Luong-Tran, C., Meagher, H., & Wallace, G. L. (2014). Increased gender variance in autism spectrum disorders and attention deficit hyperactivity disorder. *Archives of Sexual Behavior, 43*(8), 1525–1533. https://doi.org/10.1007/s10508-014-0285-3
 
-Strang, J. F., Powers, M. D., Knauss, M., Sibarium, E., Leibowitz, S. F., Kenworthy, L., Sadikova, E., Wyss, S., Willing, L., Caplan, R., Pervez, N., Nowak, J., Gohari, D., Gomez-Lobo, V., Call, D., & Anthony, L. G. (2018). “They thought it was an obsession”: Systematic review and clinical consensus guidelines for misdiagnosis of autism and gender dysphoria. *Journal of Clinical Child & Adolescent Psychology, 47*(6), 901–915. https://doi.org/10.1080/15374416.2018.1496439
+Strang, J. F., Powers, M. D., Knauss, M., Sibarium, E., Leibowitz, S. F., Kenworthy, L., Sadikova, E., Wyss, S., Willing, L., Caplan, R., Pervez, N., Nowak, J., Gohari, D., Gomez-Lobo, V., Call, D., & Anthony, L. G. (2018). “They thought it was an obsession”: Trajectories and perspectives of autistic transgender and gender-diverse adolescents. *Journal of Autism and Developmental Disorders, 48*(12), 4039–4055. https://doi.org/10.1007/s10803-018-3723-6
 
 Testa, R. J., Habarth, J., Peta, J., Balsam, K., & Bockting, W. (2015). Development of the Gender Minority Stress and Resilience Measure. *Psychology of Sexual Orientation and Gender Diversity, 2*(1), 65–77. https://doi.org/10.1037/sgd0000081
 
 van der Miesen, A. I. R., Hurley, H., & de Vries, A. L. C. (2016). Gender dysphoria and autism spectrum disorder: A narrative review. *International Review of Psychiatry, 28*(1), 70–80. https://doi.org/10.3109/09540261.2015.1111199
 
-Walters, K. L., Evans-Campbell, T., Simoni, J. M., Stately, A., & Balsam, K. F. (2006). “My spirit in my heart”: Identity experiences and challenges among American Indian Two-Spirit women. *Journal of Lesbian Studies, 10*(1–2), 125–149. https://doi.org/10.1300/J155v10n01_07
+Walters, K. L., Evans-Campbell, T., Simoni, J. M., Ronquillo, T., & Bhuyan, R. (2006). “My spirit in my heart”: Identity experiences and challenges among American Indian Two-Spirit women. *Journal of Lesbian Studies, 10*(1–2), 125–149. https://doi.org/10.1300/J155v10n01_07
 
 Warrier, V., Greenberg, D. M., Weir, E., Buckingham, C., Smith, P., Lai, M.-C., Allison, C., & Baron-Cohen, S. (2020). Elevated rates of autism, other neurodevelopmental and psychiatric diagnoses, and autistic traits in transgender and gender-diverse individuals. *Nature Communications, 11*, 3959. https://doi.org/10.1038/s41467-020-17794-1
 
-White Hughto, J. M., Reisner, S. L., & Pachankis, J. E. (2015). Transgender stigma and health: A critical review of stigma determinants, mechanisms, and interventions. *Social Science & Medicine, 147*, 222–231. https://doi.org/10.1016/j.socscimed.2015.11.010
-
 White, M., & Epston, D. (1990). *Narrative means to therapeutic ends*. W. W. Norton.
+
+White Hughto, J. M., Reisner, S. L., & Pachankis, J. E. (2015). Transgender stigma and health: A critical review of stigma determinants, mechanisms, and interventions. *Social Science & Medicine, 147*, 222–231. https://doi.org/10.1016/j.socscimed.2015.11.010
 
 Wilson, A. (1996). How we find ourselves: Identity development and Two-Spirit people. *Harvard Educational Review, 66*(2), 303–318. https://doi.org/10.17763/haer.66.2.n551658577h927h4

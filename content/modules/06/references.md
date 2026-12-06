@@ -16,9 +16,9 @@ James, S. E., Herman, J. L., Rankin, S., Keisling, M., Mottet, L., & Anafi, M. (
 
 Klein, A., & Golub, S. A. (2016). Family rejection as a predictor of suicide attempts and substance misuse among transgender and gender nonconforming adults. *LGBT Health, 3*(3), 193–199. https://doi.org/10.1089/lgbt.2015.0111
 
-Meyer, I. H. (2003). Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations: Conceptual issues and research evidence. *Psychological Bulletin, 129*(5), 674–697. https://doi.org/10.1037/0033-2909.129.5.674 Klein, A., & Golub, S. A. (2016). Family rejection as a predictor of suicide attempts and substance misuse among transgender and gender nonconforming adults. LGBT Health, 3(3), 193–199. https://doi.org/10.1089/lgbt.2015.0111
+Lee, W. Y., Hobbs, J. N., Hobaica, S., DeChants, J. P., Price, M. N., & Nath, R. (2024). State-level anti-transgender laws increase past-year suicide attempts among transgender and non-binary young people in the USA. *Nature Human Behaviour, 8*(11), 2096–2106. https://doi.org/10.1038/s41562-024-01979-5
 
-Price, M. N., Green, A. E., Dorison, S. H., & Pick, C. J. (2024). State-level anti-transgender laws increase past-year suicide attempts among transgender and non-binary young people in the USA. *Nature Human Behaviour, 8*, 2450–2461. https://doi.org/10.1038/s41562-024-01979-5
+Meyer, I. H. (2003). Prejudice, social stress, and mental health in lesbian, gay, and bisexual populations: Conceptual issues and research evidence. *Psychological Bulletin, 129*(5), 674–697. https://doi.org/10.1037/0033-2909.129.5.674
 
 Restar, A., Layland, E. K., Hughes, L., Dusic, E., Lucas, R., Bambilla, A. J. K., Martin, A., Shook, A., Karrington, B., Schwarz, D., Shimkin, G., Grandberry, V., Xanadu, X., Streed, C. G., Jr., Operario, D., Gamarel, K. E., & Kershaw, T. (2024). Antitrans policy environment and depression and anxiety symptoms in transgender and nonbinary adults. *JAMA Network Open, 7*(8), e2431306. https://doi.org/10.1001/jamanetworkopen.2024.31306
 

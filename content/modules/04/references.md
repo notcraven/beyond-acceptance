@@ -1,7 +1,6 @@
-
 Beischel, W. J., Gauvin, S. E. M., & van Anders, S. M. (2022). “A little shiny gender breakthrough”: Community understandings of gender euphoria. *International Journal of Transgender Health, 23*(3), 274–294. https://doi.org/10.1080/26895269.2021.1915223
 
-Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(Suppl 1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644
+Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(Suppl. 1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644
 
 De Roo, C., Tilleman, K., T’Sjoen, G., & De Sutter, P. (2016). Fertility options in transgender people. *International Review of Psychiatry, 28*(1), 112–119. https://doi.org/10.3109/09540261.2015.1084275
 

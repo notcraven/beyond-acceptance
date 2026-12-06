@@ -24,9 +24,9 @@ Meyer, I. H. (2003). Prejudice, social stress, and mental health in lesbian, gay
 
 Movement Advancement Project. (2024). *Equality maps: Snapshot of LGBTQ equality by state*. https://www.lgbtmap.org/equality-maps
 
-Neimeyer, R. A. (Ed.). (2001). *Meaning reconstruction and the experience of loss*. American Psychological Association. https://doi.org/10.1037/10397-000
-
 Neimeyer, R. A. (2006). Complicated grief and the quest for meaning: A constructivist contribution. *Omega: Journal of Death and Dying, 52*(1), 37–52. https://doi.org/10.2190/EQL1-LN3V-KNYR-18TF
+
+Neimeyer, R. A. (Ed.). (2001). *Meaning reconstruction and the experience of loss*. American Psychological Association. https://doi.org/10.1037/10397-000
 
 Norwood, K. (2013). Grieving gender: Trans-identities, transition, and ambiguous loss. *Communication Monographs, 80*(1), 24–45. https://doi.org/10.1080/03637751.2012.739705
 

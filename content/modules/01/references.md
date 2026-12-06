@@ -18,7 +18,7 @@ Bradford, N. J., Rider, G. N., Catalpa, J. M., Morrow, Q. J., Berg, D. R., Spenc
 
 Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(Suppl. 1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644
 
-Drescher, J. (2010). Transsexualism, gender identity disorder and the DSM. *Journal of Gay & Lesbian Mental Health, 14*(2), 109–122. https://doi.org/10.1080/19359701003609942
+Drescher, J. (2010). Transsexualism, gender identity disorder and the DSM. *Journal of Gay & Lesbian Mental Health, 14*(2), 109–122. https://doi.org/10.1080/19359701003589637
 
 Hendricks, M. L., & Testa, R. J. (2012). A conceptual framework for clinical work with transgender and gender nonconforming clients: An adaptation of the minority stress model. *Professional Psychology: Research and Practice, 43*(5), 460–467. https://doi.org/10.1037/a0029597
 

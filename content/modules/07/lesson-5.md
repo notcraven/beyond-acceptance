@@ -7,7 +7,7 @@
 
 Some transgender clients are thriving. They have transitioned, or chosen not to and found other paths to embodiment; they have support, and they have integrated their identity. They are in therapy for the same reasons cisgender clients are: because life is hard sometimes and therapy helps.
 
-**The clinical task here is straightforward: be a good therapist.** Use the skills from this course as background knowledge that sharpens your clinical ear, and apply them where they fit. A trans client presenting with generalized anxiety deserves the same evidence-based treatment as any client with generalized anxiety: assessment, case conceptualization, and intervention that targets the mechanisms maintaining the anxiety (Barlow et al., 2017).
+**The clinical task here is straightforward: be a good therapist.** Use the skills from this course as background knowledge that sharpens your clinical ear, and apply them where they fit. A trans client presenting with generalized anxiety deserves the same evidence-based treatment as any client with generalized anxiety: assessment, case conceptualization, and intervention that targets the mechanisms maintaining the anxiety (Barlow et al., 2018).
 
 This may sound obvious, yet many clinicians find it hard in practice when they meet their first “well” trans client. Clinicians can struggle when a client doesn’t present the expected clinical picture, and transgender clients describe therapists who assume every trans client brings the same needs (Mizock & Lundquist, 2016). The clinician’s sense of competence was built around their specialized knowledge, so a client who doesn’t need that knowledge can feel like a challenge to their professional identity.
 

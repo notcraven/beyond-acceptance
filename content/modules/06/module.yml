@@ -215,7 +215,7 @@ quiz:
         - text: It reflects a cognitive distortion
         - text: Hormones have heightened their sensitivity
       explanation: The client is responding to the incident plus every one before it. Minority stress gets its power from accumulation.
-    - prompt: What did Price et al. (2024) find about state anti-transgender laws?
+    - prompt: What did Lee et al. (2024) find about state anti-transgender laws?
       options:
         - text: They had no measurable effect outside the groups they named
         - text: They were associated with increases in past-year suicide attempts among transgender and nonbinary young people

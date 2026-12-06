@@ -10,7 +10,7 @@ Bockting, W. O., Miner, M. H., Swinburne Romine, R. E., Hamilton, A., & Coleman,
 
 Cavanaugh, T., Hopwood, R., & Lambert, C. (2016). Informed consent in the medical care of transgender and gender-nonconforming patients. *AMA Journal of Ethics, 18*(11), 1147–1155. https://doi.org/10.1001/journalofethics.2016.18.11.sect1-1611
 
-Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(S1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644
+Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(Suppl. 1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644
 
 Hembree, W. C., Cohen-Kettenis, P. T., Gooren, L., Hannema, S. E., Meyer, W. J., Murad, M. H., Rosenthal, S. M., Safer, J. D., Tangpricha, V., & T’Sjoen, G. G. (2017). Endocrine treatment of gender-dysphoric/gender-incongruent persons: An Endocrine Society clinical practice guideline. *The Journal of Clinical Endocrinology & Metabolism, 102*(11), 3869–3903. https://doi.org/10.1210/jc.2017-01658
 
