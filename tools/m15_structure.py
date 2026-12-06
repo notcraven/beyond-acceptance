@@ -33,7 +33,7 @@ def p1(t):
         head, tail = rest.split(". ", 1)
         body.append(f"    {num}. **{head}.** {tail.strip()}")
     t = t.replace(m.group(0), '!!! script "The four-step protocol"\n' + "\n".join(body) + "\n")
-    t = R(t, "“---her son.", "“—her son.")
+    t = R(t, "“---her son.", "“Her daughter—her son.")  # Cort’s doc edit, synced 2026-12-06
     t = R(t, "No chapter can prevent", "No module can prevent")
     t = R(t, "(Shelton & Delgado-Romero, 2013)", "(Giovanardi et al., 2026; Mizock & Lundquist, 2016)")  # Cort asked for a better-fitting source
     return t
@@ -75,6 +75,7 @@ def p5(t):
     t = R(t, "Avoidance communicayou didn’t notice, or you don’t care. Neither builds trusttes one of two things: you didn’t notice, or you don’t care.",
           "Avoidance communicates one of two things: you didn’t notice, or you don’t care. Neither builds trust.")
     t = R(t, "(dickey & Singh, 2017; Benson, 2013)", "(Singh & dickey, 2017; Benson, 2013)")  # the cited chapter doesn't exist; see notes
+    t = R(t, "is important—though it is—but because", "is important, though it is, but because")  # Cort’s doc edit, synced 2026-12-06
     t = R(t, '!!! quote ""\n    Example“I want', '!!! script "Example"\n    “I want')
     return leads(t, ["Withdrawal", "Deflection", "Testing", "Missed sessions", "Emotional flattening", "Direct feedback"])
 

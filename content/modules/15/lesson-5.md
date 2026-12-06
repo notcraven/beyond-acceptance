@@ -77,7 +77,7 @@ If the client tells you how the rupture affected them, listen. Fully. Without de
 
 For many transgender clients, this is a rare and powerful experience. They have been harmed by professionals before. They have rarely had those professionals sit still and listen to the impact without explaining it away. If you can do this (if you can hear “That hurt” without immediately responding “But I didn’t mean to”), you are doing something therapeutically significant. **You are modeling that harm can be named, held, and repaired.** That accountability doesn’t require defensiveness. That a relationship can survive a mistake.
 
-This, incidentally, may be one of the most valuable things you do in the entire therapeutic relationship. Not because the content of the repair is important—though it is—but because the process of the repair teaches the client something about what healthy accountability looks like.
+This, incidentally, may be one of the most valuable things you do in the entire therapeutic relationship. Not because the content of the repair is important, though it is, but because the process of the repair teaches the client something about what healthy accountability looks like.
 
 Many of your clients are navigating relationships where accountability is absent: family members who refuse to acknowledge harm, employers who deflect, systems that gaslight. Watching their therapist take responsibility and listen can be profoundly corrective. The therapeutic relationship itself becomes a model of how relational repair can function (Safran & Muran, 2000).
 

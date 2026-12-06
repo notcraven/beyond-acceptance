@@ -22,7 +22,7 @@ Of all the topics in this module, the gender dysphoria diagnosis requires the mo
 
 ### What the Diagnosis Is
 
-Gender dysphoria (F64.0 in the ICD-10; the ICD-11 has reclassified it as “gender incongruence” under conditions related to sexual health rather than mental disorders) is a clinical diagnosis describing distress that arises from the incongruence between a person’s gender identity and their sex assigned at birth. It replaced the earlier diagnosis of “gender identity disorder” (GID), a change that represented a significant conceptual shift (American Psychiatric Association [APA], 2013): the distress, not the identity, became the clinical focus.
+Gender dysphoria (F64.0 in the ICD-10; the ICD-11 has reclassified it as “gender incongruence” under conditions related to sexual health rather than mental disorders) is a clinical diagnosis describing distress that arises from the incongruence between a person’s gender identity and their sex assigned at birth (American Psychiatric Association, 2022). It replaced the earlier diagnosis of “gender identity disorder” (GID), a change that represented a significant conceptual shift (American Psychiatric Association [APA], 2013): the distress, not the identity, became the clinical focus.
 
 This distinction matters. Being transgender isn’t a mental illness. Gender dysphoria (the distress that can accompany being transgender in a body or social context that doesn’t align with one’s identity) is a clinical condition that may warrant treatment. **The diagnosis exists to name the distress, not to pathologize the identity.**
 

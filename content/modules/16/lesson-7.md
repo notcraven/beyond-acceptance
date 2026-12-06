@@ -5,7 +5,7 @@
     - Each mismatch can force a disclosure to a stranger.
     - A “minor logistical problem” can be an identity-level confrontation.
 
-Because each document is governed by a different agency with different requirements and different timelines, most transgender clients experience a period (sometimes months, sometimes permanently) where their documents don’t match each other. Their driver’s license says one name and one gender; their birth certificate says another; their Social Security record says a third. This patchwork creates practical problems that spill into the therapy room.
+Because each document is governed by a different agency with different requirements and different timelines, most transgender clients experience a period (sometimes months, sometimes permanently) where their documents don’t match each other (James et al., 2016). Their driver’s license says one name and one gender; their birth certificate says another; their Social Security record says a third. This patchwork creates practical problems that spill into the therapy room.
 
   - Employment verification failures when the name on the application doesn’t match the Social Security record
   - Insurance claim denials when the gender marker on the insurance card doesn’t match the gender marker in the provider’s system

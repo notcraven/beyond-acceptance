@@ -22,6 +22,8 @@ Hembree, W. C., Cohen-Kettenis, P. T., Gooren, L., Hannema, S. E., Meyer, W. J.,
 
 Hendricks, M. L., & Testa, R. J. (2012). A conceptual framework for clinical work with transgender and gender nonconforming clients: An adaptation of the minority stress model. *Professional Psychology: Research and Practice, 43*(5), 460–467. https://doi.org/10.1037/a0029597
 
+James, S. E., Herman, J. L., Durso, L. E., & Heng-Lehtinen, R. (2024). *Early insights: A report of the 2022 U.S. Transgender Survey*. National Center for Transgender Equality. https://ustranssurvey.org/
+
 James, S. E., Herman, J. L., Rankin, S., Keisling, M., Mottet, L., & Anafi, M. (2016). *The report of the 2015 U.S. Transgender Survey.* National Center for Transgender Equality. https://transequality.org/sites/default/files/docs/usts/USTS-Full-Report-Dec17.pdf
 
 Litz, B. T., Stein, N., Delaney, E., Lebowitz, L., Nash, W. P., Silva, C., & Maguen, S. (2009). Moral injury and moral repair in war veterans: A preliminary model and intervention strategy. *Clinical Psychology Review, 29*(8), 695–706. https://doi.org/10.1016/j.cpr.2009.07.003
@@ -35,8 +37,6 @@ Movement Advancement Project & The Trevor Project. (2025). *LGBTQ policy spotlig
 National Association of Social Workers. (2015). *Sexual orientation change efforts (SOCE) and conversion therapy with lesbians, gay men, bisexuals, and transgender persons* [Position statement]. https://www.socialworkers.org
 
 National Association of Social Workers. (2021). *NASW code of ethics.* https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English
-
-National Center for Transgender Equality. (2024). *2022 U.S. Transgender Survey: Early insights*. https://transequality.org/sites/default/files/2024-02/2022%20USTS%20Early%20Insights%20Report.pdf
 
 Reed, G. M., Drescher, J., Krueger, R. B., Atalla, E., Cochran, S. D., First, M. B., Cohen-Kettenis, P. T., Arango-de Montis, I., Parish, S. J., Cottler, S., Briken, P., & Saxena, S. (2016). Disorders related to sexuality and gender identity in the ICD-11: Revising the ICD-10 classification based on current scientific evidence, best clinical practices, and human rights considerations. *World Psychiatry, 15*(3), 205–221. https://doi.org/10.1002/wps.20354
 

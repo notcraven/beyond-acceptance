@@ -47,6 +47,7 @@ def p1(t):
     t = "## The Diagnostic and Political Landscape\n\n" + t
     t = box(t, "### Clinical Note: Informed Consent for Diagnosis", "note", "Clinical Note: Informed Consent for Diagnosis", 1)
     t = R(t, "\n\n“I want to talk with you about diagnosis.", '\n\n!!! script "In session"\n    “I want to talk with you about diagnosis.')
+    t = R(t, "their sex assigned at birth. It replaced", "their sex assigned at birth (American Psychiatric Association, 2022). It replaced")  # Cort: cite the uncited references
     return t
 
 
@@ -120,6 +121,7 @@ def p6(t):
 def p7(t):
     t = R(t, "### The Patchwork Problem: When Documents Disagree", "## The Patchwork Problem: When Documents Disagree")
     t = R(t, "  - euphoria. Research", "  - Euphoria. Research")
+    t = R(t, "where their documents don’t match each other.", "where their documents don’t match each other (James et al., 2016).")  # Cort: cite the uncited references
     t = leads(t, ["Euphoria.", "Grief.", "Rage.", "Flatness."])
     t = R(t, "within the grief framework from Module 7 and", "within the grief framework from Module 8 and")  # old Chapter 7 = Module 8
     t = R(t, '!!! quote ""\n    *Legal transition is where', '!!! takeaway ""\n    *Legal transition is where')
@@ -146,7 +148,7 @@ def p8(t):
 
 def p9(t):
     t = R(t, "regret rates for gender-affirming medical interventions are low, typically in the range of 1–3% (Bustos et al., 2021), and many of those",
-          "regret rates for gender-affirming surgery are low: a meta-analysis of 27 studies and 7,928 patients found a pooled regret prevalence of about 1% (Bustos et al., 2021). Many of those")
+          "regret rates for gender-affirming surgery are low: a meta-analysis of 27 studies and 7,928 patients found a pooled regret prevalence of about 1% (Bustos et al., 2021). In the 2022 U.S. Transgender Survey, 98% of respondents receiving hormone therapy said it made them more satisfied with their lives (James et al., 2024). Many of those")
     t = leads(t, ["External pressures.", "Evolving understanding of identity.", "Dissatisfaction with outcomes.",
                   "Nonbinary identity refinement.",
                   "Don’t treat detransition as a failure of previous care or as evidence that the client was “wrong.”",
