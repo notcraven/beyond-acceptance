@@ -1,0 +1,286 @@
+number: 19
+part: 5
+title: The Body as Canvas
+subtitle: Appearance, adornment, and embodiment beyond medical transition
+time: About 80 to 125 minutes (45 to 75 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Describe the daily safety-versus-authenticity calculation and explain why contextual dressing is risk management.
+  - Explain the clinical significance of binding, tucking, packing, padding, and clothing without asking for unnecessary detail.
+  - Respond to hair-related distress, or affirmation, by following the client’s meaning instead of a predicted one.
+  - Apply the cisgender comparison test before raising a concern about a transgender client’s appearance.
+  - Recognize presentation labor as a chronic stressor that can look like depression or anxiety.
+  - Use open assessment questions to explore embodiment, mirror experiences, and joy as clinical material.
+
+opening: |
+  Skye hasn’t started hormones. He isn’t sure he wants to. But he spent forty-five minutes that morning learning to tie a half-Windsor knot from a YouTube video, and when he looked in the mirror, he felt (for the first time in months) like he recognized the person looking back.
+
+  When he arrives for his session, his therapist notices something different but can’t name what it is. “You seem lighter today,” she says.
+
+  “I wore a tie,” Skye says. Then, quieter: “I know that sounds stupid.”
+
+  It does not sound stupid. It sounds like a person who just found a way to see himself. The clinician who understands what just happened has clinical material. The one who sees a wardrobe change has missed it entirely.
+
+lessons:
+  - slug: lesson-1
+    title: The daily negotiation of embodiment
+    summary: Why embodiment matters beyond medical milestones, safety versus authenticity, the morning mirror, and seasonal shifts.
+    check:
+      prompt: Dex dresses in khakis at work and in clothes that feel like theirs at home. What does the module say about this?
+      options:
+        - text: It suggests their identity isn’t consistent yet
+          feedback: Dex is the same person at work and at home. Consistency isn’t the clinical question.
+        - text: It’s risk management, and the question is what managing the gap costs them
+          feedback: Contextual dressing is a survival strategy with a real cognitive and emotional cost.
+          correct: true
+        - text: It’s a sign of depression
+          feedback: The fatigue Dex reports comes from maintaining two presentations every day.
+  - slug: lesson-2
+    title: Clothing and presentation
+    summary: Binding, tucking, packing, and padding, and the symbolic weight of clothing.
+    check:
+      prompt: When is it appropriate to ask a client about the mechanics of binding or tucking?
+      options:
+        - text: When the information is clinically relevant, such as pain from unsafe binding
+          feedback: The three-question test from Module 15 applies.
+          correct: true
+        - text: Whenever you’re curious, since it builds rapport
+          feedback: Curiosity about how these practices work can quickly become voyeurism.
+        - text: Never
+          feedback: Physical harm from unsafe practices is a clinical concern you need to know about.
+  - slug: lesson-3
+    title: Hair, part one
+    summary: Why hair carries outsized significance, and transmasculine clients’ experiences of facial hair and hair loss.
+    check:
+      prompt: A transmasculine client is distressed about thinning hair two years into testosterone. What fits the module’s guidance?
+      options:
+        - text: “Lots of men deal with this.”
+          feedback: It’s true, and it misses the emotional specificity of his experience.
+        - text: “This is a real loss. What does it mean to you?”
+          feedback: Acknowledging the complexity comes before normalizing.
+          correct: true
+        - text: Recommend finasteride
+          feedback: That’s a medical decision for his prescriber. The emotional dimensions belong in your office.
+  - slug: lesson-4
+    title: Hair, part two
+    summary: Transfeminine clients and facial and scalp hair, and two clients who shaved their heads.
+    check:
+      prompt: What was Danielle’s therapist’s error?
+      options:
+        - text: Noticing the haircut at all
+          feedback: Noticing was fine. The problem was what she did with her assumption.
+        - text: Treating a shaved head as possible evidence that Danielle’s identity was in question
+          feedback: She tied Danielle’s gender to a narrow standard of appearance.
+          correct: true
+        - text: Not recommending hair restoration
+          feedback: Danielle had already decided what she wanted.
+  - slug: lesson-5
+    title: Assumptions and the client’s experience
+    summary: Why two vignettes, the asymmetry of the errors, the cisgender comparison test, and when knowledge becomes assumption.
+    check:
+      prompt: What is the cisgender comparison test?
+      options:
+        - text: Asking whether you would raise the same concern with a cisgender client making the same choice
+          feedback: If not, examine the assumption driving the question.
+          correct: true
+        - text: Comparing a trans client’s appearance with a cisgender person’s
+          feedback: The test examines the clinician’s question, not the client’s appearance.
+        - text: Asking a cisgender colleague for a second opinion
+          feedback: The test is a self-check you can run before you speak.
+  - slug: lesson-6
+    title: Adornment and embodiment without medical transition
+    summary: Modification as reclamation, makeup, cultural context, and supporting clients who don’t pursue medical transition.
+    check:
+      prompt: A nonbinary client uses haircuts, layering, and bold accessories and doesn’t want hormones. How should you understand this?
+      options:
+        - text: As a preliminary stage before real transition
+          feedback: Medical transition isn’t the destination, with everything else as the waiting room.
+        - text: As embodiment work that deserves full clinical support
+          feedback: Presentation-based strategies are forms of identity work.
+          correct: true
+        - text: As coping mechanisms to work through in therapy
+          feedback: Calling them coping while calling hormones “real transition” creates a hierarchy worth examining.
+  - slug: lesson-7
+    title: Presentation labor, the mirror, and joy
+    summary: The cost of presentation labor, movement and gendered spaces, the mirror as clinical territory, and joy in the details.
+    check:
+      prompt: A trans client says they’re “tired for no reason.” What should you consider?
+      options:
+        - text: Presentation labor may be part of the reason
+          feedback: Constant small calculations add up to chronic cognitive and emotional load.
+          correct: true
+        - text: Low motivation
+          feedback: Fatigue from presentation labor can look like low motivation.
+        - text: A medication side effect only
+          feedback: Rule out medical causes, and consider the daily load of presentation too.
+  - slug: lesson-8
+    title: A clinical framework for embodiment
+    summary: Notice and name, follow the client’s language, distinguish dysphoria from dissatisfaction, assessment questions, and holding grief and agency.
+    check:
+      prompt: One client says “I feel like myself in this.” Another says “I can pass in this.” What’s the difference?
+      options:
+        - text: The first is about internal congruence; the second is about social legibility
+          feedback: Both matter, and they point to different therapeutic needs.
+          correct: true
+        - text: There’s no meaningful difference
+          feedback: Following the client’s language shows you what they need.
+        - text: The second client is further along in transition
+          feedback: Neither phrase tells you where a client is in transition.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: The tie
+      setup: A client arrives looking lighter than usual. He mentions he wore a tie today, then says, “I know that sounds stupid.”
+      options:
+        - text: “It doesn’t sound stupid. What was it like to see yourself in it?”
+          feedback: This treats the moment as clinical material and invites the embodied experience.
+          best: true
+        - text: “Nice. So, how was your week?”
+          feedback: Moving on misses a moment of recognition the client just offered you.
+        - text: “Are you thinking about starting testosterone?”
+          feedback: Jumping to medical transition treats the tie as a step toward something else.
+    - title: The new look
+      setup: A trans woman who spent sessions grieving her thinning hair arrives with her head shaved, smiling.
+      options:
+        - text: Ask whether this reflects ambivalence about her transition
+          feedback: This ties her identity to a standard of appearance you wouldn’t apply to a cisgender woman.
+        - text: “I notice a change. What’s it been like?”
+          feedback: An open question lets her tell you what it means.
+          best: true
+        - text: Say nothing to avoid seeming intrusive
+          feedback: Ignoring a change she clearly feels good about can communicate that you don’t see her.
+    - title: Summer dread
+      setup: A transmasculine client who binds says he’s been withdrawing from friends as the weather warms.
+      options:
+        - text: Treat it as a worsening of depression
+          feedback: Seasonal shifts in embodiment can produce a predictable grief cycle.
+        - text: Explore how summer affects binding, clothing, and the activities he’s been avoiding
+          feedback: Naming the seasonal pattern lets you plan for it together.
+          best: true
+        - text: Encourage him to go swimming with friends anyway
+          feedback: Pushing exposure without understanding the stakes can backfire.
+    - title: Embodiment at intake
+      setup: You’re revising your intake questions to include embodiment.
+      options:
+        - text: “How would you describe your relationship with your body right now?”
+          feedback: Open enough to avoid presumption and specific enough to signal that embodiment matters.
+          best: true
+        - text: “Do you bind or tuck?”
+          feedback: Asking about practices before you have a reason risks voyeurism.
+        - text: Skip it unless the client raises their body
+          feedback: Many clients won’t raise it unless you open the door.
+    - title: The boots
+      setup: A client spends ten minutes describing how amazing she felt in a new pair of boots. You feel the urge to steer toward deeper material.
+      options:
+        - text: Redirect to the trauma work you planned
+          feedback: Redirecting tells her that her joy isn’t clinically important.
+        - text: Ask what it felt like in her body and what it tells her about what she needs
+          feedback: This turns a nice moment into clinical material about what’s working.
+          best: true
+        - text: Compliment her style and move on
+          feedback: Warm, and it misses the chance to explore the euphoria.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: Where does most of a transgender person’s relationship with their body play out?
+      options:
+        - text: In ordinary moments like getting dressed and looking in the mirror
+          correct: true
+        - text: In medical appointments
+        - text: In therapy sessions
+      explanation: Clinicians who track only medical milestones miss where identity is actively constructed.
+    - prompt: How should you understand a client who dresses differently at work and at home?
+      options:
+        - text: As risk management with a real cognitive and emotional cost
+          correct: true
+        - text: As inconsistency in their identity
+        - text: As pathological compartmentalization
+      explanation: The clinical question is what managing the gap costs the client.
+    - prompt: What did the largest study of chest binding find?
+      options:
+        - text: Over 97% of participants reported at least one negative outcome they attributed to binding
+          correct: true
+        - text: Binding has no physical effects
+        - text: Most participants stopped binding because of pain
+      explanation: Peitzmeier et al. (2017) surveyed 1,800 people who had bound.
+    - prompt: Why can finasteride involve a difficult choice for transmasculine clients?
+      options:
+        - text: It blocks DHT, which drives both hair loss and some masculinizing changes
+          correct: true
+        - text: It lowers testosterone levels
+        - text: It isn’t available to transgender patients
+      explanation: A client may weigh hair preservation against the pace of other changes, such as facial hair.
+    - prompt: What did Bradford et al. (2021) find about hair removal among transfeminine people?
+      options:
+        - text: It’s the most commonly pursued gender-affirming medical intervention
+          correct: true
+        - text: It’s a purely cosmetic choice
+        - text: It has no relationship to well-being
+      explanation: The study links hair removal to lower distress and greater well-being.
+    - prompt: Marcus shaves his thinning hair and feels euphoric. Danielle shaves hers after months of grief. What’s the lesson?
+      options:
+        - text: The same change can mean dysphoria or euphoria, so ask before assuming
+          correct: true
+        - text: Shaving one’s head is always affirming
+        - text: Hair loss is always a source of grief
+      explanation: Meaning lives in the client’s experience, which can’t be predicted from outside.
+    - prompt: When does clinical knowledge become clinical assumption?
+      options:
+        - text: When it’s applied to a client who has given no reason to apply it
+          correct: true
+        - text: When it comes from research
+        - text: When the clinician shares it with the client
+      explanation: Population-level awareness prepares you to listen. It doesn’t replace listening.
+    - prompt: How should you view a client’s presentation strategies when they don’t pursue medical transition?
+      options:
+        - text: As embodiment work deserving full clinical support
+          correct: true
+        - text: As a waiting room before real transition
+        - text: As evidence they aren’t really trans
+      explanation: The client’s path is theirs to determine.
+    - prompt: What health consequences did restroom avoidance produce in Herman’s (2013) survey?
+      options:
+        - text: Dehydration and urinary tract and kidney infections
+          correct: true
+        - text: None
+        - text: Only social withdrawal
+      explanation: Restricting fluids and avoiding restrooms are stress responses with physical costs.
+    - prompt: How should you respond when a client reports a moment of embodiment joy?
+      options:
+        - text: Follow it, asking what it felt like and what it tells them about what they need
+          correct: true
+        - text: Redirect to the presenting problem
+        - text: Note it briefly and move on
+      explanation: Gender euphoria is clinical data about what’s working.
+
+case_return:
+  intro: Skye wore a tie and felt, for the first time in months, like he recognized himself. Return to that session.
+  questions:
+    - What would you say after “I know that sounds stupid” to open the moment instead of closing it?
+    - How would you explore what the tie means to Skye without steering him toward or away from hormones?
+    - What might this moment tell you about Skye’s treatment planning and identity exploration?
+
+takeaways:
+  - Most embodiment work happens in ordinary moments. Getting dressed and looking in the mirror are clinical material.
+  - Contextual dressing is risk management, and presentation labor is a chronic stressor.
+  - Hair carries outsized significance. Hold grief, pride, or both, and follow the client’s meaning.
+  - Before voicing a concern about appearance, ask whether you’d raise it with a cisgender client.
+  - Embodiment without medical transition is the work itself and deserves full support.
+  - Embodiment joy is data. Ask about it and follow it.
+
+closing: |
+  The body is the most immediate site of identity work. Every transgender client negotiates embodiment daily through clothing, grooming, adornment, and presentation, and those choices carry clinical weight whether or not the client is pursuing medical transition. The daily calculation of safety versus authenticity, the mirror as a site of dysphoria or recognition, the emotional significance of hair, the cumulative toll of presentation labor, and the quiet moments of embodiment joy are all clinical material that competent practitioners learn to notice, name, and explore.
+
+  This module is the foundation of Part Five because the body is where identity work begins: not in a clinic, not on a screen, but in the private, daily, ongoing relationship between a person and their physical self. The modules that follow expand outward from here: creative expression, digital spaces, and interactive media. But the body comes first, because the body is always there.
+
+reflection:
+  intro: These questions are for individual reflection or group discussion. They don’t have right answers.
+  questions:
+    - When was the last time a client mentioned a change in their appearance or presentation? How did you respond, and what might you do differently now?
+    - Consider your own daily experience of getting dressed. How much cognitive energy does it require? Now imagine that every clothing choice also involves a safety assessment and an identity negotiation. What would that add to your morning?
+    - How do you currently ask about embodiment in session? Do your intake questions or ongoing assessments include anything about the client’s relationship with their physical appearance and daily presentation?
+    - Think about the concept of “presentation labor.” How might recognizing this as a form of chronic stress change the way you conceptualize a transgender client’s fatigue, irritability, or social withdrawal?
+    - When a client expresses joy about an aspect of their appearance (a new hairstyle, a piece of clothing, a change in how they carry themselves), how comfortable are you spending session time exploring that joy? What, if anything, makes you want to redirect to “deeper” material?
