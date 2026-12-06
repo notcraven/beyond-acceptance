@@ -21,9 +21,9 @@ SKIP_CLASSES = {"lesson-end", "meta", "lc-min", "lc-n"}
 
 # How certain strings should sound. Changing this list regenerates the affected audio.
 SAY = [
-    (r"LGBTQIA2S\+", "LGBTQIA2S plus"),
-    (r"LGBTQIA\+", "LGBTQIA plus"),
-    (r"LGBTQ\+", "LGBTQ plus"),
+    (r"LGBTQIA2S\+", "L-G-B-T-Q-I-eigh 2 S plus"),
+    (r"LGBTQIA\+", "L-G-B-T-Q-I-eigh plus"),
+    (r"LGBTQ\+", "L-G-B-T-Q plus"),
     (r"\bN/A\b", "N A"),
     (r"\be\.g\.,?", "for example,"),
     (r"\bi\.e\.,?", "that is,"),
@@ -37,7 +37,31 @@ SAY = [
     (r"\bDSM-III\b", "D S M 3"),
     (r"\bDSM-II\b", "D S M 2"),
     (r"\bICD-(\d+)\b", r"I C D \1"),
+    (r"\bD&D\b", "D and D"),
+    (r"\bGnRH\b", "G-N-R-H"),
+    (r"\bfMRI\b", "F-M-R-I"),
 ]
+
+# Abbreviations people say as words. Every other all-caps abbreviation is read letter by letter.
+SAY_AS_WORD = {
+    "ACT": "act", "AIDS": "aids", "JAMA": "Jama", "SAGE": "Sage", "ZIP": "zip",
+    "PFLAG": "P-flag", "SAMHSA": "Samsa", "WPATH": "W-path",
+}
+
+
+def _letters(m):
+    """APA -> A-P-eigh, EMDR -> E-M-D-R, LPCs -> L-P-C’s, PCL-5 -> P-C-L-5.
+    Kokoro reads hyphen-joined capitals as letter names; a non-initial A needs "eigh"
+    or it comes out as the article "uh", and a plural s needs an apostrophe or it drops."""
+    word, plural = m.group(1), m.group(2)
+    if word in SAY_AS_WORD:
+        return SAY_AS_WORD[word] + ("’s" if plural else "")
+    spelled = "-".join("eigh" if (c == "A" and i) else c for i, c in enumerate(word))
+    return spelled + ("’s" if plural else "")
+
+
+def _abbreviations(text):
+    return re.sub(r"\b([A-Z]{2,})(s?)\b", _letters, text)
 
 
 ONES = ["", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten", "eleven", "twelve",
@@ -82,6 +106,7 @@ def speakable(text):
     text = re.sub(r"\s+", " ", text).strip()
     for pat, rep in SAY:
         text = re.sub(pat, rep, text)
+    text = _abbreviations(text)
     text = _years(text)
     return re.sub(r"\s+", " ", text).strip()
 
