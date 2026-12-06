@@ -39,7 +39,7 @@ parts:
       - {number: 15, title: When You Mess Up, subtitle: "(And you will)", live: true}
       - {number: 16, title: The Diagnostic and Political Landscape, subtitle: "When clinical decisions become political targets", live: true}
       - {number: 17, title: Advocacy as Professional Practice, subtitle: "Micro, meso, and macro advocacy for clinicians", live: true}
-      - {number: 18, title: Taking Care of Yourself While Doing This Work, subtitle: "Sustainable practice for the long haul"}
+      - {number: 18, title: Taking Care of Yourself While Doing This Work, subtitle: "Sustainable practice for the long haul", live: true}
   - number: 5
     title: Identity Beyond the Therapy Room
     blurb: Embodiment, creative expression, digital life, and games as places where identity work happens.

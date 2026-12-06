@@ -1,0 +1,281 @@
+number: 18
+part: 4
+title: Taking Care of Yourself While Doing This Work
+subtitle: Sustainable practice for the long haul
+time: About 70 to 105 minutes (35 to 55 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Identify the four structural costs of being the only affirming clinician in a practice and where each shows up in your own work.
+  - Explain why individual self-care is insufficient when the sources of depletion are organizational, and name one structural change to advocate for.
+  - Place a supervisee on the four-stage readiness framework and choose a supervisory response that fits their stage.
+  - Respond to a supervisee whose beliefs conflict with affirming care using language that names the professional standard and centers the client.
+  - Set a boundary around educational labor or personal questions using professional language.
+  - Build a plan for using supervision, consultation, and community to process the political environment’s effect on you.
+
+opening: |
+  Tanya sits in her own therapist’s office on a Tuesday evening, still in the blazer she wore to work. She has been the only openly trans clinician at her group practice for three years. She is the one colleagues come to when they get a new transgender client and aren’t sure what to do. She is the one who rewrote the intake forms, who pushed for the practice to update its website language, who spent her own time building a resource list for the front desk.
+
+  She is also the one who fields questions during lunch that feel more like consultations she should be billing for. The one who absorbs the impact when a colleague misgenders a client in a staffing meeting and no one else notices. The one who sits with the particular weight of knowing that the political news her colleagues scroll past on their phones is about her life, her body, her rights.
+
+  “I’m exhausted,” she says.
+
+  Her therapist asks what she means.
+
+  “I mean all of it. I love this work. I believe in this work. But I am so tired of being the only one doing it.”
+
+lessons:
+  - slug: lesson-1
+    title: The cost of being the only one
+    summary: Why the exhaustion is structural, and the four costs of being the only one, from tokenization to vicarious stress.
+    check:
+      prompt: Why is boundary erosion hard to notice?
+      options:
+        - text: Each individual request is reasonable
+          feedback: The problem is the accumulation of requests in a system with no other structures to absorb them.
+          correct: true
+        - text: It only affects clinicians early in their careers
+          feedback: It affects whoever becomes the recognized expert, at any career stage.
+        - text: Colleagues deliberately hide their requests
+          feedback: Most requests are well-meant. That’s part of why the pattern is easy to miss.
+  - slug: lesson-2
+    title: Structural self-care and the supervision gap
+    summary: Distributing the labor, why supervision breaks down for affirming care, and a developmental framework for supervisee readiness.
+    check:
+      prompt: What level of competence does the readiness framework set as the standard for most clinicians?
+      options:
+        - text: Awareness
+          feedback: Awareness is a starting point. Clinicians at this stage haven’t yet worked with transgender clients.
+        - text: Working competence
+          feedback: Providing affirming care, adapting existing skills, and knowing when to consult is the goal for most clinicians.
+          correct: true
+        - text: Specialized expertise
+          feedback: Specialized expertise isn’t required. Reserving trans clients for a few specialists recreates the problem.
+  - slug: lesson-3
+    title: Conflicting beliefs and consultation culture
+    summary: Supervising a clinician whose beliefs conflict with affirming care, and building a practice where asking for help is normal.
+    check:
+      prompt: A supervisee says using a client’s pronouns conflicts with their faith. What is the supervisory task?
+      options:
+        - text: Change the supervisee’s beliefs
+          feedback: Beliefs are theirs. The task is to clarify what professional practice requires.
+        - text: Clarify that affirming care is the professional standard, and protect the client if they can’t provide it
+          feedback: This names the standard, respects the supervisee’s honesty, and centers the client’s welfare.
+          correct: true
+        - text: Treat it as a values difference to respect
+          feedback: Using a client’s pronouns is a clinical behavior. Refusing it is substandard care.
+  - slug: lesson-4
+    title: Training, supervision, and consultation
+    summary: A realistic training arc, supervising transgender clinicians, and keeping questions in consultation.
+    check:
+      prompt: You supervise a transgender clinician in training. What should you avoid?
+      options:
+        - text: Asking them what they need from supervision
+          feedback: Asking is exactly what the module recommends.
+        - text: Directing all transgender clients to them and having them review your intake forms
+          feedback: This turns their identity into the practice’s resource and recreates the cost of being the only one.
+          correct: true
+        - text: Giving them the same foundational training as other clinicians
+          feedback: Lived experience doesn’t replace training, so this is the right approach.
+  - slug: lesson-5
+    title: Consultation, caseloads, and boundaries
+    summary: Formal consultation, caseload composition, and boundary-setting as a clinical skill.
+    check:
+      prompt: Your caseload number looks average, and you’re still depleted. What might explain it?
+      options:
+        - text: Its composition, with more clients facing high complexity and systemic stressors
+          feedback: Raw numbers don’t capture the emotional demands of a skewed caseload.
+          correct: true
+        - text: Poor time management
+          feedback: The demand is real and structural. Scheduling alone won’t fix it.
+        - text: Too little interest in the work
+          feedback: Depletion often comes from caring a great deal in a system that concentrates the load.
+  - slug: lesson-6
+    title: Bearing witness to political harm
+    summary: The news cycle as a clinical stressor, when the political becomes personal, and using supervision and consultation well.
+    check:
+      prompt: Which approach to the news fits this module’s guidance?
+      options:
+        - text: Avoid the news entirely to protect yourself
+          feedback: Your clients are affected by it, so avoiding it entirely leaves you uninformed.
+        - text: Read legislative updates at set times from sources that provide actionable information
+          feedback: Staying informed and staying immersed are different things.
+          correct: true
+        - text: Follow every update as it happens so you’re never caught off guard
+          feedback: A continuous scroll adds the double exposure the module describes.
+  - slug: lesson-7
+    title: The long game
+    summary: Sustaining a career, absorbing setbacks, permission to set limits, and individual practices that support structural change.
+    check:
+      prompt: Why does community outside the therapy room matter clinically?
+      options:
+        - text: It corrects the distress bias that clinical work creates
+          feedback: Without it, you see transgender life mostly through the struggles that bring people to therapy.
+          correct: true
+        - text: It gives you more referral sources
+          feedback: Referrals may follow, and the module’s point is perspective.
+        - text: It replaces the need for supervision
+          feedback: Community and supervision meet different needs.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: The hallway question
+      setup: Between sessions, a colleague stops you and says, “Quick question about my new trans client. Got a minute?” It’s the fourth time this week.
+      options:
+        - text: Answer it, since it’s just one question
+          feedback: Each request is reasonable. The accumulation is what erodes your boundaries.
+        - text: Ask them to bring it to the next consultation group so the whole team benefits
+          feedback: This keeps you helpful and moves the question into a structure that doesn’t depend on you.
+          best: true
+        - text: Tell them you’re tired of being asked
+          feedback: Your frustration is understandable, and this response may damage the relationship without changing the structure.
+    - title: The personal question
+      setup: In a staff meeting, a colleague asks how your own family reacted when you came out as trans, “so we can understand our clients better.”
+      options:
+        - text: Answer fully, since it might help clients
+          feedback: Doing this work professionally isn’t consent to disclose personally.
+        - text: Say you keep your personal experience separate from your professional role and point them to the resources you’ve shared
+          feedback: This sets the boundary warmly and redirects them to the learning they need.
+          best: true
+        - text: Leave the meeting
+          feedback: You can protect your boundary and stay in the room.
+    - title: The supervisee’s faith
+      setup: A supervisee says they can’t use a client’s chosen pronouns because it conflicts with their religious beliefs.
+      options:
+        - text: Debate their beliefs until they change their mind
+          feedback: Changing beliefs isn’t the supervisory task.
+        - text: Name affirming care as the professional standard, ask whether they can provide it, and keep the client from paying the price if they can’t
+          feedback: This validates their honesty, states the standard, and centers the client.
+          best: true
+        - text: Accept it as a values difference
+          feedback: Pronoun use is a clinical behavior. Accepting refusal permits substandard care.
+    - title: One more referral
+      setup: You’re the only affirming clinician in your area with openings. A new referral arrives, and you’re already depleted.
+      options:
+        - text: Take it, since the client may not find anyone else
+          feedback: A client you can’t sustain attention for isn’t being served.
+        - text: Say you can’t take another referral right now, and help connect the client with other options
+          feedback: This is one of the hardest boundaries in the work, and it protects the care you give everyone else.
+          best: true
+        - text: Take it and cut back on your own supervision to make time
+          feedback: Supervision is part of what sustains the work.
+    - title: The legislative session
+      setup: A bill targeting trans healthcare is moving through your state legislature. You notice you’re irritable with colleagues and checking the news between every session.
+      options:
+        - text: Keep it to yourself so you don’t seem unprofessional
+          feedback: Unprocessed distress can reach the therapy room as over-identification or avoidance.
+        - text: Tell your supervisor the session is affecting you and set specific times to read updates
+          feedback: Naming the impact is professional self-awareness, and curating the news keeps you informed without immersion.
+          best: true
+        - text: Stop reading the news until the session ends
+          feedback: Your clients are affected, so you need to stay informed. The goal is choosing how you engage.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What does burnout research say about where depletion comes from?
+      options:
+        - text: Mainly from the work environment, so individual coping isn’t sufficient
+          correct: true
+        - text: Mainly from personal weakness
+        - text: Mainly from a lack of hobbies
+      explanation: Maslach and Leiter frame burnout as a problem of the work environment.
+    - prompt: What is tokenization in a practice with one affirming clinician?
+      options:
+        - text: Colleagues’ learning stops at the point of asking that clinician
+          correct: true
+        - text: The clinician is paid extra for consultation
+        - text: The practice hires more transgender clinicians
+      explanation: Colleagues outsource their discomfort, and one person carries the educational and emotional weight.
+    - prompt: Why can the usual advice about vicarious trauma fall short for transgender clinicians?
+      options:
+        - text: The threat their clients face is also directed at them
+          correct: true
+        - text: Transgender clinicians don’t experience vicarious trauma
+        - text: Their clients’ trauma is always in the past
+      explanation: When the stress is direct, reminding yourself that the client’s experience isn’t yours doesn’t apply.
+    - prompt: What is the single most protective structural change in this module?
+      options:
+        - text: Making sure gender-affirming competence isn’t held by one person
+          correct: true
+        - text: Adding a meditation room to the practice
+        - text: Referring all transgender clients out
+      explanation: Distributing competence spreads the load and removes the practice’s fragile dependence on one clinician.
+    - prompt: What three things does a supervisor need to supervise affirming care effectively?
+      options:
+        - text: Foundational knowledge, honesty about their limits, and a commitment to seeking consultation
+          correct: true
+        - text: Specialized expertise, a transgender identity, and research publications
+        - text: A large caseload, a training certificate, and seniority
+      explanation: A supervisor doesn’t need to be an expert, and they do need these three things.
+    - prompt: Why does a single diversity training fall short?
+      options:
+        - text: Competence develops through repeated exposure, supervised practice, and ongoing learning
+          correct: true
+        - text: Trainings are always inaccurate
+        - text: Clinicians already know everything they need
+      explanation: The training arc runs from foundation through supervised practice to ongoing development.
+    - prompt: What makes a consultation request different from a hallway question?
+      options:
+        - text: It respects the colleague’s expertise and compensates their time
+          correct: true
+        - text: It takes longer
+        - text: It only happens with external consultants
+      explanation: A hallway question treats a colleague’s identity as a free resource.
+    - prompt: Which is a boundary you have the right to set?
+      options:
+        - text: Declining to answer personal questions about your identity in professional settings
+          correct: true
+        - text: Refusing all consultation requests from colleagues
+        - text: Declining to document your sessions
+      explanation: Doing this work professionally isn’t consent to disclose personally.
+    - prompt: How should supervision function for clinicians doing gender-affirming work?
+      options:
+        - text: As space for case management and for processing the emotional toll of the work
+          correct: true
+        - text: Only for case management
+        - text: Only for emotional processing
+      explanation: The supervision table covers five needs, from case management to identity-related dynamics.
+    - prompt: What does the module call the belief that caring deeply means giving endlessly?
+      options:
+        - text: A cognitive distortion that systems may reinforce
+          correct: true
+        - text: The mark of a dedicated clinician
+        - text: A requirement of the ethics codes
+      explanation: Your value is measured by the quality and longevity of your care.
+
+case_return:
+  intro: Tanya is exhausted from three years of being the only one. Walk through her situation again.
+  questions:
+    - Which of the four costs of being the only one can you see in Tanya’s week?
+    - What is one structural change Tanya could ask her practice for, and how might she phrase it?
+    - Where could Tanya process the political news that her colleagues scroll past, apart from her own therapy?
+
+takeaways:
+  - The exhaustion of being the only one is structural, so the response has to be structural too.
+  - Tokenization, emotional labor, boundary erosion, and vicarious stress are predictable costs. Name them.
+  - The best self-care for the only one is to stop being the only one. Distribute competence across the practice.
+  - Supervisors build competence with a developmental framework, clear standards, and a consultation culture.
+  - Boundaries are a clinical skill. Use supervision, consultation, and community to process the political environment.
+  - You’re allowed to set limits. Sustainable service requires a sustained clinician.
+
+closing: |
+  The demands of gender-affirming clinical work are real, cumulative, and frequently invisible to the systems in which clinicians operate. The costs of this work (tokenization, emotional labor, boundary erosion, vicarious stress) are structural problems that require structural solutions: distributing competence across practices, formalizing consultation, managing caseloads intentionally, and setting boundaries as professional practice rather than personal failure (Lipsky & Burk, 2009; Maslach & Leiter, 2016).
+
+  The political environment adds a layer of chronic stress that is particularly acute for transgender and nonbinary clinicians, who experience the same threats their clients bring to therapy (Meyer, 2003). Bearing witness to this political harm is part of the work, and it requires deliberate processing through supervision, personal therapy, and community support.
+
+  Sustainability across a career in this field depends not on endless resilience but on honest assessment of your limits, strategic investment of your energy, and systems that support your own wellbeing as seriously as they support your clients’ care.
+
+  You chose this work because you believe your clients deserve competent, affirming care. They do. And you deserve the conditions that make it possible for you to provide that care without sacrificing yourself in the process. Protecting your capacity is not a retreat from the work. It is the most sustainable form of commitment you can offer.
+
+reflection:
+  intro: The following questions are designed for individual reflection or group discussion. They are not assessment tools. They are invitations to examine your own relationship to this work with the same honesty you bring to clinical self-reflection.
+  questions:
+    - Where in your professional life are you absorbing labor that should be distributed across your organization? What would it take to redistribute it?
+    - When was the last time you set a boundary around your professional labor related to gender-affirming care? What happened? What did you learn?
+    - How are you currently processing the emotional impact of the political environment on your clinical work? Is it sufficient?
+    - "If you are transgender or nonbinary: do you have adequate support systems that are separate from your professional role? If you are cisgender: are you aware of how the political environment affects your transgender colleagues, and what are you doing to share the weight?"
+    - What would sustainability look like for you in this work five years from now? What needs to change between now and then to make that possible?
+    - Are you using supervision and consultation for emotional processing, or only for case management? What would it take to expand how you use those spaces?
+    - When you imagine saying no to the next request for your time and expertise, what emotions arise? What do those emotions tell you about the assumptions you carry about your role?
