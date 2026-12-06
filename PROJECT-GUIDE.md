@@ -2,7 +2,7 @@
 
 Read this first in any new chat about the Beyond Acceptance course site. It covers where everything lives, the decisions already made, how a module gets built, and the traps that have already been hit once.
 
-Last updated: December 4, 2026.
+Last updated: December 5, 2026.
 
 ## What this is
 
@@ -14,7 +14,7 @@ A free, self-paced web course for therapists on affirming care for transgender a
 | --- | --- |
 | Live site (what the tester uses) | https://learn.creativemodecounseling.com/ (the old notcraven.github.io/beyond-acceptance/ address redirects here) |
 | GitHub repo (source of truth for the site) | https://github.com/notcraven/beyond-acceptance, branch `main` |
-| Manuscript (source of the text) | Google Doc "Beyond Acceptance", ID `1C9Ht0VYtvg7eba_qr0H1DyeLCIJV0VmFgErt8GYk57w` |
+| Manuscript (source of the text) | Google Doc "Copy of Beyond Acceptance", ID `1S5amnm_rDSewfEMjuN5orv6kCN1WZqU3IsuoPJK2gqY` (since December 5, 2026; the original, `1C9Ht0VYtvg7eba_qr0H1DyeLCIJV0VmFgErt8GYk57w`, broke and is no longer used) |
 | Claude preview of the site | https://claude.ai/artifact/BvEUKLGMU68PsuHpdZsGNx (artifact slug `586a1bb2-374b-4dc1-8220-0df196d1e825`) |
 | Doc sync baseline | Project doc `claude/sync-baseline-doc-export.md` (the doc as of the last sync) |
 | Saved material for modules | Project doc `claude/saved-material-for-modules.md` |
@@ -27,9 +27,9 @@ The course links back to the practice site from a yellow strip at the top of the
 
 ## Status
 
-- **Live:** Before We Begin, Part One introduction, Module 1 (What You Need to Understand First), Module 2 (Your Ethical Obligations), Module 3 (Making Your Practice Affirming), Part Two introduction, Module 4 (Medical Literacy for Clinicians), Module 5 (Hormones and the Shift in Emotions), Module 6 (The Minority Stress Framework, eight lessons), Module 7 (When Gender Isn’t the Presenting Concern), Part Three introduction, Module 8 (Grief, Loss, and the Meaning of Time, eight lessons), Module 9 (Intersectionality in Practice, nine lessons), Module 10 (Family Systems and Relationship Work, nine lessons), Glossary (60 terms from Appendix A), Practice audit (Appendix C, `practice-audit.html`), My progress page.
-- **In development:** Modules 11 to 22 show placeholder pages.
-- **Site is the master copy for built modules (December 5, 2026).** Cort edits Modules 1 to 10, Before We Begin, the part introductions, the glossary, and the practice audit directly in **Pages CMS** (https://app.pagescms.org, signed in with GitHub). Every save is a commit to `main`, which deploys and regenerates narration. The Google Doc is an archive for those. `SITE_MASTER` in `tools/sync_from_doc.py` makes the sync skip them (`--include-site-master` overrides it, for when Cort asks for doc edits to a built chapter to be pushed. First check `git log` for Pages CMS commits to those files; if there are any, ask before overwriting them. Sync only the chapters he names, using a merged export: the old baseline with just those chapters swapped in. Part Three's introduction sits between Chapters 7 and 8, so swap whole contiguous ranges to avoid duplicating it). Cort's how-to is `EDITING.md` in the repo. Claude no longer does humanizer passes.
+- **Live:** Before We Begin, Part One introduction, Module 1 (What You Need to Understand First), Module 2 (Your Ethical Obligations), Module 3 (Making Your Practice Affirming), Part Two introduction, Module 4 (Medical Literacy for Clinicians), Module 5 (Hormones and the Shift in Emotions), Module 6 (The Minority Stress Framework, eight lessons), Module 7 (When Gender Isn’t the Presenting Concern), Part Three introduction, Module 8 (Grief, Loss, and the Meaning of Time, eight lessons), Module 9 (Intersectionality in Practice, nine lessons), Module 10 (Family Systems and Relationship Work, nine lessons), Module 11 (Across the Lifespan, eight lessons), Glossary (60 terms from Appendix A), Practice audit (Appendix C, `practice-audit.html`), My progress page.
+- **In development:** Modules 12 to 22 show placeholder pages.
+- **Site is the master copy for built modules (December 5, 2026).** Cort edits Modules 1 to 11, Before We Begin, the part introductions, the glossary, and the practice audit directly in **Pages CMS** (https://app.pagescms.org, signed in with GitHub). Every save is a commit to `main`, which deploys and regenerates narration. The Google Doc is an archive for those. `SITE_MASTER` in `tools/sync_from_doc.py` makes the sync skip them (`--include-site-master` overrides it, for when Cort asks for doc edits to a built chapter to be pushed. First check `git log` for Pages CMS commits to those files; if there are any, ask before overwriting them. Sync only the chapters he names, using a merged export: the old baseline with just those chapters swapped in. Part Three's introduction sits between Chapters 7 and 8, so swap whole contiguous ranges to avoid duplicating it). Cort's how-to is `EDITING.md` in the repo. Claude no longer does humanizer passes.
 - **Next up:** Cort revises each unbuilt chapter's voice by hand in the doc, then Claude builds its module from the doc using the recipe below, then adds the module to `SITE_MASTER` and reruns `python tools/make_pages_cms.py` so it appears in the editor. Chapter 4 and 5 references need Cort's review; see `tools/EDITORIAL-NOTES.md` for open flags.
 - **Practice audit:** Module 3 has an extra step, “Your practice audit” (the chapter's 27-item checklist, from `audit:` in its module.yml), and links to the full 68-item Appendix C tool. Both use `templates/_audit.html` and the audit code in `site.js`, and save to `ba-audit-m3` and `ba-audit-full` in localStorage, which Save progress already covers. Any module can add an `audit:` block the same way.
 
@@ -170,6 +170,7 @@ Watch for: the tool reports new reference entries as placed but doesn’t insert
 
 ## Gotchas already hit
 
+- **The original Google Doc broke (December 5, 2026).** A regex replace left “(\1)” where parentheticals and lists had been. Cort made “Copy of Beyond Acceptance” and works there now; use its ID for every export. The sync baseline was replaced with the copy’s export when Module 11 was built.
 - **Editing the Google Doc:** `read_doc` fails (too large), so edits use `replaceAllText` with `writeMode: SUGGEST` and find text that matches exactly once. Send at most about 20 requests per call: a 109-request batch reported “service unavailable” but was applied anyway. After any error, re-export and check before retrying, because `replaceAllText` also matches text inside pending suggested deletions and will duplicate a suggestion. Clinical Note and Caution labels are separated from their text by a line break in the doc, so never include a label in find text. For humanizer passes, build requests with `tools/build_chN.py` (it splits callout boxes at their internal line breaks and simulates pending suggestions), then run `python tools/verify.py chN_rewrite chN_requests.json` to confirm every rewritten paragraph comes out exactly before sending anything; repeated passages elsewhere in the doc can misalign a request.
 
 - **Pages CMS saves and the build:** lessons and references open as Markdown source; each module.yml opens as a form (generated by `tools/make_pages_cms.py`; don't hand-edit `.pages.yml`). An unquoted list item containing ": " is now rejoined by build.py instead of failing. Lesson Markdown runs through the `smarty` extension, so straight quotes typed in the editor are curled. If a build fails on GitHub, the deploy workflow opens a "Site build failed" issue with the error, and the live site keeps the previous version. Before changing content files, `git pull` first: Cort may have edited them in the CMS.
