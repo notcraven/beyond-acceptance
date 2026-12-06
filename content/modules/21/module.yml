@@ -1,0 +1,271 @@
+number: 21
+part: 5
+title: Digital Identity and Online Spaces
+subtitle: When the online self feels most real
+time: About 70 to 110 minutes (35 to 60 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Explain why online spaces function as low-friction rehearsal spaces for gender identity.
+  - Respond to a client’s disclosure of an online name or identity in a way that treats it as real.
+  - Identify the benefits and risks of online community, information, and social media comparison for transgender clients.
+  - Reframe the split-self experience through the minority stress concept of concealment.
+  - Guide parents who believe the internet caused their child’s identity without endorsing that premise or abandoning the client.
+  - Use five clinical questions to explore a client’s digital life while respecting boundaries around their online presence.
+
+opening: |
+  Kai is sixteen and has been seeing their therapist for three months. Today, near the end of session, they mention (almost as an afterthought) that they have been using a different name and pronouns on Discord for six months. Online, in a server with forty other people, everyone knows them as Rowan. They use they/them pronouns there, and no one has questioned it. At school, they are still Kai. Their mother, who is in the waiting room, doesn’t know.
+
+  Kai watches their therapist’s face carefully as they say this. They have seen adults react to this kind of disclosure before. The school counselor said it was “just a phase.” A relative said the internet was “confusing kids.” Kai has learned to read a room before deciding how much to share.
+
+  The therapist’s response in this moment will determine whether the topic of Rowan (and everything Rowan represents) ever comes up in therapy again.
+
+lessons:
+  - slug: lesson-1
+    title: The internet as gender laboratory
+    summary: Why online identity matters clinically, low-friction experimentation, and names, pronouns, and avatars.
+    check:
+      prompt: A client says they’ve used a different name online for months. What’s the best first question?
+      options:
+        - text: “How long have you been doing this?”
+          feedback: This treats the behavior as something to assess.
+        - text: “What has that experience been like for you?”
+          feedback: This treats the client as the expert on an experience they’re already having.
+          correct: true
+        - text: “Do your parents know?”
+          feedback: Jumping to disclosure can make the client wish they hadn’t told you.
+  - slug: lesson-2
+    title: Community, coming out, and information
+    summary: Online community and belonging, coming out to a community first, and the information pipeline.
+    check:
+      prompt: A client shares medical information they found online that you think is inaccurate. What should you do first?
+      options:
+        - text: Correct it right away
+          feedback: Correcting first can shut down a conversation about hope, fear, and imagination.
+        - text: Ask where they found it, why it resonated, and what it means to them
+          feedback: Understanding comes first. You can address accuracy once you know what it means to them.
+          correct: true
+        - text: Tell them to stop researching online
+          feedback: Your role is to help them evaluate sources.
+  - slug: lesson-3
+    title: Comparison and online risk
+    summary: The comparison trap, doxxing and outing, harassment, and misinformation.
+    check:
+      prompt: Why can social media comparison hit transgender clients differently?
+      options:
+        - text: Appearance is often tied to safety and recognition, not just aesthetics
+          feedback: The distress can be about whether they can move through the world without being questioned.
+          correct: true
+        - text: Transgender people use social media more
+          feedback: Usage isn’t the difference the module describes.
+        - text: Transition timelines are always accurate
+          feedback: Timelines are curated highlights.
+  - slug: lesson-4
+    title: The split self, creators, and platforms
+    summary: When the online self feels more real, parasocial relationships with trans creators, and platform dynamics.
+    check:
+      prompt: Kai says Rowan feels like the real them. How does the module frame this?
+      options:
+        - text: As pathological splitting
+          feedback: The module calls it a rational adaptation to different levels of constraint.
+        - text: As a free self and a constrained self, managed across environments with different risks
+          feedback: The minority stress concept of concealment helps explain the cost of managing both.
+          correct: true
+        - text: As a phase to wait out
+          feedback: Dismissing it risks losing the client’s trust.
+  - slug: lesson-5
+    title: Working with parents
+    summary: “The internet did this,” access restriction, monitoring, and keeping the client at the center.
+    check:
+      prompt: A parent plans to take away their child’s phone after finding their online gender exploration. What should you help them consider?
+      options:
+        - text: What the child would lose, and what will replace those functions
+          feedback: Any restriction needs a plan for support, information, and expression. The answer can’t be “nowhere.”
+          correct: true
+        - text: Monitoring everything the child says about gender instead
+          feedback: Monitoring identity content is experienced as surveillance and can cause the same harm.
+        - text: Nothing, since it’s a parenting decision
+          feedback: Your primary obligation is to the client.
+  - slug: lesson-6
+    title: A clinical framework for digital identity
+    summary: Five questions for clinical engagement, integration as a therapeutic goal, and generational differences.
+    check:
+      prompt: What is integration as a therapeutic goal?
+      options:
+        - text: Bringing the online and offline selves closer together at the client’s pace
+          feedback: Each step depends on the client’s readiness and safety.
+          correct: true
+        - text: Getting the client to come out quickly
+          feedback: Integration doesn’t mean forcing disclosure before the client is ready.
+        - text: Getting the client to give up their online identity
+          feedback: Integration builds on what the client has learned online.
+  - slug: lesson-7
+    title: Avoidance, digital literacy, and Kai
+    summary: When online engagement becomes avoidance, your own digital literacy, and returning to Kai.
+    check:
+      prompt: A client mentions their username. What should you do?
+      options:
+        - text: Look up their profile to understand them better
+          feedback: Seeking out a client’s online activity without consent is a boundary violation.
+        - text: Ask them what they’d like to share about it
+          feedback: Your access to their digital life is by invitation only.
+          correct: true
+        - text: Ignore it
+          feedback: Their online life may hold important clinical material.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: Rowan
+      setup: Near the end of session, a sixteen-year-old tells you they go by Rowan and use they/them pronouns in a Discord server. Their mother doesn’t know.
+      options:
+        - text: “Lots of teens try things out online. It’s pretty common.”
+          feedback: This sounds like “just a phase” and may close the topic for good.
+        - text: “Thank you for telling me. What is it like when people call you Rowan?”
+          feedback: This validates the online identity and asks about the experience of being recognized.
+          best: true
+        - text: “We need to talk about whether your mom should know.”
+          feedback: Jumping to disclosure treats the client’s trust as a safety issue first.
+    - title: Six months on T
+      setup: A client scrolls transition timelines nightly and says, “Everyone else looks amazing at six months, and I look the same.”
+      options:
+        - text: “Those photos are fake anyway.”
+          feedback: Dismissing the images skips the real grief about pace.
+        - text: Name the grief about pace, then explore the timelines as curated highlights
+          feedback: Separating the two respects the distress and offers a more complex frame.
+          best: true
+        - text: Suggest they delete the app
+          feedback: Removing the trigger doesn’t address the grief or the comparison.
+    - title: The creator
+      setup: A client is devastated that a trans YouTuber they’ve followed for years has quit posting after a harassment campaign.
+      options:
+        - text: “You didn’t actually know them, though.”
+          feedback: The loss is concentrated because representation is scarce.
+        - text: “What did they mean to you?”
+          feedback: The parasocial relationship shows the client’s models of possibility.
+          best: true
+        - text: Move on to the week’s other events
+          feedback: The client’s grief may be larger than you expect.
+    - title: The worried parent
+      setup: A parent says, “She was fine until she started going on those sites. Now she says she’s nonbinary.”
+      options:
+        - text: “You’re right, the internet can be dangerous.”
+          feedback: This endorses the causal premise.
+        - text: Acknowledge the alarm, then distinguish discovering language from being taught to feel
+          feedback: This engages the concern without accepting the premise.
+          best: true
+        - text: “That’s not how gender works.”
+          feedback: Correcting the parent bluntly can end the conversation.
+    - title: The unfamiliar platform
+      setup: A client mentions a new platform where they use a different name. You’ve never heard of it.
+      options:
+        - text: Nod and move on so you don’t seem out of touch
+          feedback: Pretending can signal you can’t understand their world.
+        - text: Say you don’t know it and ask them to describe it and what it feels like there
+          feedback: The client becomes the expert on their environment while you bring the clinical frame.
+          best: true
+        - text: Look it up after the session and find their profile
+          feedback: Looking up a client’s profile without consent is a boundary violation.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What do online spaces offer that physical spaces often don’t?
+      options:
+        - text: Low-stakes experimentation with reversible consequences
+          correct: true
+        - text: Complete safety from harm
+        - text: A replacement for offline life
+      explanation: A new name can be tried where no one knew the old one, and changed if it doesn’t fit.
+    - prompt: Why can typing a chosen name into a profile carry so much weight?
+      options:
+        - text: It may be the first time the client sees that name attached to themselves
+          correct: true
+        - text: It’s a legal name change
+        - text: It means the client has come out to everyone
+      explanation: Names, pronouns, and avatars are early acts of self-determination.
+    - prompt: What did the Trevor Project’s 2022 survey find about LGBTQ-affirming spaces?
+      options:
+        - text: Youth with access to them reported significantly lower rates of attempting suicide
+          correct: true
+        - text: They made no difference
+        - text: They mattered only for younger teens
+      explanation: For many young people, online spaces are where that affirmation is available.
+    - prompt: What did Herrmann et al. (2024) find about TGD adolescents and online information?
+      options:
+        - text: All the adolescents in the study sought trans-specific information online
+          correct: true
+        - text: Few used the internet for information
+        - text: They avoided social media
+      explanation: The internet is central to how this population learns about their experience.
+    - prompt: How should you respond to the comparison trap?
+      options:
+        - text: Name the grief about pace and introduce the idea of curation
+          correct: true
+        - text: Tell the client the images are fake
+        - text: Encourage more comparison to stay motivated
+      explanation: This respects the distress and offers a more complex frame.
+    - prompt: What did Turban et al. (2022) find about the social contagion hypothesis?
+      options:
+        - text: Youth Risk Behavior Survey data didn’t support it
+          correct: true
+        - text: It explains rising transgender identification
+        - text: It applies only to youth assigned female at birth
+      explanation: The ratio didn’t favor youth assigned female at birth, and the share identifying as TGD fell from 2017 to 2019.
+    - prompt: Why is monitoring a child’s gender-related online content risky?
+      options:
+        - text: The child experiences it as surveillance of their identity
+          correct: true
+        - text: It’s always illegal
+        - text: It never helps with safety
+      explanation: If monitoring is discussed, focus it on who the child talks to. What they say about gender stays theirs.
+    - prompt: Which question belongs in the five-question framework?
+      options:
+        - text: “What would it mean to lose access to this space?”
+          correct: true
+        - text: “How many hours a day are you online?”
+        - text: “Have your parents seen your profile?”
+      explanation: The five questions ask about identity, function, difficulty, models, and loss.
+    - prompt: What may signal that online engagement has become avoidance?
+      options:
+        - text: Online life expanding while offline life contracts
+          correct: true
+        - text: Using a different name online
+        - text: Belonging to an online community
+      explanation: Even then, explore what the client is avoiding instead of restricting their online life.
+    - prompt: When is it appropriate to look up a client’s online presence?
+      options:
+        - text: Only when the client invites you to see it
+          correct: true
+        - text: Whenever they mention a username
+        - text: Before every session
+      explanation: Seeking it out without consent is a boundary violation.
+
+case_return:
+  intro: Kai told you about Rowan and is watching your face. Their mother is in the waiting room. Walk through this moment again.
+  questions:
+    - What would you say first, and what would you want Kai to feel when they hear it?
+    - How would you handle Kai’s mother not knowing, without making their disclosure a confidentiality problem?
+    - What steps toward integration might Kai want to explore later, and how would you let Kai set the pace?
+
+takeaways:
+  - For many clients, identity first becomes real online. Treat the online self as real.
+  - Online spaces lower the friction of trying a name, pronouns, or presentation.
+  - Community, information, and models online are vital, and comparison, harassment, and misinformation are real risks.
+  - Feeling more real online is a rational response to constraint. Integration happens at the client’s pace.
+  - Help parents separate cause from context, and plan for what restriction would remove.
+  - Ask the five questions, admit what you don’t know, and never look up a client’s online presence.
+
+closing: |
+  This is the clinical task of this module, distilled. Your clients are building themselves in digital spaces. The identity they create there is not less real because it lives on a screen. Your job is to recognize it, to engage with it, and to help the client find a world where they don’t need the screen to be themselves—not by taking the screen away, but by making the rest of their life a place where the person they already know they are can exist.
+
+reflection:
+  intro: These questions are for individual reflection or group discussion. They don’t have right answers.
+  questions:
+    - When was the last time you asked a client about their online life? If you haven’t, what assumptions have you been making about its relevance to clinical work?
+    - Think about a client who may be exploring their identity online. What would it mean for your therapeutic relationship if you invited that exploration into the room?
+    - How comfortable are you with the idea that a client’s online identity may be more authentic than the identity they present in your office? What does your comfort level tell you about your own assumptions?
+    - If a parent brought you concerns about their child’s online gender exploration, how would you balance the parent’s worry with the child’s autonomy? Where are your own edges in that conversation?
+    - Consider the platforms your clients are likely using. How much do you know about them? What would it take to learn enough to ask informed questions (without needing to become an expert)?
+    - Reflect on the concept of the “split self.” How does the minority stress framework’s concept of concealment help you understand what a client experiences when their online and offline selves are significantly different?
+    - How would you respond if a client told you that the most real version of themselves exists in a Discord server? What would you want them to know about how you hold that information?
