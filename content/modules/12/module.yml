@@ -1,0 +1,287 @@
+number: 12
+part: 3
+title: "Sexuality, Intimacy, and the Body"
+subtitle: Affirming work with desire, intimacy, and embodiment
+time: About 55 to 90 minutes (25 to 45 reading, 30 to 45 practice and reflection)
+
+objectives:
+  - Explain why sexuality is often avoided in therapy with transgender clients, and distinguish clinically relevant inquiry from voyeuristic curiosity.
+  - Create a clear, low-pressure opening for clients to discuss sexuality, and respect a client’s choice not to engage.
+  - Support clients experiencing dysphoria or dissociation during sex, including separating desire from capacity and adapting grounding for sexual contexts.
+  - Describe common changes in sexual function on testosterone and on estrogen with anti-androgens, and respond to them in ways that address their emotional meaning.
+  - Help clients think through disclosure to partners, process rejection, and plan for safety, and support clients whose sexual identity or attractions shift during transition.
+  - Support post-surgical sexual integration, couples navigating changes in intimacy, and clients’ experiences of sexual joy as therapeutic outcomes.
+
+opening: |
+  The client has been in therapy for four months. She is forty-one, two years into her transition, nine months on estrogen. The work has been steady and productive: family dynamics, workplace stress, the grief chapter that every client in this population eventually opens. She is thoughtful, articulate, and increasingly comfortable in the room.
+
+  Today, she hesitates. She looks at the floor, then at the wall, then at the floor again.
+
+  “Can I talk about sex?” she says. Then, quickly: “I’ve never been able to talk about this with anyone.”
+
+  The clinician’s response in the next three seconds determines whether this topic ever comes up again.
+
+lessons:
+  - slug: lesson-1
+    title: Why this conversation matters
+    summary: The cost of avoiding sexuality in therapy, and the reasons clinicians and clients stay silent.
+    check:
+      prompt: What’s the difference between voyeurism and clinical inquiry about sexuality?
+      options:
+        - text: Whether the question serves the client’s clinical needs or the clinician’s curiosity
+          feedback: The answer to the voyeurism worry is precision about what’s clinically relevant.
+          correct: true
+        - text: Whether the client is transgender
+          feedback: The same test applies to every client.
+        - text: Whether the topic involves the body
+          feedback: Body-related questions can be clinically relevant. Purpose is what matters.
+  - slug: lesson-2
+    title: Creating the opening
+    summary: When to invite the conversation, language that opens the door, and what to do if the client declines.
+    check:
+      prompt: You offer an opening to talk about intimacy, and your client says, “I’m good, thanks.” What next?
+      options:
+        - text: Bring it up again next week in case they’ve changed their mind
+          feedback: Returning to it treats their answer as the wrong one.
+        - text: Respect the answer; the client now knows the door is open
+          feedback: The opening has been made. That may be enough, for now or permanently.
+          correct: true
+        - text: Ask a few more specific questions to make sure
+          feedback: Pressing past a clear no makes the topic feel less safe.
+  - slug: lesson-3
+    title: Body image and dissociation during sex
+    summary: Dysphoria during intimacy, the clinical work, and dissociation during sex.
+    check:
+      prompt: A client says, “I don’t want sex anymore.” What does the module suggest exploring?
+      options:
+        - text: Whether this is low libido from hormones
+          feedback: That can play a part, and it isn’t the first thing to check.
+        - text: Whether the client lacks desire or can’t tolerate the dysphoria that comes with sex
+          feedback: Separating desire from capacity points to different therapeutic paths.
+          correct: true
+        - text: Whether the relationship is ending
+          feedback: Jumping to the relationship skips what the client said about their own experience.
+  - slug: lesson-4
+    title: Sexual function and hormone therapy
+    summary: Expected changes on testosterone and on estrogen with anti-androgens, and responses that help.
+    check:
+      prompt: A client on estrogen says her erections have changed. Which response fits best?
+      options:
+        - text: “That’s a normal side effect of hormones.”
+          feedback: The client may hear that her experience doesn’t warrant attention.
+        - text: “That’s a common change with estrogen. How are you feeling about it?”
+          feedback: This normalizes the change and opens the emotional conversation.
+          correct: true
+        - text: “Have you talked to your doctor about it?”
+          feedback: Sending it straight to the prescriber can sound like it isn’t a therapy topic.
+  - slug: lesson-5
+    title: Disclosure to sexual partners
+    summary: Deciding whether and when to disclose, processing rejection, and safety planning.
+    check:
+      prompt: A client asks when she should tell a new partner she’s trans. What’s your role?
+      options:
+        - text: Recommend disclosing early to avoid hurt later
+          feedback: There’s no universally correct timing. The decision is hers.
+        - text: Help her think through her hopes, fears, likely outcomes, and safety needs
+          feedback: Your role is helping her make the decision, including assessing safety.
+          correct: true
+        - text: Suggest she wait until the relationship is serious
+          feedback: Waiting carries its own risks, and the choice is hers to make.
+  - slug: lesson-6
+    title: New sexual identities
+    summary: How transition reshapes sexual identity and community, shifts in attraction, and holding the exploration.
+    check:
+      prompt: A trans man on testosterone notices attraction to men for the first time. How does the module frame this?
+      options:
+        - text: As a sign his gender identity may be unstable
+          feedback: Attraction and gender identity are separate axes of experience.
+        - text: As a real experience to explore without rushing to a label
+          feedback: Sexual identity is the client’s to define. Normalize the uncertainty.
+          correct: true
+        - text: As a hormonal artifact that will likely fade
+          feedback: You don’t need to decide what the attraction “really” means.
+  - slug: lesson-7
+    title: Post-surgical sexuality
+    summary: Integrating a new body after genital surgery, and relearning sensation.
+    check:
+      prompt: Which question fits a client recovering from vaginoplasty?
+      options:
+        - text: “What does it look like?”
+          feedback: This serves curiosity. Ask about anatomy only when the client raises it and it’s clinically relevant.
+        - text: “How is your recovery going emotionally?”
+          feedback: This is a clinical question that leaves the client in charge of detail.
+          correct: true
+        - text: “Is the sensation what you expected?”
+          feedback: Sensation may come up, and it’s the client’s to introduce.
+  - slug: lesson-8
+    title: Couples, joy, and pleasure
+    summary: Couples navigating intimacy changes, and making room for sexual joy in an affirmed body.
+    check:
+      prompt: A client says sex feels right for the first time in her life. What should you do?
+      options:
+        - text: Note it briefly and move to the problem she came in with
+          feedback: Rushing past joy underweights a meaningful outcome.
+        - text: Slow down, reflect it, and ask what it means to her
+          feedback: Sexual euphoria tells you her sense of self is consolidating. It deserves full attention.
+          correct: true
+        - text: Caution her that the feeling may fade
+          feedback: That dampens a therapeutic outcome she’s sharing with you.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: “Can I talk about sex?”
+      setup: Four months into therapy, a forty-one-year-old client hesitates, then asks, “Can I talk about sex? I’ve never been able to talk about this with anyone.”
+      options:
+        - text: Say yes warmly and matter-of-factly, and invite her to start wherever she’d like
+          feedback: A calm yes in the first few seconds tells her this topic is welcome here.
+          best: true
+        - text: Ask whether she’s sure she’s comfortable talking about it
+          feedback: Well-meant hesitation can read as your discomfort.
+        - text: Suggest she might want a sex therapist for that
+          feedback: A referral may help later. Right now she needs to hear the door is open with you.
+    - title: Leaving the room
+      setup: A transmasculine client says that during sex with his partner, “the second his hands are on me, I’m not there anymore.”
+      options:
+        - text: Teach him the five-senses grounding exercise to use during sex
+          feedback: Standard grounding often doesn’t transfer to sexual contexts.
+        - text: Assess whether dysphoria, trauma, or both are driving the dissociation
+          feedback: The approach depends on the driver, and many clients have both.
+          best: true
+        - text: Suggest he avoid sex until the dysphoria eases
+          feedback: That decides for him. Your work supports presence and choice.
+    - title: “No one told me”
+      setup: A client four months on estrogen and spironolactone says, distressed, that no one told her sex would work differently.
+      options:
+        - text: “Well, you knew the changes would happen.”
+          feedback: She may hear that she has no right to be upset.
+        - text: “Knowing something will change and living through it are different. What’s coming up for you?”
+          feedback: This validates the gap between information and experience and opens the emotional work.
+          best: true
+        - text: “At least the other changes are going well.”
+          feedback: She may hear that she should be grateful and stop complaining.
+    - title: After the reveal
+      setup: A client’s date ended things after she disclosed she’s trans. She says, “Maybe no one will ever want me.”
+      options:
+        - text: “Their loss. You deserve better.”
+          feedback: It may be true, and it skips her grief.
+        - text: Make room for the grief, then help her separate his limits from the belief that she’s unlovable
+          feedback: The internalized belief is where the clinical work lies.
+          best: true
+        - text: Help her plan how to disclose differently next time
+          feedback: Planning may come later. First the rejection needs room.
+    - title: “I don’t know how to touch him”
+      setup: In a couples session, a cisgender partner says she doesn’t know how to touch her partner anymore. He flinches.
+      options:
+        - text: Reassure him that she didn’t mean it as rejection
+          feedback: This speaks for her and closes down her experience.
+        - text: Name that both of their experiences are real, and help them find language for what feels good now
+          feedback: Communication is the intervention. The conversation can be more intimate than the sex it’s about.
+          best: true
+        - text: Ask her to process her grief in her own therapy instead
+          feedback: Individual support may help her, and here, in the couples frame, her experience belongs in the room.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: What does avoiding the topic of sex communicate to a transgender client?
+      options:
+        - text: That this part of their experience is unspeakable
+          correct: true
+        - text: That the clinician respects their privacy
+        - text: That sexual concerns are best handled by a physician
+      explanation: Avoidance leaves the client alone with concerns that are often addressable.
+    - prompt: How does the module describe the therapeutic approach to transgender clients’ sexual concerns?
+      options:
+        - text: The same approach you’d use with any client, extended to new territory
+          correct: true
+        - text: A separate specialized framework
+        - text: A referral-only area for sex therapists
+      explanation: Follow the client’s lead, normalize the conversation, give information where it helps, and support autonomy.
+    - prompt: Which moment is a natural time to offer an opening about sexuality?
+      options:
+        - text: When a client starts hormone therapy or reports physical changes
+          correct: true
+        - text: At intake, with a detailed sexual history form
+        - text: Only after the client raises it directly
+      explanation: Other moments include new relationships, body image concerns, surgery, and shifts in affect.
+    - prompt: A client keeps a binder on during sex and is happy with how intimacy goes. What should you do?
+      options:
+        - text: Respect the strategy, since it works for the client
+          correct: true
+        - text: Work toward the client being able to stop using it
+        - text: Treat it as avoidance that needs exposure work
+      explanation: The question is whether the client is satisfied with their experience.
+    - prompt: What do clients on testosterone commonly report early on?
+      options:
+        - text: A significant increase in libido within the first weeks
+          correct: true
+        - text: A steady decrease in libido
+        - text: No change in arousal patterns
+      explanation: The increase can be welcome or overwhelming, especially for clients with sexual trauma histories.
+    - prompt: How is the clinician’s role in sexual function changes divided from the prescriber’s?
+      options:
+        - text: The prescriber manages the medical side; you work with the emotional meaning
+          correct: true
+        - text: You recommend dose changes based on what the client reports
+        - text: You stay out of it, since it’s medical
+      explanation: Your role is how the client feels about the changes and what they mean for their self and relationships.
+    - prompt: A client fears for her safety when disclosing to a new partner. How should you treat that fear?
+      options:
+        - text: As information, and include safety planning
+          correct: true
+        - text: As anxiety to manage with cognitive work
+        - text: As a sign she isn’t ready to date
+      explanation: Strategies include public spaces, telling a trusted person, and independent transportation.
+    - prompt: What does the research show about shifts in attraction during transition?
+      options:
+        - text: Many people report shifts, and studies differ on how common they are and why
+          correct: true
+        - text: Shifts in attraction are rare and usually temporary
+        - text: Hormones reliably change sexual orientation
+      explanation: The evidence is mixed, and the experience carries clinical weight whatever its cause.
+    - prompt: A client is disappointed with sensation after surgery. What does the module recommend?
+      options:
+        - text: Normalize a learning period that often takes months, and make room for any grief
+          correct: true
+        - text: Explore whether surgery was a mistake
+        - text: Reassure the client that results improve for everyone
+      explanation: Disappointment doesn’t mean a mistake. Frame the process as exploration.
+    - prompt: How does the module frame a cisgender partner’s grief about a changing sexual relationship?
+      options:
+        - text: A human response to change that deserves its own frame
+          correct: true
+        - text: A form of transphobia to challenge
+        - text: Something the transgender partner should help them work through
+      explanation: Both partners’ experiences are real, and neither should negate the other.
+
+case_return:
+  intro: Your client, forty-one and nine months on estrogen, has just asked, “Can I talk about sex?” Walk through that moment again.
+  questions:
+    - What would you say in the next few seconds, and how would you keep your tone matter-of-fact and warm?
+    - If she describes changes in arousal or orgasm on estrogen, how would you respond to the emotional side, and when would you suggest talking with her prescriber?
+    - If she later tells you that sex finally feels right, what would you do with that in session?
+
+takeaways:
+  - Avoiding sexuality tells clients this part of their life is unspeakable. Make the room safe enough that they can raise it.
+  - One clear, matter-of-fact opening is enough. If the client declines, respect it.
+  - Dysphoria and dissociation during sex call for presence and choice. Separate desire from capacity, and honor strategies that work.
+  - Hormone-related changes in sexual function are expected. Your work is their emotional meaning.
+  - Support decisions about disclosure, take safety seriously, and let clients define their own sexual identity as it shifts.
+  - After surgery and in couples work, make room for learning, grief, and both partners’ experiences, and treat sexual joy as a therapeutic outcome.
+
+closing: |
+  Sexuality and intimacy are among the most clinically significant and most frequently avoided topics in therapeutic work with transgender and nonbinary clients. Avoidance (whether driven by the clinician’s discomfort, fear of voyeurism, or the client’s learned silence) communicates that the client’s sexual experience is unspeakable. It is not. The therapeutic approach to transgender clients’ sexual concerns is the same approach you bring to any client: follow their lead, create space, normalize the conversation, and bring clinical skill without clinical fascination (APA, 2015; Dickenson et al., 2023).
+
+  Your client in the opening case said, “Can I talk about sex? I’ve never been able to talk about this with anyone.” The answer is yes. The answer was always yes. The only question was whether anyone had made the room safe enough for her to ask.
+
+reflection:
+  intro: These questions are designed for individual reflection or group discussion. Your notes stay in this browser on this device; nothing is sent anywhere.
+  questions:
+    - When was the last time you opened the door to a conversation about sexuality with a client—any client? What made it comfortable or uncomfortable?
+    - How did your graduate training prepare you (or fail to prepare you) for clinical conversations about sex? How has that gap shaped your clinical practice?
+    - Think about a transgender client you have worked with. Did you create an opening for them to discuss sexuality and intimacy? If not, what held you back?
+    - "What is your own level of comfort with the specific topics in this module: body image during sex, sexual function changes, disclosure, post-surgical sexuality? Where are your growth edges?"
+    - How do you distinguish between clinical inquiry and voyeuristic curiosity in your own practice? What is your internal test?
+    - If a client told you that sex feels right for the first time in their life, what would you do with that? How would you hold it clinically?

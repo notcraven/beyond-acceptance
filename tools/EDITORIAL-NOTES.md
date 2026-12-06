@@ -466,3 +466,16 @@ Built from Chapter 11 of the new working doc, “Copy of Beyond Acceptance” (I
 - **Opening** holds the Anne vignette. **Closing** holds “The Through Line” and the final pull box. The Chapter Summary is left out; the takeaways cover it. Reflection intro keeps the doc wording plus the standard notes line.
 - **References:** italics added; “T'Sjoen” curled. The American Medical Association is cited in 11.2 with no reference entry. Flagged to Cort.
 - Added to `SITE_MASTER`; Pages CMS config regenerated.
+
+## Module 12 built: Sexuality, Intimacy, and the Body (2026-12-05)
+
+Built from Chapter 12 of “Copy of Beyond Acceptance.” Edits scripted in `tools/m12_structure.py` and `tools/m12_edit.py`.
+- **Lessons (eight):** 12.1 why the conversation matters and the silence around sex; 12.2 creating the opening; 12.3 body image and dissociation; 12.4 sexual function and hormones; 12.5 disclosure; 12.6 new sexual identities; 12.7 post-surgical sexuality; 12.8 couples, joy, and pleasure.
+- **Added headings:** “Why This Conversation Matters” (the untitled opening, 12.1); in 12.6, “When Attractions Shift,” “When a Shift Collides with Identity,” and “Holding the Exploration,” so no screen runs past about 450 words.
+- **Lists:** the four reasons for silence (12.1), the four clinical-work principles (12.3), and the five couples principles (12.8) are bullets with bold lead-ins. The “These include when…; when…” sentence in 12.2 is a bulleted list (“These include:”), each item capitalized; no words changed.
+- **Callouts:** case vignettes inside lessons are `case`; the four opening lines in 12.2 are one `script "Ways to open the door"` box; the “What Not to Say” table’s first row is now its header (the export had an empty header row, which axe flags).
+- **Cross-references:** “Part Five of the original guide rightly warned against” → “Module 15 rightly warns against” (12.1; the curiosity-versus-voyeurism material is in Chapter 15). “Chapter 12” (somatic approaches) → Module 14. “Chapter 13” (curiosity-versus-voyeurism test) → Module 15. Flagged to Cort.
+- **Course framing:** “a chapter on transgender sexuality … a chapter on transition” → “a module…” (12.8). The opening case keeps “the grief chapter that every client … eventually opens,” since it’s a figure of speech.
+- **Opening** holds the vignette. **Closing** holds the first Chapter Summary paragraph and the final “Can I talk about sex?” paragraph (“opening vignette” → “opening case”). The rest of the summary is covered by the takeaways. Reflection questions come from the closing box (“this chapter” → “this module”).
+- **References:** link markup and angle brackets removed, italics added, “T'Sjoen” curled. Two entries look wrong and are flagged to Cort: Bauer, Lawson, & Metzger (2024) has the same title as Thurston & Allan (2018) and may not exist as cited (cited three times in 12.3 and 12.6); LeBreton et al. (2017) lists authors “Brassard, P., Bhus, S., & Bhus, M.,” which don’t match the published paper.
+- The doc export also carried Cort’s “s’s” → “s’” fixes in Chapters 1 to 11. The site already had the correct forms.
