@@ -34,7 +34,9 @@ def script_box(t, label, title):
 def p1(t):
     t = "## Taking Care of Yourself While Doing This Work\n\n" + t
     # Smith et al. (2022) couldn't be found (the authors' only joint work is an HIV-prevention intervention)
-    t = R(t, "(Purdie-Vaughns & Eibach, 2008; Smith et al., 2022)", "(Purdie-Vaughns & Eibach, 2008)")
+    t = R(t, "(Purdie-Vaughns & Eibach, 2008; Smith et al., 2022)", "(Padilla, 1994; Rodríguez et al., 2015)")  # Cort asked for sources that fit
+    t = R(t, "They outsource that discomfort to you (Shelton & Delgado-Romero, 2011).", "They outsource that discomfort to you (Kanter, 1977).")
+    t = R(t, "(Hernández et al., 2007; Branson, 2019)", "(Tosone et al., 2012)")
     return t
 
 

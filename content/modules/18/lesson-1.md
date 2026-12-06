@@ -26,11 +26,11 @@ The costs of this role are cumulative and predictable. They deserve to be named 
 
 When you are the only clinician at your practice with competence in gender-affirming care, you become the person everyone turns to. This may initially feel affirming: your expertise is valued, your knowledge is sought out, your presence makes the practice better. Over time, however, the dynamic shifts. You are no longer being consulted as a colleague with specialized knowledge. You are being used as a resource so that other clinicians do not have to develop their own competence.
 
-**Tokenization in this context means that your colleagues’ learning stops at the point of asking you.** They don’t read the literature, attend the trainings, or sit with the discomfort of not knowing. They outsource that discomfort to you (Shelton & Delgado-Romero, 2011). The result is a system in which one person carries the educational and emotional weight that should be distributed across the entire practice.
+**Tokenization in this context means that your colleagues’ learning stops at the point of asking you.** They don’t read the literature, attend the trainings, or sit with the discomfort of not knowing. They outsource that discomfort to you (Kanter, 1977). The result is a system in which one person carries the educational and emotional weight that should be distributed across the entire practice.
 
 For clinicians who are themselves transgender or nonbinary, this dynamic carries an additional cost: the questions often blur the line between professional consultation and personal interrogation. Your colleagues are not just asking how to support a client. They are, sometimes without realizing it, asking you to translate your own experience into a teaching moment: on their schedule, on their terms, without compensation.
 
-Research on minority professionals in workplace settings has documented this pattern across multiple marginalized groups, consistently finding that the expectation to serve as an informal educator is both uncompensated and depleting (Purdie-Vaughns & Eibach, 2008).
+Research on minority professionals in workplace settings has documented this pattern across multiple marginalized groups, consistently finding that the expectation to serve as an informal educator is both uncompensated and depleting (Padilla, 1994; Rodríguez et al., 2015).
 
 !!! note "Clinical Note"
     The instruction from earlier in this course (bring questions to consultation, not to a colleague’s personal experience) is not just a guideline for how to treat transgender colleagues respectfully. It is a structural intervention. When practices build consultation systems that do not depend on one person’s willingness to educate, the tokenization pattern begins to break.
@@ -76,7 +76,7 @@ Your clients are not processing past events in a stable present. They are proces
 
 For clinicians who share their clients’ identity, this vicarious stress is not vicarious at all. It is direct. The legislation that harms your clients also harms you. The rhetoric that questions their clients’ existence also questions yours. The distinction between professional empathy and personal threat collapses, and the usual frameworks for managing vicarious trauma (maintaining emotional distance, reminding yourself that the client’s experience is not your experience) do not apply.
 
-Researchers studying clinicians from other marginalized groups have documented similar dynamics, finding that shared-identity therapists experience both heightened empathic connection and heightened personal distress when working with populations that mirror their own experiences of oppression (Hernández et al., 2007; Branson, 2019).
+Researchers studying clinicians from other marginalized groups have documented similar dynamics, finding that shared-identity therapists experience both heightened empathic connection and heightened personal distress when working with populations that mirror their own experiences of oppression (Tosone et al., 2012).
 
 !!! caution "Caution"
     If you are a transgender or nonbinary clinician doing this work, the standard advice to “maintain boundaries between your professional and personal life” may not be sufficient or even accurate. The political environment does not respect that boundary. Acknowledge this reality rather than treating your distress as a professional failing. You are not failing to cope. You are responding appropriately to an environment that is genuinely threatening.

@@ -10,8 +10,6 @@ Barnett, J. E., & Molzon, C. H. (2014). Clinical supervision of psychotherapy: E
 
 Bernard, J. M., & Goodyear, R. K. (2019). *Fundamentals of clinical supervision* (6th ed.). Pearson.
 
-Branson, D. C. (2019). Vicarious trauma, themes in research, and terminology: A review of literature. *Traumatology, 25*(1), 2–10. https://doi.org/10.1037/trm0000161
-
 Bressi, S. K., & Vaden, E. R. (2017). Reconsidering self care. *Clinical Social Work Journal, 45*(1), 33–38. https://doi.org/10.1007/s10615-016-0575-4
 
 Burnes, T. R., Singh, A. A., Harper, A. J., Harper, B., Maxon-Kann, W., Pickering, D. L., Moundas, S., Scofield, T. R., Roan, A., & Hosea, J. (2010). American Counseling Association competencies for counseling with transgender clients. *Journal of LGBT Issues in Counseling, 4*(3–4), 135–159. https://doi.org/10.1080/15538605.2010.524839
@@ -32,6 +30,8 @@ Hochschild, A. R. (1983). *The managed heart: Commercialization of human feeling
 
 Insalaco, M. E., & Stamm, L. (2026). “I’m just providing evidence-based medical care”: Experiences of distress in queer and queer-adjacent clinicians providing gender-affirming care. *International Journal of Transgender Health, 27*(6), 2836–2848. https://doi.org/10.1080/26895269.2025.2559310
 
+Kanter, R. M. (1977). Some effects of proportions on group life: Skewed sex ratios and responses to token women. *American Journal of Sociology, 82*(5), 965–990. https://doi.org/10.1086/226425
+
 Lee, W. Y., Hobbs, J. N., Hobaica, S., DeChants, J. P., Price, M. N., & Nath, R. (2024). State-level anti-transgender laws increase past-year suicide attempts among transgender and non-binary young people in the USA. *Nature Human Behaviour, 8*(11), 2096–2106. https://doi.org/10.1038/s41562-024-01979-5
 
 Lipsky, L. van D., & Burk, C. (2009). *Trauma stewardship: An everyday guide to caring for self while caring for others*. Berrett-Koehler Publishers.
@@ -46,13 +46,13 @@ Meyer, I. H. (2003). Prejudice, social stress, and mental health in lesbian, gay
 
 National Association of Social Workers. (2021). *NASW code of ethics.* https://www.socialworkers.org/About/Ethics/Code-of-Ethics/Code-of-Ethics-English
 
-Pearlman, L. A., & Saakvitne, K. W. (1995). *Trauma and the therapist: Countertransference and vicarious traumatization in psychotherapy with incest survivors*. W. W. Norton & Company.
+Padilla, A. M. (1994). Ethnic minority scholars, research, and mentoring: Current and future issues. *Educational Researcher, 23*(4), 24–27. https://doi.org/10.3102/0013189X023004024
 
-Purdie-Vaughns, V., & Eibach, R. P. (2008). Intersectional invisibility: The distinctive advantages and disadvantages of multiple subordinate-group identities. *Sex Roles, 59*(5–6), 377–391. https://doi.org/10.1007/s11199-008-9424-4
+Pearlman, L. A., & Saakvitne, K. W. (1995). *Trauma and the therapist: Countertransference and vicarious traumatization in psychotherapy with incest survivors*. W. W. Norton & Company.
 
 Ratts, M. J., Singh, A. A., Nassar-McMillan, S., Butler, S. K., & McCullough, J. R. (2016). Multicultural and social justice counseling competencies: Guidelines for the counseling profession. *Journal of Multicultural Counseling and Development, 44*(1), 28–48. https://doi.org/10.1002/jmcd.12035
 
-Shelton, K., & Delgado-Romero, E. A. (2011). Sexual orientation microaggressions: The experience of lesbian, gay, bisexual, and queer clients in psychotherapy. *Journal of Counseling Psychology, 58*(2), 210–221. https://doi.org/10.1037/a0022251
+Rodríguez, J. E., Campbell, K. M., & Pololi, L. H. (2015). Addressing disparities in academic medicine: What of the minority tax? *BMC Medical Education, 15*, Article 6. https://doi.org/10.1186/s12909-015-0290-9
 
 Singh, A. A. (2018). *The queer and transgender resilience workbook: Skills for navigating sexual orientation and gender expression*. New Harbinger Publications.
 
@@ -61,3 +61,5 @@ Singh, A. A., & dickey, l. m. (Eds.). (2017). *Affirmative counseling and psycho
 Stoltenberg, C. D., & McNeill, B. W. (2010). *IDM supervision: An integrative developmental model for supervising counselors and therapists* (3rd ed.). Routledge.
 
 Sue, D. W., Arredondo, P., & McDavis, R. J. (1992). Multicultural counseling competencies and standards: A call to the profession. *Journal of Counseling & Development, 70*(4), 477–486. https://doi.org/10.1002/j.1556-6676.1992.tb01642.x
+
+Tosone, C., Nuttman-Shwartz, O., & Stephens, T. (2012). Shared trauma: When the professional is personal. *Clinical Social Work Journal, 40*(2), 231–239. https://doi.org/10.1007/s10615-012-0395-0
