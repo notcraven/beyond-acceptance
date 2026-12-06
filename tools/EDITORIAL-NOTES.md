@@ -452,3 +452,17 @@ Synced at Cort’s request with `--include-site-master` (no edits had been made 
 ## Chapters 9 and 10 doc edits pushed (2026-12-05)
 
 Cort edited Chapters 9 and 10 in the Google Doc after restoring it from version history (a regex replace had damaged every apostrophe). Synced with a hybrid export (baseline plus the restored doc's Chapters 9 and 10) and `--include-site-master`; no Pages CMS commits touched Modules 9 or 10. 24 edits, 0 manual: contractions throughout, "First/Second/Third" list openers dropped in 9.6 and 10.5, and a colon replacing a dash in 10.1. Baseline updated.
+
+## Module 11 built: Across the Lifespan (2026-12-05)
+
+Built from Chapter 11 of the new working doc, “Copy of Beyond Acceptance” (ID `1S5amnm_rDSewfEMjuN5orv6kCN1WZqU3IsuoPJK2gqY`), which replaced the original after it broke. The original’s export had 25 “(\1)” remnants where parentheticals and lists had been; the copy has none. Edits scripted in `tools/m11_structure.py` and `tools/m11_edit.py`.
+- **Lessons (eight):** 11.1 intro and young children; 11.2 adolescence and politics; 11.3 emerging adults; 11.4 midlife, lost time, partnerships; 11.5 work, parenting, “midlife crisis”; 11.6 older adults; 11.7 long-term care, end of life, history; 11.8 nonbinary lives and the “too late” myth.
+- **Added heading:** the chapter’s untitled opening section is “No Window That Closes” (11.1). Doc `#` sections became `##`, their subsections `###`; 11.2, 11.5, and 11.7 open on a promoted `##`.
+- **Callouts:** “A Necessary Caveat” is `important`; “Watch For This” is `caution`; the two dialogue boxes are `script "In session"` with bold speaker labels, the *Not:* lines as their own paragraphs, and the commentary under the box as a regular paragraph. The 11.8 dialogue’s straight single quotes around “looking like a woman” were curled; stray backslashes before “!” removed.
+- **Bullets:** the four “clinical directions” in 11.8 are a list with bold lead-ins.
+- **Typo fixed:** “the parents’s fears” → “the parents’ fears” (11.2). Flagged to Cort.
+- **Course framing:** “this book/chapter” → “this course/module”; “The client who opens this chapter” → “The client in this module’s opening case” (11.6); the closing’s “opening vignette” → “opening case.”
+- **Cross-references checked:** Chapter 8 (grief) → Module 8, Chapter 10 (relationships) → Module 10, Chapter 16 (legal and political) → Module 16. All already correct.
+- **Opening** holds the Anne vignette. **Closing** holds “The Through Line” and the final pull box. The Chapter Summary is left out; the takeaways cover it. Reflection intro keeps the doc wording plus the standard notes line.
+- **References:** italics added; “T'Sjoen” curled. The American Medical Association is cited in 11.2 with no reference entry. Flagged to Cort.
+- Added to `SITE_MASTER`; Pages CMS config regenerated.

@@ -1,0 +1,297 @@
+number: 11
+part: 3
+title: Across the Lifespan
+subtitle: There is no age at which authenticity expires
+time: About 60 to 95 minutes (30 to 50 reading, 30 to 45 practice and reflection)
+
+objectives:
+  - Explain why there is no correct age to be transgender, and recognize when questions about timing become gatekeeping.
+  - Summarize what the evidence shows about gender identity in childhood and adolescence, and describe the mental health clinician’s role in social and medical transition for young people.
+  - Identify how transition intersects with the developmental tasks of emerging adulthood, including family dependence, conditional acceptance, and social comparison.
+  - Plan care for midlife clients that accounts for an established life, grief of lost time, partnerships, careers, and children.
+  - Address the needs of transgender older adults, including isolation, later-life medical care, long-term care, end-of-life planning, and historical context.
+  - Recognize the “too late” myth in clients and in yourself, and work with it in session through externalizing, exploring its cost, offering information, and sitting with ambivalence.
+
+opening: |
+  Anne is sixty-two years old. She sits in the chair across from you with perfect posture and a handbag in her lap, and for the first ten minutes of the session she talks about her sleep. She hasn’t been sleeping well. She describes the insomnia in careful, measured terms; the kind of language a person uses when they have been practicing a conversation in their head for a long time.
+
+  Then she stops. She looks at the window, then back at you, and says:
+
+  “I’ve known since I was seven. I just never thought I was allowed.”
+
+  Anne isn’t here because she’s confused. She’s here because she has carried this for fifty-five years, and she has finally decided that the weight of continuing to carry it is greater than the fear of setting it down.
+
+  What you do in the next thirty seconds will determine whether she ever comes back.
+
+lessons:
+  - slug: lesson-1
+    title: No window that closes, and early childhood
+    summary: Why timing isn’t a test of validity, what the evidence shows about young children, and social transition.
+    check:
+      prompt: A parent says their eight-year-old is “too young to know” her gender. Which response fits this module?
+      options:
+        - text: Agree, and suggest waiting until adolescence to take her identity seriously
+          feedback: Most children have a sense of their gender by three or four, and a consistent self-report deserves weight.
+        - text: Gently name that cisgender children are rarely asked to prove their gender
+          feedback: Naming the double standard helps parents examine their assumptions while their fears still get space.
+          correct: true
+        - text: Recommend starting medical treatment right away
+          feedback: For young children the question is social support. Medical steps come later, if at all, with a specialized team.
+  - slug: lesson-2
+    title: Adolescence and the political climate
+    summary: Puberty blockers and hormones for adolescents, your role in those decisions, and politics as a stressor.
+    check:
+      prompt: What’s the mental health clinician’s role when an adolescent client is considering puberty blockers?
+      options:
+        - text: Deciding whether the adolescent is medically eligible
+          feedback: Medical eligibility belongs to the medical team.
+        - text: Supporting the adolescent and family, assessing co-occurring concerns, and making sure the adolescent’s own voice is heard
+          feedback: You help everyone navigate the emotional, relational, and developmental side of the decision.
+          correct: true
+        - text: Staying out of it, since it’s a medical decision
+          feedback: The decision has emotional and family dimensions that are squarely your work.
+  - slug: lesson-3
+    title: Emerging adults
+    summary: Transition in the twenties, college and beyond, family renegotiation, and the comparison trap.
+    check:
+      prompt: A twenty-year-old client spends a lot of time in online trans communities. What’s a helpful opening?
+      options:
+        - text: “Are you sure the internet isn’t influencing you?”
+          feedback: This suggests the identity was manufactured online and closes the conversation.
+        - text: “What has that been like for you?”
+          feedback: Open curiosity invites the client to tell you what those spaces give them.
+          correct: true
+        - text: “You should spend more time with people in person.”
+          feedback: For many young adults, online spaces are where their real life first became possible.
+  - slug: lesson-4
+    title: Midlife, lost time, and partnerships
+    summary: Transitioning inside an established life, grief for the lost years, and long-term partners.
+    check:
+      prompt: A forty-eight-year-old client grieves the decades she spent living as a man. What does the module recommend?
+      options:
+        - text: Remind her that she’s here now and can make up for lost time
+          feedback: Silver linings rush the client past a loss that’s real.
+        - text: Sit with the grief and let hope arrive on her timeline
+          feedback: The lost years are real. Staying with the loss is what she needs from you.
+          correct: true
+        - text: Explore whether the grief means she has doubts about transitioning
+          feedback: Grief for lost time isn’t a sign of doubt about the identity.
+  - slug: lesson-5
+    title: Work, parenting, and the “midlife crisis” label
+    summary: Coming out at work, children of different ages, and the midlife crisis dismissal.
+    check:
+      prompt: A client’s brother calls her transition “a midlife crisis.” How does the module frame this?
+      options:
+        - text: As a reasonable hypothesis to explore with the client
+          feedback: Gender identity isn’t a symptom of existential dissatisfaction.
+        - text: As a dismissal; a midlife reckoning may be the catalyst that made the identity impossible to ignore
+          feedback: Validate the client’s frustration without defending the identity. It doesn’t need proving.
+          correct: true
+        - text: As a family issue to resolve before the client continues transition
+          feedback: The family’s view doesn’t set the pace of the client’s transition.
+  - slug: lesson-6
+    title: Older adults
+    summary: Coming out later in life, the body and aging, and social isolation.
+    check:
+      prompt: A sixty-seven-year-old client keeps asking, “Why didn’t I do this sooner?” What helps?
+      options:
+        - text: Answer the question with reassurance that the timing doesn’t matter
+          feedback: Reassurance skips the regret and grief underneath the question.
+        - text: Shift the question toward what made it impossible then and what has changed
+          feedback: The answer usually points to external conditions. The client survived until acting became possible.
+          correct: true
+        - text: Explore what the client could have done differently
+          feedback: That frames decades of survival as personal failure.
+  - slug: lesson-7
+    title: Long-term care, end of life, and history
+    summary: Fears about care facilities and dementia, end-of-life planning, and the history older clients carry.
+    check:
+      prompt: An older client is distrustful of you and reluctant to share her medical history. How does the module frame this?
+      options:
+        - text: As resistance to address directly in treatment
+          feedback: Calling it resistance misses where it came from.
+        - text: As an adaptive response to decades of real institutional danger
+          feedback: Meeting older clients with awareness of what they’ve survived is basic competent care.
+          correct: true
+        - text: As a sign she may not be ready for therapy
+          feedback: Her caution makes sense given her history. Your job is to earn trust over time.
+  - slug: lesson-8
+    title: Nonbinary lives and the “too late” myth
+    summary: Nonbinary experience at every age, where the “too late” myth comes from, and how to work with it in session.
+    check:
+      prompt: A fifty-seven-year-old client says, “Even if I start hormones, I’ll never look like a woman. What’s the point?” Which response fits?
+      options:
+        - text: “Plenty of people transition at your age and look great!”
+          feedback: False reassurance centers appearance over the client’s experience.
+        - text: Ask what “looking like a woman” means to her, and what feeling more like herself would mean
+          feedback: This explores her internal framework and separates her wants from what she’s been told to want.
+          correct: true
+        - text: Agree that hormones won’t do much at her age
+          feedback: Hormone therapy produces meaningful changes at any age.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: Anne
+      setup: Anne, sixty-two, finishes describing her insomnia, then says, “I’ve known since I was seven. I just never thought I was allowed.”
+      options:
+        - text: Ask why she waited so long to say something
+          feedback: Questions about timing ask her to justify fifty-five years of survival.
+        - text: Slow down, thank her for telling you, and let her know you believe her
+          feedback: She needs to be believed. The next thirty seconds shape whether she comes back.
+          best: true
+        - text: Return to the insomnia and note gender as something to revisit later
+          feedback: Moving past her disclosure tells her it isn’t safe to bring here.
+    - title: The referral
+      setup: A family asks you to see their seven-year-old, who has insisted for two years that she’s a girl. You haven’t had training in developmental approaches to gender.
+      options:
+        - text: Take the case and learn as you go
+          feedback: This work needs competence in development, family systems, and the ethics involved.
+        - text: Refer to a clinician trained in this area, and pursue training if you want to do this work
+          feedback: Referring here is responsible practice. It doesn’t mean you failed.
+          best: true
+        - text: Advise the family to wait and see if it’s a phase
+          feedback: Consistent, persistent, insistent identity in childhood usually continues into adulthood.
+    - title: Rejected at twenty-one
+      setup: A twenty-one-year-old client’s parents stopped speaking to him after he came out. He’s on their health insurance and lives in housing they pay for.
+      options:
+        - text: Focus the sessions on grieving the relationship with his parents
+          feedback: The grief matters, and his insurance and housing may be at risk right now too.
+        - text: Attend to the grief and the practical consequences, including housing, insurance, and safety
+          feedback: A client who lost a parent’s love may also have lost his safety net.
+          best: true
+        - text: Encourage him to give his parents time before making other plans
+          feedback: Waiting can leave him without care or a home if the support ends.
+    - title: The overwhelmed parent
+      setup: A forty-four-year-old client is starting hormones, telling her team at work, and helping her kids with homework. She tells you she feels overwhelmed and wonders if she should stop.
+      options:
+        - text: Explore whether the overwhelm means she has doubts about transition
+          feedback: Overwhelm isn’t the same as ambivalence. She’s carrying a lot at once.
+        - text: Acknowledge how much she’s managing and plan treatment around the volume of change
+          feedback: Transition sits on top of everything else in an established life.
+          best: true
+        - text: Recommend pausing transition until her life is calmer
+          feedback: An established life rarely gets calmer, and the pace is hers to set.
+    - title: The facility
+      setup: A seventy-one-year-old transgender client mentions she may need assisted living in a few years. She changes the subject quickly.
+      options:
+        - text: Follow her lead and leave it alone
+          feedback: Many clients have never been asked about this. Avoiding it may leave her without protections.
+        - text: Gently return to it and ask about her fears and her end-of-life planning
+          feedback: Advance directives, a healthcare proxy, and documented wishes can ease real fear.
+          best: true
+        - text: Reassure her that most facilities are affirming now
+          feedback: Many aren’t, and her fear deserves practical attention.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: How does the module treat questions like “When did you first know?”
+      options:
+        - text: Sometimes clinically relevant, and at risk of becoming gatekeeping
+          correct: true
+        - text: A required part of any gender assessment
+        - text: Irrelevant, and never worth asking
+      explanation: The implied message is that there’s a right answer that decides whether the identity is legitimate.
+    - prompt: What does research show about socially transitioned children?
+      options:
+        - text: Their anxiety and depression levels are comparable to cisgender peers
+          correct: true
+        - text: They have higher anxiety than unsupported gender-diverse children
+        - text: Social transition is difficult to reverse
+      explanation: Social transition is fully reversible and associated with better mental health (Olson et al., 2016; Durwood et al., 2017).
+    - prompt: What happens if an adolescent stops taking puberty blockers?
+      options:
+        - text: Their endogenous puberty resumes
+          correct: true
+        - text: Puberty stays paused permanently
+        - text: Hormone therapy has to begin right away
+      explanation: Puberty blockers are reversible (de Vries et al., 2011; Hembree et al., 2017).
+    - prompt: Why does the module call politicization a clinical concern for gender-diverse youth?
+      options:
+        - text: Hearing their existence debated is a distal stressor with measurable mental health effects
+          correct: true
+        - text: It only affects young people who follow the news
+        - text: It matters for policy work but not for therapy
+      explanation: Young people absorb the message that they’re a problem to be solved (Meyer, 2003; Toomey et al., 2018).
+    - prompt: An emerging adult’s family uses her name at home but not in public. What does the module call this?
+      options:
+        - text: Conditional acceptance, which can be harder to name and grieve than rejection
+          correct: true
+        - text: Full acceptance, since the family uses her name
+        - text: Active rejection
+      explanation: The love is present, and the acceptance is partial.
+    - prompt: A client worries that hormones started at forty-nine won’t change much and she’ll be visibly transgender. How does the module treat that fear?
+      options:
+        - text: It has some basis in reality and is inflated by a standard that equates successful transition with invisibility
+          correct: true
+        - text: It’s groundless, since results are the same at any age
+        - text: It shows she isn’t ready for hormones
+      explanation: Results differ by age, and the module names authenticity as the goal of transition.
+    - prompt: A client’s husband feels deceived after she comes out. What does the module say about his feelings?
+      options:
+        - text: They deserve clinical space and don’t have veto power over her identity
+          correct: true
+        - text: They should set the pace of her transition
+        - text: They’re a sign the marriage should end
+      explanation: These are separate therapeutic tasks, and conflating them serves no one.
+    - prompt: How do young children usually respond to a parent’s transition?
+      options:
+        - text: They follow the adults’ emotional cues and generally adjust well when parents are warm and consistent
+          correct: true
+        - text: They need to be shielded from it until adolescence
+        - text: Their first reaction predicts their long-term adjustment
+      explanation: Adjustment is a process. A first reaction isn’t the final word.
+    - prompt: A sixty-eight-year-old client uses an older term for her identity. What should you do?
+      options:
+        - text: Use the language she uses
+          correct: true
+        - text: Teach her the current terminology
+        - text: Avoid naming her identity at all
+      explanation: Her identity isn’t less valid because her vocabulary differs from a younger person’s.
+    - prompt: Which approach to the “too late” myth does the module recommend?
+      options:
+        - text: Externalize it, explore its cost, share counter-narratives as information, and sit with ambivalence
+          correct: true
+        - text: Tell the client firmly that it’s never too late
+        - text: Resolve the client’s ambivalence quickly so they can move forward
+      explanation: Examining where the belief came from and what it costs is the therapeutic work.
+
+case_return:
+  intro: Anne is sixty-two. She has just told you she has known since she was seven and never thought she was allowed. Walk through her case again.
+  questions:
+    - What would you say in the next thirty seconds, and what would you be careful not to ask?
+    - Where might the “too late” myth show up for Anne, and how would you work with it if it does?
+    - What practical concerns (isolation, medical care, long-term care, end-of-life planning) would you want to raise with her over time, and when?
+
+takeaways:
+  - There’s no correct time to be transgender. The clinical needs change with age, and the validity of the identity stays the same.
+  - Work with gender-diverse children and adolescents calls for specialized training. If you don’t have it, refer.
+  - In the twenties, transition collides with independence, family renegotiation, and social comparison. Attend to practical losses as well as emotional ones.
+  - Midlife transition happens inside an established life. Sit with grief for lost time instead of reframing it.
+  - Older clients may face isolation, unsafe care settings, and end-of-life fears, and they carry a history that shapes their trust. Ask, and plan with them.
+  - The “too late” myth is common and harmful. Help clients examine where it came from, what it costs, and what becomes possible without it.
+
+closing: |
+  Across every age and every stage discussed in this module, the clinical principle is the same: the client’s gender identity is real, it is theirs, and it does not have an expiration date. A seven-year-old who knows she is a girl, a twenty-five-year-old who is finally able to say so, a forty-five-year-old who can no longer pretend otherwise, and a sixty-two-year-old who has carried this for half a century—they are all telling you the same truth. The packaging is different. The truth is the same.
+
+  Your job, at every age, is to believe the client, support their self-determination, and provide care that is developmentally appropriate, clinically informed, and grounded in the recognition that they are the expert on their own experience. You are not evaluating whether their identity is real. You are not determining whether it is the right time. You are offering the clinical skill, the human presence, and the professional competence that allows them to take the next step, whatever that step looks like for them.
+
+  For some clients, that step is hormone therapy. For others, it is a new name. For others, it is simply sitting in a room with someone who says, “I hear you, and I believe you,” after a lifetime of silence. All of these are clinically significant. All of these are the work.
+
+  The sixty-two-year-old in the opening case does not need you to be perfect. She needs you to be present, informed, and willing to believe that her fifty-five years of knowing were real. She needs you to understand that coming to your office was one of the hardest things she has ever done, and that your response in this moment carries weight she will feel for a long time.
+
+  She has waited long enough. Be ready.
+
+reflection:
+  intro: These questions are designed for individual reflection or group discussion. There are no correct answers. The goal is to surface assumptions you may not have examined. Your notes stay in this browser on this device; nothing is sent anywhere.
+  questions:
+    - When you imagine a transgender client, what age is the person you picture? What does that default tell you about your assumptions?
+    - How would your clinical approach differ between a twenty-two-year-old and a fifty-five-year-old who both say, “I think I’m transgender”? Should it differ? Where and why?
+    - Have you ever held, or encountered in a colleague, the assumption that a client is “too old” for gender-related exploration? What was the basis for that assumption?
+    - If a parent brought a gender-diverse child to your practice, what would you need to feel confident in your ability to help? What training gaps would you need to address?
+    - Think about the concept of “lost time.” How would you sit with a client’s grief over decades of concealment without rushing to reassure them?
+    - What do you know about the long-term care and end-of-life concerns specific to transgender older adults? What do you need to learn?
+    - How does the current political climate around gender-diverse youth affect the clients you see, even if they aren’t youth themselves?
+    - Where in your own thinking have you encountered the “too late” myth (about transition, about any kind of change, about your own life)? What did you do with it?
