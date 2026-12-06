@@ -34,6 +34,7 @@ def p1(t):
         body.append(f"    {num}. **{head}.** {tail.strip()}")
     t = t.replace(m.group(0), '!!! script "The four-step protocol"\n' + "\n".join(body) + "\n")
     t = R(t, "“---her son.", "“—her son.")
+    t = R(t, "No chapter can prevent", "No module can prevent")
     return t
 
 
