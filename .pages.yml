@@ -2888,6 +2888,151 @@ content:
       type: file
       path: content/modules/19/references.md
       format: code
+  - name: module-20
+    label: 'Module 20: Creative Expression and Identity Work'
+    type: group
+    items:
+    - name: m20-lessons
+      label: Lessons
+      type: collection
+      path: content/modules/20
+      format: code
+      subfolders: false
+      exclude:
+      - references.md
+      - module.yml
+    - name: m20-module
+      label: Overview, quizzes and wrap-up
+      type: file
+      path: content/modules/20/module.yml
+      format: yaml
+      fields:
+      - name: title
+        label: Module title
+        type: string
+      - name: subtitle
+        label: Subtitle
+        type: string
+      - name: time
+        label: Time estimate
+        type: string
+      - name: objectives
+        label: Learning objectives
+        type: text
+        list: true
+      - name: opening
+        label: Opening case
+        type: text
+        description: Leave a blank line between paragraphs.
+      - name: lessons
+        label: Lessons (titles, summaries, quick checks)
+        type: object
+        list:
+          collapsible:
+            collapsed: true
+            summary: '{title}'
+        description: The lesson text itself is under Lessons in this module's menu.
+        fields:
+        - name: slug
+          label: File name
+          type: string
+          readonly: true
+        - name: title
+          label: Lesson title
+          type: string
+        - name: summary
+          label: Summary
+          type: text
+        - name: check
+          label: Quick check
+          type: object
+          fields:
+          - name: prompt
+            label: Question
+            type: text
+          - *id001
+      - name: practice
+        label: Practice scenarios
+        type: object
+        fields:
+        - name: intro
+          label: Intro
+          type: text
+        - name: scenarios
+          label: Scenarios
+          type: object
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{title}'
+          fields:
+          - name: title
+            label: Title
+            type: string
+          - name: setup
+            label: Setup
+            type: text
+          - *id002
+      - name: quiz
+        label: Knowledge check
+        type: object
+        fields:
+        - name: pass
+          label: Passing score (%)
+          type: number
+        - name: intro
+          label: Intro
+          type: text
+        - name: questions
+          label: Questions
+          type: object
+          list:
+            collapsible:
+              collapsed: true
+              summary: '{prompt}'
+          fields:
+          - name: prompt
+            label: Question
+            type: text
+          - *id003
+          - name: explanation
+            label: Explanation
+            type: text
+      - name: case_return
+        label: Back to the opening case
+        type: object
+        fields:
+        - name: intro
+          label: Intro
+          type: text
+        - name: questions
+          label: Questions
+          type: text
+          list: true
+      - name: takeaways
+        label: Key takeaways
+        type: text
+        list: true
+      - name: closing
+        label: Closing
+        type: text
+        description: Leave a blank line between paragraphs.
+      - name: reflection
+        label: Reflection questions
+        type: object
+        fields:
+        - name: intro
+          label: Intro
+          type: text
+        - name: questions
+          label: Questions
+          type: text
+          list: true
+    - name: m20-references
+      label: References
+      type: file
+      path: content/modules/20/references.md
+      format: code
 - name: pages
   label: Other pages
   type: group
