@@ -7,7 +7,7 @@
 
 If you’re taking this course, you are likely a competent clinician. You have a theoretical orientation, a caseload, and a set of skills that serve most of your clients well. You may have been working in the field for years, or you may be early in your career. Either way, you’re here because you recognize that working with transgender and nonbinary clients requires something you don’t yet fully have, and you’re willing to do the work to get it.
 
-That willingness matters. It’s the reason this course is written the way it is: as a conversation between colleagues, not as a lecture from above. **But willingness alone isn’t competence.** The distance between wanting to help and being equipped to help is where clients fall through, and where this module begins.
+That willingness is the reason this course is written the way it is: as a conversation between colleagues, not as a lecture from above. **But willingness alone isn’t competence.** The distance between wanting to help and being equipped to help is where clients fall through, and where this module begins.
 
 Before we can talk about clinical practice, therapeutic adaptations, medical literacy, or advocacy, we need a shared foundation. Many of the missteps clinicians make with transgender and nonbinary clients aren’t failures of empathy; they’re failures of knowledge, working from an incomplete model of what gender is, how it operates, and what it means for the person sitting across from you. This module builds that model.
 
@@ -20,7 +20,7 @@ Before we can talk about clinical practice, therapeutic adaptations, medical lit
 
 To understand why your transgender clients may arrive in your office wary of the mental health profession, you need to understand what the mental health profession has done.
 
-The clinical relationship between mental health providers and transgender people is, by almost any honest accounting, a history of pathologization (Drescher, 2010). For decades, the dominant clinical framework treated gender variance as a disorder to be diagnosed, managed, and, when possible, corrected, rather than as a dimension of human experience.
+The clinical relationship between mental health providers and transgender people is, by any honest account, a history of pathologization (Drescher, 2010). For decades, the dominant clinical framework treated gender variance as a disorder to be diagnosed, managed, and, when possible, corrected, rather than as a dimension of human experience.
 
 ### From diagnosis to disorder
 
@@ -31,8 +31,8 @@ The third edition of the *Diagnostic and Statistical Manual of Mental Disorders*
 ### Gatekeepers and the performed narrative
 
 !!! keypoints "Key points"
-    - Clinicians became gatekeepers who decided whether a client was “trans enough” for medical care.
-    - Clients learned to perform the narrative clinicians expected, even when it didn’t fit their lives.
+    - Clinicians became gatekeepers who decided whether a client was “trans enough” for affirming medical care.
+    - Clients learned to perform the narrative clinicians expected, even when it didn’t fit their experience.
 
 The implications of this framework extended far beyond diagnostic labels. Mental health professionals became gatekeepers (Lev, 2004). Access to hormone therapy and surgical care was contingent on psychological evaluation; not to support the client’s decision-making, but to determine whether the client was “trans enough” to deserve care.
 
@@ -81,9 +81,9 @@ The International Classification of Diseases followed suit: the ICD-11 (World He
     - Guardedness, rehearsed answers, or testing your knowledge may be self-protection.
     - You don’t need to carry guilt for this history. You do need to understand it.
 
-**But diagnostic manuals don’t erase institutional memory.** Your transgender client may be sitting across from you in 2026, but they carry the weight of a profession that spent decades telling people like them that who they are is a disease.
+**But diagnostic manuals don’t erase institutional memory.** Your transgender client may be sitting across from you now, but they carry the weight of a profession that spent decades telling people like them that who they are is a disease.
 
 Some of your clients will have had direct negative experiences with mental health professionals: interrogation, doubt, conversion-oriented approaches. Others will have absorbed the cultural message that therapists are gatekeepers, not helpers. Even clients with no prior therapy history may arrive braced for an encounter their peers warned them about.
 
 !!! important "Clinical Implication"
-    You don’t need to carry personal guilt for the profession’s history. You do need to understand it, because it is actively shaping the therapeutic relationship before you say a word. A transgender client who seems guarded, who provides rehearsed answers, or who tests your knowledge early in the relationship may be doing exactly what decades of clinical practice taught them to do: protect themselves.
+    You don’t need to carry personal guilt for the profession’s history. You do need to understand it, because it is actively shaping the therapeutic relationship before you say a word. A transgender client who seems guarded, who provides rehearsed answers, or who tests your knowledge early in the relationship might be doing exactly what decades of clinical practice taught them to do: protect themselves.
