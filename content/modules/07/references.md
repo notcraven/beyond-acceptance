@@ -32,7 +32,7 @@ Miller, W. R., & Rollnick, S. (2013). *Motivational interviewing: Helping people
 
 Mizock, L., & Lundquist, C. (2016). Missteps in psychotherapy with transgender clients: Promoting gender sensitivity in counseling and psychological practice. *Psychology of Sexual Orientation and Gender Diversity, 3*(2), 148–155. https://doi.org/10.1037/sgd0000177
 
-Persons, J. B., Hong, J. J., & Guthrie, C. (2018). Case formulation in cognitive behavioral therapy. In R. L. Leahy (Ed.), *Science and practice in cognitive therapy* (pp. 18–37). Guilford Press.
+Persons, J. B. (2008). *The case formulation approach to cognitive-behavior therapy*. Guilford Press.
 
 Rogers, C. R. (1957). The necessary and sufficient conditions of therapeutic personality change. *Journal of Consulting Psychology, 21*(2), 95–103. https://doi.org/10.1037/h0045357
 

@@ -34,6 +34,8 @@ Nanda, S. (1999). *Neither man nor woman: The hijras of India* (2nd ed.). Wadswo
 
 National Association of Social Workers. (2015). *Sexual orientation change efforts (SOCE) and conversion therapy with lesbians, gay men, bisexuals, and transgender persons* [Position statement]. https://www.socialworkers.org
 
+Sax, L. (2002). How common is intersex? A response to Anne Fausto-Sterling. *The Journal of Sex Research, 39*(3), 174–178. https://doi.org/10.1080/00224490209552139
+
 Singh, A. A., & dickey, l. m. (Eds.). (2017). *Affirmative counseling and psychological practice with transgender and gender nonconforming clients.* American Psychological Association. https://doi.org/10.1037/14957-000
 
 Stone, S. (1991). The empire strikes back: A posttranssexual manifesto. In J. Epstein & K. Straub (Eds.), *Body guards: The cultural politics of gender ambiguity* (pp. 280–304). Routledge.

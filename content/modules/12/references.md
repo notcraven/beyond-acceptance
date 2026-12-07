@@ -28,11 +28,11 @@ LeBreton, M., Courtois, F., Journel, N. M., Beaulieu-Prévost, D., Bélanger, M.
 
 Manrique, O. J., Adabi, K., Martinez-Jorge, J., Ciudad, P., Nicoli, F., & Kiranantawat, K. (2018). Complications and patient-reported outcomes in male-to-female vaginoplasty: Where we are today—A systematic review and meta-analysis. *Annals of Plastic Surgery, 80*(6), 684–691. https://doi.org/10.1097/SAP.0000000000001393
 
+Martin, T. K., & Coolhart, D. (2022). “Because your dysphoria gets in the way of you…it affects everything.” The mental, physical, and relational aspects of navigating body dysphoria and sex for trans masculine people. *Sexual and Relationship Therapy, 37*(1), 82–99. https://doi.org/10.1080/14681994.2019.1696459
+
 Meier, S. C., Pardo, S. T., Labuski, C., & Babcock, J. (2013). Measures of clinical health among female-to-male transgender persons as a function of sexual orientation. *Archives of Sexual Behavior, 42*(3), 463–474. https://doi.org/10.1007/s10508-012-0052-2
 
 Morris, E. R., Lindley, L., & Galupo, M. P. (2020). “Better issues to focus on”: Transgender microaggressions as ethical violations in therapy. *The Counseling Psychologist, 48*(6), 883–915. https://doi.org/10.1177/0011000020924391
-
-Özer, M., de Kruif, A. J. T. C. M., Gijs, L. A. C. L., Kreukels, B. P. C., & Mullender, M. G. (2023). Sexual wellbeing according to transgender individuals. *International Journal of Sexual Health, 35*(4), 608–624. https://doi.org/10.1080/19317611.2023.2227172
 
 Peitzmeier, S. M., Malik, M., Kattari, S. K., Marrow, E., Stephenson, R., Agénor, M., & Reisner, S. L. (2020). Intimate partner violence in transgender populations: Systematic review and meta-analysis of prevalence and correlates. *American Journal of Public Health, 110*(9), e1–e14. https://doi.org/10.2105/AJPH.2020.305774
 
@@ -42,8 +42,12 @@ Rosenberg, S., Tilley, P. J. M., & Morgan, J. (2019). “I couldn’t imagine my
 
 Rowniak, S., & Chesla, C. (2013). Coming out for a third time: Transmen, sexual orientation, and identity. *Archives of Sexual Behavior, 42*(3), 449–461. https://doi.org/10.1007/s10508-012-0036-2
 
+Sigurdsson, E., & Cardeña, E. (2024). Dissociative experiences among transgender women: A phenomenological study. *Journal of Trauma & Dissociation, 25*(5), 561–581. https://doi.org/10.1080/15299732.2024.2372563
+
 Thurston, M. D., & Allan, S. (2018). Sexuality and sexual experiences during gender transition: A thematic synthesis. *Clinical Psychology Review, 66*, 39–50. https://doi.org/10.1016/j.cpr.2017.11.008
 
 Unger, C. A. (2016). Hormone therapy for transgender patients. *Translational Andrology and Urology, 5*(6), 877–884. https://doi.org/10.21037/tau.2016.09.04
 
 van de Grift, T. C., Cohen-Kettenis, P. T., Steensma, T. D., De Cuypere, G., Richter-Appelt, H., Haraldsen, I. R. H., Dikmans, R. E. G., Cerwenka, S. C., & Kreukels, B. P. C. (2016). Body satisfaction and physical appearance in gender dysphoria. *Archives of Sexual Behavior, 45*(3), 575–585. https://doi.org/10.1007/s10508-015-0614-1
+
+Özer, M., de Kruif, A. J. T. C. M., Gijs, L. A. C. L., Kreukels, B. P. C., & Mullender, M. G. (2023). Sexual wellbeing according to transgender individuals. *International Journal of Sexual Health, 35*(4), 608–624. https://doi.org/10.1080/19317611.2023.2227172

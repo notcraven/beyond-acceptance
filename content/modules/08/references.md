@@ -4,9 +4,9 @@ Beischel, W. J., Gauvin, S. E. M., & van Anders, S. M. (2022). “A little shiny
 
 Bowlby, J. (1980). *Attachment and loss: Vol. 3. Loss: Sadness and depression*. Basic Books.
 
-Doka, K. J. (Ed.). (1989). *Disenfranchised grief: Recognizing hidden sorrow*. Lexington Books.
-
 Doka, K. J. (Ed.). (2002). *Disenfranchised grief: New directions, challenges, and strategies for practice*. Research Press.
+
+Doka, K. J. (Ed.). (1989). *Disenfranchised grief: Recognizing hidden sorrow*. Lexington Books.
 
 Erikson, E. H. (1968). *Identity: Youth and crisis*. W. W. Norton.
 
@@ -14,9 +14,11 @@ Hendricks, M. L., & Testa, R. J. (2012). A conceptual framework for clinical wor
 
 James, S. E., Herman, J. L., Rankin, S., Keisling, M., Mottet, L., & Anafi, M. (2016). *The report of the 2015 U.S. Transgender Survey*. National Center for Transgender Equality.
 
-Klein, A., & Golub, S. A. (2016). Family rejection as a predictor of suicide attempts and substance misuse among transgender and gender nonconforming adults. *LGBT Health, 3*(3), 193–199. https://doi.org/10.1089/lgbt.2015.0111
-
 Kübler-Ross, E. (1969). *On death and dying*. Macmillan.
+
+Kelly, M., Lubitow, A., Town, M., & Mercier, A. (2020). Collective trauma in queer communities. *Sexuality & Culture, 24*(5), 1522–1543. https://doi.org/10.1007/s12119-020-09710-y
+
+Klein, A., & Golub, S. A. (2016). Family rejection as a predictor of suicide attempts and substance misuse among transgender and gender nonconforming adults. *LGBT Health, 3*(3), 193–199. https://doi.org/10.1089/lgbt.2015.0111
 
 Lev, A. I. (2004). *Transgender emergence: Therapeutic guidelines for working with gender-variant people and their families*. Haworth Clinical Practice Press.
 
@@ -34,9 +36,9 @@ Riggle, E. D. B., Rostosky, S. S., McCants, L. E., & Pascale-Hague, D. (2011). T
 
 Singh, A. A. (2018). *The queer and transgender resilience workbook: Skills for navigating sexual orientation and gender expression*. New Harbinger Publications.
 
-Stroebe, M., & Schut, H. (1999). The dual process model of coping with bereavement: Rationale and description. *Death Studies, 23*(3), 197–224. https://doi.org/10.1080/074811899201046
-
 Stroebe, M., & Schut, H. (2010). The dual process model of coping with bereavement: A decade on. *Omega: Journal of Death and Dying, 61*(4), 273–289. https://doi.org/10.2190/OM.61.4.b
+
+Stroebe, M., & Schut, H. (1999). The dual process model of coping with bereavement: Rationale and description. *Death Studies, 23*(3), 197–224. https://doi.org/10.1080/074811899201046
 
 Wahlig, J. L. (2015). Losing the child they thought they had: Therapeutic suggestions for an ambiguous loss perspective with parents of a transgender child. *Journal of GLBT Family Studies, 11*(4), 305–326. https://doi.org/10.1080/1550428X.2014.945676
 

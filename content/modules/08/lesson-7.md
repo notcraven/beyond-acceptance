@@ -5,7 +5,7 @@
     - It grieves its dead, its political erasure, and its own losses.
     - This grief enters therapy whether or not you invite it.
 
-Transgender grief also extends beyond the individual client to the collective grief of the transgender community (Singh, 2018): grief for losses that belong to the community as a whole. It enters your therapy room whether you invite it or not.
+Transgender grief also extends beyond the individual client to the collective grief of the transgender community (Kelly et al., 2020; Singh, 2018): grief for losses that belong to the community as a whole. It enters your therapy room whether you invite it or not.
 
 The community grieves its dead. The annual Transgender Day of Remembrance names transgender people, disproportionately Black and Brown transgender women, who were murdered in the preceding year. To the community these are names, faces, and stories: people who looked like your client, lived in your client’s city, and navigated the same systems your client navigates. **When your client reads about another transgender woman killed, they are reading about a version of themselves in a world that did not protect them.**
 

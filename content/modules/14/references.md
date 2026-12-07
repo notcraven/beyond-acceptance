@@ -10,17 +10,13 @@ Beck, J. S. (2011). *Cognitive behavior therapy: Basics and beyond* (2nd ed.). G
 
 Beischel, W. J., Gauvin, S. E. M., & van Anders, S. M. (2022). “A little shiny gender breakthrough”: Community understandings of gender euphoria. *International Journal of Transgender Health, 23*(3), 274–294. https://doi.org/10.1080/26895269.2021.1915223
 
-Bockting, W. O., Miner, M. H., Swinburne Romine, R. E., Hamilton, A., & Coleman, E. (2013). Stigma, mental health, and resilience in an online sample of the US transgender population. *American Journal of Public Health, 103*(5), 943–951. https://doi.org/10.2105/AJPH.2013.301241
-
-Bränström, R., & Pachankis, J. E. (2020). Reduction in mental health treatment utilization among transgender individuals after gender-affirming surgeries: A total population study. *American Journal of Psychiatry, 177*(8), 727–734. https://doi.org/10.1176/appi.ajp.2019.19010080
-
 Burns, D. D. (1980). *Feeling good: The new mood therapy*. William Morrow.
 
 Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(Suppl. 1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644
 
-Doka, K. J. (1989). *Disenfranchised grief: Recognizing hidden sorrow*. Lexington Books.
-
 Doka, K. J. (2002). *Disenfranchised grief: New directions, challenges, and strategies for practice*. Research Press.
+
+Doka, K. J. (1989). *Disenfranchised grief: Recognizing hidden sorrow*. Lexington Books.
 
 Ehrensaft, D. (2016). *The gender creative child: Pathways for nurturing and supporting children who live outside gender boxes*. The Experiment.
 
@@ -40,11 +36,11 @@ Kabat-Zinn, J. (2003). Mindfulness-based interventions in context: Past, present
 
 Levine, P. A. (2010). *In an unspoken voice: How the body releases trauma and restores goodness*. North Atlantic Books.
 
+Linehan, M. M. (2015). *DBT skills training manual* (2nd ed.). Guilford Press.
+
 Linehan, M. M. (1993a). *Cognitive-behavioral treatment of borderline personality disorder*. Guilford Press.
 
 Linehan, M. M. (1993b). *Skills training manual for treating borderline personality disorder*. Guilford Press.
-
-Linehan, M. M. (2015). *DBT skills training manual* (2nd ed.). Guilford Press.
 
 Martell, C. R., Dimidjian, S., & Herman-Dunn, R. (2010). *Behavioral activation for depression: A clinician’s guide*. Guilford Press.
 
@@ -62,20 +58,22 @@ Norcross, J. C., & Wampold, B. E. (2011). Evidence-based therapy relationships: 
 
 Ogden, P., Minton, K., & Pain, C. (2006). *Trauma and the body: A sensorimotor approach to psychotherapy*. W. W. Norton.
 
+Owen-Smith, A. A., Gerth, J., Sineath, R. C., Barzilay, J., Becerra-Culqui, T. A., Getahun, D., Giammattei, S., Hunkeler, E., Lash, T. L., Millman, A., Nash, R., Quinn, V. P., Robinson, B., Roblin, D., Sanchez, T., Silverberg, M. J., Tangpricha, V., Valentine, C., Winter, S., … Goodman, M. (2018). Association between gender confirmation treatments and perceived gender congruence, body image satisfaction, and mental health in a cohort of transgender individuals. *The Journal of Sexual Medicine, 15*(4), 591–600. https://doi.org/10.1016/j.jsxm.2018.01.017
+
 Pachankis, J. E. (2015). A transdiagnostic minority stress treatment approach for gay and bisexual men’s syndemic health conditions. *Archives of Sexual Behavior, 44*(7), 1843–1860. https://doi.org/10.1007/s10508-015-0480-x
 
 Shapiro, F. (2018). *Eye movement desensitization and reprocessing (EMDR) therapy: Basic principles, protocols, and procedures* (3rd ed.). Guilford Press.
 
-Stroebe, M., & Schut, H. (1999). The dual process model of coping with bereavement: Rationale and description. *Death Studies, 23*(3), 197–224. https://doi.org/10.1080/074811899201046
-
 Stroebe, M., & Schut, H. (2010). The dual process model of coping with bereavement: A decade on. *Omega: Journal of Death and Dying, 61*(4), 273–289. https://doi.org/10.2190/OM.61.4.b
+
+Stroebe, M., & Schut, H. (1999). The dual process model of coping with bereavement: Rationale and description. *Death Studies, 23*(3), 197–224. https://doi.org/10.1080/074811899201046
 
 Testa, R. J., Habarth, J., Peta, J., Balsam, K., & Bockting, W. (2015). Development of the Gender Minority Stress and Resilience Measure. *Psychology of Sexual Orientation and Gender Diversity, 2*(1), 65–77. https://doi.org/10.1037/sgd0000081
 
 van der Kolk, B. A. (2014). *The body keeps the score: Brain, mind, and body in the healing of trauma*. Viking.
 
-White, M. (2007). *Maps of narrative practice*. W. W. Norton.
-
 White, M., & Epston, D. (1990). *Narrative means to therapeutic ends*. W. W. Norton.
+
+White, M. (2007). *Maps of narrative practice*. W. W. Norton.
 
 Wirtz, A. L., Poteat, T. C., Malik, M., & Glass, N. (2020). Gender-based violence against transgender people in the United States: A call for research and programming. *Trauma, Violence, & Abuse, 21*(2), 227–241. https://doi.org/10.1177/1524838018757749

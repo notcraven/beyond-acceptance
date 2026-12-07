@@ -32,4 +32,6 @@ Ryan, C., Toomey, R. B., Diaz, R. M., & Russell, S. T. (2020). Parent-initiated 
 
 Substance Abuse and Mental Health Services Administration. (2015). *Ending conversion therapy: Supporting and affirming LGBTQ youth* (HHS Publication No. SMA15-4928). https://store.samhsa.gov/product/ending-conversion-therapy-supporting-and-affirming-lgbtq-youth/sma15-4928
 
+Walker, P. A., Berger, J. C., Green, R., Laub, D. R., Reynolds, C. L., Jr., & Wollman, L. (1985). Standards of care: The hormonal and surgical sex reassignment of gender dysphoric persons. *Archives of Sexual Behavior, 14*(1), 79–90. https://doi.org/10.1007/BF01541354
+
 World Health Organization. (2019). *International classification of diseases* (11th rev.). https://icd.who.int/

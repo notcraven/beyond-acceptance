@@ -35,7 +35,7 @@ This distinction is foundational, but clinicians conflate the two with surprisin
     - When assigned sex and identity don’t align, the identity is what matters.
     - Identity, orientation, and assigned sex are three separate pieces of information.
 
-Sex assigned at birth is a medical classification based on a set of physical characteristics observed at birth, primarily external genitalia. It is recorded on a birth certificate and typically categorized as male or female, though intersex variations are more common than most people realize—estimated at roughly 1.7% of the population, comparable to the frequency of red hair (Blackless et al., 2000).
+Sex assigned at birth is a medical classification based on a set of physical characteristics observed at birth, primarily external genitalia. It is recorded on a birth certificate and typically categorized as male or female, though intersex variations are more common than most people realize. Estimates range from about 0.02% to 1.7% of the population, depending on which conditions are counted (Blackless et al., 2000; Sax, 2002). The higher figure, comparable to the frequency of red hair, includes conditions that many clinicians don’t classify as intersex.
 
 For cisgender people, sex assigned at birth and gender identity align. For transgender people, they don’t. This isn’t a malfunction. It’s a naturally occurring variation in human experience, documented across cultures and throughout recorded history. The clinical principle is straightforward: sex assigned at birth describes what a doctor observed about an infant’s body. Gender identity describes who that person actually is. **When these two things don’t align, the identity is what matters.**
 

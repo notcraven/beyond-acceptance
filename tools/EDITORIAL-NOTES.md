@@ -680,3 +680,19 @@ Course framing:
 Structure: “———” dividers became section rules; the last line, “Your clients are brave. Be worthy of their courage.”, is a pull quote; one 112-word paragraph split at a sentence break.
 
 Flag for Cort: the doc italicizes “*before they walk through your door, not because you owe them perfection but because they deserve*”, starting and ending mid-phrase, which looks like an artifact of the doc repair. The site shows that sentence without italics. If you meant emphasis on a word, tell me which.
+
+## Open content flags resolved (December 7, 2026)
+
+Lesson files are the master copy now; the old `mNN_structure.py` / `mNN_edit.py` scripts don’t include these edits.
+
+- **Module 1 (1.2), intersex prevalence.** “estimated at roughly 1.7% of the population, comparable to the frequency of red hair (Blackless et al., 2000)” → “Estimates range from about 0.02% to 1.7% of the population, depending on which conditions are counted (Blackless et al., 2000; Sax, 2002). The higher figure, comparable to the frequency of red hair, includes conditions that many clinicians don’t classify as intersex.” Sax (2002), *Journal of Sex Research* 39(3), 174–178, added (Crossref).
+- **Module 2 (2.1), NASW 1.05.** “The 2017 revision explicitly names gender identity and gender expression” → “Since its 2008 revision, the code has explicitly named gender identity and expression.” NASW’s history page credits the 2008 revision with adding gender identity; the 2017 revision dealt mainly with technology.
+- **Module 2 (2.3), early Standards of Care.** The gatekeeping-era SOC was cited as Coleman et al. (2022), the SOC-8. Now Walker et al. (1985), the published first edition (*Archives of Sexual Behavior* 14(1), 79–90; authors from the HBIGDA founding committee, since Crossref lists none). Coleman (2022) stays for its other citations.
+- **Module 7 (7.6), Persons.** The nonexistent Persons, Hong, & Guthrie (2018) chapter → Persons (2008), *The case formulation approach to cognitive-behavior therapy* (Guilford). Sentence now describes what the book does: an individualized formulation built from all of a client’s problems.
+- **Module 8 (8.7), collective grief.** Added Kelly, Lubitow, Town, & Mercier (2020), “Collective trauma in queer communities,” *Sexuality & Culture* 24(5), 1522–1543, beside Singh (2018).
+- **Module 11 (11.2), AMA.** The American Medical Association was named with no citation; now cites its June 15, 2021 press release opposing restrictions. Added: in February 2026 the AMA said surgery for minors should generally be deferred to adulthood while reaffirming support for gender-affirming care (Gaffney, 2026, *STAT*).
+- **Module 12 (12.3), dysphoria and dissociation during sex.** The three claims left uncited after Bauer et al. was removed now cite Martin & Coolhart (2022), *Sexual and Relationship Therapy* 37(1), 82–99, and (for dissociation) Sigurdsson & Cardeña (2024), *Journal of Trauma & Dissociation* 25(5), 561–581.
+- **Module 13 (13.1).** White Hughto et al. (2015), “Transgender stigma and health,” was listed but uncited; now cited for systemic harm beside James (2016) and Wirtz (2020). The USTS statistics flagged earlier had already been corrected.
+- **Module 14 (14.6), post-surgical body integration.** Bränström & Pachankis (2020) (corrected in August 2020; it doesn’t address body integration) → Owen-Smith et al. (2018), *Journal of Sexual Medicine* 15(4), 591–600, on surgery and body-gender congruence and body image satisfaction. Bränström and the uncited Bockting et al. (2013) removed from the list.
+- **Already resolved, confirmed:** Modules 6–10 citation fixes (synced), Module 13 USTS figures, Module 15 specialists claim (Stryker et al., 2022) and Shelton citation, Module 16 uncited entries, Module 17 Goodrich & Luke, Module 22 Kai.
+- **Still Cort’s call:** 14.2’s closing Clinical Note repeats the “double benefit” point (wording, not accuracy); the Afterword italics.

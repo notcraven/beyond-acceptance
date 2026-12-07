@@ -8,7 +8,7 @@ The ethical codes didn’t emerge in a vacuum. They are a response to a specific
 
 ### The Gatekeeping Era
 
-For decades, the dominant model of transgender healthcare positioned mental health professionals as the authorities who determined whether a person was “really” transgender and therefore deserving of access to medical care. Under this model, which was codified in early versions of the Standards of Care published by what is now the World Professional Association for Transgender Health (WPATH; Coleman et al., 2022), clinicians evaluated clients against a rigid set of criteria.
+For decades, the dominant model of transgender healthcare positioned mental health professionals as the authorities who determined whether a person was “really” transgender and therefore deserving of access to medical care. Under this model, which was codified in early versions of the Standards of Care published by what is now the World Professional Association for Transgender Health (WPATH; Walker et al., 1985), clinicians evaluated clients against a rigid set of criteria.
 
 The “correct” narrative was specific:
 

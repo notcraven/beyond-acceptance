@@ -1,3 +1,5 @@
+American Medical Association. (2021, June 15). *AMA reinforces opposition to restrictions on transgender medical care* [Press release]. https://www.ama-assn.org/press-center/ama-press-releases/ama-reinforces-opposition-restrictions-transgender-medical-care
+
 American Psychological Association. (2015). Guidelines for psychological practice with transgender and gender nonconforming people. *American Psychologist, 70*(9), 832–864. https://doi.org/10.1037/a0039906
 
 Coleman, E., Radix, A. E., Bouman, W. P., Brown, G. R., de Vries, A. L. C., Deutsch, M. B., Ettner, R., Fraser, L., Goodman, M., Green, J., Hancock, A. B., Johnson, T. W., Karasic, D. H., Knudson, G. A., Leibowitz, S. F., Meyer-Bahlburg, H. F. L., Monstrey, S. J., Motmans, J., Nahata, L., … Arcelus, J. (2022). Standards of care for the health of transgender and gender diverse people, version 8. *International Journal of Transgender Health, 23*(Suppl. 1), S1–S259. https://doi.org/10.1080/26895269.2022.2100644
@@ -11,6 +13,8 @@ Ehrensaft, D. (2012). From gender identity disorder to gender identity creativit
 Erikson, E. H. (1968). *Identity: Youth and crisis*. W. W. Norton & Company.
 
 Fredriksen-Goldsen, K. I., Cook-Daniels, L., Kim, H.-J., Erosheva, E. A., Emlet, C. A., Hoy-Ellis, C. P., Goldsen, J., & Muraco, A. (2014). Physical and mental health of transgender older adults: An at-risk and underserved population. *The Gerontologist, 54*(3), 488–500. https://doi.org/10.1093/geront/gnt021
+
+Gaffney, T. (2026, February 10). Did the AMA change its position on surgery for transgender minors? *STAT*. https://www.statnews.com/2026/02/10/medical-societies-trans-care-minors-ama-asps/
 
 Hembree, W. C., Cohen-Kettenis, P. T., Gooren, L., Hannema, S. E., Meyer, W. J., Murad, M. H., Rosenthal, S. M., Safer, J. D., Tangpricha, V., & T’Sjoen, G. G. (2017). Endocrine treatment of gender-dysphoric/gender-incongruent persons: An Endocrine Society clinical practice guideline. *The Journal of Clinical Endocrinology & Metabolism, 102*(11), 3869–3903. https://doi.org/10.1210/jc.2017-01658
 
