@@ -6,7 +6,7 @@ I built this course for clinicians, and clinicians are disabled, neurodivergent,
 - **One section at a time.** Lessons step through one screen-sized section at a time, with a progress bar and the next section’s title on the button. If you’d rather scroll, switch to Whole lesson.
 - **Reading settings.** Change text size, line spacing, and line width, switch between dark and light themes, or turn on focus mode, which dims everything but the paragraph you’re reading. Your choices are remembered in this browser.
 - **A readable typeface.** Body text uses Atkinson Hyperlegible Next, designed for low-vision readers. The comic-style display font appears only in headings.
-- **Listen.** Lessons and module overviews can be read aloud with recorded narration, at the speed you choose, with the current paragraph highlighted.
+- **Listen.** Lessons and module overviews can be read aloud with recorded narration, at the speed you choose, with the current paragraph highlighted. Turn on Keep playing to go on through the sections and lessons of a module without touching the screen; headphone and car play, pause, and skip buttons work too.
 - **Structure you can skim.** Each section opens with two to four key points, one key sentence is bolded, and long paragraphs are broken up. Lessons and modules show time estimates as a range.
 - **No time limits.** Quick checks, practice scenarios, knowledge checks, and the final assessment can be retaken as often as you like.
 - **Your place is saved.** Progress, notes, and assessment answers are saved as you go, so you can stop anywhere and come back.
@@ -21,6 +21,7 @@ Before any change goes live, every page is checked with axe-core against WCAG 2.
 ## Known limitations
 
 - **Narration** uses a computer-generated voice, so it can mispronounce some terms. Paragraphs that were just added or edited are read by your device’s built-in voice until their recording is made.
+- **Keep playing can pause between lessons,** because some browsers, especially on iPhone or with the screen locked, won’t start audio on a new page by themselves. Press Listen, or the play button on your headphones or car controls, to go on.
 - **Search and saved progress need JavaScript.** Without it, every lesson can still be read.
 - **Progress is stored in one browser.** To continue on another device, use Save progress or the transfer code on the My progress page.
 - **Linked sources** such as journals, ethics codes, and organizations’ websites are outside this site, and their accessibility varies.

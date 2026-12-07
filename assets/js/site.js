@@ -413,6 +413,50 @@
     const rate = () => parseFloat(rateSel.value) || 1;
     rateSel.addEventListener("change", () => { store.set("ba-listen-rate", rateSel.value); player.playbackRate = rate(); });
 
+    // Keep playing: at the end of a section, go on to the next section, then the next lesson.
+    const lessonEl = $("[data-lesson]");
+    const autoWrap = $("[data-listen-auto-wrap]", listen);
+    const autoBox = $("[data-listen-auto]", listen);
+    if (lessonEl && autoWrap) {
+      autoWrap.hidden = false;
+      autoBox.checked = !!store.get("ba-listen-auto", false);
+      autoBox.addEventListener("change", () => store.set("ba-listen-auto", autoBox.checked));
+    }
+    const autoOn = () => !!(lessonEl && autoBox && autoBox.checked);
+    const nextLessonLink = () => {
+      const a = $(".pager-next");
+      return a && /lesson-\d+\.html$/.test(a.getAttribute("href")) ? a : null;
+    };
+    function advance() {
+      if (!autoOn()) return false;
+      const cur = +lessonEl.dataset.cur || 0, total = +lessonEl.dataset.total || 1;
+      if (lessonEl.classList.contains("is-step") && cur < total) {
+        const my = ++gen;
+        document.dispatchEvent(new CustomEvent("ba:section", { detail: cur + 1 }));
+        setTimeout(() => { if (my !== gen || state !== "playing") return; build(); qi = 0; speakNext(); }, 350);
+        return true;
+      }
+      const link = nextLessonLink();
+      if (link) {
+        gen++;
+        try { sessionStorage.setItem("ba-autoplay", String(Date.now())); } catch (e) { /* ignore */ }
+        status.textContent = "Going on to the next lesson…";
+        window.location.href = link.href;
+        return true;
+      }
+      status.textContent = "That’s the last lesson in this module. The next step is on screen when you’re ready.";
+      return false;
+    }
+    function mediaInfo() {
+      if (!("mediaSession" in navigator) || !window.MediaMetadata) return;
+      const h1 = $("h1"), sec = $$("[data-screen]").find((sc) => !sc.hidden);
+      const sh = sec && $("h2, h3", sec);
+      try {
+        navigator.mediaSession.metadata = new MediaMetadata({
+          title: sh ? sh.textContent.trim() : (h1 ? h1.textContent.trim() : document.title),
+          artist: "Beyond Acceptance", album: h1 ? h1.textContent.trim() : "" });
+      } catch (e) { /* ignore */ }
+    }
     let state = "idle", queue = [], qi = 0, current = null, gen = 0, alive = null, watchdog = null;
     const sentences = (t) => (t.match(/[^.!?…]+[.!?…]+[”"’)]*\s*|[^.!?…]+$/g) || [t]).map((x) => x.trim()).filter(Boolean);
     function regions() {
@@ -449,7 +493,8 @@
     function next(my) { if (my !== gen) return; qi++; speakNext(); }
     function speakNext() {
       if (state !== "playing") return;
-      if (qi >= queue.length) { stop(); return; }
+      if (qi >= queue.length) { if (advance()) return; stop(); return; }
+      if (qi === 0) mediaInfo();
       const item = queue[qi], my = gen;
       if (item.kind === "audio") {
         const nextAudio = queue.slice(qi + 1).find((q) => q.kind === "audio");
@@ -466,7 +511,7 @@
         if (p && p.catch) p.catch((err) => {
           if (my !== gen) return;
           if (err && err.name === "NotAllowedError") {
-            status.textContent = "Your browser blocked playback. Press Listen again to start.";
+            status.textContent = "Your browser blocked playback here. Press Listen to go on.";
             gen++; state = "idle"; mark(null); setUI();
           }
         });
@@ -498,8 +543,9 @@
     function stop() {
       gen++; state = "idle"; halt(); mark(null); qi = 0; alive = null; clearTimeout(watchdog); setUI();
     }
+    const start = () => { halt(); build(); qi = 0; gen++; state = "playing"; speakNext(); setUI(); };
     play.addEventListener("click", () => {
-      if (state === "idle") { halt(); build(); qi = 0; gen++; state = "playing"; speakNext(); }
+      if (state === "idle") { start(); return; }
       else if (state === "playing") {
         gen++; state = "paused";
         if (queue[qi] && queue[qi].kind === "audio") player.pause(); else quiet();   // the device voice restarts its sentence
@@ -512,6 +558,26 @@
       setUI();
     });
     stopBtn.addEventListener("click", stop);
+    if ("mediaSession" in navigator) {
+      try {
+        navigator.mediaSession.setActionHandler("play", () => { if (state !== "playing") play.click(); });
+        navigator.mediaSession.setActionHandler("pause", () => { if (state === "playing") play.click(); });
+        navigator.mediaSession.setActionHandler("nexttrack", () => {
+          if (state !== "playing") return;
+          halt(); if (!advance()) stop();
+        });
+      } catch (e) { /* not supported */ }
+    }
+    // Arriving from "Keep playing": start this lesson from its first section.
+    let auto = null;
+    try { auto = sessionStorage.getItem("ba-autoplay"); sessionStorage.removeItem("ba-autoplay"); } catch (e) { /* ignore */ }
+    if (auto && autoOn() && Date.now() - Number(auto) < 120000) {
+      document.dispatchEvent(new CustomEvent("ba:section", { detail: 1 }));
+      setTimeout(() => {
+        start();
+        if (state === "idle") status.textContent = "Keep playing paused between lessons. Press Listen to go on.";
+      }, 400);
+    }
     // moving to another section or view stops reading
     document.addEventListener("click", (e) => {
       if (state !== "idle" && e.target.closest("[data-step-next], [data-step-prev], [data-goto], [data-view]")) stop();
@@ -610,6 +676,7 @@
         if (step && n === cur) a.setAttribute("aria-current", "step"); else a.removeAttribute("aria-current");
         a.classList.toggle("is-seen", seen.has(n));
       });
+      lesson.dataset.cur = cur;
       if (step) store.set(posKey, cur);
       setLast(lesson.dataset.lesson, step ? cur : null, total);
       if (step && cur === total) autoComplete();
@@ -639,6 +706,7 @@
         if (view === "all") screens[cur - 1].scrollIntoView();
       }));
       window.addEventListener("hashchange", () => { const h = fromHash(); if (h && h !== cur) go(h); });
+      document.addEventListener("ba:section", (e) => go(+e.detail));
       toc.open = !(view === "step");
       render(!!fromHash());
     } else {
@@ -723,7 +791,7 @@
     const restoreStatus = $("[data-pp-restore-status]");
     let pending = null;
     let pendingMode = "file";
-    const DEVICE_KEYS = ["ba-reading", "ba-view", "ba-listen-rate"];
+    const DEVICE_KEYS = ["ba-reading", "ba-view", "ba-listen-rate", "ba-listen-auto"];
     const isNote = (k) => k.startsWith("ba-notes-");
     const fail = (msg) => { pending = null; preview.hidden = true; restoreStatus.classList.add("is-error"); restoreStatus.textContent = msg; fileInput.value = ""; };
     fileInput.addEventListener("change", () => {

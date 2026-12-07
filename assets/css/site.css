@@ -840,3 +840,8 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 .tools-grid .tool{display:flex;flex-direction:column}
 .tools-grid .tool p:last-child{margin-top:auto;padding-top:.25rem}
 @media (max-width:760px){.tools-grid{grid-template-columns:1fr}}
+
+.listen-auto{flex-basis:100%;margin-top:.35rem}
+.listen-auto label{display:inline-flex;align-items:center;gap:.5rem;font-weight:700;cursor:pointer}
+.listen-auto input{width:1.25rem;height:1.25rem;accent-color:var(--teal)}
+.listen-auto .listen-note{margin:.2rem 0 0}
