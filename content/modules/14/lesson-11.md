@@ -93,3 +93,5 @@ It is in building a plan that is good enough to provide direction and flexible e
 | Mindfulness | External anchors, choice-based body awareness, avoid chest-focused breathing | Standard body scans routing through dysphoric areas; “accept without judgment” | Grounding, emotional regulation, present-moment awareness |
 | EMDR | Modify resourcing for body-based distress; adapt Safe Place; consult | Safe Place exercise in a dysphoric body; treating category as single target | Trauma processing for violence, rejection, medical harm |
 | MI | Support specific transition decisions; never evaluate identity “readiness” | Using MI as gatekeeping tool; treating identity as part of ambivalence | Clarifying goals around hormones, surgery, disclosure, legal steps |
+
+A fuller version of this table, with each modality’s cautions in detail and a five-question check to run mid-session, is in [Appendix D](../../appendix-d.html).

@@ -624,3 +624,21 @@ Built from Chapter 22 of “Copy of Beyond Acceptance.” Edits scripted in `too
 ### Character renames (Modules 21 and 22)
 
 At Cort’s request, two case figures named Kai were renamed so the name isn’t reused across modules. Module 21’s sixteen-year-old client is now Ellis (lesson text, the opening case, case return, practice and check items; `m21_structure.py` renames it in `common()`). Module 22’s twenty-four-year-old client is now Wren (module.yml opening and case return). The Kai in Modules 9, 14 and 16 is unchanged.
+
+## Appendices B and D (site pages)
+
+Built by `tools/appendix_structure.py` from raw imports in `source/appx/` (doc lines 10436–10855 and 11115–11177). Rendered as `appendix-b.html` and `appendix-d.html`, linked from the home page, Module 3 lesson 1 (after the form design note) and Module 14 lesson 11 (after the quick-reference table; the link is in `m14_edit.py`).
+
+Structure:
+- Appendix B: field labels shown as boxed field mock-ups; checkbox options as lists; blanks drawn as a line with hidden “(blank to fill in)” text for screen readers; disclosure grid header row fixed; the front desk script set as a script callout; lead sentences of the three EHR principles and the two form-language principles bolded.
+- Appendix D: the four-column table is split into one section per modality (Key Adaptation, Watch For, Strength), because the export ran each cell’s items together and long lists in table cells don’t read well on a phone or with a screen reader. Item text is unchanged apart from the split. Mid-Session Quick Check questions and the three integration principles bolded.
+
+Course framing and cross-references:
+- B: “(see Module 19)” for online spaces → Module 21.
+- D: “see Module 12” → Module 14; “the clinical depth in the chapter” → “in Module 14”; “photocopied” → “printed”.
+
+EHR facts corrected against vendor documentation (December 2026):
+- SimplePractice: the book said pronouns need a custom field, the built-in gender field is a limited option set, and there’s a separate “Billing Name” field. SimplePractice has a free-text Gender Identity field (gender identity and pronouns, 140 characters, available on the Client Portal demographics form), a “What name do they go by?” field that replaces the legal first name in reminders and emails, and superbills/claims keep the legal name. Paragraph and limitation note rewritten to match.
+- TherapyNotes: “Nickname” was renamed Preferred Name in 2019; since release 5.8 (December 2022) the preferred name shows first everywhere and appears in reminders and the portal, and there’s a Pronouns field shown on the chart, plus Birth Sex, Gender Identity, and Sexual Orientation fields. Paragraph rewritten; the limitation now says some auto-generated documents may use the legal name (reminders no longer do).
+- Jane: pronouns have a built-in field (shown on profile, chart, appointment panel), not custom fields; financial documents keep the legal name.
+- Epic/enterprise: “SOGI fields as part of Meaningful Use requirements” replaced. SOGI fields came in through federal certification; the HTI-5 final rule (2026) removed sexual orientation, gender identity, name to use, and pronouns from required certification data elements. Advocacy sentence now asks for the fields to stay active. “As of the time of writing” → “as of December 2026”.

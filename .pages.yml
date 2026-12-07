@@ -3328,7 +3328,7 @@ content:
   type: group
   items:
   - name: intro-pages
-    label: Before We Begin and part introductions
+    label: Before We Begin, part introductions, and Appendices B and D
     type: collection
     path: content/pages
     format: code

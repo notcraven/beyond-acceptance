@@ -206,6 +206,12 @@ def build():
     render("glossary.html", "glossary.html", gl=gl, letters=letters, page_id="glossary",
            intro_html=[md_inline(x) for x in gl["intro"]], note_html=md_inline(gl["note"]))
 
+    # Appendices B and D, reading pages built from content/pages/ by tools/appendix_structure.py
+    for letter, title in (("b", "Intake Form Template"), ("d", "Modality Quick-Reference Table")):
+        render("page.html", f"appendix-{letter}.html", title=title, kicker=f"Appendix {letter.upper()} · Practice tool",
+               body=md((CONTENT / f"pages/appendix-{letter}.md").read_text(encoding="utf-8"), root=""),
+               page_id=f"appendix-{letter}")
+
     # Practice audit (Appendix C), an interactive tool page
     audit_full = smarten(yaml.safe_load((CONTENT / "practice-audit.yml").read_text(encoding="utf-8")))
     render("practice_audit.html", "practice-audit.html", a=audit_full, page_id="audit",

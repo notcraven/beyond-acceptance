@@ -79,4 +79,6 @@ Use gender-neutral language throughout your forms. “Spouse/partner” rather t
 !!! note "A Note on Form Design"
     If your practice uses paper forms, consider doing a complete redesign rather than crossing out fields and handwriting replacements. A form that looks patched together communicates that inclusion was an afterthought. A clean, well-designed form communicates that it was considered from the start.
 
+[Appendix B](../../appendix-b.html) has a field-by-field intake template, with the reasoning behind each field and notes on building it in common EHR systems.
+
     If your practice uses digital intake forms through a client portal, check whether your portal allows custom fields. Most modern practice management platforms do. If yours doesn’t, this is worth raising with your vendor or including in your next software evaluation.

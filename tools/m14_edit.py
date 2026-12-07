@@ -255,6 +255,10 @@ E = {
      B("The following table summarizes the key adaptation")],
 }
 
+# Link to Appendix D, added when the appendices went on the site.
+_mi = "| MI | Support specific transition decisions; never evaluate identity “readiness” | Using MI as gatekeeping tool; treating identity as part of ambivalence | Clarifying goals around hormones, surgery, disclosure, legal steps |"
+E.setdefault(11, []).append((_mi, _mi + "\n\nA fuller version of this table, with each modality’s cautions in detail and a five-question check to run mid-session, is in [Appendix D](../../appendix-d.html)."))
+
 for n, eds in E.items():
     p = D / f"lesson-{n}.md"; t = p.read_text()
     assert "!!! keypoints" not in t, f"lesson {n} already has key points"

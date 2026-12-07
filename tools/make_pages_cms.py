@@ -106,7 +106,7 @@ config = {
     "content": [
         {"name": "modules", "label": "Modules", "type": "group", "items": modules},
         {"name": "pages", "label": "Other pages", "type": "group", "items": [
-            {"name": "intro-pages", "label": "Before We Begin and part introductions", "type": "collection",
+            {"name": "intro-pages", "label": "Before We Begin, part introductions, and Appendices B and D", "type": "collection",
              "path": "content/pages", "format": "code"},
             {"name": "glossary", "label": "Glossary", "type": "file", "path": "content/glossary.json", "format": "code"},
             {"name": "practice-audit", "label": "Practice audit (Appendix C)", "type": "file",
