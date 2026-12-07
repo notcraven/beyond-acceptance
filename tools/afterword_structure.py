@@ -42,7 +42,7 @@ R("The book is finished. The work is not.", "The course is finished. The work is
 
 # The doc's italics here run from mid-sentence to mid-sentence, likely an import artifact; flagged to Cort.
 R("*before they walk through your door, not because you owe them perfection but because they deserve* a clinician",
-  "before they walk through your door, not because you owe them perfection but because they deserve a clinician")
+  "*before* they walk through your door, not because you owe them perfection but because they deserve a clinician")  # emphasis on “before” settled December 7, 2026, at Cort’s request
 
 # Closing lines: the last one is a short pull quote.
 R("\n*Your clients are brave. Be worthy of their courage.*", '\n!!! quote ""\n    Your clients are brave. Be worthy of their courage.')
