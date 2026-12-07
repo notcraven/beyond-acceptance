@@ -23,7 +23,7 @@ A free, self-paced web course for therapists on affirming care for transgender a
 
 Every push to `main` deploys to the live site in about a minute through `.github/workflows/pages.yml`. GitHub Pages is set to deploy from GitHub Actions, with the custom domain `learn.creativemodecounseling.com` set in repo Settings → Pages. DNS is a CNAME record at Porkbun (host `learn`, answer `notcraven.github.io`).
 
-The course links back to the practice site from a yellow strip at the top of the header and from the footer. The practice site (repo `notcraven/cort-site`) links to the course from its footer on every page and from a “My course” card in Books & Tools on resources.html.
+The course links back to the practice site from a yellow strip at the top of the header and from the footer, which opens with the Creative Mode Counseling logo (`assets/img/creative-mode-240.webp` and `-480.webp`, made from Cort’s doorway logo, December 7, 2026). The home hero no longer has a “Created by” byline. The practice site (repo `notcraven/cort-site`) links to the course from its footer on every page and from a “My course” card in Books & Tools on resources.html.
 
 ## Status
 

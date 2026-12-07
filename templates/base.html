@@ -81,7 +81,12 @@
 {% block body %}{% endblock %}
 <footer class="foot">
   <div class="foot-in">
-    <p><strong>{{ site.title }}</strong>: {{ site.subtitle }}. Created by {{ site.author }}, {{ site.year }}. Part of <a href="https://creativemodecounseling.com/">Creative Mode Counseling</a>.</p>
+    <div class="foot-brand">
+      <a class="foot-logo" href="https://creativemodecounseling.com/">
+        <img src="{{ root }}assets/img/creative-mode-240.webp" srcset="{{ root }}assets/img/creative-mode-240.webp 1x, {{ root }}assets/img/creative-mode-480.webp 2x" width="240" height="160" loading="lazy" decoding="async" alt="Creative Mode Counseling">
+      </a>
+      <p><strong>{{ site.title }}</strong>: {{ site.subtitle }}. Created by {{ site.author }}, {{ site.year }}, as part of <a href="https://creativemodecounseling.com/">Creative Mode Counseling</a>.</p>
+    </div>
     {% set fb_body = "Page: " ~ page_url ~ "\n\nWhat I noticed (an error, a broken link, an accessibility barrier, or a suggestion):\n\n" %}
     <p class="foot-links"><a data-feedback="{{ page_url }}" href="mailto:cort@creativemodecounseling.com?subject={{ ('Feedback: ' ~ site.title)|urlencode }}&amp;body={{ fb_body|urlencode }}">Send feedback or report a problem</a> <span aria-hidden="true">·</span> <a href="{{ root }}accessibility.html">Accessibility statement</a></p>
     <p>© {{ site.year }} Cort Craven. All rights reserved. You’re welcome to read the course, take its checks and assessment, and print the practice audit and intake template for use in your own practice. Copying, republishing, adapting, translating, or using any part of the course in your own trainings or materials requires written permission. To ask, email <a href="mailto:cort@creativemodecounseling.com">cort@creativemodecounseling.com</a>.</p>

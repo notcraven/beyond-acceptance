@@ -862,3 +862,12 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 .adv textarea{width:100%;font:inherit;font-size:calc(17px * var(--ts));padding:.5rem .65rem;border:2px solid var(--line);border-radius:var(--r);background:var(--bg);color:inherit}
 .tools-grid .tool:last-child:nth-child(odd){grid-column:1 / -1}
 .tools-grid .tool:last-child:nth-child(odd) p{max-width:36rem}
+
+/* Footer: Creative Mode Counseling branding */
+.foot-brand{display:flex;flex-wrap:wrap;align-items:center;gap:1rem 1.75rem;padding-bottom:1.25rem;margin-bottom:1.25rem;border-bottom:2px solid var(--line)}
+.foot-brand p{flex:1 1 18rem;margin:0}
+.foot-logo{display:block;flex:0 0 auto;line-height:0;border-radius:12px}
+.foot-logo img{width:200px;height:auto;display:block;transition:transform .15s ease}
+.foot-logo:hover img{transform:rotate(-2deg) scale(1.03)}
+@media (prefers-reduced-motion:reduce){.foot-logo img{transition:none}.foot-logo:hover img{transform:none}}
+@media print{.foot-logo{display:none}}
