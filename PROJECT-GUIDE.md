@@ -39,7 +39,7 @@ The course links back to the practice site from a yellow strip at the top of the
 
 - **Full text, free to read.** The whole course goes online, all rights reserved (see open decisions).
 - **Course framing everywhere.** No references to a book, author, chapter, reader, or "this page." Use "this course," "module," "learner." The Author's Note is now the page **Before We Begin**, kicker "From Cort Craven." The footer says "Created by Cort Craven."
-- **Before We Begin was cut to 1,233 words** (cuts only, no rewording): the "Who Is Talking to You" section, the closing thank-you and signature, and repeated passages are gone. "The Contract Between Us" became **"What I’m Asking of You."** Every cut is in `tools/cuts-before-we-begin.md`.
+- **Before We Begin is three paragraphs, 272 words (December 7, 2026).** Cort asked for 2–3 paragraphs and approved a condensed version built from his own sentences, with the “nonpartisan but not neutral” passage restored at his request. It keeps the opening identity line, the advertised-versus-actual competence gap, what the course is, and three of the four asks (defenses down, consultation over a colleague’s experience, competence as practice) plus the joy note. Module 18.4 and the Afterword refer back to it and still match. The earlier 1,233-word version and the first round of cuts are in `tools/cuts-before-we-begin.md`.
 - **The headshot story** now lives in Lesson 1.6 as its own section, "What affirming care looks like," using the full doc wording.
 - **Accessibility first** (Cort has 15+ years in accessibility, and asked specifically for ADHD-friendly design):
   - Lessons step through one screen-sized section at a time (Back/Next, progress bar, next section's title on the button), with a "Whole lesson" option.
