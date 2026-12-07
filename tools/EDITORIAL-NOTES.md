@@ -663,3 +663,20 @@ The Module 3 practice audit step now opens with “Where do you see clients?” 
 - Front Desk item 3, “Staff know not to call legal names across the waiting room,” → “Staff know which name appears in the virtual waiting room, session links, and calendar invitations.”
 - The full-audit card links each version to its matching Appendix C page.
 Answers save separately (`ba-audit-m3` and `ba-audit-m3-tele`); the chosen version is kept in `ba-audit-version`. All `ba-` keys already travel with Save progress and transfer codes.
+
+## Afterword (December 7, 2026)
+
+Built by `tools/afterword_structure.py` from doc lines 9898–9977 (raw copy in `source/appx/afterword.md`) into `content/pages/afterword.md`, rendered as `afterword.html` (kicker “Afterword · From Cort Craven,” title “The Ongoing Work”). Linked from the final assessment page, the home page’s final assessment card, and the Next link on Module 22’s wrap-up (which now points to the final assessment).
+
+Course framing:
+- “You have read this book.” → “You have finished this course.”
+- “You opened the cover, and you stayed.” → “You started, and you stayed.”
+- “this book has made you ready. No book does that.” → “this course … No course does that.”
+- “after you close this cover” → “after you finish this course”; “a flaw in the book” → “in the course”; “what is in these pages” → “these modules”.
+- “In the Author’s Note, I told you … the population this book is about” → “In Before We Begin, … this course is about.”
+- “I wrote this book so that” / “I also wrote this book because” → “I built this course …”; “Not because you have read one book” → “completed one course”; “a framework from this book” → “this course”; “The book is finished.” → “The course is finished.”
+- “(a history I traced in the opening chapters of this book)” → “(a history traced in Module 1)”.
+
+Structure: “———” dividers became section rules; the last line, “Your clients are brave. Be worthy of their courage.”, is a pull quote; one 112-word paragraph split at a sentence break.
+
+Flag for Cort: the doc italicizes “*before they walk through your door, not because you owe them perfection but because they deserve*”, starting and ending mid-phrase, which looks like an artifact of the doc repair. The site shows that sentence without italics. If you meant emphasis on a word, tell me which.

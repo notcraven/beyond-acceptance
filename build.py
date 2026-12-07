@@ -184,6 +184,8 @@ def build():
     note = (CONTENT / "pages/before-you-begin.md").read_text(encoding="utf-8")
     render("page.html", "before-you-begin.html", title="Before We Begin", kicker="From Cort Craven",
            body=md(note, root=""), page_id="about")
+    render("page.html", "afterword.html", title="The Ongoing Work", kicker="Afterword · From Cort Craven",
+           body=md((CONTENT / "pages/afterword.md").read_text(encoding="utf-8"), root=""), page_id="afterword")
     for part in cur["parts"]:
         p = CONTENT / f"pages/part-{part['number']}.md"
         part["has_intro"] = p.exists()

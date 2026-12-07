@@ -815,3 +815,5 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 .audit-version{margin:1.5rem 0;padding:1rem 1.25rem;display:flex;flex-wrap:wrap;gap:.6rem;align-items:center}
 .audit-version legend{font-weight:700;padding:0 .25rem}
 .audit-version p{flex-basis:100%;margin:.25rem 0 0}
+
+.final-after{margin-top:2.5rem;padding:1.25rem 1.5rem}
