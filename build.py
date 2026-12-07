@@ -182,6 +182,18 @@ def describe(rel, ctx):
     return None
 
 
+def link_urls(html):
+    """Make the bare URLs and DOIs in reference lists clickable (opening in the same tab)."""
+    def rep(m):
+        url = m.group(1)
+        tail = ""
+        while url and url[-1] in ".,;)":
+            tail = url[-1] + tail
+            url = url[:-1]
+        return f'<a href="{url}">{url}</a>{tail}'
+    return re.sub(r'(?<!href=")(?<!">)(https?://[^\s<"]+)', rep, html)
+
+
 def render(template, rel, **ctx):
     depth = rel.count("/")
     root = "../" * depth
@@ -371,7 +383,7 @@ def build():
         render("practice.html", base + "practice.html", step=sp["practice"], **ctx)
         render("check.html", base + "check.html", step=sp["check"], **ctx)
         render("wrapup.html", base + "wrap-up.html", step=sp["wrap-up"],
-               refs_html=md(refs), closing_html=link_chapters(markdown.markdown(data["closing"]), n, "../../"), **ctx)
+               refs_html=link_urls(md(refs)), closing_html=link_chapters(markdown.markdown(data["closing"]), n, "../../"), **ctx)
         m["steps"] = [f"{m['slug']}/{s['slug']}" for s in steps if s["kind"] != "overview"]
         m["step_titles"] = {f"{m['slug']}/{s['slug']}": (f"Lesson {n}.{s['n']}: {s['title']}" if s["kind"] == "lesson" else s["title"])
                             for s in steps if s["kind"] != "overview"}
