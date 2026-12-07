@@ -135,11 +135,62 @@ NARRATION = {}                     # audio id -> text to speak (see tools/narrat
 LISTEN_REGIONS = {"lesson.html": "[data-screen]", "module_index.html": "[data-listen-read]"}
 
 
+SITE_URL = "https://learn.creativemodecounseling.com/"
+SITEMAP = []   # pages search engines should index, collected as they render
+
+PAGE_DESCRIPTIONS = {
+    "index.html": "A free, self-paced course for therapists on affirming care for transgender and nonbinary clients: 22 modules with practice scenarios, knowledge checks, recorded narration, and practice tools.",
+    "before-you-begin.html": "Why this course exists and what it asks of you, from Cort Craven, the clinician who created Beyond Acceptance.",
+    "afterword.html": "Closing words on keeping your competence current and the work that goes on outside the session.",
+    "accessibility.html": "How Beyond Acceptance is built and tested for accessibility, its known limitations, and how to report a barrier.",
+    "glossary.html": "Sixty terms for affirming care with transgender and nonbinary clients, with definitions, clinical context, and links to the modules that cover each one.",
+    "appendix-b.html": "A field-by-field affirming intake form template for therapists, with the reasoning behind each field and how to set it up in SimplePractice, TherapyNotes, Jane, and enterprise EHRs.",
+    "appendix-d.html": "Ten therapy modalities, from CBT and DBT to EMDR and narrative therapy, with key adaptations for transgender and nonbinary clients, what to watch for, and a mid-session check.",
+    "practice-audit.html": "A 68-item self-assessment of how affirming your practice is for transgender and nonbinary clients, with automatic scoring and a printable action plan. Physical office version.",
+    "practice-audit-telehealth.html": "A 68-item self-assessment of how affirming your practice is for transgender and nonbinary clients, with automatic scoring and a printable action plan. Telehealth version.",
+    "advocacy-assessment.html": "A 37-item advocacy self-assessment for clinicians working with transgender and nonbinary clients, across micro, meso, macro, and sustainability, with an action plan.",
+    "final-assessment.html": "The Beyond Acceptance final assessment: 44 questions across all 22 modules on affirming care for transgender and nonbinary clients.",
+    "progress.html": "Your progress through Beyond Acceptance, saved in this browser, with options to save it to a file or move it to another device.",
+    "search.html": "Search every lesson, the glossary, and the appendices of Beyond Acceptance.",
+}
+STEP_DESC = {
+    "practice.html": "Practice scenarios for Module {n}: {t}. Choose a response and see why it works or doesn’t.",
+    "check.html": "Knowledge check for Module {n}: {t}. Ten questions with explanations; 80% to pass.",
+    "wrap-up.html": "Takeaways, reflection questions, and a return to the opening case for Module {n}: {t}.",
+    "audit.html": "The self-assessment step for Module {n}: {t}.",
+}
+
+
+def describe(rel, ctx):
+    if ctx.get("description"):
+        return ctx["description"]
+    if rel in PAGE_DESCRIPTIONS:
+        return PAGE_DESCRIPTIONS[rel]
+    m = ctx.get("m")
+    name = rel.rsplit("/", 1)[-1]
+    if m is not None:
+        n, t = m["number"], m["title"]
+        les = ctx.get("les")
+        if les is not None and les.get("summary"):
+            return f"Lesson {n}.{les['slug'].split('-')[-1]}: {les['summary']} Part of Module {n}, {t}."
+        if name in STEP_DESC:
+            return STEP_DESC[name].format(n=n, t=t)
+        if name == "index.html":
+            return f"Module {n} of Beyond Acceptance: {t}. {m.get('subtitle', '')}".strip()
+    if rel.startswith("parts/") and ctx.get("title"):
+        return f"{ctx['title']}: an introduction to this part of Beyond Acceptance, a free course for therapists on affirming care for transgender and nonbinary clients."
+    return None
+
+
 def render(template, rel, **ctx):
     depth = rel.count("/")
     root = "../" * depth
     ctx.setdefault("root", root)
-    ctx.setdefault("page_url", "https://learn.creativemodecounseling.com/" + ("" if rel == "index.html" else rel))
+    ctx.setdefault("page_url", SITE_URL + ("" if rel == "index.html" else rel))
+    ctx["description"] = describe(rel, ctx)
+    ctx.setdefault("noindex", rel in ("404.html", "search.html") or template == "stub.html")
+    if not ctx["noindex"]:
+        SITEMAP.append(ctx["page_url"])
     html = env.get_template(template).render(**ctx)
     if template in LISTEN_REGIONS:
         html, needed = narration.annotate(html, LISTEN_REGIONS[template])
@@ -337,6 +388,11 @@ def build():
     write("narration-needed.json", json.dumps(NARRATION, ensure_ascii=False, indent=0))
     have = sorted(p.stem for p in (ROOT / "assets" / "audio").glob("*.mp3"))
     write("assets/js/audio-index.js", "window.BA_AUDIO=" + json.dumps(have) + ";")
+    # Search engines: sitemap and robots.txt
+    write("sitemap.xml", '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n'
+          + "".join(f"  <url><loc>{u}</loc></url>\n" for u in SITEMAP) + "</urlset>\n")
+    write("robots.txt", f"User-agent: *\nAllow: /\n\nSitemap: {SITE_URL}sitemap.xml\n")
+
     # Site search (search.html reads the index built from the finished pages) and the 404 page
     render("search.html", "search.html", page_id="search")
     render("404.html", "404.html", page_id="404", root="/")

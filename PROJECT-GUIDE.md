@@ -68,6 +68,8 @@ The course links back to the practice site from a yellow strip at the top of the
 
 - **Accessibility statement and feedback (December 7, 2026).** `accessibility.html` comes from `content/pages/accessibility.md` (Claude-written in Cort’s voice; update “last reviewed” when it changes). The footer on every page has “Send feedback or report a problem,” a mailto link to cort@creativemodecounseling.com prefilled with the page address (build.py passes `page_url` to every template; `site.js` swaps in the exact address, including the lesson section, when clicked), and a link to the statement. Feedback goes by email only, so the footer’s “nothing is collected” promise still holds. Copyright permission requests also go to that address.
 
+- **SEO and link previews (December 7, 2026).** Every page gets its own meta description (`describe()` in build.py: lesson summaries from module.yml for lessons, `STEP_DESC` for practice/check/wrap-up/audit, the module subtitle for overviews, `PAGE_DESCRIPTIONS` for everything else; pass `description=` to `render()` to override), a canonical URL, Open Graph and Twitter card tags, and the shared preview image `assets/img/og-image.png` (1200×630, from `tools/make_og_image.py`). The home page carries Course structured data (JSON-LD in `home.html`’s `head_extra` block). The build writes `sitemap.xml` (every indexable page) and `robots.txt`; `search.html`, `404.html`, and stub pages are `noindex`. When adding a standalone page, add a line to `PAGE_DESCRIPTIONS`. Narration post-processing reorders tag attributes on lesson pages, so parse meta tags without assuming attribute order.
+
 ## Repo layout
 
 ```
