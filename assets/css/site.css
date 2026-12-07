@@ -832,3 +832,11 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 .nf-links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding:0;list-style:none;margin:1.5rem 0}
 
 .foot-links{font-weight:700}
+
+/* Home: tools and references band */
+.tools-intro{max-width:46rem}
+.tools-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1.5rem 2.5rem;margin-top:1.5rem}
+.tools-grid .tool h3{margin-top:0}
+.tools-grid .tool{display:flex;flex-direction:column}
+.tools-grid .tool p:last-child{margin-top:auto;padding-top:.25rem}
+@media (max-width:760px){.tools-grid{grid-template-columns:1fr}}
