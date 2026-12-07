@@ -1,0 +1,291 @@
+number: 22
+part: 5
+title: Gaming and Interactive Media as Therapeutic Tools
+subtitle: What happens in the character creation screen
+time: About 70 to 105 minutes (35 to 55 reading, 35 to 50 practice and reflection)
+
+objectives:
+  - Summarize what research shows about LGBTQ+ gamers and the role of games in identity discovery.
+  - Explain how character creation, safe play, and somatic rehearsal support gender exploration.
+  - Use narrative and multiplayer games as entry points for exploring masculinity, femininity, and social belonging.
+  - Ask about gaming at intake and recognize patterns that make a client’s gaming therapeutically relevant.
+  - Adapt the Mirror of Self, Euphoria Mapping, and Future Self exercises for session use.
+  - Distinguish gaming that serves identity work from gaming that functions as avoidance.
+
+opening: |
+  Kai has been in therapy for three months. They are twenty-four, nonbinary, and have been circling the question of whether to start testosterone without landing on an answer. In session, they are thoughtful but guarded. They speak in abstractions (“I just want to feel more like myself”) but struggle to articulate what that self looks like. Their therapist, David, has tried guided visualization, values clarification, and identity-focused journaling. Kai engages politely with all of it but doesn’t break through.
+
+  Then, in week thirteen, Kai arrives at session animated in a way David hasn’t seen before. “I spent four hours in character creation last night,” they say, pulling out their phone to show a screenshot. “This is—I think this might be who I’m trying to become.”
+
+  The character on the screen has a jawline sharper than Kai’s, broader shoulders, a slightly deeper voice, but the same soft eyes, the same long hair, the same slouched posture that reads more like comfort than carelessness. Kai has adjusted every slider with precision. This is not casual play. This is research.
+
+  David has two choices. He can nod politely, note the engagement, and steer the conversation back to the topics on his treatment plan. Or he can recognize what just happened: Kai built the person they are trying to describe and brought it to therapy as evidence. The clinician who understands what that screenshot represents has a therapeutic opening. The one who doesn’t moves on, and the opening closes.
+
+lessons:
+  - slug: lesson-1
+    title: Why games matter
+    summary: LGBTQ+ gamers by the numbers, the stories behind them, and what games offer that the therapy room can’t.
+    check:
+      prompt: What share of LGBTQ+ gamers in GLAAD’s 2024 report said video games helped them discover their sexual orientation or gender identity?
+      options:
+        - text: About a third (36%)
+          feedback: The figure rises to 41% among LGBTQ+ gamers of color.
+          correct: true
+        - text: About 5%
+          feedback: The share is much larger, which is why asking about gaming matters.
+        - text: Nearly all
+          feedback: It’s about a third, a substantial share of your gaming clients.
+  - slug: lesson-2
+    title: Character creation and the safe playground
+    summary: Character creators as identity research, the evolution of gender options, and controlled exposure in single-player games.
+    check:
+      prompt: A client spent two hours adjusting body sliders in a character creator. How should you respond?
+      options:
+        - text: Ask about it with curiosity
+          feedback: For a trans or questioning client, it may be the most important identity work they did that week.
+          correct: true
+        - text: Express concern about screen time
+          feedback: Pathologizing the time can close a door to identity material.
+        - text: Ignore it as a hobby
+          feedback: Character creation can be identity research.
+  - slug: lesson-3
+    title: Exploring masculinity through play
+    summary: Arthur Morgan, Kratos, Tyler Ronan, and what the reaction to Abby Anderson reveals.
+    check:
+      prompt: A transmasculine client mentions playing *Red Dead Redemption 2*. What’s a useful question?
+      options:
+        - text: “What kind of man did you build, and why?”
+          feedback: The answer may tell you more about their gender identity than a direct question would.
+          correct: true
+        - text: “Isn’t that game violent?”
+          feedback: Leading with concern misses the identity work.
+        - text: “How many hours have you played?”
+          feedback: Time spent tells you little about what the game means to them.
+  - slug: lesson-4
+    title: Exploring femininity through play
+    summary: Fashion and aesthetic games, the double bind around femininity, and the power of ordinary feminine experience.
+    check:
+      prompt: A client says, “I just really like playing as her.” What does the module suggest?
+      options:
+        - text: Treat it as clinical data about when the client feels most like themselves
+          feedback: Clients may not use the word euphoria to describe it.
+          correct: true
+        - text: Move on, since it’s just a preference
+          feedback: Ordinary feminine experience in games can be profoundly affirming.
+        - text: Recommend more explicitly feminine games
+          feedback: The point is to recognize what the client gravitates toward.
+  - slug: lesson-5
+    title: Narrative games and multiplayer spaces
+    summary: Games as externalization, and multiplayer environments as social rehearsal.
+    check:
+      prompt: A client says a game scene between a father and son “destroyed” them. What’s the clinical value?
+      options:
+        - text: The game may be where they first contact material therapy can help integrate
+          feedback: Clients often process themes through games before they can name them directly.
+          correct: true
+        - text: None, since it’s fiction
+          feedback: The emotional response is real material.
+        - text: It shows the game is too intense for them
+          feedback: A strong reaction is a thread to follow.
+  - slug: lesson-6
+    title: A framework for clinicians
+    summary: How to ask about gaming, how to recognize therapeutic relevance, and how to integrate gaming into treatment.
+    check:
+      prompt: Which intake question fits the module’s guidance?
+      options:
+        - text: “What kinds of characters do you usually create?”
+          feedback: Simple, non-leading questions work best.
+          correct: true
+        - text: “How much time do you spend gaming?”
+          feedback: Frames gaming as a problem before you have a reason to.
+        - text: “Do you think games are healthy for you?”
+          feedback: This leads the client toward a judgment.
+  - slug: lesson-7
+    title: Exercises for session use
+    summary: The Mirror of Self, Euphoria Mapping, the Future Self, and working with games that reinforce dysphoria.
+    check:
+      prompt: A game’s limited body options leave a client feeling invisible. How can you use this?
+      options:
+        - text: Help them separate personal inadequacy from systemic limitation
+          feedback: The game’s failure to represent them is not their failure to fit.
+          correct: true
+        - text: Suggest they stop playing that game
+          feedback: The experience is useful therapeutic material.
+        - text: Explain that games aren’t realistic
+          feedback: The feeling of being unseen is real and connects to life outside the game.
+  - slug: lesson-8
+    title: Avoidance, competence, and representation
+    summary: Telling processing from avoidance, what you do and don’t need to know, and the limits of representation.
+    check:
+      prompt: Which sign suggests gaming may be serving avoidance?
+      options:
+        - text: The client feels numb or hollow afterward and can only say “I just play”
+          feedback: Processing tends to leave the client with something, and they can describe it.
+          correct: true
+        - text: The client plays for four hours on a Saturday
+          feedback: Duration alone tells you nothing.
+        - text: The client brings game experiences into therapy
+          feedback: That bridge between game and life suggests integration.
+
+practice:
+  intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
+  scenarios:
+    - title: The screenshot
+      setup: A nonbinary client shows you a character they built and says, “I think this might be who I’m trying to become.”
+      options:
+        - text: Nod and return to the treatment plan
+          feedback: The opening closes when the clinician moves on.
+        - text: Ask what feels most like them in the character, what’s aspirational, and what’s a compromise
+          feedback: Using the avatar as an assessment tool can yield rich identity information.
+          best: true
+        - text: “That’s a cool character. Do you play a lot?”
+          feedback: Friendly, and it treats research as a hobby.
+    - title: The game you don’t know
+      setup: A client mentions a game you’ve never heard of and says a character in it feels “more like me than me.”
+      options:
+        - text: Pretend you know it
+          feedback: Pretending blocks you from learning what the game means to them.
+        - text: “I’m not familiar with that game. Can you tell me about it and about that character?”
+          feedback: This positions the client as the expert on their own experience.
+          best: true
+        - text: Steer back to real life
+          feedback: Redirecting tells the client their feelings only count offline.
+    - title: Too much gaming?
+      setup: A client’s partner worries they game too much. The client says gaming is where they feel like themselves.
+      options:
+        - text: Recommend cutting back
+          feedback: Time alone doesn’t tell you the function of the gaming.
+        - text: Explore whether play leaves them more connected and whether it enriches or replaces other parts of life
+          feedback: These questions help distinguish processing from avoidance.
+          best: true
+        - text: Tell the partner gaming is always healthy
+          feedback: Gaming can function as avoidance. Assess before reassuring.
+    - title: Harassment online
+      setup: A client who found belonging in an online game was harassed by other players this week.
+      options:
+        - text: Suggest they stick to single-player games
+          feedback: Discouraging online exploration may cost them their first experience of belonging.
+        - text: Explore what happened and help them develop strategies for hostile spaces
+          feedback: This supports informed engagement and separates the environment’s hostility from their worth.
+          best: true
+        - text: Point out that it’s only online
+          feedback: Online belonging is clinically real.
+    - title: The future self
+      setup: You want to try the Future Self exercise with a client who is questioning.
+      options:
+        - text: Ask them to build their ideal or future self, play as that character this week, and talk about it next session
+          feedback: This follows the exercise and leaves the meaning to the client.
+          best: true
+        - text: Design the character for them based on what you think they want
+          feedback: The client decides who their future self is.
+        - text: Tell them what their character means
+          feedback: Let emotion lead before interpretation.
+
+quiz:
+  pass: 80
+  intro: Ten questions covering the full module. A score of 80% or higher marks the module complete. Retake as often as you like.
+  questions:
+    - prompt: According to GLAAD’s 2024 report, what share of active gamers are LGBTQ+?
+      options:
+        - text: About 17%, nearly one in five
+          correct: true
+        - text: About 2%
+        - text: About half
+      explanation: The share rises to between 23% and 28% among gamers under 35.
+    - prompt: What did 75% of LGBTQ+ gamers in states with anti-LGBTQ+ legislation say about gaming?
+      options:
+        - text: It lets them express themselves in ways they don’t feel comfortable doing in the real world
+          correct: true
+        - text: It makes them feel unsafe
+        - text: It has no effect on them
+      explanation: Gaming can be a safe space for expression where real life isn’t.
+    - prompt: What does “exploration without exposure” mean?
+      options:
+        - text: Trying a new name, presentation, or body without the social risk of doing it in daily life
+          correct: true
+        - text: Avoiding all gender exploration
+        - text: Playing games only in private
+      explanation: For clients who aren’t out or aren’t safe, this may be the only space for authentic expression.
+    - prompt: Why are character creation screens compared to mirror exercises?
+      options:
+        - text: They externalize self-perception and show what feels congruent or dysphoric
+          correct: true
+        - text: They show the player’s actual reflection
+        - text: They replace therapy
+      explanation: Adjusting sliders with precision can be identity research.
+    - prompt: What does Kratos’s arc in the recent *God of War* games model?
+      options:
+        - text: Unbecoming an inherited, harmful masculinity
+          correct: true
+        - text: Hypermasculine rage as strength
+        - text: Rejecting fatherhood
+      explanation: He wants to be different but has no template for it.
+    - prompt: What double bind do many transfeminine people face around femininity?
+      options:
+        - text: It’s demanded as proof of womanhood and dismissed as frivolous
+          correct: true
+        - text: It’s neither required nor noticed
+        - text: It’s only valued in games
+      explanation: Games that celebrate femininity without conditions offer another experience (Serano, 2007).
+    - prompt: Which pattern suggests a client’s gaming is therapeutically relevant?
+      options:
+        - text: Consistent cross-gender character creation
+          correct: true
+        - text: Playing any game for more than an hour
+        - text: Owning a gaming console
+      explanation: Explore it gently, without assuming the client is transgender.
+    - prompt: What is Euphoria Mapping?
+      options:
+        - text: Noting moments of feeling seen or aligned during play to find what produces congruence
+          correct: true
+        - text: Drawing a map of the game world
+        - text: Rating games by how fun they are
+      explanation: Over time, patterns emerge that can inform real-world coping and decisions.
+    - prompt: Why doesn’t duration tell you whether gaming is avoidance?
+      options:
+        - text: Four hours may be processing, and one hour may be avoiding a needed call
+          correct: true
+        - text: Gaming is never avoidance
+        - text: Longer gaming is always healthier
+      explanation: Look at the function of the gaming in the client’s life.
+    - prompt: What should you say when a client mentions a game you don’t know?
+      options:
+        - text: “I’m not familiar with that game. Can you tell me about it?”
+          correct: true
+        - text: Nothing, to avoid seeming uninformed
+        - text: Ask them to play something you know
+      explanation: The client is the expert in their experience; you bring the therapeutic framework.
+
+case_return:
+  intro: Kai brought David a screenshot of the person they’re trying to become. Return to that session.
+  questions:
+    - What would you ask Kai about the character to learn what feels like them, what’s aspirational, and what’s a compromise?
+    - How might Euphoria Mapping or the Future Self exercise help Kai with their question about testosterone, without deciding it for them?
+    - What would David communicate to Kai if he steered back to the treatment plan?
+
+takeaways:
+  - Many clients are gamers, and their gaming lives may hold their most important identity work.
+  - Character creators are mirror exercises, and single-player games are safe playgrounds.
+  - Narrative games externalize themes; multiplayer spaces offer social rehearsal.
+  - Ask about gaming at intake and watch for cross-gender creation, strong reactions, and game language about identity.
+  - Use exercises like the Mirror of Self, Euphoria Mapping, and the Future Self, and let emotion lead before interpretation.
+  - Judge gaming by its function, since duration tells you little, and say so when you don’t know a game.
+
+closing: |
+  Video games offer transgender and nonbinary clients a unique therapeutic resource: a space where the body can be chosen, identity can be practiced, and the question of who they are can be explored with a degree of safety and agency that the physical world often denies. Character creation systems function as identity research. Narrative games externalize personal themes for safe processing. Fashion-centered games normalize gendered expression as play rather than performance. Multiplayer spaces offer social rehearsal. For clinicians, the task is not to become gamers but to recognize that a client’s relationship with games may be one of the most therapeutically rich aspects of their life, and to treat it accordingly.
+
+  Your expertise is in the therapeutic framework. Their expertise is in their own experience. Sometimes that experience lives in a therapy room. Sometimes it lives in a digital world where a character with the right name, the right body, and the right voice walks through a door and, for the first time, nobody questions whether they belong there.
+
+  The best clinical work happens when you are willing to follow your client through that door.
+
+reflection:
+  intro: These questions are designed for individual reflection or group discussion. They are intended to help you examine your own assumptions about gaming and develop comfort with integrating gaming into your clinical work.
+  questions:
+    - What assumptions do you hold about clients who spend significant time playing video games? Where did those assumptions come from, and how might they affect your clinical work with gaming clients?
+    - Have you ever had a client reference a gaming experience in session? How did you respond? Looking back, would you respond differently?
+    - If a client showed you a screenshot of a character they created and said, “This is who I want to be,” what would your next question be? What clinical framework would you draw on?
+    - Consider the distinction between gaming as avoidance and gaming as processing. How confident are you in your ability to assess that distinction, and what additional information would help you make it?
+    - How might your own relationship with gaming (whether you play, what you play, or whether you don’t play at all) affect your capacity to engage with this material clinically?
+    - Think about the concept of the “safe playground.” For your transgender clients who live in hostile environments, what other “safe playgrounds” exist in their lives? How might understanding their gaming experience inform your understanding of those other spaces?
+    - What would it take for you to include a question about gaming in your intake process? What barriers, if any, exist, and what would help you overcome them?
+    - This module describes games as spaces where joy, congruence, and self-recognition are possible. How does that connect to the principle, discussed in Module 5, that joy is clinically significant?

@@ -25,7 +25,7 @@ ROOT = HERE.parent / "content"
 # name: (start pattern, end pattern, files in reading order)
 # Modules whose master copy is the site (edited in Pages CMS since December 5, 2026).
 # The sync skips them so doc changes can't overwrite site edits. Add each new module here once it's built.
-SITE_MASTER = tuple(f"modules/{n:02d}/" for n in range(1, 22)) + ("pages/", "practice-audit.yml", "glossary.json")
+SITE_MASTER = tuple(f"modules/{n:02d}/" for n in range(1, 23)) + ("pages/", "practice-audit.yml", "glossary.json")
 
 SECTIONS = {
     # The headshot story moved from the Author's Note to Lesson 1.6.

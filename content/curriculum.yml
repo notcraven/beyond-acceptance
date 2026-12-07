@@ -47,4 +47,4 @@ parts:
       - {number: 19, title: The Body as Canvas, subtitle: "Appearance, adornment, and embodiment beyond medical transition", live: true}
       - {number: 20, title: Creative Expression and Identity Work, subtitle: "Hearing art, drag, writing, and making as clinical material", live: true}
       - {number: 21, title: Digital Identity and Online Spaces, subtitle: "When the online self feels most real", live: true}
-      - {number: 22, title: Gaming and Interactive Media as Therapeutic Tools, subtitle: "What happens in the character creation screen"}
+      - {number: 22, title: Gaming and Interactive Media as Therapeutic Tools, subtitle: "What happens in the character creation screen", live: true}
