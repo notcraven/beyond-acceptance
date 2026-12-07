@@ -932,6 +932,18 @@
     tally();
   });
 
+  /* practice audit step: office or telehealth version (choice kept in ba-audit-version) */
+  $$("[data-audit-version]").forEach((fs) => {
+    const radios = $$("input[type=radio]", fs);
+    const show = (key) => {
+      $$("[data-audit-variant]").forEach((r) => { r.hidden = r.dataset.auditVariant !== key; });
+      radios.forEach((r) => { r.checked = r.value === key; });
+    };
+    const savedV = store.get("ba-audit-version", null);
+    if (savedV && radios.some((r) => r.value === savedV)) show(savedV);
+    radios.forEach((r) => r.addEventListener("change", () => { show(r.value); store.set("ba-audit-version", r.value); }));
+  });
+
   /* collapse module contents on narrow screens */
   const nav = $(".mod-nav-d");
   if (nav && window.matchMedia("(max-width: 1000px)").matches) nav.open = false;

@@ -655,3 +655,11 @@ At Cort’s request, Appendix C now has two versions: `practice-audit.html` (phy
 - Domain 8, item 1: “(posted in the office, on the website, or included in intake materials)” → “(on the website, in the client portal, or included in intake materials).”
 - Subtitle gains “, Telehealth Version.”
 Each version saves separately (`ba-audit-full` and `ba-audit-full-tele`). A switcher at the top links the two and tells hybrid practices to complete the office version and add the telehealth Domain 1.
+
+## Module 3 audit step: telehealth version (December 7, 2026)
+
+The Module 3 practice audit step now opens with “Where do you see clients?” (Physical office / Telehealth only). The telehealth version comes from `audit.telehealth` in Module 3’s module.yml (editable in Pages CMS under the module’s Practice audit, “Telehealth version”):
+- Domain 3, Physical Space, is replaced by Virtual Space, four Claude-written items: chosen name in the virtual waiting room and on screen; your display name with pronouns and a background with an inclusion indicator; a privacy check at the start of each session; links and reminders sent only to a contact method the client has confirmed is safe. Needs Cort’s review.
+- Front Desk item 3, “Staff know not to call legal names across the waiting room,” → “Staff know which name appears in the virtual waiting room, session links, and calendar invitations.”
+- The full-audit card links each version to its matching Appendix C page.
+Answers save separately (`ba-audit-m3` and `ba-audit-m3-tele`); the chosen version is kept in `ba-audit-version`. All `ba-` keys already travel with Save progress and transfer codes.

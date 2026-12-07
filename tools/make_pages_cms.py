@@ -79,7 +79,15 @@ def module_fields(has_audit):
             {"name": "domains", "label": "Domains", "type": "object",
              "list": {"collapsible": {"collapsed": True, "summary": "{title}"}},
              "fields": [{"name": "title", "label": "Domain", "type": "string"},
-                        {"name": "items", "label": "Items", "type": "text", "list": True}]}]})
+                        {"name": "items", "label": "Items", "type": "text", "list": True}]},
+            {"name": "telehealth", "label": "Telehealth version (optional)", "type": "object", "fields": [
+                {"name": "domain", "label": "Domain number to replace", "type": "number"},
+                {"name": "title", "label": "Replacement domain title", "type": "string"},
+                {"name": "items", "label": "Replacement items", "type": "text", "list": True},
+                {"name": "item_changes", "label": "Other items reworded for telehealth", "type": "object", "list": True,
+                 "fields": [{"name": "domain", "label": "Domain number", "type": "number"},
+                            {"name": "item", "label": "Item number", "type": "number"},
+                            {"name": "text", "label": "Telehealth wording", "type": "text"}]}]}]})
     return f
 
 

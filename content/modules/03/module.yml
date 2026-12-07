@@ -159,6 +159,18 @@ audit:
     - You use the name on the intake form without asking “Is that your real name?”
     - You follow the client’s lead on whether gender is part of the conversation.
     - You can distinguish between questions that serve the client and questions that satisfy your curiosity.
+  telehealth:
+    domain: 3
+    title: Virtual Space
+    items:
+    - Your telehealth platform shows the client’s chosen name in the virtual waiting room and on screen.
+    - Your display name includes your pronouns, and your visible background includes at least one indicator of LGBTQ+ inclusion.
+    - Each session opens with a check that the client can speak privately.
+    - Session links and reminders go only to the contact method the client has confirmed is safe.
+    item_changes:
+    - domain: 4
+      item: 3
+      text: Staff know which name appears in the virtual waiting room, session links, and calendar invitations.
 practice:
   intro: Each scenario gives you a moment from practice. Choose what you would say or do next, then read the feedback. There can be more than one workable response; the feedback explains what each choice communicates.
   scenarios:

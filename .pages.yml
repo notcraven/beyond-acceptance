@@ -523,6 +523,34 @@ content:
             label: Items
             type: text
             list: true
+        - name: telehealth
+          label: Telehealth version (optional)
+          type: object
+          fields:
+          - name: domain
+            label: Domain number to replace
+            type: number
+          - name: title
+            label: Replacement domain title
+            type: string
+          - name: items
+            label: Replacement items
+            type: text
+            list: true
+          - name: item_changes
+            label: Other items reworded for telehealth
+            type: object
+            list: true
+            fields:
+            - name: domain
+              label: Domain number
+              type: number
+            - name: item
+              label: Item number
+              type: number
+            - name: text
+              label: Telehealth wording
+              type: text
     - name: m03-references
       label: References
       type: file
@@ -2593,6 +2621,34 @@ content:
             label: Items
             type: text
             list: true
+        - name: telehealth
+          label: Telehealth version (optional)
+          type: object
+          fields:
+          - name: domain
+            label: Domain number to replace
+            type: number
+          - name: title
+            label: Replacement domain title
+            type: string
+          - name: items
+            label: Replacement items
+            type: text
+            list: true
+          - name: item_changes
+            label: Other items reworded for telehealth
+            type: object
+            list: true
+            fields:
+            - name: domain
+              label: Domain number
+              type: number
+            - name: item
+              label: Item number
+              type: number
+            - name: text
+              label: Telehealth wording
+              type: text
     - name: m17-references
       label: References
       type: file

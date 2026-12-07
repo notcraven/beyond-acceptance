@@ -294,7 +294,19 @@ def build():
             render("lesson.html", base + f"{les['slug']}.html", step=s, les=les, **ctx)
         sp = {s["slug"]: s for s in steps}
         if "audit" in sp:
-            render("audit_step.html", base + "audit.html", step=sp["audit"], full=audit_full, **ctx)
+            au = data["audit"]
+            variants = [{"key": "office", "label": "Physical office", "aid": f"m{m['number']}",
+                         "domains": au["domains"], "full_href": "../../practice-audit.html"}]
+            if au.get("telehealth"):
+                import copy
+                th = au["telehealth"]
+                tdoms = copy.deepcopy(au["domains"])
+                tdoms[th["domain"] - 1] = {"title": th["title"], "items": th["items"]}
+                for ch in th.get("item_changes") or []:
+                    tdoms[ch["domain"] - 1]["items"][ch["item"] - 1] = ch["text"]
+                variants.append({"key": "tele", "label": "Telehealth only", "aid": f"m{m['number']}-tele",
+                                 "domains": tdoms, "full_href": "../../practice-audit-telehealth.html"})
+            render("audit_step.html", base + "audit.html", step=sp["audit"], full=audit_full, variants=variants, **ctx)
         render("practice.html", base + "practice.html", step=sp["practice"], **ctx)
         render("check.html", base + "check.html", step=sp["check"], **ctx)
         render("wrapup.html", base + "wrap-up.html", step=sp["wrap-up"],
