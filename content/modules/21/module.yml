@@ -13,9 +13,9 @@ objectives:
   - Use five clinical questions to explore a client’s digital life while respecting boundaries around their online presence.
 
 opening: |
-  Kai is sixteen and has been seeing their therapist for three months. Today, near the end of session, they mention (almost as an afterthought) that they have been using a different name and pronouns on Discord for six months. Online, in a server with forty other people, everyone knows them as Rowan. They use they/them pronouns there, and no one has questioned it. At school, they are still Kai. Their mother, who is in the waiting room, doesn’t know.
+  Ellis is sixteen and has been seeing their therapist for three months. Today, near the end of session, they mention (almost as an afterthought) that they have been using a different name and pronouns on Discord for six months. Online, in a server with forty other people, everyone knows them as Rowan. They use they/them pronouns there, and no one has questioned it. At school, they are still Ellis. Their mother, who is in the waiting room, doesn’t know.
 
-  Kai watches their therapist’s face carefully as they say this. They have seen adults react to this kind of disclosure before. The school counselor said it was “just a phase.” A relative said the internet was “confusing kids.” Kai has learned to read a room before deciding how much to share.
+  Ellis watches their therapist’s face carefully as they say this. They have seen adults react to this kind of disclosure before. The school counselor said it was “just a phase.” A relative said the internet was “confusing kids.” Ellis has learned to read a room before deciding how much to share.
 
   The therapist’s response in this moment will determine whether the topic of Rowan (and everything Rowan represents) ever comes up in therapy again.
 
@@ -63,7 +63,7 @@ lessons:
     title: The split self, creators, and platforms
     summary: When the online self feels more real, parasocial relationships with trans creators, and platform dynamics.
     check:
-      prompt: Kai says Rowan feels like the real them. How does the module frame this?
+      prompt: Ellis says Rowan feels like the real them. How does the module frame this?
       options:
         - text: As pathological splitting
           feedback: The module calls it a rational adaptation to different levels of constraint.
@@ -99,8 +99,8 @@ lessons:
         - text: Getting the client to give up their online identity
           feedback: Integration builds on what the client has learned online.
   - slug: lesson-7
-    title: Avoidance, digital literacy, and Kai
-    summary: When online engagement becomes avoidance, your own digital literacy, and returning to Kai.
+    title: Avoidance, digital literacy, and Ellis
+    summary: When online engagement becomes avoidance, your own digital literacy, and returning to Ellis.
     check:
       prompt: A client mentions their username. What should you do?
       options:
@@ -242,11 +242,11 @@ quiz:
       explanation: Seeking it out without consent is a boundary violation.
 
 case_return:
-  intro: Kai told you about Rowan and is watching your face. Their mother is in the waiting room. Walk through this moment again.
+  intro: Ellis told you about Rowan and is watching your face. Their mother is in the waiting room. Walk through this moment again.
   questions:
-    - What would you say first, and what would you want Kai to feel when they hear it?
-    - How would you handle Kai’s mother not knowing, without making their disclosure a confidentiality problem?
-    - What steps toward integration might Kai want to explore later, and how would you let Kai set the pace?
+    - What would you say first, and what would you want Ellis to feel when they hear it?
+    - How would you handle Ellis’s mother not knowing, without making their disclosure a confidentiality problem?
+    - What steps toward integration might Ellis want to explore later, and how would you let Ellis set the pace?
 
 takeaways:
   - For many clients, identity first becomes real online. Treat the online self as real.

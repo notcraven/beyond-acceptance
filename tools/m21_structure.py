@@ -29,7 +29,7 @@ def table_header(t):
     return re.sub(r"(\|(?:  \|)+)\n\|(?: :-: \|)+\n(\|[^\n]+\|)\n", rep, t)
 
 
-SPEAKERS = "Clinician|Client|Parent|Therapist|Kai"
+SPEAKERS = "Clinician|Client|Parent|Therapist|Ellis"
 
 
 def dialogue(t):
@@ -42,6 +42,7 @@ def dialogue(t):
 
 
 def common(t):
+    t = re.sub(r"\bKai\b", "Ellis", t)  # renamed at Cort’s request (Module 22 and others also had a Kai)
     t = levels(t)
     t = t.replace('!!! quote ""\n    *', '!!! case ""\n    *')
     return table_header(dialogue(t))

@@ -31,28 +31,28 @@ That said, a baseline understanding of how these spaces work will serve you. If 
 
 What you should not do is look up your client’s online presence. The temptation may arise, particularly if a client mentions a username or a platform. Resist it. Seeking out a client’s online activity without their knowledge or consent is a boundary violation regardless of your intent. If you want to know what your client’s online life looks like, ask them. Let them decide what to share, how much to show you, and when. Their digital life is theirs. **Your access to it is by invitation only.**
 
-## Returning to Kai
+## Returning to Ellis
 
 !!! keypoints "Key points"
-    - Kai’s therapist can treat the disclosure as a risk, a phase, a problem, or a self.
+    - Ellis’s therapist can treat the disclosure as a risk, a phase, a problem, or a self.
     - Asking about the experience of being called Rowan opens the door.
     - Offering to use Rowan in session brings the digital self into the room.
 
-Kai is still in the therapy room, watching their therapist’s face. They have just disclosed that they are Rowan online, that Rowan uses they/them pronouns, and that their mother doesn’t know.
+Ellis is still in the therapy room, watching their therapist’s face. They have just disclosed that they are Rowan online, that Rowan uses they/them pronouns, and that their mother doesn’t know.
 
-The therapist has a choice. They can treat this as a confidentiality issue, jumping immediately to questions about safety and disclosure. They can treat it as a phase, reassuring Kai that lots of kids try things online. They can treat it as a problem, worrying about the secrecy and the hidden identity. Or they can treat it as what it is: a sixteen-year-old who has found a space where they can be themselves, and who is now deciding whether this room is safe enough to bring that self into.
+The therapist has a choice. They can treat this as a confidentiality issue, jumping immediately to questions about safety and disclosure. They can treat it as a phase, reassuring Ellis that lots of kids try things online. They can treat it as a problem, worrying about the secrecy and the hidden identity. Or they can treat it as what it is: a sixteen-year-old who has found a space where they can be themselves, and who is now deciding whether this room is safe enough to bring that self into.
 
 !!! script "In session"
     **Therapist:** Thank you for telling me that. Can I ask—when people call you Rowan and use they/them, what is that like?
 
-    **Kai:** [pause] It’s like… breathing? Like I didn’t realize I was holding my breath until someone used the right name and I could let it go.
+    **Ellis:** [pause] It’s like… breathing? Like I didn’t realize I was holding my breath until someone used the right name and I could let it go.
 
     **Therapist:** That sounds like it matters a lot.
 
-    **Kai:** It does. It really does.
+    **Ellis:** It does. It really does.
 
     **Therapist:** Then I’d like to know more. Would it be okay if I used Rowan and they/them in here, between us?
 
-Kai’s eyes change. Something in them loosens. The door that was testing whether it would be closed has just been opened.
+Ellis’s eyes change. Something in them loosens. The door that was testing whether it would be closed has just been opened.
 
 What the therapist has done here is simple and profound. They have validated the online identity as real. They have asked about the embodied experience of being recognized. They have offered to bring the digital self into the physical space of the therapy room. They have not made promises about the mother in the waiting room. They have not rushed to a treatment plan. **They have simply said: who you are in that space is welcome in this one.**

@@ -9,7 +9,7 @@ One of the most clinically significant experiences transgender clients describe 
 
 Consider what this split actually represents. The client has an authentic self that they can only fully express in environments where they are safe, known, and recognized. Online, those conditions exist. Offline, they may not. **The split is between a self that is free and a self that is constrained, not between a real self and a fake self.** The constrained self is not more authentic simply because it occupies physical space.
 
-This framework connects directly to the minority stress model’s concept of concealment. Hendricks and Testa (2012) adapted Meyer’s (2003) minority stress framework for transgender populations and identified concealment of gender identity as a proximal stressor with documented mental health consequences. The client who is Rowan online and Kai at school is not living a double life for the thrill of it.
+This framework connects directly to the minority stress model’s concept of concealment. Hendricks and Testa (2012) adapted Meyer’s (2003) minority stress framework for transgender populations and identified concealment of gender identity as a proximal stressor with documented mental health consequences. The client who is Rowan online and Ellis at school is not living a double life for the thrill of it.
 
 They are managing concealment across environments that carry different levels of risk. The emotional cost of this management (the constant code-switching, the vigilance about which self to present where, the grief of being misrecognized in one space while being seen in another) is itself a clinical presentation that the minority stress framework helps us understand.
 
