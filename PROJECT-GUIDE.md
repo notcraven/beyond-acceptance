@@ -37,7 +37,7 @@ The course links back to the practice site from a yellow strip at the top of the
 
 ## Decisions already made
 
-- **Full text, free.** The whole course goes online. No license file yet (see open decisions).
+- **Full text, free to read.** The whole course goes online, all rights reserved (see open decisions).
 - **Course framing everywhere.** No references to a book, author, chapter, reader, or "this page." Use "this course," "module," "learner." The Author's Note is now the page **Before We Begin**, kicker "From Cort Craven." The footer says "Created by Cort Craven."
 - **Before We Begin was cut to 1,233 words** (cuts only, no rewording): the "Who Is Talking to You" section, the closing thank-you and signature, and repeated passages are gone. "The Contract Between Us" became **"What I’m Asking of You."** Every cut is in `tools/cuts-before-we-begin.md`.
 - **The headshot story** now lives in Lesson 1.6 as its own section, "What affirming care looks like," using the full doc wording.
@@ -165,7 +165,7 @@ Watch for: the tool reports new reference entries as placed but doesn’t insert
 
 ## Open flags and decisions
 
-- **License:** none yet, so legally the text can be read but not reused. CC BY-NC-SA 4.0 was suggested; Cort hasn't decided.
+- **License (decided December 7, 2026): all rights reserved.** The course is part of Cort’s practice, and no one else may use or adapt it. The footer carries the copyright notice and terms (read, take the checks and assessment, print the audit and intake template for your own practice; anything else needs written permission), and `LICENSE` in the repo says the same. Open question: the repo is public, so the full text and source are visible and forkable on GitHub; making it private needs GitHub Pro for Pages, and private repos have limited Actions minutes, which the narration workflow uses heavily.
 - **Nonbinary pull quote** appears twice in the doc (end of the spectrum section and end of the nonbinary section); the site shows it once, at the end of Lesson 1.4.
 - **Intersex statistic** in Chapter 1 (about 1.7%, Blackless et al., 2000) is contested (Sax, 2002); a qualifying clause was suggested, not made.
 - **NASW 1.05:** the text credits the 2017 revision with naming gender identity and expression; worth confirming which revision added it.
