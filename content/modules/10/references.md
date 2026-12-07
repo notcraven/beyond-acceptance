@@ -1,4 +1,4 @@
-American Counseling Association. (2014). *ACA code of ethics*. https://www.counseling.org/resources/aca-code-of-ethics.pdf
+American Counseling Association. (2014). *ACA code of ethics*. https://www.counseling.org/resources/ethics
 
 Bauer, G. R., Scheim, A. I., Pyne, J., Travers, R., & Hammond, R. (2015). Intervenable factors associated with suicide risk in transgender persons: A respondent driven sampling study in Ontario, Canada. *BMC Public Health, 15*, Article 525. https://doi.org/10.1186/s12889-015-1867-2
 

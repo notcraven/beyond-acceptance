@@ -10,6 +10,7 @@ import html
 import re
 import sys
 import urllib.error
+import urllib.parse
 import urllib.request
 from collections import defaultdict
 from pathlib import Path
@@ -58,6 +59,18 @@ for b in broken:
 
 if "--external" in sys.argv:
     def fetch(url):
+        if url.startswith("https://doi.org/"):
+            # Publishers block automated requests, so ask the DOI registry whether the DOI exists.
+            doi = url[len("https://doi.org/"):]
+            try:
+                api = "https://doi.org/api/handles/" + urllib.parse.quote(unquote(doi), safe="/")
+                with urllib.request.urlopen(api, timeout=25) as r:
+                    code = __import__("json").load(r).get("responseCode")
+                return url, 200 if code == 1 else 404, ""
+            except urllib.error.HTTPError as e:
+                return url, 404 if e.code == 404 else e.code, ""
+            except Exception as e:  # noqa: BLE001
+                return url, type(e).__name__, ""
         hdr = {"User-Agent": "Mozilla/5.0 (link check for learn.creativemodecounseling.com)", "Accept": "text/html,*/*"}
         for method in ("HEAD", "GET"):
             try:

@@ -1,4 +1,4 @@
-American Counseling Association. (2014). *2014 ACA code of ethics.* https://www.counseling.org/docs/default-source/default-document-library/2014-code-of-ethics-finaladdress.pdf
+American Counseling Association. (2014). *2014 ACA code of ethics.* https://www.counseling.org/resources/ethics
 
 American Psychological Association. (2015). Guidelines for psychological practice with transgender and gender nonconforming people. *American Psychologist, 70*(9), 832–864. https://doi.org/10.1037/a0039906
 

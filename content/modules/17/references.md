@@ -2,7 +2,7 @@ American Association for Marriage and Family Therapy. (2015). *AAMFT code of eth
 
 American Civil Liberties Union. (2025). *Mapping attacks on LGBTQ rights in U.S. state legislatures*. https://www.aclu.org/legislative-attacks-on-lgbtq-rights
 
-American Counseling Association. (2014). *2014 ACA code of ethics.* https://www.counseling.org/docs/default-source/default-document-library/2014-code-of-ethics-finaladdress.pdf
+American Counseling Association. (2014). *2014 ACA code of ethics.* https://www.counseling.org/resources/ethics
 
 American Psychiatric Association. (2022). *Diagnostic and statistical manual of mental disorders* (5th ed., text rev.). American Psychiatric Association. https://doi.org/10.1176/appi.books.9780890425787
 
@@ -54,6 +54,6 @@ Singh, A. A., & dickey, l. m. (Eds.). (2017). *Affirmative counseling and psycho
 
 Singh, A. A., Appling, B., & Trepal, H. (2020). Using the multicultural and social justice counseling competencies to decolonize counseling practice: The important roles of theory, power, and action. *Journal of Counseling & Development, 98*(3), 261–271. https://doi.org/10.1002/jcad.12321
 
-Toporek, R. L., & Daniels, J. (2018). *American Counseling Association advocacy competencies: Updated*. American Counseling Association. https://www.counseling.org/knowledge-center/competencies
+Toporek, R. L., & Daniels, J. (2018). *American Counseling Association advocacy competencies: Updated*. American Counseling Association. https://www.counseling.org/resources/competencies
 
 Tordoff, D. M., Wanta, J. W., Collin, A., Stepney, C., Inwards-Breland, D. J., & Ahrens, K. (2022). Mental health outcomes in transgender and nonbinary youths receiving gender-affirming care. *JAMA Network Open, 5*(2), e220978. https://doi.org/10.1001/jamanetworkopen.2022.0978

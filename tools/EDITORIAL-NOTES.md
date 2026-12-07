@@ -709,3 +709,15 @@ Course framing and cross-references:
 Structure: the four-column checkbox tables became one question per item, rated Not Yet / Developing / Consistent, with a separate Priority checkbox. The Name / Date / Practice / License Type lines became optional fields for the printed copy. Pattern questions 1–3 get text boxes; the four next-step lines, the accountability question, and the reassessment date get fields. A results table and a list of the learner’s priorities were added (Claude-written labels), and the page notes when more than five priorities are marked, following the doc’s own “more than four or five” advice. Saved as `ba-advocacy`.
 
 Linked from the home page’s Tools and references band (now five items; the last spans both columns) and from a card on Module 17’s self-assessment step (`audit.full_link` in module.yml; Claude-written description).
+
+## Wording calls and link check (December 7, 2026)
+
+- **14.2:** cut the sentence after the behavioral activation table that repeated the “double benefit” point from the Clinical Note above it (“But for your client, these activities carry a double benefit: mood elevation from pleasurable engagement and identity consolidation from gender affirmation.”). Cut only.
+- **Afterword:** the stray italics in “before they walk through your door, not because you owe them perfection but because they deserve” are now on *before* alone (Cort asked Claude to settle it).
+- **Reference lists now link their URLs and DOIs** (`link_urls()` in build.py).
+- **Link check** (`tools/checks/links.py`; outside links checked by the manual “Check links” GitHub workflow, with DOIs checked against the DOI registry because publishers block automated requests). Internal links: 0 broken. Fixed:
+  - ACA Code of Ethics (Modules 2, 10, 15, 16, 17, 18): the old PDF addresses now 404 → https://www.counseling.org/resources/ethics.
+  - ACA Advocacy Competencies (Module 17): → https://www.counseling.org/resources/competencies.
+  - Herrmann et al. (2024), Module 21: the DOI didn’t exist (…2023.2260569) → 10.1080/26895269.2023.2252410 (Europe PMC).
+  - HRC fatal violence reports: Module 6’s 2024 report and Module 9’s 2023 report now link to their year pages; Module 9’s title corrected from “gender-diverse” to “gender-expansive,” Module 6’s gains “in 2024.”
+  - Left as is: weather.com (Quick exit) and Maddy Thorson’s Medium post refuse automated requests but load in a browser; the Congressional Management Foundation report page answers automated requests with 404 but is current in search results.

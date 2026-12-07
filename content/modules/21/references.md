@@ -14,7 +14,7 @@ Hammack, P. L., & Manago, A. M. (2025). The psychology of sexual and gender dive
 
 Hendricks, M. L., & Testa, R. J. (2012). A conceptual framework for clinical work with transgender and gender nonconforming clients: An adaptation of the minority stress model. *Professional Psychology: Research and Practice, 43*(5), 460–467. https://doi.org/10.1037/a0029597
 
-Herrmann, L., Bindt, C., Hohmann, S., & Becker-Hebly, I. (2024). Social media use and experiences among transgender and gender diverse adolescents. *International Journal of Transgender Health, 25*(1), 36–49. https://doi.org/10.1080/26895269.2023.2260569
+Herrmann, L., Bindt, C., Hohmann, S., & Becker-Hebly, I. (2024). Social media use and experiences among transgender and gender diverse adolescents. *International Journal of Transgender Health, 25*(1), 36–49. https://doi.org/10.1080/26895269.2023.2252410
 
 James, S. E., Herman, J. L., Durso, L. E., & Heng-Lehtinen, R. (2024). *Early insights: A report of the 2022 U.S. Transgender Survey*. National Center for Transgender Equality. https://ustranssurvey.org/
 

@@ -30,7 +30,7 @@ Hendricks, M. L., & Testa, R. J. (2012). A conceptual framework for clinical wor
 
 Horvath, K. J., Iantaffi, A., Swinburne-Romine, R., & Bockting, W. (2014). A comparison of mental health, substance use, and sexual risk behaviors between rural and non-rural transgender persons. *Journal of Homosexuality, 61*(8), 1117–1130. https://doi.org/10.1080/00918369.2014.872502
 
-Human Rights Campaign Foundation. (2023). *Fatal violence against the transgender and gender-diverse community in 2023*. Human Rights Campaign. https://www.hrc.org/resources/fatal-violence-against-the-transgender-and-gender-expansive-community
+Human Rights Campaign Foundation. (2023). *Fatal violence against the transgender and gender-expansive community in 2023*. Human Rights Campaign. https://www.hrc.org/resources/fatal-violence-against-the-transgender-and-gender-expansive-community-in-2023
 
 Jamal, A., & Naber, N. (Eds.). (2008). *Race and Arab Americans before and after 9/11: From invisible citizens to visible subjects*. Syracuse University Press.
 

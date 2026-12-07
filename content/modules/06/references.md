@@ -10,7 +10,7 @@ Bockting, W. O., Miner, M. H., Swinburne Romine, R. E., Hamilton, A., & Coleman,
 
 Hendricks, M. L., & Testa, R. J. (2012). A conceptual framework for clinical work with transgender and gender nonconforming clients: An adaptation of the Minority Stress Model. *Professional Psychology: Research and Practice, 43*(5), 460–467. https://doi.org/10.1037/a0029597
 
-Human Rights Campaign. (2024). *Fatal violence against the transgender and gender-expansive community*. https://www.hrc.org/resources/fatal-violence-against-the-transgender-and-gender-expansive-community
+Human Rights Campaign. (2024). *Fatal violence against the transgender and gender-expansive community in 2024*. https://www.hrc.org/resources/fatal-violence-against-the-transgender-and-gender-expansive-community-in-2024
 
 James, S. E., Herman, J. L., Rankin, S., Keisling, M., Mottet, L., & Anafi, M. (2016). *The report of the 2015 U.S. Transgender Survey*. National Center for Transgender Equality. https://transequality.org/sites/default/files/docs/usts/USTS-Full-Report-Dec17.pdf
 
