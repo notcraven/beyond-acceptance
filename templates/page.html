@@ -6,7 +6,10 @@
     {% if kicker %}<p class="kicker">{{ kicker }}</p>{% endif %}
     <h1>{{ title }}</h1>
   </header>
-  <article class="prose">
+  <div class="listen-row">
+  {% include "_listen.html" %}
+  </div>
+  <article class="prose" data-listen-read>
     {{ body | safe }}
   </article>
   {% if next_link %}
