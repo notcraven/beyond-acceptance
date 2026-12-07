@@ -222,8 +222,21 @@ def build():
 
     # Practice audit (Appendix C), an interactive tool page
     audit_full = smarten(yaml.safe_load((CONTENT / "practice-audit.yml").read_text(encoding="utf-8")))
-    render("practice_audit.html", "practice-audit.html", a=audit_full, page_id="audit",
+    render("practice_audit.html", "practice-audit.html", a=audit_full, page_id="audit", version="office",
            total=sum(len(d["items"]) for d in audit_full["domains"]))
+    # Telehealth-only version: same audit with Domain 1 swapped and a few items reworded
+    import copy
+    tele = copy.deepcopy(audit_full)
+    tv = smarten(yaml.safe_load((CONTENT / "practice-audit-telehealth.yml").read_text(encoding="utf-8")))
+    tele["subtitle"] = tv["subtitle"]
+    tele["domains"][0] = tv["domain_1"]
+    for dn, inum, old, new in tv["replace"]:
+        item = tele["domains"][dn - 1]["items"][inum - 1]
+        assert old in item, (dn, inum, old)
+        tele["domains"][dn - 1]["items"][inum - 1] = item.replace(old, new)
+    assert sum(len(d["items"]) for d in tele["domains"]) == sum(len(d["items"]) for d in audit_full["domains"])
+    render("practice_audit.html", "practice-audit-telehealth.html", a=tele, page_id="audit", version="tele",
+           total=sum(len(d["items"]) for d in tele["domains"]))
 
     # Modules
     for n, m in modules.items():

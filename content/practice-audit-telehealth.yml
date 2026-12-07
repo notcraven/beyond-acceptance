@@ -1,0 +1,20 @@
+# Telehealth-only version of the practice audit (Appendix C). build.py starts from
+# practice-audit.yml and applies these changes. Claude-written; flagged for Cort's review.
+# Domain 1 keeps seven items so the 68-item scoring bands still apply.
+subtitle: A Comprehensive Assessment of Affirming Practice Readiness, Telehealth Version
+domain_1:
+  title: Virtual Environment and Telehealth Platform
+  short: Virtual Environment
+  intro: For telehealth clients, the platform is the waiting room. The name on the screen, the link in their inbox, and whether they can talk without being overheard all signal safety or risk before you say a word. These items assess whether your virtual setting sends an affirming message or an ambiguous one.
+  items:
+  - The telehealth platform shows the client’s chosen name in the virtual waiting room, on screen during the session, and in session links and calendar invitations
+  - Clients can set or change their own display name, and the clinician or staff know how to change it promptly when a client asks
+  - Each session opens with a brief check that the client can speak freely, and clinician and client have agreed on a signal for when someone enters the client’s space
+  - Session links, reminders, and portal messages go only to the contact method the client has confirmed is safe, and subject lines and previews don’t reveal the nature of the care
+  - The practice offers alternatives when video isn’t private or safe for a client, such as audio-only sessions, scheduling around household routines, or a client-chosen location
+  - The clinician’s display name includes their pronouns, and their visible background signals inclusion without tokenism
+  - The practice has reviewed its telehealth experience from booking to follow-up from the perspective of a transgender client joining for the first time, ideally with input from transgender individuals
+# Item text changes elsewhere: [domain number, item number, old text, new text]
+replace:
+- [4, 3, "including what name to use when calling the client in a shared waiting room", "including which name appears in the virtual waiting room, session links, and calendar invitations"]
+- [8, 1, "(posted in the office, on the website, or included in intake materials)", "(on the website, in the client portal, or included in intake materials)"]

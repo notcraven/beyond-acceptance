@@ -9,7 +9,16 @@
     <p class="lede">{{ a.subtitle }}</p>
   </header>
 
-  <div class="audit" data-audit="full" data-audit-mode="full">
+  <nav class="card audit-versions" aria-label="Audit versions">
+    <p><strong>Two versions.</strong> Choose the one that fits where you see clients. Each saves its answers separately.</p>
+    <ul>
+      <li><a href="practice-audit.html"{% if version == 'office' %} aria-current="page"{% endif %}>Physical office</a></li>
+      <li><a href="practice-audit-telehealth.html"{% if version == 'tele' %} aria-current="page"{% endif %}>Telehealth only</a></li>
+    </ul>
+    <p class="muted">If you see clients both in person and by video, complete the office version, then use Domain 1 of the telehealth version as a supplement.</p>
+  </nav>
+
+  <div class="audit" data-audit="{{ 'full' if version == 'office' else 'full-tele' }}" data-audit-mode="full">
     <div class="prose">
       {% for p in a.intro %}<p>{{ p | mdi | safe }}</p>{% endfor %}
       <div class="admonition note"><p class="admonition-title">Clinical Note</p><p>{{ a.clinical_note | mdi | safe }}</p></div>
@@ -24,7 +33,7 @@
       <div class="admonition caution"><p class="admonition-title">Caution</p><p>{{ a.caution | mdi | safe }}</p></div>
     </section>
 
-    {{ audit.domains("full", a.domains, heading="h2", show_intro=true, numbered=true) }}
+    {{ audit.domains("full" if version == "office" else "tele", a.domains, heading="h2", show_intro=true, numbered=true) }}
 
     <section class="card audit-summary" aria-labelledby="sum-h">
       <h2 id="sum-h">{{ a.summary_heading }}</h2>

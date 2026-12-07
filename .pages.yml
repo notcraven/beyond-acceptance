@@ -3342,6 +3342,11 @@ content:
     type: file
     path: content/practice-audit.yml
     format: code
+  - name: practice-audit-telehealth
+    label: Practice audit, telehealth changes
+    type: file
+    path: content/practice-audit-telehealth.yml
+    format: code
   - name: final-assessment
     label: Final assessment
     type: file

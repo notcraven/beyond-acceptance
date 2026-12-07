@@ -646,3 +646,12 @@ EHR facts corrected against vendor documentation (December 2026):
 ## Final assessment
 
 `content/final-assessment.yml`, Claude-written: 44 questions, two per module, drawn from each module’s takeaways and lessons, checked against every module’s lesson checks, practice scenarios, and knowledge-check questions so none is repeated. Correct options were rebalanced so they aren’t usually the longest choice (5 of 44 are). Pass mark 80%, matching the module knowledge checks.
+
+## Practice audit: telehealth version (December 6, 2026)
+
+At Cort’s request, Appendix C now has two versions: `practice-audit.html` (physical office, unchanged) and `practice-audit-telehealth.html`. The telehealth page is built from `practice-audit.yml` plus `content/practice-audit-telehealth.yml`:
+- Domain 1 (Physical Environment and Waiting Area) is replaced by a Claude-written domain, Virtual Environment and Telehealth Platform, with seven items so the 68-item scoring bands still apply. Needs Cort’s review.
+- Domain 4, item 3: “including what name to use when calling the client in a shared waiting room” → “including which name appears in the virtual waiting room, session links, and calendar invitations.”
+- Domain 8, item 1: “(posted in the office, on the website, or included in intake materials)” → “(on the website, in the client portal, or included in intake materials).”
+- Subtitle gains “, Telehealth Version.”
+Each version saves separately (`ba-audit-full` and `ba-audit-full-tele`). A switcher at the top links the two and tells hybrid practices to complete the office version and add the telehealth Domain 1.
