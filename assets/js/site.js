@@ -151,6 +151,13 @@
     });
   });
 
+  /* ---------- final assessment status (home and My progress) ---------- */
+  $$("[data-final-status]").forEach((el) => {
+    const best = store.get("ba-quiz-final", null);
+    el.textContent = isDone("final") ? `Passed. Your best score is ${Number(best)}%.`
+      : best !== null ? `Your best score so far is ${Number(best)}%. You need 80% to pass.` : "Not taken yet.";
+  });
+
   /* ---------- knowledge check ---------- */
   $$("[data-quiz]").forEach((form) => {
     const result = $(".quiz-result", form);
@@ -158,6 +165,19 @@
     const pass = +form.dataset.pass || 80;
     const best = store.get("ba-quiz-" + form.dataset.key, null);
     if (best !== null) result.innerHTML = `<p>Your best score so far: ${Number(best)}%.</p>`;
+    // Long forms (the final assessment) keep unsubmitted answers so a learner can stop partway.
+    const ansKey = form.hasAttribute("data-save-answers") ? "ba-answers-" + form.dataset.key : null;
+    if (ansKey) {
+      const saved = store.get(ansKey, {});
+      for (const [name, val] of Object.entries(saved)) {
+        const el = form.querySelector(`input[name="${CSS.escape(name)}"][value="${CSS.escape(String(val))}"]`);
+        if (el) el.checked = true;
+      }
+      form.addEventListener("change", (ev) => {
+        if (ev.target.type !== "radio") return;
+        const cur = store.get(ansKey, {}); cur[ev.target.name] = ev.target.value; store.set(ansKey, cur);
+      });
+    }
 
     form.addEventListener("submit", (ev) => {
       ev.preventDefault();
@@ -189,9 +209,10 @@
       const prevBest = store.get("ba-quiz-" + form.dataset.key, 0);
       store.set("ba-quiz-" + form.dataset.key, Math.max(prevBest, pct));
       if (passed) setDone(form.dataset.key, true);
+      if (ansKey) { try { localStorage.removeItem(ansKey); } catch (e) { /* ignore */ } }
       result.className = "quiz-result" + (passed ? " pass" : "");
       result.innerHTML = `<strong>${right} of ${qs.length} (${pct}%)</strong>` +
-        (passed ? "You passed. This module's knowledge check is marked complete."
+        (passed ? (form.dataset.passMsg || "You passed. This module's knowledge check is marked complete.")
                 : `You need ${pass}% to pass. Review the explanations below each question, then retake.`);
       $("button[type=submit]", form).hidden = true;
       retake.hidden = false;
@@ -652,6 +673,7 @@
         return `Module ${Number(slug)}: ${n} of ${steps.length} steps`;
       });
       const notes = Object.keys(data).filter((k) => k.startsWith("ba-notes-")).length;
+      if (prog["final"]) parts.push("final assessment passed");
       return parts.join("; ") + (notes ? `; reflection notes for ${notes} module${notes > 1 ? "s" : ""}` : "");
     };
 

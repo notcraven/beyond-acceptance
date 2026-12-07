@@ -1,0 +1,455 @@
+# End-of-course assessment: two questions per module, none repeated from a module's
+# lesson checks, practice scenarios, or knowledge check. Options are shuffled at build.
+# Claude-written. Keep the module number on each question; the page links back to it.
+title: Final Assessment
+pass: 80
+intro:
+  - This assessment covers all 22 modules, two questions each. The questions are new; none of them appears in a module’s quick checks, practice scenarios, or knowledge check.
+  - Score 80% or higher to pass. Each explanation links back to the module it draws on, so a missed question tells you where to review. You can retake it as often as you like, and your best score is kept with the rest of your progress.
+  - Your answers are saved in this browser as you go, so you can stop partway and come back.
+questions:
+
+# Part One
+- module: 1
+  prompt: A client tells you she is a trans woman, she’s attracted to women, and she mostly wears jeans and flannel shirts. What can you conclude?
+  options:
+    - text: Her identity, orientation, and expression are separate; none predicts the others.
+      correct: true
+    - text: Her clothing suggests she may still be questioning her gender identity and needs more time.
+    - text: Her orientation is best described in relation to her sex assigned at birth.
+    - text: Her presentation suggests she probably hasn’t started hormone therapy yet.
+  explanation: Identity, expression, orientation, and sex assigned at birth are separate dimensions. Knowing one tells you nothing certain about the others.
+
+- module: 1
+  prompt: A client in her fifties says she never felt dysphoria as a child and asks whether that means she isn’t “really trans.” What fits Module 1?
+  options:
+    - text: There’s no single trans narrative. Late realization and the absence of childhood dysphoria are both real.
+      correct: true
+    - text: Childhood dysphoria is a core marker, so an assessment should come before you affirm her identity.
+    - text: Her uncertainty means you should hold off on using her name until she’s sure.
+    - text: Late realization usually reflects a midlife transition more than a stable gender identity.
+  explanation: Module 1 describes many trans narratives, including late realization, partial medical transition, and the absence of dysphoria. None of them is less valid.
+
+- module: 2
+  prompt: A colleague says, “Asking about gender identity at intake is treating some clients differently, and I treat everyone the same.” Which response reflects Module 2?
+  options:
+    - text: Treating everyone the same means treating everyone as cisgender; context is clinical rigor.
+      correct: true
+    - text: The colleague is right, since equal treatment means asking every client identical questions.
+    - text: Gender identity questions belong only on forms for clients who appear to be transgender.
+    - text: The question should wait until a client raises gender on their own, to avoid making assumptions.
+  explanation: Module 2 calls context clinical rigor. Ignoring a client’s gender identity defaults to a cisgender frame.
+
+- module: 2
+  prompt: Your agency tells front desk staff to call clients by their legal names in the waiting room “for consistency.” What does Module 2 imply about your obligations?
+  options:
+    - text: Your code outranks your employer’s preferences, and silence about the policy isn’t neutral.
+      correct: true
+    - text: Agency policy sets the local standard of care, so you should follow it without comment.
+    - text: You should quietly refer your transgender clients to an agency without the policy.
+    - text: The policy is acceptable as long as you use the right name in session.
+  explanation: Module 2 holds that your professional code outranks an employer’s preferences and that silence about harmful policies is a position of its own.
+
+- module: 3
+  prompt: When you introduce yourself to a new client, what does Module 3 suggest doing with your own pronouns?
+  options:
+    - text: Share them when you introduce yourself.
+      correct: true
+    - text: Wait until the client asks, so it doesn’t feel performative.
+    - text: Share them only if the client appears to be transgender or nonbinary.
+    - text: Leave them off, so the session stays focused on the client.
+  explanation: In session, Module 3 recommends sharing your pronouns, using the client’s name, and following their lead on gender.
+
+- module: 3
+  prompt: Your practice website says you “work with both men and women.” What signal does that send?
+  options:
+    - text: It tells some readers they weren’t considered before they ever call.
+      correct: true
+    - text: Very little, since website wording matters far less than what happens in session.
+    - text: It signals inclusion, since it names more than one gender and avoids assumptions.
+    - text: It only affects clients who are searching specifically for a gender specialist.
+  explanation: Module 3’s audit includes your online presence. Binary language on a website tells some prospective clients they weren’t considered.
+
+- module: 4
+  prompt: You don’t prescribe hormones or refer for surgery. Why does Module 4 say medical literacy still matters for you?
+  options:
+    - text: Every time a client has to educate you, you lose ground and trust.
+      correct: true
+    - text: Clients expect their therapist to advise them on hormone dosing and timing.
+    - text: Most insurers require therapists to document hormone levels.
+    - text: It lets you decide which medical steps a client is ready to take, and when.
+  explanation: Medical literacy lets you follow your client. When they have to educate you, the session shifts away from their needs.
+
+- module: 4
+  prompt: Two clients started testosterone the same month. One has a full beard; the other has almost no facial hair. What does Module 4 say to expect?
+  options:
+    - text: Wide individual variation in what hormones change and when.
+      correct: true
+    - text: The second client is likely on too low a dose and should ask their prescriber.
+    - text: Facial hair always appears within the first six months, so the second client’s timeline is concerning.
+    - text: Differences like this usually mean one client stopped their hormones.
+  explanation: Module 4 asks you to know what hormones change, roughly when, and what they can’t change, and to expect wide individual variation.
+
+# Part Two
+- module: 5
+  prompt: A client mentions they’re eight months into hormone therapy. According to Module 5, what question tells you the most?
+  options:
+    - text: What do the changes feel like to you?
+      correct: true
+    - text: Which changes have you noticed so far?
+    - text: Are you happy with your dose?
+    - text: Has your doctor told you what to expect next?
+  explanation: The timeline tells you where a client is. Asking what the changes feel like tells you what they mean.
+
+- module: 5
+  prompt: Why does Module 5 caution against diagnosing a mood disorder in a client’s first months on hormones?
+  options:
+    - text: Many clients are feeling emotions at full volume for the first time.
+      correct: true
+    - text: Hormones make mood disorders impossible to diagnose until levels are stable for a year.
+    - text: Any diagnosis during transition jeopardizes the client’s access to medical care.
+    - text: Mood symptoms in the first year belong to the prescriber alone.
+  explanation: On hormones, many clients feel emotions with new intensity. Module 5 asks you to meet that with understanding first.
+
+- module: 6
+  prompt: A client who works in a hostile office says, “I always assume new coworkers will turn on me.” What does Module 6 recommend before you challenge the belief?
+  options:
+    - text: Check whether it’s an accurate reading of a hostile environment.
+      correct: true
+    - text: Treat it as fortune-telling, a cognitive distortion that predicts the future.
+    - text: Refer the client for an anxiety evaluation.
+    - text: Encourage the client to test it by coming out to a new coworker.
+  explanation: Proximal stressors like expectation of rejection are adaptations. Some are accurate readings of the environment and call for validation and problem-solving.
+
+- module: 6
+  prompt: A client lives in a state with no anti-transgender laws, yet national legislative news leaves them anxious and exhausted. How does Module 6 understand this?
+  options:
+    - text: The political climate is a chronic stressor whether or not a law names the client directly.
+      correct: true
+    - text: The distress is out of proportion, since the laws don’t affect them.
+    - text: It’s a sign of generalized anxiety that should be treated separately from minority stress.
+    - text: The client should be encouraged to stop following the news entirely.
+  explanation: Module 6 treats the political climate as a chronic stressor for transgender clients, regardless of where they live.
+
+- module: 7
+  prompt: A trans client came to therapy for a fear of driving. Midway through a session, they mention their sister stopped speaking to them after they came out, then go back to talking about driving. What fits Module 7?
+  options:
+    - text: Give it full attention, then let the client decide whether it becomes a focus.
+      correct: true
+    - text: Shift the treatment plan to family rejection, since it’s likely the real issue.
+    - text: Redirect gently back to driving right away to respect the goals the client set.
+    - text: Ask detailed questions about their coming out to understand the full picture.
+  explanation: When gender surfaces unexpectedly, Module 7 asks you to give it full attention and let the client decide what comes next.
+
+- module: 7
+  prompt: Which of these is gender-centering that can look like affirming care?
+  options:
+    - text: Adding gender exploration to the plan of a client seen for insomnia.
+      correct: true
+    - text: Using a client’s correct name and pronouns without comment.
+    - text: Asking a broad check-in question about what else is going on in their life lately.
+    - text: Leading assessment and the treatment plan with the client’s presenting concern.
+  explanation: Centering gender the client hasn’t raised is a clinical error, even when it’s meant as support. The client decides what therapy is about.
+
+# Part Three
+- module: 8
+  prompt: A client grieves “the person I would have been if I’d transitioned at fifteen.” Which form of trans grief is this?
+  options:
+    - text: Grief for the unlived life.
+      correct: true
+    - text: Ambiguous loss of a living relative.
+    - text: Anticipatory grief about future rejection.
+    - text: A sign of regret about transitioning.
+  explanation: Module 8 names grief for the unlived life alongside lost relationships, lost safety, lost time, a prior self, and the body’s limits.
+
+- module: 8
+  prompt: After her parents cut off contact, a client becomes irritable and snaps at coworkers. A colleague suggests anger management. What does Module 8 suggest?
+  options:
+    - text: Consider that the anger may be grief and name it as grief.
+      correct: true
+    - text: Start with anger management, since the behavior is affecting her job.
+    - text: Wait for sadness to appear before treating it as grief.
+    - text: Encourage her to reconnect with her parents to resolve the anger.
+  explanation: Grief often arrives looking like depression, anger, numbness, or avoidance. Much of it is disenfranchised, so naming it matters.
+
+- module: 9
+  prompt: A trans woman whose immigration paperwork is pending says she’s overwhelmed. Which question fits Module 9?
+  options:
+    - text: “Of everything you’re carrying, what weighs most today?”
+      correct: true
+    - text: “How is your gender identity affecting your stress?”
+    - text: “Have you thought about joining a trans support group?”
+    - text: “Would it help to focus on your transition while the paperwork is pending?”
+  explanation: Racism, immigration status, transphobia, and other stressors compound. Module 9 asks you to find out which weighs most instead of defaulting to gender.
+
+- module: 9
+  prompt: An autistic client wants to start hormone therapy. A colleague suggests waiting until the autism is “better understood.” What does Module 9 say?
+  options:
+    - text: Autism is no reason to question gender identity or delay care.
+      correct: true
+    - text: Waiting is reasonable, since autistic clients often misread their own gender.
+    - text: Hormones should wait until a full neuropsychological evaluation is complete.
+    - text: The client should be referred to an autism specialist before any gender-related care.
+  explanation: Module 9 is clear that autism, disability, and mental health conditions aren’t reasons to question a client’s gender identity or delay care.
+
+- module: 10
+  prompt: A father refuses to use his son’s name and says, “I read that kids are being pushed into this.” What does this suggest is driving his resistance, and what responds to it?
+  options:
+    - text: Misinformation, which responds to psychoeducation.
+      correct: true
+    - text: Grief over the son he expected, which responds mainly to space to mourn.
+    - text: Fear for his son’s safety, which responds to safety planning.
+    - text: Settled rejection, which means family work should end now.
+  explanation: Module 10 notes that fear, grief, and misinformation each drive resistance, and each responds to a different intervention.
+
+- module: 10
+  prompt: A client’s teenage brother is struggling with the client’s transition. How does Module 10 frame the brother?
+  options:
+    - text: As someone going through his own adjustment, who deserves clinical attention of his own.
+      correct: true
+    - text: As an obstacle the client needs to manage.
+    - text: As outside the scope of the client’s care.
+    - text: As someone who should be told to keep his feelings to himself.
+  explanation: Partners, children, siblings, and chosen family each go through their own adjustment, and Module 10 asks you to attend to each.
+
+- module: 11
+  prompt: A twenty-three-year-old client lost their housing when a roommate conflict escalated after they came out. What does Module 11 emphasize for clients this age?
+  options:
+    - text: Attend to practical losses as well as emotional ones.
+      correct: true
+    - text: Focus on the emotional meaning, since practical problems belong to case management.
+    - text: Encourage them to move back in with family until their housing stabilizes.
+    - text: Postpone transition-related goals until their life is more settled.
+  explanation: In the twenties, transition collides with independence and family renegotiation. Module 11 asks you to attend to the practical losses too.
+
+- module: 11
+  prompt: A seventy-two-year-old trans woman is planning a move to assisted living. What does Module 11 recommend?
+  options:
+    - text: Ask about her fears and plan with her for safety and disclosure.
+      correct: true
+    - text: Reassure her that facilities are required by law to respect her identity.
+    - text: Suggest she wait to disclose her history until she’s settled in.
+    - text: Leave the planning to the facility’s social worker, who knows its policies.
+  explanation: Older clients may face isolation, unsafe care settings, and end-of-life fears. Module 11 asks you to ask, and to plan with them.
+
+- module: 12
+  prompt: A client says they dissociate during sex and want to keep having sex with their partner. What fits Module 12?
+  options:
+    - text: Separate desire from capacity and explore what helps them stay present.
+      correct: true
+    - text: Recommend pausing sexual activity until the dissociation resolves.
+    - text: Treat the wish to continue as avoidance of the underlying dysphoria.
+    - text: Refer them to a sex therapist before discussing it any further in session.
+  explanation: Dysphoria and dissociation during sex call for presence and choice. Module 12 asks you to separate desire from capacity and honor strategies that work.
+
+- module: 12
+  prompt: A client a few months into testosterone says their libido has surged and they feel embarrassed. Where does your work focus?
+  options:
+    - text: On what the change means to them; the change itself is expected.
+      correct: true
+    - text: On adjusting the dose, which you should recommend to their prescriber.
+    - text: On whether the change signals a problem with their hormones.
+    - text: On reassuring them and moving on to other topics.
+  explanation: Hormone-related changes in sexual function are expected. Module 12 places your work in their emotional meaning.
+
+- module: 13
+  prompt: In Cognitive Processing Therapy, a trans client’s stuck point is “I’m not safe anywhere.” What adaptation does Module 13 suggest?
+  options:
+    - text: Check which parts reflect real, ongoing danger before treating it as a distortion.
+      correct: true
+    - text: Challenge it with evidence of safe places, as with any overgeneralization.
+    - text: Set CPT aside, since its assumptions don’t fit transgender clients’ experiences.
+    - text: Leave the stuck point alone until the client’s environment changes for the better.
+  explanation: Module 13 keeps evidence-based protocols and adapts them, including stuck points, to clients whose danger may be real and ongoing.
+
+- module: 13
+  prompt: A trauma survivor’s first contact with your practice is a form that asks only for a legal name and then asks about surgery status. How does Module 13 view this?
+  options:
+    - text: The therapy setting can retraumatize, starting with intake.
+      correct: true
+    - text: It’s an administrative issue, separate from the trauma treatment itself.
+    - text: It’s acceptable if the clinician corrects the name in the first session.
+    - text: Surgery questions help screen for medical trauma, so they belong early.
+  explanation: Module 13 asks you to fix intake and name the power dynamic, because the therapy room can repeat earlier harms.
+
+# Part Four
+- module: 14
+  prompt: What principle ties together the adaptations Module 14 makes to CBT, DBT, ACT, somatic work, and EMDR?
+  options:
+    - text: Update each modality’s assumptions about the body, environment, and authority.
+      correct: true
+    - text: Replace each modality with a trans-specific protocol developed for the population.
+    - text: Use only modalities developed specifically for transgender clients.
+    - text: Apply each modality unchanged and add gender-focused sessions alongside it.
+  explanation: Module 14 holds that your existing modalities work once you update their assumptions about the body, the environment, and authority.
+
+- module: 14
+  prompt: Mid-session, a client’s own sense of what helps conflicts with what your modality prescribes. What does Module 14 recommend?
+  options:
+    - text: Ask the client, and adapt the intervention to them.
+      correct: true
+    - text: Follow the protocol, since fidelity drives outcomes.
+    - text: Switch to a different modality entirely.
+    - text: Note the resistance and revisit it in a later session.
+  explanation: Module 14 asks you to let the client choose where attention goes and, when in doubt, to ask the client.
+
+- module: 15
+  prompt: Why does the misgendering protocol keep your correction brief?
+  options:
+    - text: It keeps the focus on the client.
+      correct: true
+    - text: Long corrections show the clinician is biased against the client.
+    - text: Clients generally prefer that mistakes go unacknowledged entirely.
+    - text: A brief correction keeps the error from needing to go in your notes.
+  explanation: A slip is corrected in seconds, without a long apology or explanation, so the session returns to the client.
+
+- module: 15
+  prompt: You’re curious whether a client has had genital surgery, and it has nothing to do with why they came. What does Module 15’s three-question test tell you?
+  options:
+    - text: Don’t ask. It fails all three questions.
+      correct: true
+    - text: Ask, as long as you explain that it’s for your own understanding of their care.
+    - text: Ask, since medical history is always relevant to treatment.
+    - text: Wait until rapport is strong enough that the question won’t feel intrusive, then ask.
+  explanation: The test asks whether the question serves the client’s goals, whether you’d ask a cisgender client, and whether your motive would feel respectful.
+
+- module: 16
+  prompt: A client asks whether they need a gender dysphoria diagnosis in their record. What does Module 16 say?
+  options:
+    - text: Assign it only with their informed consent, after discussing access and risk.
+      correct: true
+    - text: Always assign it, since most insurers require it for any gender-related care.
+    - text: Never assign it, since any diagnosis creates risk in a hostile climate.
+    - text: Assign it whenever the client reports any distress about their body or appearance.
+  explanation: The diagnosis can be both a key to care and a liability. Module 16 leaves the decision to the client, with full information.
+
+- module: 16
+  prompt: A clinician in a state with restrictive laws feels sick about complying with a new rule. What does Module 16 recommend?
+  options:
+    - text: Know the law, consult counsel and colleagues, and don’t carry it alone.
+      correct: true
+    - text: Keep the distress private, so clients and colleagues see professional neutrality.
+    - text: Ignore the law, since ethics always override it.
+    - text: Stop seeing transgender clients until the law changes.
+  explanation: Module 16 asks clinicians to know their state’s laws, consult counsel and colleagues, and share the weight of moral injury.
+
+- module: 17
+  prompt: Which of these is macro-level advocacy?
+  options:
+    - text: Commenting on a state health board rule.
+      correct: true
+    - text: Using a client’s correct name and pronouns in a letter to their employer.
+    - text: Training your practice’s front desk staff on names and pronouns.
+    - text: Updating your own intake form.
+  explanation: Advocacy spans micro (individual clients), meso (organizations and practices), and macro (policy and law) levels.
+
+- module: 17
+  prompt: A clinician wants to start advocating but feels overwhelmed by everything happening. What does Module 17 recommend?
+  options:
+    - text: Start where you are and build one habit at a time.
+      correct: true
+    - text: Commit to attending every hearing and rally until the pace starts to feel normal.
+    - text: Wait until you feel expert enough to speak publicly.
+    - text: Leave advocacy to clinicians in professional associations.
+  explanation: Module 17 recommends building one habit at a time and measuring consistency over intensity.
+
+- module: 18
+  prompt: A trans clinician is regularly asked by colleagues to explain trans issues over lunch and between sessions. What does Module 18 call this?
+  options:
+    - text: Emotional labor, a predictable cost to name and limit.
+      correct: true
+    - text: Informal consultation, a normal and healthy part of collegial work in a practice.
+    - text: Vicarious trauma, which calls for personal therapy.
+    - text: Mentorship, which strengthens the practice.
+  explanation: Module 18 names tokenization, emotional labor, boundary erosion, and vicarious stress as predictable costs.
+
+- module: 18
+  prompt: Why does Module 18 treat boundaries as a clinical skill?
+  options:
+    - text: Sustainable service requires a sustained clinician.
+      correct: true
+    - text: Boundaries mainly protect the clinician’s professional reputation and licensure.
+    - text: Clinical codes require a set number of hours off each week.
+    - text: Clients are harmed by any contact with their clinician outside scheduled sessions.
+  explanation: You’re allowed to set limits. Module 18 frames boundaries as part of doing the work well over years.
+
+# Part Five
+- module: 19
+  prompt: A client mentions they spend forty minutes every morning choosing clothes and checking the mirror before they can leave the house. How does Module 19 frame this?
+  options:
+    - text: As presentation labor, a chronic stressor.
+      correct: true
+    - text: As a sign of body dysmorphic disorder to assess.
+    - text: As a routine habit unrelated to the presenting concern, best left alone.
+    - text: As something that will resolve once medical transition is complete.
+  explanation: Module 19 treats getting dressed and looking in the mirror as clinical material, and presentation labor as a chronic stressor.
+
+- module: 19
+  prompt: Which question opens embodiment work in the everyday way Module 19 recommends?
+  options:
+    - text: “What’s it like for you getting dressed in the morning?”
+      correct: true
+    - text: “Which surgeries are you planning, and on what timeline?”
+    - text: “On a scale of one to ten, how dysphoric are you today?”
+    - text: “How often do strangers read you correctly in public?”
+  explanation: Most embodiment work happens in ordinary moments, and Module 19 starts there.
+
+- module: 20
+  prompt: When does Module 20 suggest referring a client to an art therapist?
+  options:
+    - text: When structured art-making as treatment would help.
+      correct: true
+    - text: Whenever a client mentions a creative hobby.
+    - text: When a client’s art includes gender themes that you aren’t trained to interpret.
+    - text: Only when the client has stopped making art and wants to start again.
+  explanation: Module 20 asks you to engage with clients’ creative lives within your scope, and to refer to art therapists for structured art-making.
+
+- module: 20
+  prompt: A client has started performing drag under a new name and wants to tell you about it. Which response fits?
+  options:
+    - text: Ask open questions and let the client set the distance.
+      correct: true
+    - text: Ask whether the drag persona is their true gender identity.
+    - text: Interpret the new name as a likely step toward social transition.
+    - text: Keep the focus on the presenting concern, and note the drag for later.
+  explanation: Module 20’s framework is to notice without interpreting, ask open questions, follow the affect, and respect the client’s chosen distance.
+
+- module: 21
+  prompt: A parent says, “My kid only thinks they’re trans because of TikTok.” What does Module 21 suggest helping the parent do?
+  options:
+    - text: Separate cause from context.
+      correct: true
+    - text: Limit their child’s social media until the identity becomes clearer.
+    - text: Accept that online content can cause gender identity, and talk with their child.
+    - text: Monitor their child’s online activity closely so they can see who is influencing them.
+  explanation: Module 21 helps parents separate cause from context and plan for what restriction would take away.
+
+- module: 21
+  prompt: A client’s main support community, a Discord server, just shut down. How should you treat this?
+  options:
+    - text: As a real loss, like losing an in-person community.
+      correct: true
+    - text: As a chance to encourage more in-person relationships.
+    - text: As a minor setback, since online friendships are easily replaced on other servers.
+    - text: As evidence the client depended too much on online life.
+  explanation: Module 21 asks you to treat the online self and online community as real.
+
+- module: 22
+  prompt: According to Module 22, what can multiplayer games offer that single-player games usually don’t?
+  options:
+    - text: Social rehearsal with other players.
+      correct: true
+    - text: Freedom from other people’s reactions while exploring.
+    - text: A complete break from identity questions.
+    - text: Moderated spaces that protect players from harassment.
+  explanation: Narrative games externalize themes, single-player games are safe playgrounds, and multiplayer spaces offer social rehearsal.
+
+- module: 22
+  prompt: A client describes a game moment that moved them deeply. What does Module 22 say should come first?
+  options:
+    - text: Exploring what they felt.
+      correct: true
+    - text: Your interpretation of what the scene symbolizes for them.
+    - text: Asking how many hours they’ve played the game this week.
+    - text: Looking up the scene so you understand it.
+  explanation: In exercises like the Mirror of Self and Euphoria Mapping, Module 22 lets emotion lead before interpretation.

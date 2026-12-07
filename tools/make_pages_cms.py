@@ -111,6 +111,8 @@ config = {
             {"name": "glossary", "label": "Glossary", "type": "file", "path": "content/glossary.json", "format": "code"},
             {"name": "practice-audit", "label": "Practice audit (Appendix C)", "type": "file",
              "path": "content/practice-audit.yml", "format": "code"},
+            {"name": "final-assessment", "label": "Final assessment", "type": "file",
+             "path": "content/final-assessment.yml", "format": "code"},
         ]},
     ],
     "settings": {"content": {"merge": True}},

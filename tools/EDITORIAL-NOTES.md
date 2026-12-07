@@ -642,3 +642,7 @@ EHR facts corrected against vendor documentation (December 2026):
 - TherapyNotes: “Nickname” was renamed Preferred Name in 2019; since release 5.8 (December 2022) the preferred name shows first everywhere and appears in reminders and the portal, and there’s a Pronouns field shown on the chart, plus Birth Sex, Gender Identity, and Sexual Orientation fields. Paragraph rewritten; the limitation now says some auto-generated documents may use the legal name (reminders no longer do).
 - Jane: pronouns have a built-in field (shown on profile, chart, appointment panel), not custom fields; financial documents keep the legal name.
 - Epic/enterprise: “SOGI fields as part of Meaningful Use requirements” replaced. SOGI fields came in through federal certification; the HTI-5 final rule (2026) removed sexual orientation, gender identity, name to use, and pronouns from required certification data elements. Advocacy sentence now asks for the fields to stay active. “As of the time of writing” → “as of December 2026”.
+
+## Final assessment
+
+`content/final-assessment.yml`, Claude-written: 44 questions, two per module, drawn from each module’s takeaways and lessons, checked against every module’s lesson checks, practice scenarios, and knowledge-check questions so none is repeated. Correct options were rebalanced so they aren’t usually the longest choice (5 of 44 are). Pass mark 80%, matching the module knowledge checks.

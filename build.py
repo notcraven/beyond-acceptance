@@ -212,6 +212,14 @@ def build():
                body=md((CONTENT / f"pages/appendix-{letter}.md").read_text(encoding="utf-8"), root=""),
                page_id=f"appendix-{letter}")
 
+    # End-of-course assessment: two new questions per module, options shuffled like the module quizzes
+    final = smarten(yaml.safe_load((CONTENT / "final-assessment.yml").read_text(encoding="utf-8")))
+    for q in final["questions"]:
+        assert sum(1 for o in q["options"] if o.get("correct")) == 1, q["prompt"]
+        random.Random("ba:" + q["prompt"]).shuffle(q["options"])
+    render("final.html", "final-assessment.html", a=final, page_id="final",
+           titles={m["number"]: m["title"] for p in cur["parts"] for m in p["modules"]})
+
     # Practice audit (Appendix C), an interactive tool page
     audit_full = smarten(yaml.safe_load((CONTENT / "practice-audit.yml").read_text(encoding="utf-8")))
     render("practice_audit.html", "practice-audit.html", a=audit_full, page_id="audit",
