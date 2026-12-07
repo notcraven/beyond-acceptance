@@ -38,7 +38,12 @@
     {% endfor %}
   </section>
 
-  {% if data.audit.full_audit_link is not defined or data.audit.full_audit_link %}
+  {% if data.audit.full_link %}
+  <section class="card audit-next" aria-labelledby="{{ v.aid }}-full-h">
+    <h2 id="{{ v.aid }}-full-h">{{ data.audit.full_link.title }}</h2>
+    <p>{{ data.audit.full_link.text }} <a href="{{ data.audit.full_link.href }}">{{ data.audit.full_link.label }}</a>.</p>
+  </section>
+  {% elif data.audit.full_audit_link is not defined or data.audit.full_audit_link %}
   <section class="card audit-next" aria-labelledby="{{ v.aid }}-full-h">
     <h2 id="{{ v.aid }}-full-h">The full practice audit</h2>
     <p>The <a href="{{ v.full_href }}">complete practice audit (Appendix C){% if variants|length > 1 %}, {{ v.label|lower }} version{% endif %}</a> covers 68 items across nine domains, including clinical practice, referrals, training, policies, and advocacy. It scores your results and builds an action plan you can print and share with your team.</p>

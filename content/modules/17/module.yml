@@ -310,4 +310,9 @@ audit:
   priorities_title: Your next steps
   priorities_intro: Look at the items you left unchecked. Choose up to three you want to work on, and write the first concrete step for each.
   full_audit_link: false
+  full_link:
+    title: The full advocacy self-assessment
+    text: Appendix E goes further, with 37 items across micro, meso, macro, and sustainability. Each is rated Not Yet, Developing, or Consistent, with a Priority flag, and it ends with a reflection and action plan you can print and bring to supervision.
+    label: Open the full advocacy self-assessment
+    href: ../../advocacy-assessment.html
   complete_label: Mark self-assessment complete

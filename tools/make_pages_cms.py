@@ -80,6 +80,11 @@ def module_fields(has_audit):
              "list": {"collapsible": {"collapsed": True, "summary": "{title}"}},
              "fields": [{"name": "title", "label": "Domain", "type": "string"},
                         {"name": "items", "label": "Items", "type": "text", "list": True}]},
+            {"name": "full_link", "label": "Link to a full tool (optional)", "type": "object", "fields": [
+                {"name": "title", "label": "Heading", "type": "string"},
+                {"name": "text", "label": "Description", "type": "text"},
+                {"name": "label", "label": "Link text", "type": "string"},
+                {"name": "href", "label": "Link address", "type": "string"}]},
             {"name": "telehealth", "label": "Telehealth version (optional)", "type": "object", "fields": [
                 {"name": "domain", "label": "Domain number to replace", "type": "number"},
                 {"name": "title", "label": "Replacement domain title", "type": "string"},
@@ -121,6 +126,8 @@ config = {
              "path": "content/practice-audit.yml", "format": "code"},
             {"name": "practice-audit-telehealth", "label": "Practice audit, telehealth changes", "type": "file",
              "path": "content/practice-audit-telehealth.yml", "format": "code"},
+            {"name": "advocacy-assessment", "label": "Advocacy self-assessment (Appendix E)", "type": "file",
+             "path": "content/advocacy-assessment.yml", "format": "code"},
             {"name": "final-assessment", "label": "Final assessment", "type": "file",
              "path": "content/final-assessment.yml", "format": "code"},
         ]},

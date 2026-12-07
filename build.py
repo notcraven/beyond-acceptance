@@ -225,6 +225,11 @@ def build():
     render("final.html", "final-assessment.html", a=final, page_id="final",
            titles={m["number"]: m["title"] for p in cur["parts"] for m in p["modules"]})
 
+    # Appendix E: advocacy self-assessment (content written by tools/appendix_e_structure.py)
+    adv = smarten(yaml.safe_load((CONTENT / "advocacy-assessment.yml").read_text(encoding="utf-8")))
+    render("advocacy_assessment.html", "advocacy-assessment.html", a=adv, page_id="advocacy",
+           total=sum(len(x["items"]) for x in adv["sections"]))
+
     # Practice audit (Appendix C), an interactive tool page
     audit_full = smarten(yaml.safe_load((CONTENT / "practice-audit.yml").read_text(encoding="utf-8")))
     render("practice_audit.html", "practice-audit.html", a=audit_full, page_id="audit", version="office",

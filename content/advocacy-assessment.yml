@@ -1,0 +1,89 @@
+# Appendix E, written by tools/appendix_e_structure.py from the manuscript (Cort's wording).
+title: Advocacy Self-Assessment
+subtitle: A Reflection Tool for Clinicians Working with Transgender and Nonbinary Clients
+how:
+- This self-assessment is not a scorecard. There is no passing grade. It is a reflection tool designed to help you identify where you are, where there is room to grow, and what your next step might be. It is organized around the three levels of the advocacy spectrum (micro, meso, and macro), with an additional section on sustainability, because advocacy that depletes you is advocacy that will not last.
+- 'For each item, mark the column that most accurately reflects your current practice:'
+- Complete it honestly. Return to it periodically (quarterly is a reasonable cadence). Use it as a conversation starter in supervision or peer consultation. Over time, you will be able to see your own growth, and that visibility matters for sustaining the work.
+scale:
+- label: Not Yet
+  meaning: You have not engaged in this practice, or it has not been part of your clinical work to date. This is a starting point, not a judgment.
+- label: Developing
+  meaning: You have begun this practice or engaged in it occasionally, but it is not yet a consistent part of your work. You may still be building the knowledge, skills, or confidence to do it reliably.
+- label: Consistent
+  meaning: This is an established part of your professional practice. You do it regularly, intentionally, and with reasonable confidence.
+- label: Priority
+  meaning: Mark this column for any item you want to focus on developing in the next three to six months, regardless of your current level. This column turns the assessment into an action plan.
+sections:
+- title: Micro-Level Advocacy
+  table_title: 'Micro-Level: Client Advocacy'
+  intro: Micro-level advocacy is the work you do for and with individual clients. It includes the clinical decisions you make in every session, the systems you help clients navigate, and the way you use your professional position to support clients’ access to care and self-determination. If you are already practicing, you are already doing some form of micro-level advocacy; the question is whether you are doing it intentionally and comprehensively.
+  items:
+  - My intake process is inclusive and affirming for transgender and nonbinary clients (see Module 3).
+  - I use clients’ correct names and pronouns consistently in session, in documentation, and in communication with other providers.
+  - I write letters of support when clinically appropriate, using informed consent principles rather than gatekeeping frameworks (see Module 4).
+  - I help clients navigate systems (insurance, legal, medical) when access barriers arise.
+  - I make strategic, transparent diagnostic decisions that serve my client’s access needs without pathologizing their identity (see Module 16).
+  - I stay current on how policy changes in my state affect my clients’ access to care, safety, and legal recognition.
+  - I support clients in developing their own self-advocacy skills rather than creating dependency on my advocacy.
+  - I assess whether my clinical environment communicates safety and inclusion to transgender and nonbinary clients before they reach my office (see Module 3).
+  - I document care accurately and strategically, understanding that records may be accessed by systems that are not affirming (see Module 16).
+  - I recognize when a client’s presenting concerns are shaped by minority stress and adjust my conceptualization accordingly (see Module 6).
+- title: Meso-Level Advocacy
+  table_title: 'Meso-Level: Organizational & Community Advocacy'
+  intro: 'Meso-level advocacy operates at the organizational and community level. It includes the work you do within your practice, your professional networks, and your local community to build broader competence and systemic support for transgender and nonbinary clients. This is the level where individual effort becomes collective capacity: where one clinician’s knowledge becomes an organization’s standard.'
+  items:
+  - I have contributed to making my practice’s policies, environment, and documentation more inclusive.
+  - I actively share knowledge with colleagues to build collective clinical competence rather than remaining the sole resource.
+  - I have identified and built relationships with affirming referral sources (medical providers, legal services, support groups) in my area.
+  - I have engaged with at least one community organization serving transgender and nonbinary individuals.
+  - I advocate within my workplace or institution for affirming policies, training, and practices.
+  - I ensure that the labor of transgender-related education and advocacy within my organization is distributed, not concentrated on one person.
+  - I have provided or facilitated training on transgender-affirming practice for colleagues, supervisees, or other professionals.
+  - I raise concerns when I observe clinical practices in my organization that are harmful or inadequate for transgender clients.
+  - I contribute to building a referral network so that clients who need services beyond my scope can access competent, affirming care.
+  - I consider how my organization’s hiring, supervision, and clinical culture affect the quality of care available to transgender clients.
+- title: Macro-Level Advocacy
+  table_title: 'Macro-Level: Systemic & Policy Advocacy'
+  intro: Macro-level advocacy addresses systemic barriers. It includes engagement with policy, legislation, professional organizations, research, and public discourse. This is the level that most clinicians identify when they hear the word “advocacy,” and it is also the level where many clinicians feel least equipped or most hesitant to act. Module 17 makes the case that your ethical obligations extend here, and that the entry points are more accessible than they appear.
+  items:
+  - I can accurately describe my state’s current legal landscape regarding gender-affirming care for both adults and minors.
+  - I am an active member of at least one professional organization that engages in policy advocacy related to transgender healthcare.
+  - I have submitted at least one public comment, letter, or testimony related to transgender healthcare access or rights in the past two years.
+  - I have corrected misinformation about gender-affirming care in a professional or public setting.
+  - I contribute to research, training, or publications that advance affirming clinical practice.
+  - 'I use my professional credentials and voice in policy contexts where clinical expertise is relevant: letters to legislators, regulatory comments, community forums.'
+  - I stay informed about national and state-level policy developments that affect transgender individuals’ access to healthcare, legal recognition, and safety.
+  - I have engaged with at least one advocacy effort that extends beyond my immediate client population, even if that engagement was small.
+  - I understand the distinction between professional advocacy grounded in clinical evidence and personal political activism, and I am intentional about how I engage in each.
+- title: Sustainability
+  table_title: 'Sustainability: Protecting Your Capacity'
+  intro: Advocacy that depletes you is advocacy that will not last. This section assesses whether you are doing this work in a way you can sustain across a career, not just through the current crisis cycle. Sustainable advocacy requires boundaries, self-awareness, and a willingness to pace yourself even when the urgency feels overwhelming.
+  items:
+  - I have set clear boundaries around my advocacy work to protect my personal and professional well-being.
+  - I share the advocacy load with colleagues rather than carrying it alone.
+  - I have a plan for staying current on policy developments without consuming all of my professional energy.
+  - I distinguish between my professional advocacy role and my personal activism, and I am intentional about both.
+  - I evaluate my advocacy capacity regularly and adjust as my circumstances change.
+  - I use supervision or peer consultation to process the emotional impact of advocacy work, not just clinical cases.
+  - I can identify the signs that I am approaching burnout in my advocacy work and I have a plan for responding.
+  - I recognize when I am engaging in advocacy from guilt or obligation rather than sustainable commitment, and I can recalibrate.
+callouts:
+  companion: 'This assessment is a companion to Module 17: Advocacy as Professional Practice. If any item here is unfamiliar or you are unsure what it means in practice, the module provides detailed guidance, scripted examples, and a framework for building advocacy into your clinical work at whatever level fits your current capacity.'
+  tokenization: If you are the only LGBTQ+ clinician (or the only clinician perceived as knowledgeable about transgender care) in your practice, you are at particular risk of carrying a disproportionate share of advocacy labor. This assessment may reveal that you are doing work at every level while your colleagues are doing little or none. If that is the case, the most important advocacy you can do may be redistributing the load. Module 18 addresses this dynamic directly. You are not obligated to burn out so that your practice can claim competence it has not collectively built.
+  final: You are completing this assessment because you care about doing this work well. That matters. The landscape for transgender and nonbinary clients is shaped by clinicians who show up—not perfectly, not all at once, but consistently, with willingness and accountability. Every item you moved from “Not Yet” to “Developing,” every priority you set and followed through on, changes the care available to the clients who need it most. Start where you are. Build from there. Return to this tool when you need a reminder of how far you have come and where you want to go next.
+reflection:
+  intro: Use this section to translate your assessment into concrete next steps. The goal is not to move every item to “Consistent” overnight. It is to identify one or two actionable priorities at each level and build from there.
+  patterns:
+  - Look at your “Not Yet” items across all four sections. Are there patterns? Are they concentrated at a particular level (micro, meso, or macro)? Are they clustered around a particular skill set, such as policy knowledge, documentation, or organizational engagement?
+  - Look at your “Consistent” items. What do they tell you about where your strengths lie? How can you leverage those strengths to support your growth in other areas?
+  - Look at the items you marked as “Priority.” Are they realistic for the next three to six months given your current capacity, role, and resources? If you marked more than four or five priorities, consider narrowing the list. Sustainable change requires focus.
+  next_intro: For each level where you marked at least one priority, identify one specific, concrete action you can take in the next thirty days. Not a goal. An action. Not “become more involved in policy advocacy” but “subscribe to my state’s legislative tracking service and spend fifteen minutes on Monday reviewing current bills.”
+  next_fields:
+  - Micro-level next step
+  - Meso-level next step
+  - Macro-level next step
+  - Sustainability next step
+  accountability:
+  - Who will you share these priorities with? Advocacy is easier to sustain when someone else knows what you are working on. This might be a supervisor, a consultation group, a trusted colleague, or a professional peer.
+  - When will you return to this assessment? Write a specific date, ideally three to six months from today.

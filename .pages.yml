@@ -523,6 +523,22 @@ content:
             label: Items
             type: text
             list: true
+        - name: full_link
+          label: Link to a full tool (optional)
+          type: object
+          fields:
+          - name: title
+            label: Heading
+            type: string
+          - name: text
+            label: Description
+            type: text
+          - name: label
+            label: Link text
+            type: string
+          - name: href
+            label: Link address
+            type: string
         - name: telehealth
           label: Telehealth version (optional)
           type: object
@@ -2621,6 +2637,22 @@ content:
             label: Items
             type: text
             list: true
+        - name: full_link
+          label: Link to a full tool (optional)
+          type: object
+          fields:
+          - name: title
+            label: Heading
+            type: string
+          - name: text
+            label: Description
+            type: text
+          - name: label
+            label: Link text
+            type: string
+          - name: href
+            label: Link address
+            type: string
         - name: telehealth
           label: Telehealth version (optional)
           type: object
@@ -3402,6 +3434,11 @@ content:
     label: Practice audit, telehealth changes
     type: file
     path: content/practice-audit-telehealth.yml
+    format: code
+  - name: advocacy-assessment
+    label: Advocacy self-assessment (Appendix E)
+    type: file
+    path: content/advocacy-assessment.yml
     format: code
   - name: final-assessment
     label: Final assessment

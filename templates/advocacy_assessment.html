@@ -1,0 +1,122 @@
+{% extends "base.html" %}
+{% block title %}{{ a.title }} · {{ site.title }}{% endblock %}
+{% block body %}
+{% set SCALE = [("not", "Not Yet"), ("dev", "Developing"), ("con", "Consistent")] %}
+<main id="main" class="reading audit-page">
+  <header class="page-head">
+    <p class="kicker">Appendix E · Practice tool</p>
+    <h1>{{ a.title }}</h1>
+    <p class="lede">{{ a.subtitle }}</p>
+  </header>
+
+  <div class="audit adv" data-adv>
+    <section class="card audit-how" aria-labelledby="adv-how-h">
+      <h2 id="adv-how-h">How to use this assessment</h2>
+      <p>{{ a.how[0] }}</p>
+      <p>{{ a.how[1] }}</p>
+      <table class="audit-key">
+        <caption class="vh">What each column means</caption>
+        <thead><tr><th scope="col">Column</th><th scope="col">Meaning</th></tr></thead>
+        <tbody>{% for s in a.scale %}<tr><th scope="row">{{ s.label }}</th><td>{{ s.meaning }}</td></tr>{% endfor %}</tbody>
+      </table>
+      <p>{{ a.how[2] }}</p>
+      <p class="muted">Rate each item, and tick Priority for any you want to focus on. Your answers save in this browser as you go, and nothing is sent anywhere. To move them to another device, use Save progress on the My progress page.</p>
+      <div class="admonition note"><p class="admonition-title">Clinical Note</p><p>{{ a.callouts.companion }} <a href="modules/17/index.html">Go to Module 17</a>.</p></div>
+    </section>
+
+    <section class="card audit-domain" aria-labelledby="adv-rec-h">
+      <h2 id="adv-rec-h">About you</h2>
+      <p class="muted">Optional. These appear on the printed copy.</p>
+      <div class="audit-grid">
+        <div class="audit-field"><label for="adv-name">Name</label><input type="text" id="adv-name" data-adv-field="name" autocomplete="name"></div>
+        <div class="audit-field"><label for="adv-date">Date</label><input type="date" id="adv-date" data-adv-field="date"></div>
+        <div class="audit-field"><label for="adv-org">Practice / Organization</label><input type="text" id="adv-org" data-adv-field="org" autocomplete="organization"></div>
+        <div class="audit-field"><label for="adv-lic">License Type</label><input type="text" id="adv-lic" data-adv-field="license" autocomplete="off"></div>
+      </div>
+    </section>
+
+    {% for s in a.sections %}
+    {% set si = loop.index %}
+    <section class="audit-domain card" aria-labelledby="adv-s{{ si }}-h" data-adv-section="{{ si }}">
+      <h2 id="adv-s{{ si }}-h"><span class="audit-dn">Section {{ si }}</span> {{ s.title }}</h2>
+      <p class="audit-intro">{{ s.intro }}</p>
+      <h3 class="adv-table-title">{{ s.table_title }}</h3>
+      {% for item in s["items"] %}
+      {% set ii = loop.index %}
+      <fieldset class="audit-item">
+        <legend>{{ item }}</legend>
+        <div class="audit-opts">
+          {% for val, lab in SCALE %}
+          <label class="audit-opt"><input type="radio" name="s{{ si }}-i{{ ii }}" value="{{ val }}" data-adv-rate><span>{{ lab }}</span></label>
+          {% endfor %}
+          <label class="audit-opt adv-pri"><input type="checkbox" name="s{{ si }}-i{{ ii }}-p" data-adv-pri data-item="{{ item }}" data-sec="{{ si }}"><span>Priority</span></label>
+        </div>
+      </fieldset>
+      {% endfor %}
+      <p class="audit-tally" data-adv-tally="{{ si }}">
+        <strong>Section {{ si }}:</strong>
+        <span data-t="not">0</span> Not Yet · <span data-t="dev">0</span> Developing · <span data-t="con">0</span> Consistent · <span data-t="pri">0</span> Priority
+        <span class="muted">(<span data-t="answered">0</span> of {{ s['items']|length }} rated)</span>
+      </p>
+      {% if loop.last %}
+      <div class="prose"><div class="admonition caution"><p class="admonition-title">A Note on Tokenization</p><p>{{ a.callouts.tokenization }}</p></div></div>
+      {% endif %}
+    </section>
+    {% endfor %}
+
+    <section class="card audit-summary" aria-labelledby="adv-sum-h">
+      <h2 id="adv-sum-h">Your results at a glance</h2>
+      <div class="table-wrap" tabindex="0" role="region" aria-label="Results by section">
+      <table class="audit-table">
+        <thead><tr><th scope="col">Section</th><th scope="col">Items</th><th scope="col">Not Yet</th><th scope="col">Developing</th><th scope="col">Consistent</th><th scope="col">Priority</th></tr></thead>
+        <tbody>
+        {% for s in a.sections %}
+        <tr data-adv-row="{{ loop.index }}"><th scope="row">{{ s.title }}</th><td>{{ s['items']|length }}</td><td data-t="not">0</td><td data-t="dev">0</td><td data-t="con">0</td><td data-t="pri">0</td></tr>
+        {% endfor %}
+        </tbody>
+        <tfoot><tr data-adv-row="total"><th scope="row">Totals</th><td>{{ total }}</td><td data-t="not">0</td><td data-t="dev">0</td><td data-t="con">0</td><td data-t="pri">0</td></tr></tfoot>
+      </table>
+      </div>
+      <h3>Your priorities</h3>
+      <ul class="adv-pri-list" data-adv-pri-list></ul>
+      <p class="muted" data-adv-pri-none>Items you mark Priority will be listed here.</p>
+    </section>
+
+    <section class="card audit-plan" aria-labelledby="adv-ref-h">
+      <h2 id="adv-ref-h">Reflection and Action Planning</h2>
+      <p>{{ a.reflection.intro }}</p>
+      <h3>Review Your Patterns</h3>
+      {% for q in a.reflection.patterns %}
+      <div class="audit-field audit-wide">
+        <label for="adv-pat{{ loop.index }}"><span class="adv-qn">{{ loop.index }}.</span> {{ q }}</label>
+        <textarea id="adv-pat{{ loop.index }}" rows="3" data-adv-field="pattern{{ loop.index }}"></textarea>
+      </div>
+      {% endfor %}
+      <h3>Set Your Next Steps</h3>
+      <p>{{ a.reflection.next_intro }}</p>
+      {% for f in a.reflection.next_fields %}
+      <div class="audit-field audit-wide"><label for="adv-next{{ loop.index }}">{{ f }}</label><input type="text" id="adv-next{{ loop.index }}" data-adv-field="next{{ loop.index }}" autocomplete="off"></div>
+      {% endfor %}
+      <h3>Accountability</h3>
+      <div class="audit-field audit-wide">
+        <label for="adv-share"><span class="adv-qn">4.</span> {{ a.reflection.accountability[0] }}</label>
+        <input type="text" id="adv-share" data-adv-field="share" autocomplete="off">
+      </div>
+      <div class="audit-field">
+        <label for="adv-again"><span class="adv-qn">5.</span> {{ a.reflection.accountability[1] }}</label>
+        <input type="date" id="adv-again" data-adv-field="reassess">
+      </div>
+    </section>
+
+    <div class="prose">
+      <div class="admonition takeaway"><p class="admonition-title">A Final Reflection</p><p>{{ a.callouts.final }}</p></div>
+    </div>
+
+    <div class="audit-tools">
+      <button class="btn btn-small" type="button" data-adv-print>Print or save as PDF</button>
+      <button class="btn btn-small btn-ghost" type="button" data-adv-clear>Clear all answers</button>
+      <p class="audit-status" aria-live="polite" data-adv-status></p>
+    </div>
+  </div>
+</main>
+{% endblock %}

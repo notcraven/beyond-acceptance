@@ -696,3 +696,16 @@ Lesson files are the master copy now; the old `mNN_structure.py` / `mNN_edit.py`
 - **Module 14 (14.6), post-surgical body integration.** Bränström & Pachankis (2020) (corrected in August 2020; it doesn’t address body integration) → Owen-Smith et al. (2018), *Journal of Sexual Medicine* 15(4), 591–600, on surgery and body-gender congruence and body image satisfaction. Bränström and the uncited Bockting et al. (2013) removed from the list.
 - **Already resolved, confirmed:** Modules 6–10 citation fixes (synced), Module 13 USTS figures, Module 15 specialists claim (Stryker et al., 2022) and Shelton citation, Module 16 uncited entries, Module 17 Goodrich & Luke, Module 22 Kai.
 - **Still Cort’s call:** 14.2’s closing Clinical Note repeats the “double benefit” point (wording, not accuracy); the Afterword italics.
+
+## Appendix E: Advocacy Self-Assessment (December 7, 2026)
+
+Built by `tools/appendix_e_structure.py` from doc line 11178 to the end (raw copy in `source/appx/e.md`) into `content/advocacy-assessment.yml`, rendered as `advocacy-assessment.html` with `templates/advocacy_assessment.html`. All 37 items, the scale, intros, callouts, and reflection prompts are Cort’s wording.
+
+Course framing and cross-references:
+- “(see Ch. 3)”, “(see Ch. 4)”, “(see Ch. 6)” → Module 3, 4, 6. “(see Ch. 14)” (diagnosis, documentation) → Module 16.
+- Clinical Note: “a companion to Chapter 17” → “Module 17”; “the chapter provides” → “the module provides”. A “Go to Module 17” link added after it.
+- “Chapter 17 makes the case” (Section 3 intro) → “Module 17”; “Chapter 18 addresses this dynamic” (tokenization note) → “Module 18”.
+
+Structure: the four-column checkbox tables became one question per item, rated Not Yet / Developing / Consistent, with a separate Priority checkbox. The Name / Date / Practice / License Type lines became optional fields for the printed copy. Pattern questions 1–3 get text boxes; the four next-step lines, the accountability question, and the reassessment date get fields. A results table and a list of the learner’s priorities were added (Claude-written labels), and the page notes when more than five priorities are marked, following the doc’s own “more than four or five” advice. Saved as `ba-advocacy`.
+
+Linked from the home page’s Tools and references band (now five items; the last spans both columns) and from a card on Module 17’s self-assessment step (`audit.full_link` in module.yml; Claude-written description).

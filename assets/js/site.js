@@ -159,6 +159,59 @@
     });
   });
 
+  /* ---------- Appendix E: advocacy self-assessment (saved as ba-advocacy) ---------- */
+  const adv = $("[data-adv]");
+  if (adv) {
+    const KEY = "ba-advocacy";
+    let saved = store.get(KEY, { rate: {}, pri: {}, fields: {} });
+    const rates = $$("[data-adv-rate]", adv), pris = $$("[data-adv-pri]", adv), fields = $$("[data-adv-field]", adv);
+    const advStatus = $("[data-adv-status]", adv);
+    rates.forEach((r) => { if (saved.rate[r.name] === r.value) r.checked = true; });
+    pris.forEach((c) => { c.checked = !!saved.pri[c.name]; });
+    fields.forEach((f) => { if (saved.fields[f.dataset.advField] != null) f.value = saved.fields[f.dataset.advField]; });
+    const save = () => store.set(KEY, saved);
+    function tally() {
+      const tot = { not: 0, dev: 0, con: 0, pri: 0 };
+      $$("[data-adv-section]", adv).forEach((sec) => {
+        const n = sec.dataset.advSection, t = { not: 0, dev: 0, con: 0, pri: 0, answered: 0 };
+        $$("[data-adv-rate]:checked", sec).forEach((r) => { t[r.value]++; t.answered++; });
+        t.pri = $$("[data-adv-pri]:checked", sec).length;
+        const tl = $(`[data-adv-tally="${n}"]`, adv), row = $(`[data-adv-row="${n}"]`, adv);
+        Object.keys(t).forEach((k) => { $$(`[data-t="${k}"]`, tl).forEach((x) => (x.textContent = t[k])); if (row) $$(`[data-t="${k}"]`, row).forEach((x) => (x.textContent = t[k])); });
+        ["not", "dev", "con", "pri"].forEach((k) => (tot[k] += t[k]));
+      });
+      const tr = $('[data-adv-row="total"]', adv);
+      Object.keys(tot).forEach((k) => $$(`[data-t="${k}"]`, tr).forEach((x) => (x.textContent = tot[k])));
+      const list = $("[data-adv-pri-list]", adv), checked = $$("[data-adv-pri]:checked", adv);
+      list.innerHTML = "";
+      checked.forEach((c) => {
+        const li = document.createElement("li");
+        const sec = $(`[data-adv-section="${c.dataset.sec}"] h2`, adv);
+        li.textContent = c.dataset.item;
+        const sm = document.createElement("small"); sm.textContent = " " + (sec ? sec.textContent.replace(/^Section \d+\s*/, "") : "");
+        li.append(sm); list.append(li);
+      });
+      $("[data-adv-pri-none]", adv).hidden = checked.length > 0;
+      if (checked.length > 5) advStatus.textContent = `You’ve marked ${checked.length} priorities. Consider narrowing to the ones that matter most right now.`;
+      else if (advStatus.textContent.startsWith("You’ve marked")) advStatus.textContent = "";
+    }
+    rates.forEach((r) => r.addEventListener("change", () => { saved.rate[r.name] = r.value; save(); tally(); }));
+    pris.forEach((c) => c.addEventListener("change", () => { if (c.checked) saved.pri[c.name] = true; else delete saved.pri[c.name]; save(); tally(); }));
+    fields.forEach((f) => f.addEventListener("input", () => { saved.fields[f.dataset.advField] = f.value; save(); }));
+    $("[data-adv-print]", adv).addEventListener("click", () => window.print());
+    const clr = $("[data-adv-clear]", adv), clrLabel = clr.textContent;
+    let armed = false;
+    clr.addEventListener("click", () => {
+      if (!armed) { armed = true; clr.textContent = "Click again to clear"; return; }
+      armed = false; clr.textContent = clrLabel;
+      saved = { rate: {}, pri: {}, fields: {} };
+      try { localStorage.removeItem(KEY); } catch (e) { /* ignore */ }
+      rates.forEach((r) => (r.checked = false)); pris.forEach((c) => (c.checked = false)); fields.forEach((f) => (f.value = ""));
+      tally(); advStatus.textContent = "All answers cleared.";
+    });
+    tally();
+  }
+
   /* ---------- final assessment status (home and My progress) ---------- */
   $$("[data-final-status]").forEach((el) => {
     const best = store.get("ba-quiz-final", null);
