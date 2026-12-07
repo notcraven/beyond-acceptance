@@ -817,3 +817,16 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 .audit-version p{flex-basis:100%;margin:.25rem 0 0}
 
 .final-after{margin-top:2.5rem;padding:1.25rem 1.5rem}
+
+/* Search and 404 */
+.search-form{margin:1.5rem 0}
+.search-form label{display:block;font-weight:700;margin-bottom:.4rem}
+.search-row{display:flex;flex-wrap:wrap;gap:.6rem}
+.search-row input{flex:1 1 14rem;min-height:44px;padding:.5rem .75rem;font:inherit;font-size:calc(17px * var(--ts));border:2px solid var(--line);border-radius:6px;background:var(--paper);color:inherit}
+.search-results{list-style:none;padding:0;margin:1rem 0}
+.search-hit{padding:1rem 0;border-bottom:1px solid var(--line)}
+.search-hit > a{font-weight:700;font-size:calc(19px * var(--ts))}
+.search-where{margin:.25rem 0;font-size:calc(15px * var(--ts));color:var(--muted)}
+.search-snip{margin:.25rem 0 0}
+.search-hit mark{background:var(--yellow,#FFD83B);color:#141414;padding:0 .1em;border-radius:2px}
+.nf-links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding:0;list-style:none;margin:1.5rem 0}

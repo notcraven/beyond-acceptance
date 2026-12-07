@@ -329,6 +329,14 @@ def build():
     write("narration-needed.json", json.dumps(NARRATION, ensure_ascii=False, indent=0))
     have = sorted(p.stem for p in (ROOT / "assets" / "audio").glob("*.mp3"))
     write("assets/js/audio-index.js", "window.BA_AUDIO=" + json.dumps(have) + ";")
+    # Site search (search.html reads the index built from the finished pages) and the 404 page
+    render("search.html", "search.html", page_id="search")
+    render("404.html", "404.html", page_id="404", root="/")
+    import importlib.util
+    spec = importlib.util.spec_from_file_location("search_index", ROOT / "tools/search_index.py")
+    si = importlib.util.module_from_spec(spec); spec.loader.exec_module(si)
+    n_entries, size = si.build(OUT, {m["number"]: m["title"] for p in cur["parts"] for m in p["modules"]})
+    print(f"Search index: {n_entries} entries, {size // 1024} KB")
     covered = sum(1 for k in NARRATION if k in set(have))
     print(f"Narration: {covered} of {len(NARRATION)} blocks have audio")
     print(f"Built {sum(1 for _ in OUT.rglob('*.html'))} pages into {OUT}")
