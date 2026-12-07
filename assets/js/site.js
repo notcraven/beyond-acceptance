@@ -151,6 +151,14 @@
     });
   });
 
+  /* feedback link: report the exact address, including the lesson section (#sN) */
+  $$("a[data-feedback]").forEach((a) => {
+    const built = a.dataset.feedback;
+    a.addEventListener("click", () => {
+      a.href = a.href.replace(encodeURIComponent(built).replace(/%2F/g, "/"), encodeURIComponent(location.href));
+    });
+  });
+
   /* ---------- final assessment status (home and My progress) ---------- */
   $$("[data-final-status]").forEach((el) => {
     const best = store.get("ba-quiz-final", null);

@@ -73,7 +73,7 @@ def build(site: Path, titles: dict):
         term = first(r"<(?:dt|h3|strong)[^>]*>(.*?)</(?:dt|h3|strong)>", m.group(2)) or m.group(1)
         add(term, "Glossary", f"glossary.html#{m.group(1)}", m.group(2))
 
-    pages = ["before-you-begin.html", "afterword.html", "appendix-b.html", "appendix-d.html",
+    pages = ["before-you-begin.html", "afterword.html", "accessibility.html", "appendix-b.html", "appendix-d.html",
              "practice-audit.html", "practice-audit-telehealth.html"] + \
             [f"parts/{p.name}" for p in sorted((site / "parts").glob("*.html"))]
     for rel in pages:

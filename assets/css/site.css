@@ -830,3 +830,5 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 .search-snip{margin:.25rem 0 0}
 .search-hit mark{background:var(--yellow,#FFD83B);color:#141414;padding:0 .1em;border-radius:2px}
 .nf-links{display:flex;flex-wrap:wrap;gap:.5rem 1.5rem;padding:0;list-style:none;margin:1.5rem 0}
+
+.foot-links{font-weight:700}

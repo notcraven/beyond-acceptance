@@ -66,6 +66,8 @@ The course links back to the practice site from a yellow strip at the top of the
 
 - **Search and 404 (December 7, 2026).** `search.html` (nav link “Search”) runs entirely in the browser: `tools/search_index.py`, called at the end of build.py, reads the finished pages in `_site/` and writes `assets/js/search-index.json` (about 780 entries, 1.8 MB, roughly 570 KB compressed; loaded only when someone searches). Entries are lesson sections (linked as `lesson-K.html#sN`, which opens that screen), module overview, practice, audit, and wrap-up pages, glossary terms, and each h2 section of Before We Begin, the part introductions, the Afterword, Appendices B–D. Knowledge checks are left out so search can’t give away answers, and reference lists are skipped. `assets/js/search.js` matches every query word (ignoring case, accents, and curly quotes), ranks title hits first, and highlights matches; `?q=` works as a link. `404.html` is GitHub Pages’ not-found page; it renders with `root="/"` because it can be served at any path, so its links only work on the custom domain.
 
+- **Accessibility statement and feedback (December 7, 2026).** `accessibility.html` comes from `content/pages/accessibility.md` (Claude-written in Cort’s voice; update “last reviewed” when it changes). The footer on every page has “Send feedback or report a problem,” a mailto link to cort@creativemodecounseling.com prefilled with the page address (build.py passes `page_url` to every template; `site.js` swaps in the exact address, including the lesson section, when clicked), and a link to the statement. Feedback goes by email only, so the footer’s “nothing is collected” promise still holds. Copyright permission requests also go to that address.
+
 ## Repo layout
 
 ```

@@ -139,6 +139,7 @@ def render(template, rel, **ctx):
     depth = rel.count("/")
     root = "../" * depth
     ctx.setdefault("root", root)
+    ctx.setdefault("page_url", "https://learn.creativemodecounseling.com/" + ("" if rel == "index.html" else rel))
     html = env.get_template(template).render(**ctx)
     if template in LISTEN_REGIONS:
         html, needed = narration.annotate(html, LISTEN_REGIONS[template])
@@ -184,6 +185,8 @@ def build():
     note = (CONTENT / "pages/before-you-begin.md").read_text(encoding="utf-8")
     render("page.html", "before-you-begin.html", title="Before We Begin", kicker="From Cort Craven",
            body=md(note, root=""), page_id="about")
+    render("page.html", "accessibility.html", title="Accessibility Statement", kicker="About this site",
+           body=md((CONTENT / "pages/accessibility.md").read_text(encoding="utf-8"), root=""), page_id="accessibility")
     render("page.html", "afterword.html", title="The Ongoing Work", kicker="Afterword · From Cort Craven",
            body=md((CONTENT / "pages/afterword.md").read_text(encoding="utf-8"), root=""), page_id="afterword")
     for part in cur["parts"]:
