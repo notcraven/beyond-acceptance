@@ -70,6 +70,8 @@ The course links back to the practice site from a yellow strip at the top of the
 
 - **SEO and link previews (December 7, 2026).** Every page gets its own meta description (`describe()` in build.py: lesson summaries from module.yml for lessons, `STEP_DESC` for practice/check/wrap-up/audit, the module subtitle for overviews, `PAGE_DESCRIPTIONS` for everything else; pass `description=` to `render()` to override), a canonical URL, Open Graph and Twitter card tags, and the shared preview image `assets/img/og-image.png` (1200×630, from `tools/make_og_image.py`). The home page carries Course structured data (JSON-LD in `home.html`’s `head_extra` block). The build writes `sitemap.xml` (every indexable page) and `robots.txt`; `search.html`, `404.html`, and stub pages are `noindex`. When adding a standalone page, add a line to `PAGE_DESCRIPTIONS`. Narration post-processing reorders tag attributes on lesson pages, so parse meta tags without assuming attribute order.
 
+- **Link check (December 7, 2026).** `python tools/checks/links.py` checks every internal link and #fragment in `_site/` (run it with the other checks). Outside links can’t be reached from Claude’s shell, so the manual GitHub workflow **Check links** (`.github/workflows/link-check.yml`; trigger with `gh api -X POST repos/notcraven/beyond-acceptance/actions/workflows/link-check.yml/dispatches -f ref=main`, then read the job log) builds the site and runs it with `--external`. DOIs are checked against the DOI registry because publishers block bots. Expected leftovers: weather.com and the Medium post (403 to bots) and the Congressional Management Foundation page (404 to bots, fine in a browser). Reference-list URLs are clickable (`link_urls()` in build.py).
+
 ## Repo layout
 
 ```
