@@ -140,6 +140,7 @@ SITEMAP = []   # pages search engines should index, collected as they render
 
 PAGE_DESCRIPTIONS = {
     "index.html": "A free, self-paced course for therapists on affirming care for transgender and nonbinary clients: 22 modules with practice scenarios, knowledge checks, recorded narration, and practice tools.",
+    "pre-course-quiz.html": "Fifteen common beliefs about transgender and nonbinary clients, with instant feedback on each answer and a link to the module that covers it. Not scored.",
     "before-you-begin.html": "Why this course exists and what it asks of you, from Cort Craven, the clinician who created Beyond Acceptance.",
     "afterword.html": "Closing words on keeping your competence current and the work that goes on outside the session.",
     "accessibility.html": "How Beyond Acceptance is built and tested for accessibility, its known limitations, and how to report a barrier.",
@@ -247,7 +248,8 @@ def build():
     render("home.html", "index.html", hero=hero_svg(), page_id="home")
     note = (CONTENT / "pages/before-you-begin.md").read_text(encoding="utf-8")
     render("page.html", "before-you-begin.html", title="Before We Begin", kicker="From Cort Craven",
-           body=md(note, root=""), page_id="about")
+           body=md(note, root=""), page_id="about",
+           next_link={"href": "pre-course-quiz.html", "label": "Pre-Course Quiz"})
     render("page.html", "accessibility.html", title="Accessibility Statement", kicker="About this site",
            body=md((CONTENT / "pages/accessibility.md").read_text(encoding="utf-8"), root=""), page_id="accessibility")
     render("page.html", "afterword.html", title="The Ongoing Work", kicker="Afterword · From Cort Craven",
@@ -286,6 +288,15 @@ def build():
         assert sum(1 for o in q["options"] if o.get("correct")) == 1, q["prompt"]
         random.Random("ba:" + q["prompt"]).shuffle(q["options"])
     render("final.html", "final-assessment.html", a=final, page_id="final",
+           titles={m["number"]: m["title"] for p in cur["parts"] for m in p["modules"]})
+
+    # Pre-course quiz: 15 common misconceptions with instant feedback, not scored
+    pre = smarten(yaml.safe_load((CONTENT / "pre-course-quiz.yml").read_text(encoding="utf-8")))
+    for q in pre["questions"]:
+        assert sum(1 for o in q["options"] if o.get("correct")) == 1, q["prompt"]
+        assert all(o.get("feedback") for o in q["options"]), q["prompt"]
+        random.Random("ba:pre:" + q["prompt"]).shuffle(q["options"])
+    render("precourse.html", "pre-course-quiz.html", a=pre, page_id="precourse",
            titles={m["number"]: m["title"] for p in cur["parts"] for m in p["modules"]})
 
     # Appendix E: advocacy self-assessment (content written by tools/appendix_e_structure.py)

@@ -1,0 +1,177 @@
+# Pre-course quiz: 15 common misconceptions, taken before Module 1. Not scored.
+# Each option has its own feedback, shown as soon as the learner picks it. Correct
+# feedback leads with the idea the course teaches; wrong feedback says why the belief
+# is tempting and why it doesn't hold. `module` sets the "Go to Module N" link.
+# Claude-written. Options are shuffled at build. Questions must not repeat any lesson
+# check, practice scenario, knowledge check, or final assessment question.
+title: Pre-Course Quiz
+intro:
+  - "These 15 questions cover beliefs that many therapists hold about transgender and nonbinary clients, some of which don’t survive a closer look. Pick the answer that seems right to you."
+  - "You’ll see right away whether your answer fits the course, why, and which module covers it. Nothing is scored, and wrong answers are the point: a belief you’ve examined is easier to change than one you haven’t noticed."
+  - "Your answers are kept in this browser, so you can stop partway and come back."
+questions:
+
+- module: 1
+  prompt: "You consider yourself accepting of transgender people. How well does that prepare you to work with transgender clients?"
+  options:
+    - text: "It’s a starting point. Affirming care takes specific preparation on top of it, about clients’ history, care, and clinical needs."
+      correct: true
+      feedback: "Acceptance is the first step on a continuum, and affirming care builds specific knowledge and skills on purpose. Affirming practice takes preparation: knowing the history clients carry, the medical landscape, and the clinical adaptations, and being honest about where you are."
+    - text: "It covers most of what’s needed, since solid general clinical skills will handle whatever specific issues come up."
+      feedback: "Good general skills matter, and many clients have had therapists with good intentions and no preparation. They end up teaching their therapist, which costs them time and trust. Acceptance is the starting point, and the specific knowledge has to be built."
+    - text: "It’s enough on its own, as long as you refer out anything related to medical transition."
+      feedback: "Much of what trans clients bring has nothing to do with medicine, and the medical pieces still shape their emotional lives. Acceptance is the starting point, and the competence comes from preparation."
+
+- module: 1
+  prompt: "What’s the best way to ask a new client about pronouns?"
+  options:
+    - text: "“What pronouns do you use?”"
+      correct: true
+      feedback: "Asking plainly treats pronouns as a fact about the client. Language is a clinical tool, and this phrasing tells the client you’ll take their answer as given."
+    - text: "“What are your preferred pronouns?”"
+      feedback: "It’s a common phrasing and usually well meant. “Preferred” suggests the pronouns are a request you might or might not honor. Asking what pronouns a client uses treats them as a fact."
+    - text: "Wait for the client to bring it up, so you don’t single them out."
+      feedback: "Waiting leaves the client to guess whether it’s safe to say. Asking every client, and sharing your own, makes it routine for everyone and singles no one out."
+
+- module: 2
+  prompt: "You’re uncomfortable working with a transgender client because of your personal values. Is referring them out an ethical choice?"
+  options:
+    - text: "No. A referral needs a clinical basis, and personal values aren’t one."
+      correct: true
+      feedback: "The codes treat nondiscrimination on the basis of gender identity as mandatory. A referral needs a clinical basis, and when one exists, it should be warm. Discomfort is something to take to supervision and work on."
+    - text: "Yes. Referring is always the ethical choice when something keeps you from being fully present for a client."
+      feedback: "It sounds protective of the client, and being present does matter. When the reason is the client’s identity, though, the referral is discrimination under every major code. The work is to build competence and process the discomfort in supervision."
+    - text: "Yes, as long as you explain your reasons honestly and give the client a list of affirming providers."
+      feedback: "A warm handoff matters when a referral is justified. It doesn’t make the referral justified. The basis has to be clinical, and personal values aren’t a clinical basis."
+
+- module: 4
+  prompt: "What role does a therapist play in an adult client’s access to hormone therapy?"
+  options:
+    - text: "Under informed consent, therapy can support the client’s decision, but it isn’t a requirement for starting hormones."
+      correct: true
+      feedback: "Many adults start hormones through informed consent care with no therapy at all. When a client is in therapy, the work supports their medical care. Saying so early can change the whole relationship, because the client no longer has to perform readiness for you."
+    - text: "A required one. Before starting hormones, the client needs a therapist’s letter confirming that they’re ready."
+      feedback: "That was the older gatekeeping model, and many clients still expect it. Today, many adults start hormones through informed consent care without a letter. Some surgeons and insurers still ask for letters; when you write one, write it with the client, in support of their decision."
+    - text: "None. Medical care is outside a therapist’s scope, so it’s best left to the client and their prescriber."
+      feedback: "You don’t prescribe, but medical care shapes your client’s emotional life, and they shouldn’t have to stop and educate you. Medical literacy lets you follow them, and therapy can support the decision without gatekeeping it."
+
+- module: 5
+  prompt: "A trans man four months into testosterone says he can’t cry anymore, even when he feels sad. What’s the most likely explanation?"
+  options:
+    - text: "It’s an expected effect of testosterone, and the feelings are still there even when the tears aren’t."
+      correct: true
+      feedback: "Many people on testosterone find crying harder or impossible, while the feeling itself remains. It’s an expected change. The work is building other outlets for sadness that work with the body he has now."
+    - text: "It sounds like emotional numbing, so screen him for depression before anything else."
+      feedback: "Screening is never wrong, but the loss of crying on testosterone is common and expected, and reading it as a symptom first can pathologize a normal change. Ask what the changes feel like before reaching for a diagnosis."
+    - text: "He’s holding back tears to fit the masculine norms he’s now expected to meet."
+      feedback: "Gender norms can shape how anyone expresses emotion, so it’s a fair thing to wonder about. Here, the more likely cause is physiological: testosterone often makes crying harder. Start from the expected change, then explore what it means to him."
+
+- module: 6
+  prompt: "Transgender people have higher rates of depression and anxiety than the general population. What best explains the difference?"
+  options:
+    - text: "Chronic stress from stigma, discrimination, rejection, and the constant vigilance all of that requires."
+      correct: true
+      feedback: "This is minority stress. The framework places much of this distress in the client’s environment. A complete treatment plan treats the symptoms and also addresses the context producing them."
+    - text: "Being transgender is itself a form of mental illness, so the higher rates are expected."
+      feedback: "This belief shaped the profession for decades, which is part of why clients may arrive guarded. Being transgender isn’t a mental disorder. The elevated rates track hostile conditions, and they fall where support is strong."
+    - text: "Other mental health conditions came first and led some of these people to question their gender."
+      feedback: "This reverses the direction of the evidence. The distress clients carry largely comes from how they’re treated, which the minority stress framework describes. Co-occurring conditions are no reason to question a client’s identity."
+
+- module: 7
+  prompt: "A transgender client starts therapy for grief after their dog died. When should gender come up?"
+  options:
+    - text: "When the client brings it up. Until then, the dog and the grief are the work."
+      correct: true
+      feedback: "Follow the client’s lead. Use their name and pronouns without comment, keep the work on the presenting concern, and leave the door open with broad check-ins in case gender becomes relevant."
+    - text: "Early in treatment, because their gender identity likely shapes how they experience everything else."
+      feedback: "It can feel like the affirming move. Centering gender a client hasn’t raised is a clinical error that can look like affirming care, and it can tell them you see their identity before you see them."
+    - text: "At intake, as part of a thorough gender history that gives you the full context."
+      feedback: "You’d take a gender history from no other client grieving a pet. Ask what serves the presenting concern, and let the client decide when, and whether, gender becomes part of the work."
+
+- module: 8
+  prompt: "A client who transitioned two years ago says they’re grieving. What does that most likely mean?"
+  options:
+    - text: "They’re grieving real losses, which is common and doesn’t signal regret."
+      correct: true
+      feedback: "Losses of relationships, time, or a former life are real. Much of trans grief is disenfranchised: others don’t recognize it as grief. Name it when you hear it. Grief and joy can coexist, and a client can mourn what transition cost while being certain it was right."
+    - text: "They may be having second thoughts about transitioning and need room to explore them."
+      feedback: "It’s an understandable leap, and it can do real harm, since the client may stop sharing their grief to protect their transition. Losses that come with transition don’t mean the transition was wrong."
+    - text: "It’s probably depression showing up as grief, so assess and treat the depression first."
+      feedback: "Grief often looks like depression, anger, numbness, or avoidance, which makes the mix-up easy. Assess carefully before diagnosing, and name grief as grief when that’s what it is."
+
+- module: 10
+  prompt: "A client’s parents ask to join sessions so they can “understand what’s going on.” What comes first?"
+  options:
+    - text: "Ask the client whether they want this, whether it’s safe, and what ground rules they’d need."
+      correct: true
+      feedback: "Client first, always: settle whether they want it, whether it’s safe, and the ground rules before anyone joins. The client’s identity is the reality the family adjusts to. Family work can help a lot, once the client has agreed to it and it’s safe."
+    - text: "Invite them in soon, since family support is one of the strongest protective factors for trans people."
+      feedback: "Family support does protect trans people, so the instinct makes sense. Bringing family in before the client has decided risks putting them in a room that isn’t safe yet. Start with what the client wants."
+    - text: "Decline politely, since involving family members falls outside the scope of individual therapy."
+      feedback: "Family can be part of the work when the client wants it, and parents’ fear, grief, or misinformation often respond to intervention. The question is whether, when, and how, and the client decides."
+
+- module: 11
+  prompt: "A sixty-one-year-old client wonders whether it’s too late to transition. What does the course say?"
+  options:
+    - text: "There’s no correct age to transition. The clinical needs change with age, and the identity is just as valid at sixty-one."
+      correct: true
+      feedback: "Clinical needs change with age, and the identity is just as valid. The “too late” myth is common and harmful. Help the client look at where it came from, what it costs them, and what becomes possible without it, and make room for grief over lost time."
+    - text: "Later transition is more likely to end in regret, so a longer assessment period first is wise."
+      feedback: "It sounds cautious. Age isn’t a reason to add hurdles, and extra steps for older clients cost them time they may already be grieving. The clinical needs change with age, and the identity doesn’t become less valid."
+    - text: "Social transition is the realistic option at that age, since hormones don’t do much later in life."
+      feedback: "Hormones still produce meaningful changes in older adults, though they differ from changes earlier in life. Medical decisions belong to the client and their providers, and the identity is valid at any age."
+
+- module: 13
+  prompt: "Can trauma cause someone to become transgender?"
+  options:
+    - text: "No. Trauma can delay or complicate how a person reaches their identity, but it never creates one."
+      correct: true
+      feedback: "Trauma can delay, complicate, or bury a person’s connection to their identity. It never creates one. In trauma processing, keep the client’s current identity at the center."
+    - text: "Sometimes, which is why trauma should be fully resolved before you support a client’s transition."
+      feedback: "This belief has been used to delay care for decades. Trauma doesn’t cause gender identity, and making care wait on trauma work stacks harm on top of harm. Treat the trauma and affirm the identity at the same time."
+    - text: "Only when the trauma happened in early childhood, while identity was still forming."
+      feedback: "Childhood trauma gets cited most often in this argument, but timing doesn’t change the answer. Trauma can affect how identity is accessed, and it doesn’t cause it at any age."
+
+- module: 16
+  prompt: "Which of these counts as conversion therapy?"
+  options:
+    - text: "Any approach aimed at changing or suppressing gender identity, however gentle it sounds or whatever it calls itself."
+      correct: true
+      feedback: "Conversion therapy includes subtle practices, such as exploration that questions an identity in one direction only. Open exploration lets the client lead in any direction."
+    - text: "Only programs that openly promise to change a person’s gender identity or make them cisgender."
+      feedback: "Overt programs are the easiest to recognize. Much conversion practice today calls itself exploration, caution, or watchful waiting, and what makes it conversion therapy is its aim."
+    - text: "Only practices that use aversive or coercive techniques, such as shaming or punishment."
+      feedback: "Aversive techniques are its most notorious form, and talk therapy can do the same work. Any approach aimed at changing or suppressing gender identity counts, however gentle it sounds."
+
+- module: 16
+  prompt: "What does the course say about detransition?"
+  options:
+    - text: "It’s rare, and when it happens, it’s often driven by outside pressure."
+      correct: true
+      feedback: "The outside pressure includes stigma, family rejection, and loss of access to care. When a client reconsiders their transition, meet it with open exploration and no agenda. Pressure from outside is common, so ask about it, and remember that pausing or stopping care says nothing definitive about identity."
+    - text: "It’s fairly common, and it usually means the person realized they weren’t really trans after all."
+      feedback: "Detransition stories get heavy media coverage, which makes them seem common. They’re rare, and the reasons people give most often come from outside: stigma, family pressure, or loss of access to care."
+    - text: "It almost never happens, so it isn’t something a therapist needs to prepare for."
+      feedback: "It’s rare, but clients who reconsider deserve the same open exploration as anyone else. Reconsidering, pausing, or stopping care isn’t a verdict on identity, and it’s clinical material."
+
+- module: 17
+  prompt: "Is advocacy for transgender clients part of a therapist’s professional role?"
+  options:
+    - text: "Yes. Every major ethical code requires it in some form."
+      correct: true
+      feedback: "None of the codes limits advocacy to the therapy room, and it happens at micro, meso, and macro levels. If you provide affirming care, you’re already doing it. Professional advocacy is nonpartisan, and it isn’t neutral about client welfare."
+    - text: "No. Professional ethics call for therapists to stay neutral on issues that have become political."
+      feedback: "Many clinicians were trained to see neutrality as the safe default. The codes ask for something different: advocacy for clients’ access and welfare. Silence about harmful policies is a position too."
+    - text: "Only on your own time, since advocacy is personal activism and separate from clinical work."
+      feedback: "Personal activism is legitimate, and it’s a separate role. Professional advocacy is part of the job, and your credential gives your voice weight when you cite evidence and describe what you see."
+
+- module: 21
+  prompt: "A client says they feel more like themselves online than anywhere else. How should you read that?"
+  options:
+    - text: "As a rational response to constraint, since online is often where being seen costs the least."
+      correct: true
+      feedback: "Their online self is real. For many clients, identity first becomes real online, where it costs less to try a name or pronouns. Treat the online self as real, and let them set the pace of bringing it into the rest of their life."
+    - text: "As escapism that you should help them gently reduce over time."
+      feedback: "Online time can be a problem, and the test is its function. Feeling most real online usually reflects how unsafe offline life is, and reducing it can remove the one place the client gets to be themselves."
+    - text: "As a sign that their gender identity isn’t settled yet and needs more exploration."
+      feedback: "Feeling more real online tracks where it’s safe to be seen. It says nothing about how settled the identity is."

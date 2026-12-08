@@ -2,7 +2,7 @@
 
 Read this first in any new chat about the Beyond Acceptance course site. It covers where everything lives, the decisions already made, how a module gets built, and the traps that have already been hit once.
 
-Last updated: December 6, 2026.
+Last updated: December 8, 2026.
 
 ## What this is
 
@@ -64,6 +64,8 @@ The course links back to the practice site from a yellow strip at the top of the
 - **CE credit: maybe later.** Modules are built CE-ready (measurable objectives, time estimates, 80% post-test), and the footer says the site does not award CE.
 - **Visual style: Creative Mode pop art, dark by default.** Matches Cort's therapy site (creativemodecounseling.com, repo `notcraven/cort-site`): Bangers headlines (italic h2s, the hero title tilted), thick comic outlines, hard offset shadows, halftone dot fills, sticker-style labels on key points and callouts. Brand colors: ink #141414, cream #FFF8E7, teal #19B8C9, purple #7B4AE2, yellow #FFD83B, pink #FF4FA3. On the dark ground, outlines are cream and offset shadows are colored. The theme toggle is an icon-only sun/moon button at the end of the header nav, styled like the one on creativemodecounseling.com (`data-theme-toggle`, with a visually hidden label, `aria-label` and `title`; stored in `ba-reading` as `theme`); Light is the cream therapy-site look. The Reading settings panel keeps size, spacing, width and focus, and its Reset leaves the theme alone. Parts are color-coded teal, purple, pink, yellow, teal. Rule that keeps contrast passing: colored *fills* always use the bright brand colors with #141414 text; colored *text* uses the theme's text-safe tones (`--teal`, `--purple`, `--fuchsia`, `--pct`).
 
+- **Pre-course quiz (December 8, 2026).** `pre-course-quiz.html` from `content/pre-course-quiz.yml` and `templates/precourse.html`: 15 Claude-written questions on common misconceptions (Modules 1, 2, 4–8, 10, 11, 13, 16, 17, 21), none repeated from lesson checks, practice, knowledge checks, or the final assessment. Not scored, and optional (no gate). Options are buttons, so feedback appears on selection without radio arrow-key problems; every option has its own `feedback`, and the correct one leads with the course idea. After an answer: the verdict and chosen feedback (live region), the correct answer if they missed, a “Why the other answers miss” disclosure, and a link to the module. One question per screen with Back/Next; answers and position save as `ba-precourse` (carried by Save progress and transfer codes). Linked from a card at the top of the home curriculum (`data-pre-status`) and the Next link at the end of Before We Begin. Cort chose no before/after comparison at the end of the course, since the final assessment covers that. Keep the correct option’s length varied (it was the longest, then the shortest, in early drafts).
+
 - **Search and 404 (December 7, 2026).** `search.html` (nav link “Search”) runs entirely in the browser: `tools/search_index.py`, called at the end of build.py, reads the finished pages in `_site/` and writes `assets/js/search-index.json` (about 780 entries, 1.8 MB, roughly 570 KB compressed; loaded only when someone searches). Entries are lesson sections (linked as `lesson-K.html#sN`, which opens that screen), module overview, practice, audit, and wrap-up pages, glossary terms, and each h2 section of Before We Begin, the part introductions, the Afterword, Appendices B–D. Knowledge checks are left out so search can’t give away answers, and reference lists are skipped. `assets/js/search.js` matches every query word (ignoring case, accents, and curly quotes), ranks title hits first, and highlights matches; `?q=` works as a link. `404.html` is GitHub Pages’ not-found page; it renders with `root="/"` because it can be served at any path, so its links only work on the custom domain.
 
 - **Accessibility statement and feedback (December 7, 2026).** `accessibility.html` comes from `content/pages/accessibility.md` (Claude-written in Cort’s voice; update “last reviewed” when it changes). The footer on every page has “Send feedback or report a problem,” a mailto link to cort@creativemodecounseling.com prefilled with the page address (build.py passes `page_url` to every template; `site.js` swaps in the exact address, including the lesson section, when clicked), and a link to the statement. Feedback goes by email only, so the footer’s “nothing is collected” promise still holds. Copyright permission requests also go to that address.
@@ -82,6 +84,7 @@ content/modules/NN/         lesson-1.md ... lesson-7.md (Modules 6, 8, 11, and 1
 content/glossary.json       glossary entries
 content/practice-audit.yml  Appendix C, the full practice audit (Cort's wording)
 content/final-assessment.yml  end-of-course assessment (Claude-written)
+content/pre-course-quiz.yml  pre-course misconceptions quiz (Claude-written, not scored)
 content/pages/appendix-b.md, appendix-d.md  Appendices B and D (from tools/appendix_structure.py)
 templates/                  Jinja templates
 assets/css/site.css         all styles

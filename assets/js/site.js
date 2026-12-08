@@ -1089,6 +1089,85 @@
     radios.forEach((r) => r.addEventListener("change", () => { show(r.value); store.set("ba-audit-version", r.value); }));
   });
 
+  /* ---------- pre-course quiz: instant feedback, one question at a time, not scored ---------- */
+  const PRE = "ba-precourse";
+  const preState = () => { const s = store.get(PRE, {}); s.a = s.a || {}; return s; };
+  $$("[data-pre-status]").forEach((el) => {
+    const n = Object.keys(preState().a).length, t = +el.dataset.preStatus;
+    el.textContent = !n ? "Not started." : n >= t ? "Done. You can look back at your answers anytime." : `${n} of ${t} answered.`;
+  });
+  const pre = $("[data-pre]");
+  if (pre) {
+    const qs = $$("[data-pre-q]", pre), total = qs.length, end = $("[data-pre-end]", pre);
+    const nav = $("[data-pre-nav]", pre), back = $("[data-pre-back]", pre), next = $("[data-pre-next]", pre);
+    const esc = (t) => t.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
+    let st = preState(), pos = 0;
+
+    const reveal = (q, i, announce) => {
+      const opts = $$(".pre-opt", q), chosen = opts[i], right = opts.find((o) => o.hasAttribute("data-correct"));
+      const fb = (o) => esc($(`[data-fb="${o.dataset.opt}"]`, q).textContent);
+      const txt = (o) => esc($(".pre-text", o).textContent);
+      opts.forEach((o) => {
+        o.setAttribute("aria-disabled", "true");
+        o.setAttribute("aria-pressed", o === chosen ? "true" : "false");
+        o.classList.toggle("is-right", o === right);
+        o.classList.toggle("is-wrong", o === chosen && o !== right);
+      });
+      const ok = chosen === right;
+      let first = `<p class="fb ${ok ? "fb-right" : "fb-wrong"}"><strong>${ok ? "Yes." : "Not quite."}</strong> ${fb(chosen)}</p>`;
+      if (!ok) first += `<p class="fb fb-right"><strong>The answer that fits:</strong> ${txt(right)} ${fb(right)}</p>`;
+      const others = opts.filter((o) => o !== chosen && o !== right);
+      const more = $("[data-pre-more]", q);
+      $$(".pre-why", more).forEach((d) => d.remove());
+      if (others.length) {
+        more.insertAdjacentHTML("afterbegin", `<details class="pre-why"><summary>Why the other ${others.length > 1 ? "answers miss" : "answer misses"}</summary>`
+          + others.map((o) => `<p><strong>${txt(o)}</strong> ${fb(o)}</p>`).join("") + "</details>");
+      }
+      const live = $("[data-pre-live]", q);
+      if (announce) { live.innerHTML = ""; setTimeout(() => { live.innerHTML = first; }, 50); } else live.innerHTML = first;
+      more.hidden = false;
+      q.classList.add("is-answered");
+    };
+
+    const show = (n, focus) => {
+      pos = Math.max(0, Math.min(total, n));
+      qs.forEach((q, k) => { q.hidden = k !== pos; });
+      end.hidden = pos !== total;
+      $("[data-pre-count]", pre).textContent = pos < total ? `Question ${pos + 1} of ${total}` : `Finished: ${Object.keys(st.a).length} of ${total} answered`;
+      $("[data-pre-bar]", pre).style.width = `${(Math.min(pos + 1, total) / total) * 100}%`;
+      back.hidden = pos === 0;
+      next.hidden = pos === total;
+      next.textContent = pos === total - 1 ? "Finish" : "Next question";
+      st.pos = pos; store.set(PRE, st);
+      if (focus) $(pos < total ? `#pq${pos + 1}` : "#pre-end-h", pre).focus();
+    };
+
+    qs.forEach((q, k) => {
+      const opts = $$(".pre-opt", q);
+      opts.forEach((o, i) => o.addEventListener("click", () => {
+        if (q.classList.contains("is-answered")) return;
+        st.a[k + 1] = i; store.set(PRE, st);
+        reveal(q, i, true);
+      }));
+      if (st.a[k + 1] != null && opts[st.a[k + 1]]) reveal(q, st.a[k + 1], false);
+    });
+    $("[data-pre-top]", pre).hidden = false;
+    nav.hidden = false;
+    back.addEventListener("click", () => show(pos - 1, true));
+    next.addEventListener("click", () => show(pos + 1, true));
+    $("[data-pre-clear]", pre).addEventListener("click", () => {
+      st = { a: {} }; store.set(PRE, st);
+      qs.forEach((q) => {
+        q.classList.remove("is-answered");
+        $$(".pre-opt", q).forEach((o) => { o.removeAttribute("aria-disabled"); o.removeAttribute("aria-pressed"); o.classList.remove("is-right", "is-wrong"); });
+        $("[data-pre-live]", q).innerHTML = "";
+        const more = $("[data-pre-more]", q); more.hidden = true; $$(".pre-why", more).forEach((d) => d.remove());
+      });
+      show(0, true);
+    });
+    show(Number.isInteger(st.pos) ? st.pos : 0, false);
+  }
+
   /* collapse module contents on narrow screens */
   const nav = $(".mod-nav-d");
   if (nav && window.matchMedia("(max-width: 1000px)").matches) nav.open = false;

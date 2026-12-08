@@ -885,3 +885,29 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 .theme-btn[data-to="dark"] .ico-moon{display:block}
 .theme-btn[data-to="dark"] .ico-sun{display:none}
 .topbar nav li.nav-theme{display:flex;align-items:center}
+
+/* ---------- pre-course quiz ---------- */
+.pre-top{margin:8px 0 16px}
+.pre-count{font-weight:700;margin:0 0 8px}
+.pre-bar{height:10px;border:2px solid var(--edge, var(--line));border-radius:999px;overflow:hidden;background:var(--paper)}
+.pre-bar span{display:block;height:100%;width:0;background:var(--teal);transition:width .2s}
+.pre-prompt{font-family:var(--sans);font-style:normal;font-size:calc(21px * var(--ts));line-height:1.35;margin:0 0 16px}
+.pre-prompt:focus{outline:none}
+.pre-prompt:focus-visible{outline:3px solid var(--purple);outline-offset:4px}
+.pre-opts{display:flex;flex-direction:column}
+.pre-opt{width:100%;text-align:left;font:inherit;font-size:calc(17px * var(--ts));color:var(--ink);line-height:1.45}
+.pre-opt[aria-disabled=true]{cursor:default}
+.pre-opt[aria-pressed=true]{border-width:3px}
+.pre-opt.is-right[aria-pressed=true]::after{content:"Your answer · correct"}
+.pre-mark{display:inline-flex;align-items:center;justify-content:center;width:24px;height:24px;border:2px solid currentColor;border-radius:50%;font-weight:800;font-size:calc(13px * var(--ts));line-height:1}
+.pre-live .fb{margin-top:14px}
+.pre-more{margin-top:14px}
+.pre-why{margin:0 0 12px;padding:10px 14px;border:1px solid var(--line);border-radius:8px}
+.pre-why summary{cursor:pointer;font-weight:700;min-height:28px}
+.pre-why p{margin:10px 0 0}
+.pre-link{margin:0;font-weight:700}
+.pre-nav{display:flex;justify-content:space-between;gap:12px;margin-top:20px}
+.pre-nav [data-pre-next]{margin-left:auto}
+.pre-end h2:focus{outline:none}
+.pre-end h2:focus-visible{outline:3px solid var(--purple);outline-offset:4px}
+.pre-cta{margin:1rem 0 2rem}

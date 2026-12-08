@@ -1,0 +1,47 @@
+{% extends "base.html" %}
+{% block title %}{{ a.title }} · {{ site.title }}{% endblock %}
+{% block body %}
+<main id="main" class="reading">
+  <header class="page-head">
+    <p class="kicker">Before Module 1 · {{ a.questions|length }} questions · Not scored</p>
+    <h1>{{ a.title }}</h1>
+    {% for p in a.intro %}<p{% if loop.first %} class="lede"{% endif %}>{{ p }}</p>{% endfor %}
+  </header>
+  <noscript><p class="card">This quiz needs JavaScript to show feedback on your answers.</p></noscript>
+
+  <div class="pre" data-pre data-total="{{ a.questions|length }}">
+    <div class="pre-top" data-pre-top hidden>
+      <p class="pre-count" data-pre-count>Question 1 of {{ a.questions|length }}</p>
+      <div class="pre-bar" aria-hidden="true"><span data-pre-bar></span></div>
+    </div>
+    {% for q in a.questions %}
+    {% set qi = loop.index %}
+    <section class="card pre-q" data-pre-q="{{ qi }}" aria-labelledby="pq{{ qi }}">
+      <h2 class="pre-prompt" id="pq{{ qi }}" tabindex="-1"><span class="qz-n">{{ qi }}.</span> {{ q.prompt }}</h2>
+      <div class="pre-opts" role="group" aria-labelledby="pq{{ qi }}">
+        {% for o in q.options %}
+        <button type="button" class="opt pre-opt" data-opt="{{ loop.index0 }}"{% if o.correct %} data-correct{% endif %}><span class="pre-mark" aria-hidden="true">{{ "ABCD"[loop.index0] }}</span><span class="pre-text">{{ o.text }}</span></button>
+        {% endfor %}
+      </div>
+      {% for o in q.options %}
+      <p class="pre-src" data-fb="{{ loop.index0 }}" hidden>{{ o.feedback }}</p>
+      {% endfor %}
+      <div class="pre-live" aria-live="polite" data-pre-live></div>
+      <div class="pre-more" data-pre-more hidden>
+        <p class="pre-link"><a href="modules/{{ '%02d' % q.module }}/index.html">Go to Module {{ q.module }}: {{ titles[q.module] }}</a></p>
+      </div>
+    </section>
+    {% endfor %}
+    <section class="card pre-end" data-pre-end aria-labelledby="pre-end-h">
+      <h2 id="pre-end-h" tabindex="-1">That’s all {{ a.questions|length }}</h2>
+      <p data-pre-summary>Each explanation names the module that covers it, so you know where these ideas come up again.</p>
+      <p><a class="btn btn-primary" href="modules/01/index.html">Start Module 1</a></p>
+      <p><button type="button" class="btn btn-small btn-ghost" data-pre-clear>Clear my answers</button></p>
+    </section>
+    <nav class="pre-nav" aria-label="Questions" data-pre-nav hidden>
+      <button type="button" class="btn btn-ghost" data-pre-back>Back</button>
+      <button type="button" class="btn btn-primary" data-pre-next>Next question</button>
+    </nav>
+  </div>
+</main>
+{% endblock %}
