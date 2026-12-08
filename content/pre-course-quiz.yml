@@ -45,13 +45,13 @@ questions:
       feedback: "You don’t prescribe, but medical care shapes your client’s emotional life, and they shouldn’t have to stop and educate you. Medical literacy lets you follow them, and therapy can support the decision without gatekeeping it."
 
 - module: 5
-  prompt: "A trans man four months into testosterone says he can’t cry anymore, even when he feels sad. What’s the most likely explanation?"
+  prompt: "A trans man four months into testosterone says he can’t cry anymore, even when he feels sad. How should you understand this?"
   options:
-    - text: "It’s an expected effect of testosterone, and the feelings are still there even when the tears aren’t."
+    - text: "It’s a common effect of testosterone. Start there, and stay alert for other signs of depression."
       correct: true
-      feedback: "Many people on testosterone find crying harder or impossible, while the feeling itself remains. It’s an expected change. The work is building other outlets for sadness that work with the body he has now."
-    - text: "It sounds like emotional numbing, so screen him for depression before anything else."
-      feedback: "Screening is never wrong, but the loss of crying on testosterone is common and expected, and reading it as a symptom first can pathologize a normal change. Ask what the changes feel like before reaching for a diagnosis."
+      feedback: "Many people on testosterone find crying harder or impossible while the feeling itself remains. That doesn’t rule out depression: if he also describes low mood, lost interest, or hopelessness, assess for it. On its own, the loss of tears is expected, and part of the work is building other outlets for sadness that fit the body he has now."
+    - text: "It’s a sign of depression, so focus on diagnosing and treating that."
+      feedback: "Depression is always worth considering, and you shouldn’t rule it out. Losing the ability to cry is also a common, expected effect of testosterone, and on its own it isn’t a symptom; treating it as one can pathologize a normal change. Ask what the changes feel like, and look for the other signs: low mood, loss of interest, hopelessness, changes in sleep or appetite."
     - text: "He’s holding back tears to fit the masculine norms he’s now expected to meet."
       feedback: "Gender norms can shape how anyone expresses emotion, so it’s a fair thing to wonder about. Here, the more likely cause is physiological: testosterone often makes crying harder. Start from the expected change, then explore what it means to him."
 
