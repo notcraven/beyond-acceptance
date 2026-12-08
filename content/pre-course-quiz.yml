@@ -146,13 +146,13 @@ questions:
 - module: 16
   prompt: "Which statement about detransition is most accurate?"
   options:
-    - text: "It’s rare, and when it happens, it’s often driven by outside pressure."
+    - text: "Regret is rare. People who stop or reverse a transition most often cite outside pressure, and some find their sense of their gender has shifted."
       correct: true
-      feedback: "The outside pressure includes stigma, family rejection, and loss of access to care. When a client reconsiders their transition, meet it with open exploration and no agenda. Pressure from outside is common, so ask about it, and remember that pausing or stopping care says nothing definitive about identity."
-    - text: "It’s fairly common, and it usually means the person realized they weren’t really trans after all."
-      feedback: "Detransition stories get heavy media coverage, which makes them seem common. They’re rare, and the reasons people give most often come from outside: stigma, family pressure, or loss of access to care."
+      feedback: "Detransition and regret are different things. Most people who stop do so because of stigma, family pressure, or losing access to care. Others come to understand their gender differently, as more fluid or nonbinary, and adjust their transition to fit. Neither means the transition was a mistake. Meet it with open exploration and no agenda."
+    - text: "It usually means the person realized they weren’t really trans after all."
+      feedback: "Detransition stories get heavy media coverage, and they’re often told this way. Most people who stop cite outside pressure, and many still identify as trans. Some find their gender is more fluid than they first understood; that’s a shift in identity, and it doesn’t show they were never trans."
     - text: "It almost never happens, so it isn’t something a therapist needs to prepare for."
-      feedback: "It’s rare, but clients who reconsider deserve the same open exploration as anyone else. Reconsidering, pausing, or stopping care isn’t a verdict on identity, and it’s clinical material."
+      feedback: "Regret is rare, but stopping or pausing a transition happens more often than many people assume, sometimes for a while and often because of outside pressure. Clients who reconsider deserve open exploration, and what they bring is clinical material."
 
 - module: 17
   prompt: "Is advocacy for transgender clients part of a therapist’s professional role?"
