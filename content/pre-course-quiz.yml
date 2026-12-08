@@ -6,7 +6,7 @@
 # check, practice scenario, knowledge check, or final assessment question.
 title: Pre-Course Quiz
 intro:
-  - "These 15 questions cover beliefs that many therapists hold about transgender and nonbinary clients, some of which don’t survive a closer look. Pick the answer that seems right to you."
+  - "These 15 questions cover beliefs that many therapists hold about transgender and nonbinary clients, some of which don’t survive a closer look. Go with your best judgment; you don’t need to know anything from the course yet."
   - "You’ll see right away whether your answer fits the course, why, and which module covers it. Nothing is scored, and wrong answers are the point: a belief you’ve examined is easier to change than one you haven’t noticed."
   - "Your answers are kept in this browser, so you can stop partway and come back."
 questions:
@@ -100,7 +100,7 @@ questions:
       feedback: "Family can be part of the work when the client wants it, and parents’ fear, grief, or misinformation often respond to intervention. The question is whether, when, and how, and the client decides."
 
 - module: 11
-  prompt: "A sixty-one-year-old client wonders whether it’s too late to transition. What does the course say?"
+  prompt: "A sixty-one-year-old client wonders whether it’s too late to transition. Which view is most accurate?"
   options:
     - text: "There’s no correct age to transition. The clinical needs change with age, and the identity is just as valid at sixty-one."
       correct: true
@@ -144,7 +144,7 @@ questions:
       feedback: "Aversive techniques are its most notorious form, and talk therapy can do the same work. Any approach aimed at changing or suppressing gender identity counts, however gentle it sounds."
 
 - module: 16
-  prompt: "What does the course say about detransition?"
+  prompt: "Which statement about detransition is most accurate?"
   options:
     - text: "It’s rare, and when it happens, it’s often driven by outside pressure."
       correct: true
