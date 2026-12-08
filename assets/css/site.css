@@ -871,3 +871,7 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 .foot-logo:hover img{transform:rotate(-2deg) scale(1.03)}
 @media (prefers-reduced-motion:reduce){.foot-logo img{transition:none}.foot-logo:hover img{transform:none}}
 @media print{.foot-logo{display:none}}
+
+/* Header wordmark: small line under the course name */
+.brand-text{display:flex;flex-direction:column;gap:3px}
+.brand-sub{font:600 13px/1.2 var(--sans);letter-spacing:.02em;color:var(--muted)}
