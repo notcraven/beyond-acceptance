@@ -33,17 +33,6 @@ questions:
     - text: "Wait for the client to bring it up, so you don’t single them out."
       feedback: "Waiting leaves the client to guess whether it’s safe to say. Asking every client, and sharing your own, makes it routine for everyone and singles no one out."
 
-- module: 2
-  prompt: "You’re uncomfortable working with a transgender client because of your personal values. Is referring them out an ethical choice?"
-  options:
-    - text: "No. A referral needs a clinical basis, and personal values aren’t one."
-      correct: true
-      feedback: "The codes treat nondiscrimination on the basis of gender identity as mandatory. A referral needs a clinical basis, and when one exists, it should be warm. Discomfort is something to take to supervision and work on."
-    - text: "Yes. Referring is always the ethical choice when something keeps you from being fully present for a client."
-      feedback: "It sounds protective of the client, and being present does matter. When the reason is the client’s identity, though, the referral is discrimination under every major code. The work is to build competence and process the discomfort in supervision."
-    - text: "Yes, as long as you explain your reasons honestly and give the client a list of affirming providers."
-      feedback: "A warm handoff matters when a referral is justified. It doesn’t make the referral justified. The basis has to be clinical, and personal values aren’t a clinical basis."
-
 - module: 4
   prompt: "What role does a therapist play in an adult client’s access to hormone therapy?"
   options:
@@ -120,6 +109,17 @@ questions:
       feedback: "It sounds cautious. Age isn’t a reason to add hurdles, and extra steps for older clients cost them time they may already be grieving. The clinical needs change with age, and the identity doesn’t become less valid."
     - text: "Social transition is the realistic option at that age, since hormones don’t do much later in life."
       feedback: "Hormones still produce meaningful changes in older adults, though they differ from changes earlier in life. Medical decisions belong to the client and their providers, and the identity is valid at any age."
+
+- module: 12
+  prompt: "Should a therapist bring up sexuality with a transgender client who hasn’t mentioned it?"
+  options:
+    - text: "Yes, once and matter-of-factly, and then respect the client’s answer either way."
+      correct: true
+      feedback: "Avoiding sexuality tells clients that this part of their life can’t be spoken about in therapy. One clear, matter-of-fact opening makes the room safe enough to raise it, and if the client declines, that’s their answer. Sexual joy counts as a therapeutic outcome too."
+    - text: "No. Raising it first would be intrusive, so it’s best to wait until the client brings it up on their own."
+      feedback: "Waiting can feel like the respectful choice. Many clients read the silence as a sign the topic is off-limits, and they never raise it. One clear opening lets them decide."
+    - text: "Only if it connects to dysphoria or surgery, since that’s where trans clients’ sexual concerns usually lie."
+      feedback: "Trans clients’ sexual lives include desire, pleasure, dating, disclosure, and safety, like anyone’s. Limiting the topic to dysphoria or surgery treats their sexuality as a medical question. Offer the opening broadly and let the client decide what’s relevant."
 
 - module: 13
   prompt: "Can trauma cause someone to become transgender?"
