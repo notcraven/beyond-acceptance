@@ -875,3 +875,9 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 /* Header wordmark: small line under the course name */
 .brand-text{display:flex;flex-direction:column;gap:3px}
 .brand-sub{font:600 13px/1.2 var(--sans);letter-spacing:.02em;color:var(--muted)}
+
+/* Header dark/light toggle: shows the mode it switches to */
+.rs{display:flex;align-items:center;gap:10px}
+.theme-btn .ico-moon{display:none}
+.theme-btn[data-to="dark"] .ico-moon{display:block}
+.theme-btn[data-to="dark"] .ico-sun{display:none}

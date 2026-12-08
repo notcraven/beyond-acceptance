@@ -4,7 +4,8 @@ I built this course for clinicians, and clinicians are disabled, neurodivergent,
 
 - **Keyboard access.** Every control works with a keyboard, focus is always visible, and a skip link goes straight to the main content.
 - **One section at a time.** Lessons step through one screen-sized section at a time, with a progress bar and the next section’s title on the button. If you’d rather scroll, switch to Whole lesson.
-- **Reading settings.** Change text size, line spacing, and line width, switch between dark and light themes, or turn on focus mode, which dims everything but the paragraph you’re reading. Your choices are remembered in this browser.
+- **Light and dark mode.** The button at the top of every page switches between the dark and light themes.
+- **Reading settings.** Change text size, line spacing, and line width, or turn on focus mode, which dims everything but the paragraph you’re reading. Your choices are remembered in this browser.
 - **A readable typeface.** Body text uses Atkinson Hyperlegible Next, designed for low-vision readers. The comic-style display font appears only in headings.
 - **Listen.** Lessons, module overviews, and reading pages such as Before We Begin, the part introductions, the appendices, and the Afterword can be read aloud with recorded narration, at the speed you choose, with the current paragraph highlighted. Turn on Keep playing to go on through the sections and lessons of a module without touching the screen; headphone and car play, pause, and skip buttons work too.
 - **Structure you can skim.** Each section opens with two to four key points, one key sentence is bolded, and long paragraphs are broken up. Lessons and modules show time estimates as a range.

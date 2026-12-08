@@ -379,12 +379,27 @@
     store.set(RS_KEY, saved);
     updateFocus();
   };
+  // Dark / light toggle in the header (the other reading settings stay in the panel)
+  const themeBtn = $("[data-theme-toggle]");
+  const syncTheme = () => {
+    if (!themeBtn) return;
+    const toLight = rs.theme !== "light";
+    const label = toLight ? "Light mode" : "Dark mode";
+    $("[data-theme-label]", themeBtn).textContent = label;
+    themeBtn.setAttribute("aria-label", "Switch to " + label.toLowerCase());
+    themeBtn.dataset.to = toLight ? "light" : "dark";
+  };
+  if (themeBtn) {
+    themeBtn.hidden = false;
+    syncTheme();
+    themeBtn.addEventListener("click", () => { rs.theme = rs.theme === "light" ? "dark" : "light"; applyRS(); syncTheme(); });
+  }
   const rsBtn = $("[data-rs-toggle]");
   const rsPanel = $("#rs-panel");
   if (rsBtn && rsPanel) {
     rsBtn.hidden = false;
     const syncInputs = () => {
-      ["theme", "size", "spacing", "width"].forEach((k) => {
+      ["size", "spacing", "width"].forEach((k) => {
         const inp = $(`input[name="rs-${k}"][value="${rs[k]}"]`, rsPanel);
         if (inp) inp.checked = true;
       });
@@ -397,7 +412,7 @@
     };
     rsBtn.addEventListener("click", () => open(rsPanel.hidden));
     $("[data-rs-close]", rsPanel).addEventListener("click", () => { open(false); rsBtn.focus(); });
-    $("[data-rs-reset]", rsPanel).addEventListener("click", () => { rs = Object.assign({}, rsDefaults); syncInputs(); applyRS(); });
+    $("[data-rs-reset]", rsPanel).addEventListener("click", () => { rs = Object.assign({}, rsDefaults, { theme: rs.theme }); syncInputs(); applyRS(); });
     rsPanel.addEventListener("change", (e) => {
       const n = e.target.name;
       if (n === "rs-focus") rs.focus = e.target.checked ? "on" : "off";
