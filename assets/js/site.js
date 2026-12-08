@@ -387,6 +387,7 @@
     const label = toLight ? "Light mode" : "Dark mode";
     $("[data-theme-label]", themeBtn).textContent = label;
     themeBtn.setAttribute("aria-label", "Switch to " + label.toLowerCase());
+    themeBtn.title = label;
     themeBtn.dataset.to = toLight ? "light" : "dark";
   };
   if (themeBtn) {

@@ -878,6 +878,10 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 
 /* Header dark/light toggle: shows the mode it switches to */
 .rs{display:flex;align-items:center;gap:10px}
+.theme-btn{display:inline-flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;padding:0;margin:0;background:transparent;color:inherit;border:3px solid transparent;border-radius:0;cursor:pointer}
+.theme-btn:hover{border-color:currentColor}
+.theme-btn svg{display:block;flex:none}
 .theme-btn .ico-moon{display:none}
 .theme-btn[data-to="dark"] .ico-moon{display:block}
 .theme-btn[data-to="dark"] .ico-sun{display:none}
+.topbar nav li.nav-theme{display:flex;align-items:center}
