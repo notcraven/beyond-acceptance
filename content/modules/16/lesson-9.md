@@ -1,15 +1,15 @@
 ## Detransition and Retransition
 
 !!! keypoints "Key points"
-    - Detransition is rare; surgical regret runs about 1%.
-    - External pressure drives much of it.
+    - Regret is rare; surgical regret runs about 1%.
+    - Detransition is more common, and external pressure drives most of it.
     - Stopping care under duress isn’t regret.
 
 Your colleagues will ask about this. The media covers it extensively. Political figures cite it as evidence against the validity of gender-affirming care. You need to be prepared to discuss it clinically, with accuracy and without defensiveness.
 
 ### What the Evidence Actually Shows
 
-Detransition (the process of reversing or discontinuing a gender transition) is rare. Studies consistently show that regret rates for gender-affirming surgery are low: a meta-analysis of 27 studies and 7,928 patients found a pooled regret prevalence of about 1% (Bustos et al., 2021). In the 2022 U.S. Transgender Survey, 98% of respondents receiving hormone therapy said it made them more satisfied with their lives (James et al., 2024). Many of those who detransition do so not because they weren’t transgender but because of external pressures: discrimination, loss of family support, financial barriers to continuing care, or an unsafe social environment.
+Regret about gender-affirming care is rare. Studies consistently show that regret rates for gender-affirming surgery are low: a meta-analysis of 27 studies and 7,928 patients found a pooled regret prevalence of about 1% (Bustos et al., 2021). In the 2022 U.S. Transgender Survey, 98% of respondents receiving hormone therapy said it made them more satisfied with their lives (James et al., 2024). Detransition (the process of reversing or discontinuing a gender transition) is more common than regret, and the two aren’t the same thing. In an analysis of the 2015 U.S. Transgender Survey, 13.1% of respondents who had pursued gender affirmation said they had detransitioned at some point; everyone surveyed identified as transgender at the time, so these were people who had gone back to living as their sex assigned at birth, at least for a while, and still considered themselves transgender. Of those who had detransitioned, 82.5% named at least one external factor, most often pressure from family or societal stigma, and 15.9% named an internal one, such as uncertainty or change in their gender identity (Turban et al., 2021). Many of those who detransition do so not because they weren’t transgender but because of external pressures: discrimination, loss of family support, financial barriers to continuing care, or an unsafe social environment.
 
 **This distinction is critical.** A client who stops hormone therapy because their employer threatened to fire them hasn’t discovered they aren’t transgender. They have discovered that the cost of being visibly transgender in their environment is too high to sustain. This isn’t the same as regret, and conflating the two does clinical harm. The minority stress framework from Module 6 (Meyer, 2003) is essential here: external pressures that force detransition are distal stressors, not evidence of identity instability.
 

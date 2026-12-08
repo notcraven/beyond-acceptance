@@ -46,6 +46,8 @@ Shay, J. (2014). Moral injury. *Psychoanalytic Psychology, 31*(2), 182–191. ht
 
 Turban, J. L., Beckwith, N., Reisner, S. L., & Keuroghlian, A. S. (2020). Association between recalled exposure to gender identity conversion efforts and psychological distress and suicide attempts among transgender adults. *JAMA Psychiatry, 77*(1), 68–76. https://doi.org/10.1001/jamapsychiatry.2019.2285
 
+Turban, J. L., Loo, S. S., Almazan, A. N., & Keuroghlian, A. S. (2021). Factors leading to “detransition” among transgender and gender diverse people in the United States: A mixed-methods analysis. *LGBT Health, 8*(4), 273–280. https://doi.org/10.1089/lgbt.2020.0437
+
 Walter-McCabe, H., Kinney, M. K., & Kiperman, S. (2025). *Conversion therapy laws* [Data set]. LawAtlas, Center for Public Health Law Research, Temple University Beasley School of Law. https://lawatlas.org/datasets/conversion-therapy-laws
 
 World Health Organization. (2019). *International statistical classification of diseases and related health problems* (11th rev.). https://icd.who.int/

@@ -721,3 +721,12 @@ Linked from the home page’s Tools and references band (now five items; the las
   - Herrmann et al. (2024), Module 21: the DOI didn’t exist (…2023.2260569) → 10.1080/26895269.2023.2252410 (Europe PMC).
   - HRC fatal violence reports: Module 6’s 2024 report and Module 9’s 2023 report now link to their year pages; Module 9’s title corrected from “gender-diverse” to “gender-expansive,” Module 6’s gains “in 2024.”
   - Left as is: weather.com (Quick exit) and Maddy Thorson’s Medium post refuse automated requests but load in a browser; the Congressional Management Foundation report page answers automated requests with 404 but is current in search results.
+
+## Detransition accuracy, Module 16 lesson 9 (December 8, 2026)
+
+Cort asked for this after noting that a client of his detransitioned because their gender turned out to be more fluid. “Detransition is rare” was supported only by surgical regret figures (Bustos et al., 2021, about 1%) and the 2022 USTS satisfaction figure. Turban et al. (2021, *LGBT Health*, 8(4), 273–280; checked against Crossref and PubMed) found that 13.1% of 2015 USTS respondents who had pursued gender affirmation had detransitioned at some point; 82.5% of them named an external factor and 15.9% an internal one, including uncertainty or change in gender identity.
+
+- The lesson’s opening sentence now says regret is rare (Cort’s supporting sentences unchanged), followed by Claude-written sentences on detransition and the Turban findings, then Cort’s text resumes at “Many of those who detransition…”.
+- Key point “Detransition is rare; surgical regret runs about 1%. / External pressure drives much of it.” → “Regret is rare; surgical regret runs about 1%. / Detransition is more common, and external pressure drives most of it.”
+- Takeaway in module.yml updated to match. Turban et al. (2021) added to the reference list.
+- The pre-course quiz’s detransition question was rewritten the same day to separate regret from detransition and to include shifts toward a more fluid or nonbinary identity.
