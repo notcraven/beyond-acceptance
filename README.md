@@ -1,6 +1,6 @@
 # Beyond Acceptance
 
-A free, self-paced course for therapists on affirming care for transgender and nonbinary clients, created by Cort Craven.
+A self-paced course for therapists on affirming care for transgender and nonbinary clients, created by Cort Craven.
 
 Each module includes learning objectives, short lessons with a quick check after each, practice scenarios, a ten-question knowledge check, and reflection questions with private notes. Progress and notes are stored only in the visitor's browser. The site collects nothing.
 

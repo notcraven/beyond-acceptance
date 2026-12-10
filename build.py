@@ -139,7 +139,7 @@ SITE_URL = "https://learn.creativemodecounseling.com/"
 SITEMAP = []   # pages search engines should index, collected as they render
 
 PAGE_DESCRIPTIONS = {
-    "index.html": "A free, self-paced course for therapists on affirming care for transgender and nonbinary clients: 22 modules with practice scenarios, knowledge checks, recorded narration, and practice tools.",
+    "index.html": "A self-paced course for therapists on affirming care for transgender and nonbinary clients: 22 modules with practice scenarios, knowledge checks, recorded narration, and practice tools.",
     "pre-course-quiz.html": "Fifteen common beliefs about transgender and nonbinary clients, with instant feedback on each answer and a link to the module that covers it. Not scored.",
     "before-you-begin.html": "Why this course exists and what it asks of you, from Cort Craven, the clinician who created Beyond Acceptance.",
     "afterword.html": "Closing words on keeping your competence current and the work that goes on outside the session.",
@@ -179,7 +179,7 @@ def describe(rel, ctx):
         if name == "index.html":
             return f"Module {n} of Beyond Acceptance: {t}. {m.get('subtitle', '')}".strip()
     if rel.startswith("parts/") and ctx.get("title"):
-        return f"{ctx['title']}: an introduction to this part of Beyond Acceptance, a free course for therapists on affirming care for transgender and nonbinary clients."
+        return f"{ctx['title']}: an introduction to this part of Beyond Acceptance, a course for therapists on affirming care for transgender and nonbinary clients."
     return None
 
 

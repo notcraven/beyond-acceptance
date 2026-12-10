@@ -6,7 +6,7 @@ Last updated: December 8, 2026.
 
 ## What this is
 
-A free, self-paced web course for therapists on affirming care for transgender and nonbinary clients, created by Cort Craven. The content comes from Cort's manuscript in Google Docs (22 chapters in five parts, plus appendices). It is published as a course only and will never be a book.
+A self-paced web course for therapists on affirming care for transgender and nonbinary clients, created by Cort Craven. The content comes from Cort's manuscript in Google Docs (22 chapters in five parts, plus appendices). It is published as a course only and will never be a book.
 
 ## Where everything lives
 
@@ -37,6 +37,7 @@ The course links back to the practice site from a yellow strip at the top of the
 
 ## Decisions already made
 
+- **Don’t call the course free anywhere (Cort, December 10, 2026):** he may charge for it later. “Free” was removed from the hero kicker, meta descriptions, the Course JSON-LD (`isAccessibleForFree` and `offers` dropped), the README, and the preview image (regenerate with `python tools/make_og_image.py <logo.png>`; `assets/img/creative-mode-480.webp` converted to PNG works). It stays free to use for now.
 - **Full text, free to read.** The whole course goes online, all rights reserved (see open decisions).
 - **Course framing everywhere.** No references to a book, author, chapter, reader, or "this page." Use "this course," "module," "learner." The Author's Note is now the page **Before We Begin**, kicker "From Cort Craven." The footer says "Created by Cort Craven."
 - **Before We Begin is four paragraphs, about 380 words (December 7, 2026).** The second paragraph, added at Cort’s request in his words, is about building the course partly out of spite after his department chair’s “You can’t expect everyone to want to work with that population.” Cort asked for 2–3 paragraphs and approved a condensed version built from his own sentences, with the “nonpartisan but not neutral” passage restored at his request. It keeps the opening identity line, the advertised-versus-actual competence gap, what the course is, and three of the four asks (defenses down, consultation over a colleague’s experience, competence as practice) plus the joy note. Module 18.4 and the Afterword refer back to it and still match. The earlier 1,233-word version and the first round of cuts are in `tools/cuts-before-we-begin.md`.

@@ -9,7 +9,7 @@
 <link rel="icon" type="image/png" sizes="32x32" href="{{ root }}assets/img/favicon-32.png">
 <link rel="icon" type="image/png" sizes="192x192" href="{{ root }}assets/img/favicon-192.png">
 <link rel="apple-touch-icon" href="{{ root }}assets/img/apple-touch-icon.png">
-{% set desc = (description or (site.subtitle ~ ". A free, self-paced course for therapists created by " ~ site.author ~ "."))|striptags %}
+{% set desc = (description or (site.subtitle ~ ". A self-paced course for therapists created by " ~ site.author ~ "."))|striptags %}
 <meta name="description" content="{{ desc }}">
 {% if noindex %}<meta name="robots" content="noindex, follow">{% else %}<link rel="canonical" href="{{ page_url }}">{% endif %}
 <meta property="og:type" content="{{ 'website' if page_id == 'home' else 'article' }}">

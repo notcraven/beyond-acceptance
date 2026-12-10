@@ -24,7 +24,7 @@ for y in range(0, H, 14):
         d.ellipse([x + 5, y + 5, x + 8, y + 8], fill="#6a3fd0")
 st = Image.new("RGBA", (520, 62), (0, 0, 0, 0)); sd = ImageDraw.Draw(st)
 sd.rectangle([6, 6, 519, 61], fill="#141414"); sd.rectangle([0, 0, 512, 54], fill="#FFD83B", outline="#141414", width=4)
-sd.text((22, 12), "A FREE COURSE FOR THERAPISTS", font=bold(26), fill="#141414")
+sd.text((22, 12), "A COURSE FOR THERAPISTS", font=bold(26), fill="#141414")
 st = st.rotate(2, expand=True, resample=Image.BICUBIC); img.paste(st, (64, 60), st)
 for txt, y in (("BEYOND", 140), ("ACCEPTANCE", 268)):
     d.text((72, y + 8), txt, font=bang(150), fill="#141414")
