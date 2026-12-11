@@ -730,3 +730,7 @@ Cort asked for this after noting that a client of his detransitioned because the
 - Key point “Detransition is rare; surgical regret runs about 1%. / External pressure drives much of it.” → “Regret is rare; surgical regret runs about 1%. / Detransition is more common, and external pressure drives most of it.”
 - Takeaway in module.yml updated to match. Turban et al. (2021) added to the reference list.
 - The pre-course quiz’s detransition question was rewritten the same day to separate regret from detransition and to include shifts toward a more fluid or nonbinary identity.
+
+## December 11, 2026: site hidden from search engines
+
+At Cort's request, until his license is granted (about a month). `HIDE_FROM_SEARCH = True` in build.py puts `noindex, follow` on every page, drops canonical links, empties sitemap.xml, and removes the Sitemap line from robots.txt. robots.txt still allows crawling so search engines can read the noindex tags. To reopen: set `HIDE_FROM_SEARCH = False`, push, then submit the sitemap in Google Search Console.
