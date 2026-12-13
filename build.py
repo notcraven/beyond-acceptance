@@ -222,6 +222,24 @@ def render(template, rel, **ctx):
     write(rel, html)
 
 
+def course_time(cur):
+    """Total course time from every live module's time line, as "about X to Y hours".
+    Each time line starts with the module's overall range ("About 75 to 130 minutes (...)"), so the first
+    two numbers are used; a three-part breakdown in parentheses (Module 3's audit) is ignored."""
+    lo = hi = 0
+    for part in cur["parts"]:
+        for m in part["modules"]:
+            p = CONTENT / "modules" / f"{m['number']:02d}" / "module.yml"
+            if not (m.get("live") and p.exists()):
+                continue
+            t = str(yaml.safe_load(p.read_text(encoding="utf-8")).get("time", ""))
+            nums = [int(x) for x in re.findall(r"\d+", t)[:2]]
+            if len(nums) != 2 or "minute" not in t:
+                raise SystemExit(f"module {m['number']}: time: should start like 'About 60 to 90 minutes', not {t!r}")
+            lo, hi = lo + nums[0], hi + nums[1]
+    return f"about {lo // 60} to {math.ceil(hi / 60)} hours"
+
+
 def module_date(v, slug):
     """module.yml's `updated:` as a date. YAML reads an unquoted 2026-12-07 as a date; a quoted one is a string."""
     import datetime
@@ -275,6 +293,7 @@ def build():
     note = (CONTENT / "pages/before-you-begin.md").read_text(encoding="utf-8")
     # Cort's letter, then a Claude-written section on how the course works (kept in its own file)
     note += "\n\n" + (CONTENT / "pages/before-you-begin-guide.md").read_text(encoding="utf-8")
+    note = note.replace("{course_time}", course_time(cur))
     render("page.html", "before-you-begin.html", title="Before We Begin", kicker="From Cort Craven",
            body=md(note, root=""), page_id="about",
            next_link={"href": "pre-course-quiz.html", "label": "Pre-Course Quiz"})
