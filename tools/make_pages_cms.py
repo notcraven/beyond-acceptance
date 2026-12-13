@@ -32,6 +32,8 @@ def module_fields(has_audit):
         {"name": "title", "label": "Module title", "type": "string"},
         {"name": "subtitle", "label": "Subtitle", "type": "string"},
         {"name": "time", "label": "Time estimate", "type": "string"},
+        {"name": "updated", "label": "Last updated", "type": "date", "options": {"format": "yyyy-MM-dd"},
+         "description": "Shown on the module overview. Change it when you change this module's content."},
         {"name": "objectives", "label": "Learning objectives", "type": "text", "list": True},
         {"name": "opening", "label": "Opening case", "type": "text",
          "description": "Leave a blank line between paragraphs."},

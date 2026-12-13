@@ -33,6 +33,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -226,6 +232,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -371,6 +383,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -600,6 +618,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -745,6 +769,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -890,6 +920,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1035,6 +1071,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1180,6 +1222,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1325,6 +1373,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1470,6 +1524,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1615,6 +1675,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1760,6 +1826,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1905,6 +1977,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -2050,6 +2128,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -2195,6 +2279,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -2340,6 +2430,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -2485,6 +2581,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -2714,6 +2816,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -2859,6 +2967,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -3004,6 +3118,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -3149,6 +3269,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text
@@ -3294,6 +3420,12 @@ content:
       - name: time
         label: Time estimate
         type: string
+      - name: updated
+        label: Last updated
+        type: date
+        options:
+          format: yyyy-MM-dd
+        description: Shown on the module overview. Change it when you change this module's content.
       - name: objectives
         label: Learning objectives
         type: text

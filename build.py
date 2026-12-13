@@ -222,6 +222,22 @@ def render(template, rel, **ctx):
     write(rel, html)
 
 
+def module_date(v, slug):
+    """module.yml's `updated:` as a date. YAML reads an unquoted 2026-12-07 as a date; a quoted one is a string."""
+    import datetime
+    if v is None or v == "":
+        print(f"Module {slug}: no updated: date in module.yml, so the overview shows none")
+        return None
+    if isinstance(v, datetime.datetime):
+        return v.date()
+    if isinstance(v, datetime.date):
+        return v
+    try:
+        return datetime.date.fromisoformat(str(v).strip())
+    except ValueError:
+        raise SystemExit(f"module {slug}: updated: should be a date like 2026-12-07, not {v!r}")
+
+
 def reading_minutes(text):
     """Minutes for one screen, at an unhurried 150 words a minute."""
     return max(1, round(len(text.split()) / 150))
@@ -386,7 +402,9 @@ def build():
         refs = (mdir / "references.md").read_text(encoding="utf-8") if (mdir / "references.md").exists() else ""
         course_refs.collect(n, refs)
         ctx = dict(m=m, data=data, steps=steps, page_id="modules", mkey=m["slug"])
-        render("module_index.html", base + "index.html", step=steps[0], **ctx)
+        updated = module_date(data.get("updated"), m["slug"])
+        render("module_index.html", base + "index.html", step=steps[0], updated=updated,
+               updated_text=updated and f"{updated:%B} {updated.day}, {updated.year}", **ctx)
         for les, s in zip(data["lessons"], steps[1:]):
             render("lesson.html", base + f"{les['slug']}.html", step=s, les=les, **ctx)
         sp = {s["slug"]: s for s in steps}
