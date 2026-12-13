@@ -330,6 +330,13 @@ textarea:focus{border-color:var(--purple)}
 .refs-list{font-size:calc(15px * var(--ts))}
 .refs-list p{padding-left:2em;text-indent:-2em;overflow-wrap:anywhere}
 .course-refs .cref{margin:0 0 18px}
+.cap-stage{margin-top:36px}
+.cap-q li{margin:6px 0}
+.cap-sample{margin:18px 0 8px;border:3px solid var(--edge);border-radius:6px;background:var(--paper)}
+.cap-sample summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;padding:6px 14px;font-size:calc(17px * var(--ts))}
+.cap-sample[open] summary{border-bottom:2px solid var(--line)}
+.cap-sample-body{padding:4px 16px 8px}
+.cap-draws{font-size:calc(15px * var(--ts))}
 .course-refs .cref p{margin:0}
 .course-refs .cref-in{text-indent:0;margin-top:4px}
 .course-refs .gl-letter{scroll-margin-top:16px}

@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+{% block title %}{{ c.title }} · {{ site.title }}{% endblock %}
+{% block body %}
+<main id="main" class="reading capstone">
+  <header class="page-head">
+    <p class="kicker">{{ c.kicker }}</p>
+    <h1>{{ c.title }}</h1>
+    <p class="meta">{{ c.time }} · {{ c.stages|length }} stages · not scored</p>
+  </header>
+  <div class="listen-row">
+  {% include "_listen.html" %}
+  </div>
+  <article class="prose" data-listen-read>
+    {{ c.intro_html | safe }}
+    <div class="admonition note">
+      <p class="admonition-title">The client</p>
+      {{ c.client_html | safe }}
+    </div>
+
+    {% for s in c.stages %}
+    <section class="cap-stage" aria-labelledby="stage-{{ loop.index }}">
+      <h2 id="stage-{{ loop.index }}">Stage {{ loop.index }}: {{ s.title }}</h2>
+      <h3>What you know so far</h3>
+      {{ s.known_html | safe }}
+      <h3>Questions</h3>
+      <ol class="cap-q">
+        {% for q in s.questions %}<li>{{ q }}</li>{% endfor %}
+      </ol>
+      <details class="cap-sample">
+        <summary>Sample response for Stage {{ loop.index }}</summary>
+        <div class="cap-sample-body">
+          {{ s.response_html | safe }}
+          <p class="cap-draws">{{ s.draws_html | safe }}</p>
+        </div>
+      </details>
+    </section>
+    {% endfor %}
+
+    <section class="cap-stage" aria-labelledby="looking-back">
+      <h2 id="looking-back">Looking back</h2>
+      <p>{{ c.looking_back.intro }}</p>
+      <ol class="cap-q">
+        {% for q in c.looking_back.questions %}<li>{{ q }}</li>{% endfor %}
+      </ol>
+    </section>
+
+    {% if c.sources %}
+    <section aria-labelledby="cap-sources">
+      <h2 id="cap-sources">Sources</h2>
+      <div class="refs-list">{% for r in c.sources_html %}<p>{{ r | safe }}</p>{% endfor %}</div>
+    </section>
+    {% endif %}
+  </article>
+  <nav class="pager" aria-label="Course pages">
+    <a class="pager-prev" href="modules/22/wrap-up.html"><span class="pager-l">Previous</span>Module 22: Reflect and wrap up</a>
+    <a class="pager-next" href="final-assessment.html"><span class="pager-l">Next</span>Final assessment</a>
+  </nav>
+</main>
+{% endblock %}

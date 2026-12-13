@@ -541,6 +541,7 @@
     function build() {
       queue = [];
       regions().forEach((reg) => $$("[data-tts]", reg).forEach((el) => {
+        if (el.closest("details:not([open])")) return;   // skip collapsed answers (capstone sample responses)
         if (AUD.has(el.dataset.tts)) queue.push({ el, id: el.dataset.tts, kind: "audio" });
         else if (hasSynth) queue.push(...deviceItems(el));
       }));

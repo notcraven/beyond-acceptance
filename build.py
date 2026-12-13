@@ -139,9 +139,11 @@ def write(rel, html):
 
 
 NARRATION = {}                     # audio id -> text to speak (see tools/narration.py)
-LISTEN_REGIONS = {"lesson.html": "[data-screen]", "module_index.html": "[data-listen-read]", "page.html": "[data-listen-read]"}
+LISTEN_REGIONS = {"lesson.html": "[data-screen]", "module_index.html": "[data-listen-read]", "page.html": "[data-listen-read]",
+                  "capstone.html": "[data-listen-read]"}
 
 
+NUMBER_WORDS = {n: w for n, w in enumerate("zero one two three four five six seven eight nine ten".split())}
 SITE_URL = "https://learn.creativemodecounseling.com/"
 SITEMAP = []   # pages search engines should index, collected as they render
 # Keep the whole site out of search engines until Cort's license is granted (Dec 2026).
@@ -163,6 +165,7 @@ PAGE_DESCRIPTIONS = {
     "final-assessment.html": "The Beyond Acceptance final assessment: 44 questions across all 22 modules on affirming care for transgender and nonbinary clients.",
     "progress.html": "Your progress through Beyond Acceptance, saved in this browser, with options to save it to a file or move it to another device.",
     "references.html": "Every source cited across the 22 modules of Beyond Acceptance in one alphabetical list, with links to the modules that cite each one.",
+    "capstone.html": "A capstone case for Beyond Acceptance: one adult transgender client followed from referral to discharge in seven stages, with questions and sample responses linked to the modules.",
     "search.html": "Search every lesson, the glossary, and the appendices of Beyond Acceptance.",
 }
 STEP_DESC = {
@@ -223,7 +226,7 @@ def render(template, rel, **ctx):
 
 
 def course_time(cur):
-    """Total course time from every live module's time line, as "about X to Y hours".
+    """Total course time from every live module's time line plus the capstone's, as "about X to Y hours".
     Each time line starts with the module's overall range ("About 75 to 130 minutes (...)"), so the first
     two numbers are used; a three-part breakdown in parentheses (Module 3's audit) is ignored."""
     lo = hi = 0
@@ -237,6 +240,13 @@ def course_time(cur):
             if len(nums) != 2 or "minute" not in t:
                 raise SystemExit(f"module {m['number']}: time: should start like 'About 60 to 90 minutes', not {t!r}")
             lo, hi = lo + nums[0], hi + nums[1]
+    cap = CONTENT / "capstone.yml"
+    if cap.exists():
+        t = str(yaml.safe_load(cap.read_text(encoding="utf-8")).get("time", ""))
+        nums = [int(x) for x in re.findall(r"\d+", t)[:2]]
+        if len(nums) != 2:
+            raise SystemExit(f"capstone.yml: time: should look like 'About 45 to 75 minutes', not {t!r}")
+        lo, hi = lo + nums[0], hi + nums[1]
     return f"about {lo // 60} to {math.ceil(hi / 60)} hours"
 
 
@@ -461,8 +471,20 @@ def build():
         refs=refs_all, letters=sorted({r["letter"] for r in refs_all}))
     render("page.html", "references.html", title="Course References", kicker="Reference", body=body,
            page_id="references")
+    # Capstone case: one client from referral to discharge, between Module 22 and the final assessment
+    cap = smarten(yaml.safe_load((CONTENT / "capstone.yml").read_text(encoding="utf-8")))
+    cap["intro_html"] = md(cap["intro"].replace("{stages}", NUMBER_WORDS.get(len(cap["stages"]), str(len(cap["stages"])))))
+    cap["client_html"] = md(cap["client"])
+    for st in cap["stages"]:
+        st["known_html"] = md(st["known"])
+        st["response_html"] = md(st["response"])
+        assert st.get("modules"), f"capstone stage {st['title']!r} names no modules"
+        st["draws_html"] = course_refs.cited_in(st["modules"], titles, lead="Draws on")
+    cap["sources_html"] = [link_urls(md_inline_smart(x)) for x in cap.get("sources") or []]
+    render("capstone.html", "capstone.html", c=cap, page_id="capstone")
     # Home renders after the modules so its tool cards can show counts gathered from them
-    render("home.html", "index.html", hero=hero_svg(), page_id="home", ref_count=len(refs_all))
+    render("home.html", "index.html", hero=hero_svg(), page_id="home", ref_count=len(refs_all),
+           cap_stages=NUMBER_WORDS.get(len(cap["stages"]), str(len(cap["stages"]))))
     render("progress.html", "progress.html", page_id="progress",
            live_modules=[m for m in modules.values() if m.get("steps")])
     # step keys for home-page progress bars

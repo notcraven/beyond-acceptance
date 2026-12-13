@@ -2,7 +2,8 @@
 
 - **Sources.** The [course references](references.html) list every source the modules cite, along with the modules that cite each one.
 - **Updates.** Each module’s overview shows the date that module was last updated.
-- **Time.** The full course takes {course_time}. Each module’s overview gives its own estimate.
+- **Capstone.** After Module 22, a [capstone case](capstone.html) follows one client from referral to discharge, just before the final assessment.
+- **Time.** The full course, including the capstone, takes {course_time}. Each module’s overview gives its own estimate.
 
 ## What you’ll be able to do
 

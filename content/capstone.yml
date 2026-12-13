@@ -1,0 +1,104 @@
+# Capstone case (capstone.html). Claude-written, December 13, 2026, from Cort's choices:
+# an adult trans man in his 30s, seen in person at a group practice that bills insurance,
+# placed between the Module 22 wrap-up and the final assessment, with a general
+# letter-of-support stage that follows Module 4 (not Cort's own letter practice).
+# Every clinical point in a sample response rests on a module, listed in its `modules:`.
+# New facts that no module covers would need a verified entry in `sources:`; there are none.
+title: "Capstone Case: Reid"
+kicker: Capstone
+time: About 45 to 75 minutes
+intro: |
+  This case follows one client from referral to discharge in {stages} stages. At each stage you’ll see what the clinician knows so far and two or three questions. Think through your own answer first, then open the sample response. Each sample names the modules it draws on, so you can go back to any part that feels shaky.
+
+  Nothing here is scored, and there’s nothing to submit. The sample responses show one sound way through each stage, and a different answer can be just as good if the course supports it. If you’re in supervision or consultation, this case works well as something to talk through together.
+client: |
+  Reid is 34. He works as a logistics coordinator and has insurance through his employer. He’s referred to your group practice by his primary care provider for panic attacks and poor sleep. You see him in person. Your practice uses an EHR and has front desk staff who check clients in.
+stages:
+  - title: Referral and the first visit
+    known: |
+      The referral lists Reid’s legal name, which is different from the name he wrote on your intake form. On the form he wrote “Reid” as his name and “he/him” as his pronouns, and he checked “transgender man.” His insurance card carries his legal name and the sex marker his plan requires. His appointment is next Tuesday.
+    questions:
+      - What needs to be in place in your EHR and at the front desk before Reid walks in?
+      - How do you open the first session?
+    response: |
+      **Before he arrives.** Put “Reid” in the chosen-name field (or a standing note at the top of the chart if your EHR has no such field), and add his pronouns where every staff member will see them. Keep the legal name and the insurance sex field for billing only, and check that appointment reminders pull from the chosen-name field. If they can’t, switch them to a manual alternative for now. Make sure whoever checks him in knows the script: greet him as Reid, and if the insurance name comes up, handle it quietly at the desk and confirm that Reid is the name you’ll use for everything except the insurance paperwork.
+
+      **In the room.** Share your pronouns and confirm his from the form, which tells him you read it. Use the name he gave you, and don’t ask for his “real” name. Then let him tell you why he came. He was referred for panic and sleep, so start there. If he brings up gender, follow his lead.
+    modules: [3]
+  - title: A guarded start
+    known: |
+      In the second session Reid says, flatly, that five years ago a therapist made him “prove” he was really trans over several months before she would write a letter for testosterone. He stopped going. He says he’s here for the panic attacks and doesn’t want to spend sessions “defending who I am.” He watches you closely after he says it.
+    questions:
+      - How do you respond to his skepticism?
+      - Where does gender belong in this treatment, given what he’s asked for?
+    response: |
+      **Name the history.** What Reid describes is the gatekeeping model the profession practiced for decades, and it left real harm behind. Be transparent about your role, for example: “My job is to support you, not to evaluate whether your identity is real.” Then show it over time. His wariness is a reasonable response to what happened, so treat it that way. Reading it as resistance would repeat the dynamic he’s describing.
+
+      **Let him set the focus.** He’s told you what therapy is for. The panic attacks lead the treatment plan. Being trans is part of his life and may turn out to be part of the context for the panic, but making it the focus when he hasn’t would tell him you see his identity as the most interesting thing about him. Keep the door open with an open question about anything in how he moves through the world that matters for you to understand.
+    modules: [2, 7, 13]
+  - title: Conceptualization and treatment plan
+    known: |
+      Over the next few sessions a pattern emerges. The panic attacks started about four months ago, when a new manager joined Reid’s team. The manager uses “she” for Reid in meetings and in group emails, and corrected himself once, then stopped. Reid now avoids the restroom on his floor and has had two attacks in the hour before team meetings. He tells you, “Everyone in that meeting thinks I’m a fraud,” and, “My manager is never going to get it right.”
+    questions:
+      - How would you build a treatment plan that addresses both the panic and what’s driving it?
+      - How do you work with his two thoughts using CBT?
+    response: |
+      **Two tracks.** Track one treats the panic with standard, evidence-based tools such as interoceptive exposure, breathing skills, and gradual behavioral exposure. Track two treats the environment that’s keeping the panic going: a manager who misgenders him and a restroom that doesn’t feel safe. That track can include planning for restroom use (including single-stall options on his routes), processing what’s already happened, and helping Reid decide whether and how to respond to the manager. When a client is being misgendered at work, start by naming that it’s happening and supporting his choice about what to do. Exploring his relationship with his transness can wait.
+
+      **Sort before you restructure.** Before you challenge either thought, decide with Reid whether it’s a genuine distortion, an accurate minority stress appraisal, or a hybrid. “My manager is never going to get it right” may be an accurate read of the evidence so far. Challenging it as a distortion would tell him, from a position of clinical authority, that his perception of reality is flawed. Work with how he copes with that reality instead. “Everyone in that meeting thinks I’m a fraud” looks like a hybrid: there’s an accurate core (he’s being misgendered in front of his team) with a distorted amplification (that everyone in the room sees him as a fraud). The amplification is the part to examine. Keep assessing minority stress as treatment goes on, since the work situation will keep changing.
+    modules: [6, 14]
+  - title: Starting testosterone
+    known: |
+      Around session ten Reid tells you he’s booked an appointment at an informed consent clinic to start testosterone. He’s excited and a little embarrassed about how excited he is. Four months after he starts, he says his emotions feel “louder,” and that when his grandfather died last month he couldn’t cry at the funeral, which scared him. His partner has mentioned that he seems more irritable.
+    questions:
+      - Is there anything you’d want to make sure he has considered before his first dose?
+      - How do you understand the change in crying and the reported irritability?
+    response: |
+      **Before he starts.** Fertility belongs on the table before hormone therapy begins. You can ask whether he’s talked with his prescriber about fertility and whether preservation is something he wants to think about. Testosterone typically suppresses ovulation, and while fertility can often return if he stops, that isn’t guaranteed. Follow his lead on what it means to him. Some clients grieve it and some feel relief, and you shouldn’t assume either. Raising it makes his consent fully informed.
+
+      **After he starts.** Many clients on testosterone find their threshold for crying rises sharply. Reid is grieving twice: his grandfather, and the way he used to let grief out. Treating the missing tears as emotional flatness would be a misread, and so would brushing off his distress as “just the hormones.” Name the change, normalize it, and help him build other outlets for release. As for irritability, testosterone doesn’t change who someone is, and the idea that it makes people aggressive is a myth. Explore the irritability the way you would with any client, including what’s happening at work and in his grief.
+    modules: [4, 5]
+  - title: A slip, and a problem at the desk
+    known: |
+      In session fourteen, while Reid is describing an argument with his sister, you say “she” when you mean him. The same week, after his insurance information was updated, a new staff member called his legal name across the waiting room. He mentions the waiting room in passing and says he “almost didn’t come in.”
+    questions:
+      - What do you say in the moment you misgender him?
+      - What do you do about the waiting room?
+    response: |
+      **In the moment.** Correct yourself briefly, “she, sorry, he,” and finish your sentence about his sister. Don’t launch into an apology, and don’t explain why it happened. A long apology hands him the job of managing your discomfort, in the middle of a session about his own pain. Reflect on the slip afterward, practice, and take it to consultation if it keeps happening.
+
+      **The waiting room.** Thank him for telling you, and take the next step seriously, because a moment like that can be the reason a client stops coming. In a group practice, affirming care is a practice-wide commitment. Check that the chosen-name field survived the insurance update, and make sure every staff member who has contact with clients, including new hires, is trained on the check-in script and on handling a name that doesn’t match the insurance card. If Reid wants it, tell him what changed. If the waiting room left a mark on how safe he feels with you, treat it as a possible rupture and talk about it directly.
+    modules: [3, 15]
+  - title: Chest surgery and the letter
+    known: |
+      Eighteen months into treatment, Reid’s panic attacks are rare. He has a consultation for chest surgery. His insurer requires a letter of support from a mental health provider and a gender dysphoria diagnosis on file before it will approve the procedure. His insurance comes through his employer. He tells you he’s thrilled and also frightened of the surgery itself, and then asks, half-joking, whether being scared means he “shouldn’t do it.”
+    questions:
+      - How do you approach the diagnosis with him?
+      - What goes into the letter, and how do you involve him in writing it?
+      - How do you answer his question about being scared?
+    response: |
+      **The diagnosis is an informed consent conversation.** Explain what the gender dysphoria diagnosis names (the distress he’s felt about the incongruence), why the insurer requires it, and how it would be used. Make sure he’s comfortable with it entering his record and appearing on claims before you add it. Since his plan comes through his employer, talk about what that can mean: some employers with self-funded plans can see claims data. If he has feelings about needing a diagnosis to get care for his own body, those feelings are legitimate, and accepting the requirement doesn’t mean he approves of the system behind it.
+
+      **The letter.** Ask him what he wants emphasized and what he wants left out. A letter typically includes your credentials and relationship to him, his identity and how long he’s lived in it, a statement that he meets the criteria for the procedure, relevant mental health history and current stability, his understanding of risks and benefits, and your clinical assessment. Use his name and pronouns even if his legal documents haven’t changed. Include only the history that’s relevant: his panic attacks are now rare and don’t contraindicate surgery. Write it as support for a decision he’s making, and assume he’ll read it.
+
+      **His question.** Anxiety before major surgery is a normal human response. Help him hold the excitement and the fear together, and don’t treat either one as a sign about whether he should go ahead.
+
+      **Your notes.** Document precisely and protectively, for example: “Reviewed and provided letter of support consistent with WPATH Standards of Care for gender-affirming surgical consultation.” Keep anything that isn’t clinically relevant out of the record.
+    modules: [4, 16]
+  - title: Recovery and discharge
+    known: |
+      Reid has chest surgery. For the first few weeks you see him more often. Three weeks after surgery he says he’s relieved it’s done but feels low and flat, and he’s worried that means he regrets it. By the time he’s fully recovered, his mood has lifted, he’s found a trans men’s group that meets monthly, and he raises the idea of ending therapy.
+    questions:
+      - How do you understand the low mood three weeks after surgery?
+      - What does a good discharge look like for Reid?
+    response: |
+      **After surgery.** A dip in mood after major surgery is common and well documented across many kinds of procedures, and it’s different from regret. Knowing that lets you normalize it for Reid without dismissing it. Expect a mix of relief, grief, and recalibration: relief that it’s done, sometimes grief that it didn’t fix everything or about the years before it was possible, and an adjustment to a body that has changed. Watch the low mood over time the way you would with any client.
+
+      **Discharge.** Look back at both tracks. The panic has largely resolved, and the environmental work produced tools he can keep using. His new group, his affirming relationships, and his own sense of pride are resilience factors to name and build on. Minority stress doesn’t end at discharge, and his workplace and the political climate can change.
+    modules: [4, 6]
+looking_back:
+  intro: Use these questions on your own, in supervision, or in consultation.
+  questions:
+    - Where in Reid’s case did the system around therapy (the EHR, the front desk, the insurer) shape his care as much as anything said in session? What would you change first in your own setting?
+    - At which stage would you have been most likely to center gender when Reid hadn’t, or to miss it when it mattered? What would help you catch that in the moment?
+    - Reid’s letter and diagnosis put you in a position of power he had good reason to distrust. How would you talk with him about that power, and what would you want a supervisor to watch for in how you used it?

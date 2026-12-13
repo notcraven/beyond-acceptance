@@ -80,7 +80,7 @@ def build(choices_path, modules):
     return out, warnings
 
 
-def cited_in(mods, titles, root=""):
+def cited_in(mods, titles, root="", lead="Cited in"):
     """'Cited in Module 4: Title and Module 9: Title.' with each full module name linked."""
     links = [f'<a href="{root}modules/{n:02d}/index.html">Module {n}: {titles[n]}</a>' for n in mods]
     if len(links) == 1:
@@ -89,4 +89,4 @@ def cited_in(mods, titles, root=""):
         s = f"{links[0]} and {links[1]}"
     else:
         s = ", ".join(links[:-1]) + f", and {links[-1]}"
-    return f"Cited in {s}."
+    return f"{lead} {s}."
