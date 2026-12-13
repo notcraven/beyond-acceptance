@@ -329,6 +329,10 @@ textarea:focus{border-color:var(--purple)}
 .refs summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center}
 .refs-list{font-size:calc(15px * var(--ts))}
 .refs-list p{padding-left:2em;text-indent:-2em;overflow-wrap:anywhere}
+.course-refs .cref{margin:0 0 18px}
+.course-refs .cref p{margin:0}
+.course-refs .cref-in{text-indent:0;margin-top:4px}
+.course-refs .gl-letter{scroll-margin-top:16px}
 
 /* Pager */
 .pager{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:48px;border-top:1px solid var(--line);padding-top:24px}

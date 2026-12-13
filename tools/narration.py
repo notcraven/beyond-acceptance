@@ -17,7 +17,7 @@ VOICE = "af_heart"          # Kokoro v1.0 voice Cort chose, December 3, 2026
 SPEED = 1.0
 BLOCKS = ["h1", "h2", "h3", "h4", "p", "li", "th", "td"]
 BLOCK_CLASSES = {"admonition-title", "lc-t", "lc-s"}
-SKIP_CLASSES = {"lesson-end", "meta", "lc-min", "lc-n"}
+SKIP_CLASSES = {"lesson-end", "meta", "lc-min", "lc-n", "refs-list"}  # refs-list: reference lists are never read aloud
 
 # How certain strings should sound. Changing this list regenerates the affected audio.
 SAY = [

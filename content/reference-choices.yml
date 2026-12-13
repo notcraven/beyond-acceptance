@@ -1,0 +1,51 @@
+# When the same work appears in module reference lists written more than one way,
+# the course-wide reference list (references.html) shows the "keep" version.
+# The module lists themselves are left as they are.
+# build.py warns if an entry here no longer matches any module, or if a new duplicate turns up.
+same_work:
+- keep: 'Hendricks, M. L., & Testa, R. J. (2012). A conceptual framework for clinical work with transgender and gender nonconforming clients: An adaptation of the minority stress model. *Professional Psychology: Research and Practice, 43*(5), 460–467. https://doi.org/10.1037/a0029597'
+  drop:
+  - 'Hendricks, M. L., & Testa, R. J. (2012). A conceptual framework for clinical work with transgender and gender nonconforming clients: An adaptation of the Minority Stress Model. *Professional Psychology: Research and Practice, 43*(5), 460–467. https://doi.org/10.1037/a0029597'
+- keep: 'Matsuno, E., & Israel, T. (2018). Psychological interventions promoting resilience among transgender individuals: Transgender resilience intervention model (TRIM). *The Counseling Psychologist, 46*(5), 632–655. https://doi.org/10.1177/0011000018787261'
+  drop:
+  - 'Matsuno, E., & Israel, T. (2018). Psychological interventions promoting resilience among transgender individuals: Transgender Resilience Intervention Model (TRIM). *The Counseling Psychologist, 46*(5), 632–655. https://doi.org/10.1177/0011000018787261'
+- keep: James, S. E., Herman, J. L., Rankin, S., Keisling, M., Mottet, L., & Anafi, M. (2016). *The report of the 2015 U.S. Transgender Survey*. National Center for Transgender Equality. https://transequality.org/sites/default/files/docs/usts/USTS-Full-Report-Dec17.pdf
+  drop:
+  - James, S. E., Herman, J. L., Rankin, S., Keisling, M., Mottet, L., & Anafi, M. (2016). *The report of the 2015 U.S. Transgender Survey.* National Center for Transgender Equality. https://transequality.org/sites/default/files/docs/usts/USTS-Full-Report-Dec17.pdf
+  - James, S. E., Herman, J. L., Rankin, S., Keisling, M., Mottet, L., & Anafi, M. (2016). *The report of the 2015 U.S. Transgender Survey*. National Center for Transgender Equality.
+- keep: 'Lev, A. I. (2004). *Transgender emergence: Therapeutic guidelines for working with gender-variant people and their families*. Haworth Clinical Practice Press.'
+  drop:
+  - 'Lev, A. I. (2004). *Transgender emergence: Therapeutic guidelines for working with gender-variant people and their families.* Haworth Clinical Practice Press.'
+- keep: Singh, A. A., & dickey, l. m. (Eds.). (2017). *Affirmative counseling and psychological practice with transgender and gender nonconforming clients*. American Psychological Association. https://doi.org/10.1037/14957-000
+  drop:
+  - Singh, A. A., & dickey, l. m. (Eds.). (2017). *Affirmative counseling and psychological practice with transgender and gender nonconforming clients.* American Psychological Association. https://doi.org/10.1037/14957-000
+- keep: 'Serano, J. (2007). *Whipping girl: A transsexual woman on sexism and the scapegoating of femininity*. Seal Press.'
+  drop:
+  - 'Serano, J. (2007). *Whipping girl: A transsexual woman on sexism and the scapegoating of femininity.* Seal Press.'
+- keep: 'Nanda, S. (1999). *Neither man nor woman: The hijras of India* (2nd ed.). Wadsworth.'
+  drop:
+  - 'Nanda, S. (1999). *Neither man nor woman: The hijras of India* (2nd ed.). Wadsworth Publishing.'
+- keep: World Health Organization. (2019). *International statistical classification of diseases and related health problems* (11th rev.). https://icd.who.int/
+  drop:
+  - World Health Organization. (2019). *International classification of diseases* (11th rev.). https://icd.who.int/
+- keep: American Counseling Association. (2014). *ACA code of ethics*. https://www.counseling.org/resources/ethics
+  drop:
+  - American Counseling Association. (2014). *2014 ACA code of ethics.* https://www.counseling.org/resources/ethics
+- keep: 'Substance Abuse and Mental Health Services Administration. (2015). *Ending conversion therapy: Supporting and affirming LGBTQ youth* (HHS Publication No. SMA15-4928). https://store.samhsa.gov/product/ending-conversion-therapy-supporting-and-affirming-lgbtq-youth/sma15-4928'
+  drop:
+  - 'Substance Abuse and Mental Health Services Administration. (2015). *Ending conversion therapy: Supporting and affirming LGBTQ youth* (HHS Publication No. SMA-15-4928). U.S. Department of Health and Human Services.'
+- keep: 'Doka, K. J. (Ed.). (2002). *Disenfranchised grief: New directions, challenges, and strategies for practice*. Research Press.'
+  drop:
+  - 'Doka, K. J. (2002). *Disenfranchised grief: New directions, challenges, and strategies for practice*. Research Press.'
+- keep: 'Doka, K. J. (Ed.). (1989). *Disenfranchised grief: Recognizing hidden sorrow*. Lexington Books.'
+  drop:
+  - 'Doka, K. J. (1989). *Disenfranchised grief: Recognizing hidden sorrow*. Lexington Books.'
+- keep: 'Erikson, E. H. (1968). *Identity: Youth and crisis*. W. W. Norton & Company.'
+  drop:
+  - 'Erikson, E. H. (1968). *Identity: Youth and crisis*. W. W. Norton.'
+- keep: Neimeyer, R. A. (Ed.). (2001). *Meaning reconstruction and the experience of loss*. American Psychological Association. https://doi.org/10.1037/10397-000
+  drop:
+  - Neimeyer, R. A. (2001). *Meaning reconstruction and the experience of loss*. American Psychological Association.
+- keep: 'James, S. E., Herman, J. L., Durso, L. E., & Heng-Lehtinen, R. (2024). *Early insights: A report of the 2022 U.S. Transgender Survey*. National Center for Transgender Equality. https://ustranssurvey.org/'
+  drop:
+  - 'Advocates for Trans Equality. (2024). *2022 U.S. Trans Survey: Early insights report*. https://ustranssurvey.org/'

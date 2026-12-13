@@ -23,6 +23,7 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 sys.path.insert(0, str(Path(__file__).parent / "tools"))
 from screens import split_screens  # noqa: E402
+import course_refs  # noqa: E402
 
 ROOT = Path(__file__).parent
 CONTENT = ROOT / "content"
@@ -67,6 +68,12 @@ def md(text, chapter=None, root=""):
 
 def md_inline(text):
     html = markdown.markdown(text)
+    return re.sub(r"^<p>(.*)</p>$", r"\1", html.strip(), flags=re.S)
+
+
+def md_inline_smart(text):
+    """One paragraph of Markdown with the site's quote handling, without the <p> wrapper."""
+    html = markdown.markdown(text, extensions=["smarty"], extension_configs={"smarty": MD_CFG["smarty"]})
     return re.sub(r"^<p>(.*)</p>$", r"\1", html.strip(), flags=re.S)
 
 
@@ -155,6 +162,7 @@ PAGE_DESCRIPTIONS = {
     "advocacy-assessment.html": "A 37-item advocacy self-assessment for clinicians working with transgender and nonbinary clients, across micro, meso, macro, and sustainability, with an action plan.",
     "final-assessment.html": "The Beyond Acceptance final assessment: 44 questions across all 22 modules on affirming care for transgender and nonbinary clients.",
     "progress.html": "Your progress through Beyond Acceptance, saved in this browser, with options to save it to a file or move it to another device.",
+    "references.html": "Every source cited across the 22 modules of Beyond Acceptance in one alphabetical list, with links to the modules that cite each one.",
     "search.html": "Search every lesson, the glossary, and the appendices of Beyond Acceptance.",
 }
 STEP_DESC = {
@@ -248,8 +256,9 @@ def build():
     env.globals["parts"] = cur["parts"]
 
     # Home, author's note, part intros, glossary
-    render("home.html", "index.html", hero=hero_svg(), page_id="home")
     note = (CONTENT / "pages/before-you-begin.md").read_text(encoding="utf-8")
+    # Cort's letter, then a Claude-written section on how the course works (kept in its own file)
+    note += "\n\n" + (CONTENT / "pages/before-you-begin-guide.md").read_text(encoding="utf-8")
     render("page.html", "before-you-begin.html", title="Before We Begin", kicker="From Cort Craven",
            body=md(note, root=""), page_id="about",
            next_link={"href": "pre-course-quiz.html", "label": "Pre-Course Quiz"})
@@ -375,6 +384,7 @@ def build():
             s["prev"] = steps[i - 1] if i else None
             s["next"] = steps[i + 1] if i + 1 < len(steps) else None
         refs = (mdir / "references.md").read_text(encoding="utf-8") if (mdir / "references.md").exists() else ""
+        course_refs.collect(n, refs)
         ctx = dict(m=m, data=data, steps=steps, page_id="modules", mkey=m["slug"])
         render("module_index.html", base + "index.html", step=steps[0], **ctx)
         for les, s in zip(data["lessons"], steps[1:]):
@@ -401,6 +411,21 @@ def build():
         m["steps"] = [f"{m['slug']}/{s['slug']}" for s in steps if s["kind"] != "overview"]
         m["step_titles"] = {f"{m['slug']}/{s['slug']}": (f"Lesson {n}.{s['n']}: {s['title']}" if s["kind"] == "lesson" else s["title"])
                             for s in steps if s["kind"] != "overview"}
+    # Course-wide reference list, gathered from every module's references.md above
+    refs_all, warns = course_refs.build(CONTENT / "reference-choices.yml", modules)
+    for w in warns:
+        print("References:", w)
+    titles = {m["number"]: m["title"] for m in modules.values()}
+    for r in refs_all:
+        r["html"] = link_urls(md_inline_smart(r["text"]))
+        r["cited_html"] = course_refs.cited_in(r["modules"], titles)
+    intro = (CONTENT / "pages/references-intro.md").read_text(encoding="utf-8").replace("{count}", f"{len(refs_all):,}")
+    body = md(intro) + env.get_template("_course_refs.html").render(
+        refs=refs_all, letters=sorted({r["letter"] for r in refs_all}))
+    render("page.html", "references.html", title="Course References", kicker="Reference", body=body,
+           page_id="references")
+    # Home renders after the modules so its tool cards can show counts gathered from them
+    render("home.html", "index.html", hero=hero_svg(), page_id="home", ref_count=len(refs_all))
     render("progress.html", "progress.html", page_id="progress",
            live_modules=[m for m in modules.values() if m.get("steps")])
     # step keys for home-page progress bars

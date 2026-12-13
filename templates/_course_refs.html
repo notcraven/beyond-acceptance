@@ -1,0 +1,16 @@
+<nav class="az" aria-label="Jump to letter">
+  {% for l in letters %}<a href="#refs-{{ l }}">{{ l }}</a>{% endfor %}
+</nav>
+<div class="refs-list course-refs">
+  {% for L, group in refs|groupby('letter') %}
+  <section aria-labelledby="refs-{{ L }}">
+    <h2 class="gl-letter" id="refs-{{ L }}">{{ L }}</h2>
+    {% for r in group %}
+    <div class="cref">
+      <p>{{ r.html | safe }}</p>
+      <p class="cref-in">{{ r.cited_html | safe }}</p>
+    </div>
+    {% endfor %}
+  </section>
+  {% endfor %}
+</div>

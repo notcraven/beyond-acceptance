@@ -1,0 +1,1 @@
+This page brings together all {count} sources cited across the course, in alphabetical order. Under each one you’ll see which modules cite it, with a link to each module’s overview. Each module also keeps its own reference list on its wrap-up page, under “References for this module.”
