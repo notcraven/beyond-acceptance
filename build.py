@@ -149,6 +149,10 @@ SITEMAP = []   # pages search engines should index, collected as they render
 # Keep the whole site out of search engines until Cort's license is granted (Dec 2026).
 # Set to False to open it up: pages lose noindex, regain canonical links, and the sitemap returns.
 HIDE_FROM_SEARCH = True
+# Footer link "About the author" to creativemodecounseling.com/about.html. That page describes Cort as an LLPC,
+# so it stays off until the license is issued (expected February 2027). Set to True then.
+SHOW_AUTHOR_LINK = False
+env.globals["show_author_link"] = SHOW_AUTHOR_LINK
 
 PAGE_DESCRIPTIONS = {
     "index.html": "A self-paced course for therapists on affirming care for transgender and nonbinary clients: 22 modules with practice scenarios, knowledge checks, recorded narration, and practice tools.",
