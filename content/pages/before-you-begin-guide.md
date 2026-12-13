@@ -5,6 +5,16 @@
 - **Capstone.** After Module 22, a [capstone case](capstone.html) follows one client from referral to discharge, just before the final assessment.
 - **Time.** The full course, including the capstone, takes {course_time}. Each module’s overview gives its own estimate.
 
+## Taking care of yourself
+
+Some modules deal directly with suicide, violence, trauma, and anti-trans legislation. The material can land hard, especially if it touches your own life or your clients’. Take breaks, go at your own pace, and use Quick exit whenever you need it. If you need support:
+
+- **988 Suicide & Crisis Lifeline:** call or text 988, any time.
+- **Trans Lifeline:** (877) 565-8860. Peer support from trans operators, weekdays 1 to 9 PM Eastern. They don’t call emergency services without your consent.
+- **The Trevor Project,** for LGBTQ+ young people: 1-866-488-7386, or text START to 678-678, any time.
+
+[Module 18](modules/18/index.html) covers taking care of yourself while doing this work.
+
 ## What you’ll be able to do
 
 By the end of this course, you’ll be able to:

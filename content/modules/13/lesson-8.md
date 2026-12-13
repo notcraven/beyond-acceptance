@@ -55,7 +55,7 @@ Warning signs may include trans-specific triggers that the client has learned to
 
 People to contact requires careful vetting. The clinician and client should review each person on the list with a specific question: Will this person use your correct name and pronouns during a crisis? A support person who misgenders the client during their most vulnerable moment compounds the crisis instead of easing it. If the client’s support network is thin because of rejection, the safety plan should include community resources, peer support lines, and online communities where the client is known and affirmed.
 
-Professionals to call should include the 988 Suicide & Crisis Lifeline, which has capacity to serve LGBTQ+ callers, and the Trans Lifeline (877-565-8860), which is staffed by transgender people and has a policy against non-consensual active rescue.
+Professionals to call should include the 988 Suicide & Crisis Lifeline (its specialized LGBTQ+ youth option ended in July 2025) and the Trans Lifeline (877-565-8860, weekdays 1 to 9 PM Eastern), which is staffed by transgender people and has a policy against non-consensual active rescue.
 
 This last point matters: some transgender clients will not call a crisis line if they believe the call will result in police involvement or involuntary hospitalization in a facility that may not respect their identity. The safety plan should include honest information about what each resource does and doesn’t do, so the client can make informed choices in crisis.
 

@@ -34,6 +34,8 @@ def module_fields(has_audit):
         {"name": "time", "label": "Time estimate", "type": "string"},
         {"name": "updated", "label": "Last updated", "type": "date", "options": {"format": "yyyy-MM-dd"},
          "description": "Shown on the module overview. Change it when you change this module's content."},
+        {"name": "content_note", "label": "Content note (optional)", "type": "text",
+         "description": "One sentence on difficult material, shown on the overview with a link to support resources."},
         {"name": "objectives", "label": "Learning objectives", "type": "text", "list": True},
         {"name": "opening", "label": "Opening case", "type": "text",
          "description": "Leave a blank line between paragraphs."},

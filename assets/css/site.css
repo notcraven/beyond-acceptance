@@ -922,3 +922,4 @@ h1,h2,h3,h4,.mod-nav-t,.brand{--ts:1}
 .pre-end h2:focus{outline:none}
 .pre-end h2:focus-visible{outline:3px solid var(--purple);outline-offset:4px}
 .pre-cta{margin:1rem 0 2rem}
+.content-note{font-size:calc(16px * var(--ts));border-left:4px solid var(--edge);padding:6px 0 6px 12px;margin:12px 0}

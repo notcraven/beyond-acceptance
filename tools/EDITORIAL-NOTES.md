@@ -734,3 +734,9 @@ Cort asked for this after noting that a client of his detransitioned because the
 ## December 11, 2026: site hidden from search engines
 
 At Cort's request, until his license is granted (about a month). `HIDE_FROM_SEARCH = True` in build.py puts `noindex, follow` on every page, drops canonical links, empties sitemap.xml, and removes the Sitemap line from robots.txt. robots.txt still allows crawling so search engines can read the noindex tags. To reopen: set `HIDE_FROM_SEARCH = False`, push, then submit the sitemap in Google Search Console.
+
+## Learner support and a crisis-line correction (December 13, 2026)
+
+- **13.8, time-sensitive claim corrected (Cort approved the wording):** “the 988 Suicide & Crisis Lifeline, which has capacity to serve LGBTQ+ callers” → “the 988 Suicide & Crisis Lifeline (its specialized LGBTQ+ youth option ended in July 2025)”, and the Trans Lifeline entry now gives its hours (“weekdays 1 to 9 PM Eastern”). Sources: SAMHSA ended the 988 “Press 3” LGBTQ+ youth option on July 17, 2025 (NPR, NBC News, KFF reporting); Trans Lifeline’s hotline page lists Monday to Friday, 10 AM to 6 PM Pacific, and no nonconsensual active rescue (checked December 13, 2026).
+- **Before We Begin:** new Claude-written section “Taking care of yourself” in `content/pages/before-you-begin-guide.md` (988, Trans Lifeline, The Trevor Project, and a pointer to Module 18). Trevor Project details from its Get Help page (24/7; 1-866-488-7386; text START to 678-678). Recheck all three before relying on them; hours and options change.
+- **Content notes** (`content_note:` in module.yml, shown on the overview with a link to that section) for Modules 6, 8, 13, and 16; `updated:` bumped to 2026-12-13 for those modules. `START` added to `SAY_AS_WORD` so narration doesn’t spell it out.

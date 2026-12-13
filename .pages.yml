@@ -39,6 +39,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -238,6 +242,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -389,6 +397,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -624,6 +636,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -775,6 +791,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -926,6 +946,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1077,6 +1101,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1228,6 +1256,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1379,6 +1411,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1530,6 +1566,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1681,6 +1721,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1832,6 +1876,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -1983,6 +2031,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -2134,6 +2186,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -2285,6 +2341,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -2436,6 +2496,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -2587,6 +2651,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -2822,6 +2890,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -2973,6 +3045,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -3124,6 +3200,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -3275,6 +3355,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text
@@ -3426,6 +3510,10 @@ content:
         options:
           format: yyyy-MM-dd
         description: Shown on the module overview. Change it when you change this module's content.
+      - name: content_note
+        label: Content note (optional)
+        type: text
+        description: One sentence on difficult material, shown on the overview with a link to support resources.
       - name: objectives
         label: Learning objectives
         type: text

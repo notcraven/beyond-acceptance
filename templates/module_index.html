@@ -7,6 +7,7 @@
   <p class="lede">{{ data.subtitle }}</p>
   <p class="meta">{{ data.time }} · {{ data.lessons|length }} lessons · {{ data.practice.scenarios|length }} practice scenarios · {{ data.quiz.questions|length }}-question check</p>
   <p class="meta">Times are estimates. Your place is saved, so take it in as many sittings as you need.</p>
+  {% if data.content_note %}<p class="content-note"><strong>Content note:</strong> {{ data.content_note }} Go at your own pace. <a href="../../before-you-begin.html#taking-care-of-yourself">Support resources are in Before We Begin.</a></p>{% endif %}
   {% if updated %}<p class="meta">Last updated <time datetime="{{ updated.isoformat() }}">{{ updated_text }}</time></p>{% endif %}
 </header>
 
