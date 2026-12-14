@@ -3,7 +3,7 @@ part: 1
 title: Your Ethical Obligations
 subtitle: What the codes require, what the history demands, and where competence begins
 time: About 65 to 100 minutes (35 to 55 reading, 30 to 45 practice and reflection)
-updated: 2026-12-07
+updated: 2026-12-14
 
 objectives:
   - Identify the provisions of the ACA, NASW, AAMFT, and APA codes that address nondiscrimination, competence, and referral with gender-diverse clients.
@@ -192,7 +192,7 @@ quiz:
           correct: true
         - text: "\"I'm not sure I'm the right fit,\" when the real reason is discomfort with transgender identity."
         - text: "\"My values don't align with transition.\""
-      explanation: The basis for referral must be clinical. The 2014 ACA Code directs counselors to refrain from referring based solely on personally held values.
+      explanation: The basis for referral must be clinical. The 2027 ACA Code directs counselors to refrain from referring based solely on personally held values.
 
     - prompt: NASW standard 4.02 prohibits social workers from practicing, condoning, facilitating, or collaborating with discrimination. What does the word "facilitate" add?
       options:

@@ -71,7 +71,7 @@ The clinician isn’t the client’s HR representative, employment attorney, or 
 
 Your own family-of-origin experience shapes how you work with families in session. If you come from a family where loyalty was paramount, you may unconsciously push for reconciliation. If you come from a family where conflict was avoided, you may steer away from necessary confrontations. If you come from a family where rejection was the norm, you may overidentify with a client who is being rejected.
 
-None of this makes you a bad therapist. It makes you a human one. But family work, in particular, activates these patterns in ways that individual work may not. Use supervision and consultation to examine your own responses (ACA, 2014). **When you notice a pull toward a particular outcome (wanting the parent to come around, wanting the partner to stay, wanting the family to reunite), ask yourself whose need that serves.** If the answer is yours, take it to supervision.
+None of this makes you a bad therapist. It makes you a human one. But family work, in particular, activates these patterns in ways that individual work may not. Use supervision and consultation to examine your own responses (ACA, 2027). **When you notice a pull toward a particular outcome (wanting the parent to come around, wanting the partner to stay, wanting the family to reunite), ask yourself whose need that serves.** If the answer is yours, take it to supervision.
 
 Pay particular attention to your assumptions about what a “good outcome” looks like in family work. Many clinicians carry an unconscious belief that family reconciliation is always the goal, and that therapy has succeeded when the family comes together and failed when it doesn’t.
 

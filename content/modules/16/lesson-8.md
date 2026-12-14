@@ -7,7 +7,7 @@
 
 This section shouldn’t need to exist. But given the range of experience levels among clinicians working with transgender clients, and given the resurgence of conversion therapy rhetoric in some political and religious contexts, it is important to state this clearly and without ambiguity:
 
-Any therapeutic approach that aims to change, discourage, redirect, or suppress a client’s gender identity is conversion therapy. It is harmful (Turban et al., 2020; Green et al., 2020). It is unethical. It is condemned by every major mental health professional organization, including the ACA, APA, NASW, and AAMFT (American Counseling Association [ACA], 2014; American Psychological Association, 2021; National Association of Social Workers [NASW], 2015; American Association for Marriage and Family Therapy [AAMFT], n.d.).
+Any therapeutic approach that aims to change, discourage, redirect, or suppress a client’s gender identity is conversion therapy. It is harmful (Turban et al., 2020; Green et al., 2020). It is unethical. It is condemned by every major mental health professional organization, including the ACA, APA, NASW, and AAMFT (American Counseling Association [ACA], 2027; American Psychological Association, 2021; National Association of Social Workers [NASW], 2015; American Association for Marriage and Family Therapy [AAMFT], n.d.).
 
 It is illegal in a growing number of jurisdictions. And it doesn’t work (APA, 2021): not because the evidence is insufficient, but because the premise is wrong. **Gender identity isn’t a pathology to be corrected.**
 

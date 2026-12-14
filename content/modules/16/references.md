@@ -1,6 +1,6 @@
 American Association for Marriage and Family Therapy. (n.d.). *Gender-affirming care FAQs* [Position statement]. https://networks.aamft.org/gacfaqs
 
-American Counseling Association. (2014). *2014 ACA code of ethics.* https://www.counseling.org/resources/ethics
+American Counseling Association. (2027). *2027 ACA code of ethics.* https://www.counseling.org/resources/ethics
 
 American Psychiatric Association. (2013). *Diagnostic and statistical manual of mental disorders* (5th ed.). https://doi.org/10.1176/appi.books.9780890425596
 

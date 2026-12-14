@@ -31,7 +31,7 @@ The distinction is not a hierarchy. It is a framework for understanding when you
     - Keep practice platforms professional, and name your role in public settings.
     - Assess risk honestly; those with more protection carry more responsibility.
 
-**In the therapy room, advocacy serves the client.** Your advocacy within the therapeutic relationship should always be directed at supporting the client’s goals, reducing barriers, and empowering their self-determination. It should not involve imposing your political views, recruiting clients to your causes, or using the therapeutic relationship as a platform for your own agenda, no matter how aligned those views are with your client’s interests (ACA, 2014; APA, 2017).
+**In the therapy room, advocacy serves the client.** Your advocacy within the therapeutic relationship should always be directed at supporting the client’s goals, reducing barriers, and empowering their self-determination. It should not involve imposing your political views, recruiting clients to your causes, or using the therapeutic relationship as a platform for your own agenda, no matter how aligned those views are with your client’s interests (ACA, 2027; APA, 2017).
 
 There is a meaningful difference between a clinician who helps a client navigate barriers and a clinician who tells a client what political positions to hold. **The first is advocacy.** The second is a boundary violation.
 

@@ -11,7 +11,7 @@ Everything in this module so far has addressed individual moments: a pronoun sli
 
 If you are working with transgender clients, you should have access to consultation with someone who has competence in gender-affirming care. This might be a formal consultation group, a peer supervision arrangement, or an individual consultant you can contact when cases raise questions you aren’t equipped to answer alone.
 
-**Consultation isn’t a sign of weakness.** It is a sign of professionalism and an ethical expectation. The ACA Code of Ethics (American Counseling Association [ACA], 2014) identifies consultation as a standard of professional practice, and the APA Guidelines for Psychological Practice with Transgender and Gender Nonconforming People (American Psychological Association [APA], 2015) specifically recommend seeking consultation when working outside one’s area of competence.
+**Consultation isn’t a sign of weakness.** It is a sign of professionalism and an ethical expectation. The ACA Code of Ethics (American Counseling Association [ACA], 2027) identifies consultation as a standard of professional practice, and the APA Guidelines for Psychological Practice with Transgender and Gender Nonconforming People (American Psychological Association [APA], 2015) specifically recommend seeking consultation when working outside one’s area of competence.
 
 You would consult on a complex trauma case, a client with active suicidality, or a case involving a population you have limited experience with. Transgender clients deserve the same standard of clinical diligence.
 

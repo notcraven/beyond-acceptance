@@ -2,7 +2,7 @@ American Association for Marriage and Family Therapy. (2015). *AAMFT code of eth
 
 American Civil Liberties Union. (2025). *Mapping attacks on LGBTQ rights in U.S. state legislatures*. https://www.aclu.org/legislative-attacks-on-lgbtq-rights
 
-American Counseling Association. (2014). *2014 ACA code of ethics.* https://www.counseling.org/resources/ethics
+American Counseling Association. (2027). *2027 ACA code of ethics.* https://www.counseling.org/resources/ethics
 
 American Psychiatric Association. (2022). *Diagnostic and statistical manual of mental disorders* (5th ed., text rev.). American Psychiatric Association. https://doi.org/10.1176/appi.books.9780890425787
 

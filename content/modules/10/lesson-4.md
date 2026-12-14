@@ -62,7 +62,7 @@ If children are involved, the therapeutic work also includes supporting both par
     - A referral to a gender-competent couples therapist is often the best structure.
     - If you hold both roles, be transparent and set clear confidentiality agreements.
 
-If you’re the transitioning client’s individual therapist and the couple wants to work on their relationship, consider carefully whether you’re the right person to do both. There’s an inherent tension in being one person’s individual therapist and the couple’s therapist simultaneously: your primary allegiance is to your individual client, and the non-transitioning partner will likely sense that, which undermines the couples work (ACA, 2014).
+If you’re the transitioning client’s individual therapist and the couple wants to work on their relationship, consider carefully whether you’re the right person to do both. There’s an inherent tension in being one person’s individual therapist and the couple’s therapist simultaneously: your primary allegiance is to your individual client, and the non-transitioning partner will likely sense that, which undermines the couples work (ACA, 2027).
 
 In many cases, the best structure is a referral to a couples therapist who has competence in gender transition, someone who can hold the couple as a unit without either partner feeling that the therapist is “on the other side” (Malpas, 2012). You continue the individual work with your client while the couples therapist holds the relational space. This allows each therapeutic relationship to serve its purpose without the clinician being pulled in competing directions.
 

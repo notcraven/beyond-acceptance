@@ -28,9 +28,6 @@ same_work:
 - keep: World Health Organization. (2019). *International statistical classification of diseases and related health problems* (11th rev.). https://icd.who.int/
   drop:
   - World Health Organization. (2019). *International classification of diseases* (11th rev.). https://icd.who.int/
-- keep: American Counseling Association. (2014). *ACA code of ethics*. https://www.counseling.org/resources/ethics
-  drop:
-  - American Counseling Association. (2014). *2014 ACA code of ethics.* https://www.counseling.org/resources/ethics
 - keep: 'Substance Abuse and Mental Health Services Administration. (2015). *Ending conversion therapy: Supporting and affirming LGBTQ youth* (HHS Publication No. SMA15-4928). https://store.samhsa.gov/product/ending-conversion-therapy-supporting-and-affirming-lgbtq-youth/sma15-4928'
   drop:
   - 'Substance Abuse and Mental Health Services Administration. (2015). *Ending conversion therapy: Supporting and affirming LGBTQ youth* (HHS Publication No. SMA-15-4928). U.S. Department of Health and Human Services.'

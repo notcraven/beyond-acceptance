@@ -71,14 +71,14 @@ In a growing number of jurisdictions, the law and the clinical standard of care 
     - None tells you to break the law, or to put compliance above ethics.
     - Each calls for active engagement to resolve the conflict.
 
-Every major mental health professional organization’s ethical code addresses the relationship between law and ethics. The ACA Code of Ethics (ACA, 2014) states that when laws conflict with ethical responsibilities, counselors must make known their commitment to the code and take steps to resolve the conflict.
+Every major mental health professional organization’s ethical code addresses the relationship between law and ethics. The ACA Code of Ethics (ACA, 2027) states that when laws conflict with ethical responsibilities, counselors must make known their commitment to the code and take steps to resolve the conflict. If the conflict can’t be resolved, the code permits counselors to follow the law. The 2027 revision adds the option of consulting an attorney and drops the 2014 condition that counselors who follow the law do so “acting in the best interest of the client.”
 
 The NASW Code of Ethics (NASW, 2021) similarly directs social workers to act consistently with the spirit of the code when laws conflict with ethical obligations. The APA Ethics Code (APA, 2017) acknowledges that legal requirements and ethical mandates may conflict and provides guidance for navigating that tension.
 
 None of these codes tell you to break the law. They also don’t tell you that legal compliance supersedes ethical obligation. **They tell you that the conflict is real, that you must take it seriously, and that resolution requires active engagement rather than passive compliance.**
 
 !!! code "Ethical Code Reference"
-    ACA Code of Ethics (ACA, 2014), Standard A.1.a: “The primary responsibility of counselors is to respect the dignity and promote the welfare of clients.” Standard H.1.b addresses the conflict between ethics and law, stating that counselors should “make known their commitment to the ACA Code of Ethics and take steps to resolve the conflict.”
+    ACA Code of Ethics (ACA, 2027), Standard A.1.a: “The primary responsibility of counselors is to respect the dignity and promote the welfare of clients.” Standard J.1.c addresses the conflict between ethics and law, stating that counselors should “make known their commitment to the ACA Code of Ethics and take steps to resolve the conflict.”
 
     NASW Code of Ethics (NASW, 2021), Section 1.01: “Social workers’ primary responsibility is to promote the well-being of clients.” Section 3.09(d) directs social workers to “act to prevent and eliminate discrimination.”
 
