@@ -31,7 +31,7 @@ for txt, y in (("BEYOND", 140), ("ACCEPTANCE", 268)):
     d.text((64, y), txt, font=bang(150), fill="#FFF8E7", stroke_width=4, stroke_fill="#141414")
 d.text((66, 440), "A clinical guide to affirming care for transgender", font=bold(34), fill="#FFF8E7")
 d.text((66, 484), "and nonbinary clients, in 22 self-paced modules.", font=bold(34), fill="#FFF8E7")
-d.text((66, 556), "learn.creativemodecounseling.com", font=bold(26), fill="#FFD83B")
+d.text((66, 556), "gender.creativemodecounseling.com", font=bold(26), fill="#FFD83B")
 logo = Image.open(sys.argv[1] if len(sys.argv) > 1 else ROOT / "tools/brand/logo.png").convert("RGBA")
 lw = 380; logo = logo.resize((lw, round(logo.size[1] * lw / logo.size[0])), Image.LANCZOS)
 img.paste(logo, (W - lw - 44, 30), logo)

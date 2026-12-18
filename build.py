@@ -144,7 +144,7 @@ LISTEN_REGIONS = {"lesson.html": "[data-screen]", "module_index.html": "[data-li
 
 
 NUMBER_WORDS = {n: w for n, w in enumerate("zero one two three four five six seven eight nine ten".split())}
-SITE_URL = "https://learn.creativemodecounseling.com/"
+SITE_URL = "https://gender.creativemodecounseling.com/"
 SITEMAP = []   # pages search engines should index, collected as they render
 # Keep the whole site out of search engines until Cort's license is granted (Dec 2026).
 # Set to False to open it up: pages lose noindex, regain canonical links, and the sitemap returns.
