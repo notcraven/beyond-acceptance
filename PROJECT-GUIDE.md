@@ -2,7 +2,7 @@
 
 Read this first in any new chat about the Beyond Acceptance course site. It covers where everything lives, the decisions already made, how a module gets built, and the traps that have already been hit once.
 
-Last updated: December 13, 2026.
+Last updated: December 18, 2026.
 
 ## What this is
 
@@ -12,7 +12,7 @@ A self-paced web course for therapists on affirming care for transgender and non
 
 | What | Where |
 | --- | --- |
-| Live site (what the tester uses) | https://learn.creativemodecounseling.com/ (the old notcraven.github.io/beyond-acceptance/ address redirects here) |
+| Live site (what the tester uses) | https://gender.creativemodecounseling.com/ (since December 18, 2026; the old notcraven.github.io/beyond-acceptance/ address redirects here, and learn.creativemodecounseling.com redirects through the repo `notcraven/beyond-acceptance-redirect`) |
 | GitHub repo (source of truth for the site) | https://github.com/notcraven/beyond-acceptance, branch `main` |
 | Manuscript (source of the text) | Google Doc "Copy of Beyond Acceptance", ID `1S5amnm_rDSewfEMjuN5orv6kCN1WZqU3IsuoPJK2gqY` (since December 5, 2026; the original, `1C9Ht0VYtvg7eba_qr0H1DyeLCIJV0VmFgErt8GYk57w`, broke and is no longer used) |
 | Claude preview of the site | https://claude.ai/artifact/BvEUKLGMU68PsuHpdZsGNx (artifact slug `586a1bb2-374b-4dc1-8220-0df196d1e825`) |
@@ -21,7 +21,9 @@ A self-paced web course for therapists on affirming care for transgender and non
 | Edit log and open flags | `tools/EDITORIAL-NOTES.md` in the repo |
 | Cuts to Before We Begin | `tools/cuts-before-we-begin.md` in the repo |
 
-Every push to `main` deploys to the live site in about a minute through `.github/workflows/pages.yml`. GitHub Pages is set to deploy from GitHub Actions, with the custom domain `learn.creativemodecounseling.com` set in repo Settings → Pages. DNS is a CNAME record at Porkbun (host `learn`, answer `notcraven.github.io`).
+Every push to `main` deploys to the live site in about a minute through `.github/workflows/pages.yml`. GitHub Pages is set to deploy from GitHub Actions, with the custom domain `gender.creativemodecounseling.com` set in repo Settings → Pages. DNS is a CNAME record at Porkbun (host `gender`, answer `notcraven.github.io`). Use the per-domain DNS editor on Porkbun’s domain list; the `/account/dns/<domain>` page is a bulk tool that can reset nameservers.
+
+**Old address (December 18, 2026).** The course moved from learn.creativemodecounseling.com to match the other courses’ descriptive subdomains (games., access.). The `learn` CNAME stays at Porkbun and now serves `notcraven/beyond-acceptance-redirect` (Pages from `main`, `CNAME` file `learn.creativemodecounseling.com`). Its index.html and 404.html send every path to the same path on gender., and on a browser’s first visit hand any `ba-` keys to `gender…/progress.html#t=` as an uncompressed transfer code (prefix `0`), so learners keep their progress after choosing “Bring this progress into this browser.” A `moved-to-gender` key on the old address stops it from offering stale progress twice. If the transfer-code format in site.js ever changes, keep `0`-prefixed codes readable.
 
 The course links back to the practice site from a yellow strip at the top of the header and from the footer, which opens with the Creative Mode Counseling logo (`assets/img/creative-mode-240.webp` and `-480.webp`, the block brain logo since December 16, 2026; see “Brand images” below). The home hero no longer has a “Created by” byline. The practice site (repo `notcraven/cort-site`) links to the course from its footer on every page and from a “My course” card in Books & Tools on resources.html.
 
@@ -221,4 +223,4 @@ Watch for: the tool reports new reference entries as placed but doesn’t insert
 - **Never copy the manuscript export into the repo.** The repo is public and `git add -A` picks up anything in it. On December 6, 2026 a copy of the full export was committed to the root by mistake (commit 2c95924) and removed in the next commit; Cort chose to leave it in history (it includes the cut “Who Is Talking to You” section). Claude’s safety check blocks cancelling workflow runs and force-pushes, so a history rewrite would have to be run by Cort. Keep exports in `source/` (gitignored) or /tmp.
 - **Time-sensitive claims:** check “as of this writing” statements against current news when building a module (Module 16’s pending Supreme Court case had been decided). Cort’s standing instruction: correct what’s inaccurate and log it.
 - **Garbled doc text (December 6, 2026):** Chapter 15 had spliced sentences (“Thificient… indefinitels book”) and a clinician whose pronouns switched mid-chapter. Read every imported lesson in full before structuring it, and ask Cort before reconstructing.
-- Progress lives in localStorage, which is tied to the site address. Moving from the github.io address to learn.creativemodecounseling.com started everyone fresh; Save progress / Restore progress carries it over. All keys start with `ba-`.
+- Progress lives in localStorage, which is tied to the site address. Moving from the github.io address to learn.creativemodecounseling.com started everyone fresh; the December 18, 2026 move to gender. carries progress automatically through the redirect repo (see “Old address”). All keys start with `ba-`.
